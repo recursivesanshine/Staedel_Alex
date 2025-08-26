@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a cow. The cow is standing on the ground. The drawing is done in a sketchy style, with a few lines to indicate the shape and features of the cow. The cow is facing the viewer and has a large, round head with a long snout and large, curved horns. The cow's body is large and muscular, with a thick coat of fur. The cow's legs are long and muscular, with large hooves. The cow's tail is long and curved, with a tuft of fur at the end. The background of the drawing is a simple, neutral color, which helps to make the cow stand out. The drawing is done in a realistic style, with a few details that give the cow a sense of life and movement.
+
+Output:
+Summary:
+"the drawing is done in a sketchy style, with a few lines to indicate the shape and features of the cow . the cow is facing th."
+
+**Keywords for Atmosphere:**
+neutral, sketchy
+
+**Keywords for Emotion:**
+large, neutral
+
+**Elements of the Picture:**
+background, cow, cows body, cows legs, cows tail, detailed description, drawing, end, few details, few lines, ground, image, large curved horns, large hooves, long snout, realistic style, sense, shape, sketchy style, thick coat, tuft, viewer
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+curved, detailed, muscular, realistic, round, simple, thick
+
+----------------------------------------

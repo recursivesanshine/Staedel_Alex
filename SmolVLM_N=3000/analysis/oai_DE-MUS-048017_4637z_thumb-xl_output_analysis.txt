@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a mountainous landscape. The foreground shows a dirt path with two people and a horse. The path is surrounded by trees and shrubs. In the background, there are mountains and a temple. The drawing is done in a realistic style, with fine lines and shading to create depth and texture.
+
+Output:
+Summary:
+"the image is a black and white drawing of a mountainous landscape . the foreground shows a dirt path with two people and a ho."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, detailed description, dirt path, drawing, fine lines, foreground, horse, image, mountainous landscape, path, realistic style, temple, two people
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of two people sitting at a table with a candle on it. The woman is seated on a chair and is writing something. The man is standing behind her. The drawing is done in a realistic style and captures the details of the people and the objects on the table. The background is plain and unadorned. The drawing is signed by the artist, "N. 3436".
+
+Output:
+Summary:
+"pencil drawing of two people sitting at a table with a candle on it . woman is seated on a chair and is writing something . s."
+
+**Keywords for Atmosphere:**
+plain, unadorned
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, candle, chair, detailed description, details, drawing, image, man, objects, pencil drawing, people, realistic style, table, two people, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic
+
+----------------------------------------

@@ -1,0 +1,36 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a rural scene. The drawing depicts a small village or hamlet, surrounded by trees and a body of water. The village appears to be situated in a valley or a low-lying area, as indicated by the gentle slope of the land. The drawing is done in a realistic style, with fine detail and shading to create depth and texture.
+
+The village is composed of several houses, each with a simple, rectangular structure. The houses are closely packed together, suggesting a small community. The houses are mostly made of wood or a similar material, and they have a simple, rustic appearance. The roofs of the houses are sloped, and there are no visible chimneys.
+
+The trees in the drawing are depicted in a naturalistic style, with a variety of shapes and sizes. The trees are positioned in a way that suggests they are part of a forest or wooded area. The trees are depicted with a variety of leaf shapes and sizes, and they are arranged in a way that suggests a natural, untamed environment.
+
+The body of water in the drawing is depicted as a small river or stream, with a few small waves visible. The water is depicted in a simple, flat style, with no visible waves or ripples. The water appears to be calm and still, reflecting the sky and the trees around it.
+
+The sky in the drawing is depicted in a simple, flat style, with no visible clouds or other atmospheric elements. The sky is depicted in a light gray tone, suggesting a clear day.
+
+The drawing is done in a realistic style, with fine detail and shading to create depth and texture. The drawing is not overly detailed, but it captures the essence of the rural scene with a few simple strokes.
+
+In summary, the drawing depicts a small rural village surrounded by trees and a body of water. The village is situated in a valley or a low-lying area, and the drawing is done in a realistic style with fine detail and shading. The drawing captures the essence of a small, rustic community surrounded by a natural, untamed environment.
+
+Output:
+Summary:
+"drawing depicts a small rural village surrounded by trees and a body of water . village appears to be situated in a valley or."
+
+**Keywords for Atmosphere:**
+atmospheric, calm, clear, flat, gray, light, natural, naturalistic, rustic, white, wooded
+
+**Keywords for Emotion:**
+fine, gentle, untamed, visible
+
+**Elements of the Picture:**
+body, clear day, detailed description, drawing, essence, fine detail, gentle slope, houses, image, land, leaf shapes, lowlying area, naturalistic style, no visible chimneys, no visible clouds, no visible waves, other atmospheric elements, realistic style, roofs, rural scene, several houses, similar material, sky, small community, small river, small village, trees, valley, variety, village, water, way
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, realistic, rectangular, rural, similar, simple, small, white
+
+----------------------------------------

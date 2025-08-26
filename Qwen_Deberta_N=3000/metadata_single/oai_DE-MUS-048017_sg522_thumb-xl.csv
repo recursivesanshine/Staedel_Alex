@@ -1,0 +1,81 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Altarbild,altarpiece
+motiv,Motivgattung,Biblische Darstellung,Biblical portrayal
+motiv,Motivgattung,Historie,historical narration
+motiv,Motivgattung,Heiligendarstellung,depiction of a saint
+motiv,Motiv,Mariendarstellung,depiction of the Virgin
+motiv,Motiv,Maria,Mary
+motiv,Motiv,Jesuskind,Christ Child
+motiv,Motiv,Kreuzigung,crucifixion
+motiv,Motiv,Gekreuzigter,crucified man
+motiv,Motiv,Passion,the Passion
+motiv,Motiv,Marienleben,Life of the Virgin
+motiv,Motiv,Jesus Christus,Jesus Christ
+motiv,Motiv,Maria Magdalena,Mary Magdalene
+motiv,Motiv,Golgatha,Golgotha
+motiv,Motiv,Frau,woman
+motiv,Motiv,Kind,child
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+bildelement,Bildelement,Neues Testament,New Testament
+bildelement,Bildelement,Kreuzigung,crucifixion
+bildelement,Bildelement,Kreuzigungsdarstellung,depiction of the Crucifixion
+bildelement,Bildelement,Kreuzesdarstellung,representation of the cross
+bildelement,Bildelement,Kreuzigung Christi,crucifixion of Christ
+bildelement,Bildelement,Passion,the Passion
+bildelement,Bildelement,Gekreuzigter,crucified man
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Barfüßigkeit,barefootedness
+bildelement,Bildelement,Nacktheit,nudity
+bildelement,Bildelement,Lendentuch,waistcloth
+bildelement,Bildelement,Holzkreuz,wooden cross
+bildelement,Bildelement,Dornenkrone,crown of thorns
+bildelement,Bildelement,Wunde,wound
+bildelement,Bildelement,Heiligenschein,halo
+bildelement,Bildelement,Blut Christi,blood of Christ
+bildelement,Bildelement,Scheibennimbus,disk halo
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Stehende,standing woman (standing people)
+bildelement,Bildelement,Kleid,dress
+bildelement,Bildelement,Umhang,cloak
+bildelement,Bildelement,Schleier,veil
+bildelement,Bildelement,Kopftuch,headscarf
+bildelement,Bildelement,Mantel,"coat, cloak"
+bildelement,Bildelement,Tuch,cloth
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Körperkontakt,physical contact
+bildelement,Bildelement,Blickkontakt,eye contact
+bildelement,Bildelement,Dialog,dialogue
+bildelement,Bildelement,Sitzende,seated woman
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Heiliger,saint
+bildelement,Bildelement,Heilige,saint
+bildelement,Bildelement,Bischof,bishop
+bildelement,Bildelement,Mitra,mitre
+bildelement,Bildelement,Ornat,regalia
+bildelement,Bildelement,Dalmatika,dalmatic
+bildelement,Bildelement,Bischofsstab,crozier
+bildelement,Bildelement,Gespräch,conversation
+bildelement,Bildelement,Sacra Conversazione,Sacra Conversazione
+bildelement,Bildelement,Mariendarstellung,depiction of the Virgin
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Rückenfigur,figure seen from the back
+bildelement,Bildelement,Buch,book
+bildelement,Bildelement,Palmzweig,palm frond
+bildelement,Bildelement,Fragment,fragment
+bildelement,Bildelement,Goldgrund,gold background
+bildelement,Bildelement,Golgatha,Golgotha
+bildelement,Bildelement,Kreuz,cross
+bildelement,Bildelement,Betende,orans (female)
+bildelement,Bildelement,Gebetsgestus,gesture of prayer
+bildelement,Bildelement,Mimik,facial expression
+bildelement,Bildelement,Geste,gesture
+bildelement,Bildelement,Blickführung,guiding of one's gaze
+
+Kategorie,Anzahl der Ergebnisse
+motiv,18
+bildelement,55
+assoziation,0
+atmosphäre,0
+emotion,0

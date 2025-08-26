@@ -1,0 +1,65 @@
+Input:
+system
+You are a helpful assistant.
+user
+Give a detailed description of the image.
+assistant
+The image is a pencil or charcoal sketch on paper, depicting a standing figure in profile view. Here is a detailed description:
+
+### **General Composition:**
+- The drawing is vertical and rectangular, with the figure occupying most of the space.
+- The style is simple and minimalistic, typical of a study or preliminary sketch.
+
+### **Figure Description:**
+1. **Head and Face:**
+   - The head is slightly tilted downward, suggesting a contemplative or subdued posture.
+   - The face is not detailed but shows basic features:
+     - A rounded chin.
+     - A nose indicated by a small line.
+     - Minimal detailing for eyes or other facial features, giving it an abstract quality.
+   - The hair appears to be long and somewhat unkempt, falling over the forehead and shoulders.
+
+2. **Clothing:**
+   - The figure wears a loose-fitting, long garment that reaches below the knees.
+   - The garment has a textured appearance, possibly indicating folds or fabric details, drawn with light shading.
+   - There are no distinct buttons or fastenings visible, but the overall impression is of a robe or cloak-like attire.
+   - The sleeves are wide and cover the arms completely.
+
+3. **Posture and Limbs:**
+   - The figure stands upright with its weight evenly distributed.
+   - The arms hang loosely at the sides, with hands positioned near the waist.
+   - The legs are straight, and the feet are partially visible, appearing bare or wearing simple footwear (possibly sandals).
+
+4. **Shading and Texture:**
+   - The artist uses subtle shading to suggest depth and form, particularly around the clothing and limbs.
+   - The texture of the garment is implied through hatching and cross-hatching techniques, giving it a sense of fabric.
+
+5. **Background:**
+   - The background is plain and unadorned, focusing all attention on the figure.
+   - The paper itself has a slight yellowish tint, which may indicate age or the type of paper used.
+
+### **Additional Elements:**
+- At the bottom of the image, there is handwritten text in cursive script. It reads:  
+  **"Nordiska museet. Tegn. 172."**  
+  This suggests that the sketch is part of a collection housed at the Nordiska Museet (Nordic Museum) and is catalogued as item number 172 under "Tegn," likely meaning
+
+Output:
+Summary:
+"image is a pencil or charcoal sketch on paper, depicting a standing figure in profile view . style is simple and minimalistic."
+
+**Keywords for Atmosphere:**
+abstract, bare, light, plain, rounded, slight, straight, subdued, subtle, unadorned, unkempt
+
+**Keywords for Emotion:**
+additional, contemplative, facial, helpful, like, loose, overall, subdued, visible
+
+**Elements of the Picture:**
+4 shading, 5 background, abstract quality, additional elements, all attention, arms, artist, background, basic features, bottom, cloaklike attire, clothing, collection, crosshatching techniques, cursive script, detailed description, drawing, face, feet, figure, forehead, garment, general composition, hair, handwritten text, head, helpful assistant, image, item number, its weight, knees, legs, light shading, minimal, no distinct buttons, nordic museum, nordiska museet, nose, other facial features, overall impression, paper, pencil, possibly sandals, preliminary sketch, profile view, robe, sense, sides, simple footwear, sketch, sleeves, small line, space, standing figure, study, style, subtle shading, texture, textured appearance, type, waist
+
+**Keywords for Motive:**
+upright
+
+**Keywords for Association:**
+basic, cross, cursive, detailed, distinct, fitting, hatching, minimalistic, rectangular, simple, small, typical
+
+----------------------------------------

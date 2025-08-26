@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a painting of a girl sitting on the floor. The girl is wearing a red dress and a white blouse. She has a cap on her head. The girl is sitting on the floor and looking at the right side. There is a brown bag on the left side of the girl.
+
+Output:
+Summary:
+"the image is a painting of a girl sitting on the floor. the girl is wearing a red dress and a white blouse. she has a cap on."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+brown bag, cap, detailed description, floor, girl, her head, image, left side, painting, red dress, right side, white blouse
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

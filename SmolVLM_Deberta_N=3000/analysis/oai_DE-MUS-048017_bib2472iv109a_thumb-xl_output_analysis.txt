@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a religious scene. The central figure is Jesus Christ, who is depicted on a cross. He is surrounded by two women, one on each side. The woman on the left is wearing a long dress and has her hands together in front of her chest. The woman on the right is also wearing a long dress and has her hands together in front of her chest. Both women have their heads tilted slightly to the right. In the background, there is a building with a large door. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The overall composition is simple and effective, with the focus on the central figure of Jesus Christ.
+
+Output:
+Summary:
+"the central figure is Jesus Christ, who is depicted on a cross . he is surrounded by two women, one on each side . the overal."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+fine, large, overall
+
+**Elements of the Picture:**
+background, both women, building, central figure, cross, detailed description, drawing, each side, fine lines, focus, her chest, her hands, image, jesus christ, large door, left, long dress, overall composition, pencil drawing, realistic style, religious scene, right, their heads, two women, woman
+
+**Keywords for Motive:**
+religious
+
+**Keywords for Association:**
+central, detailed, effective, realistic, simple
+
+----------------------------------------

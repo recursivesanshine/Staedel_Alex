@@ -1,0 +1,66 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Architektur,architecture
+motiv,Motivgattung,Genre,genre
+motiv,Motiv,Palatin (Rom),Palatine Hill (Rome)
+motiv,Motiv,Ruine,ruin
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Rom,Rome
+bildelement,Bildelement,Leiter,"ladder, leader"
+bildelement,Bildelement,Pflanze,plant
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Kopfbedeckung,head covering
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Stein,stone
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Mauer,mural
+bildelement,Bildelement,Verfall,dilapidation
+bildelement,Bildelement,Ruine,ruin
+bildelement,Bildelement,Rom,Rome
+bildelement,Bildelement,Ranke,tendril
+bildelement,Bildelement,Schattierung,shading
+bildelement,Bildelement,Zeichnender,person drawing
+bildelement,Bildelement,Rückenfigur,figure seen from the back
+bildelement,Bildelement,Mantel,"coat, cloak"
+bildelement,Bildelement,Beschlag,fittings
+bildelement,Bildelement,Fels,rock
+bildelement,Bildelement,Wurzel,root
+bildelement,Bildelement,Holztür,wooden door
+bildelement,Bildelement,Rundbogen,round arch
+assoziation,Assoziation,Hügel,hill
+assoziation,Assoziation,Architekturstudium,study of architecture
+assoziation,Assoziation,Vergänglichkeit,transience
+assoziation,Assoziation,Wanderer,wanderer
+assoziation,Assoziation,Abgeschiedenheit,remoteness
+assoziation,Assoziation,Wildnis,wilderness
+assoziation,Assoziation,Burg,castle
+assoziation,Assoziation,Dickicht,thicket
+assoziation,Assoziation,Wand,wall
+assoziation,Assoziation,Unüberwindbarkeit,insuperability
+assoziation,Assoziation,Kreuz,cross
+assoziation,Assoziation,Vedute,veduta
+assoziation,Assoziation,Antike,antiquity
+assoziation,Assoziation,Natur,nature
+assoziation,Assoziation,Tod,death
+assoziation,Assoziation,Entdecker,discoverer
+assoziation,Assoziation,Schlucht,ravine
+assoziation,Assoziation,Zivilisation,civilisation
+assoziation,Assoziation,Sackgasse,cul-de-sac
+assoziation,Assoziation,Ende,end
+assoziation,Assoziation,Undurchdringlichkeit,impenetrability
+assoziation,Assoziation,Herausforderung,challenge
+atmosphäre,Atmosphäre,Harmonie,harmony
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Geheimnis,secret
+emotion,Emotion,beruhigend,"soothing, calming"
+emotion,Emotion,nachdenklich,thoughtful
+emotion,Emotion,ausgeglichen,even-tempered
+
+Kategorie,Anzahl der Ergebnisse
+motiv,7
+bildelement,23
+assoziation,22
+atmosphäre,3
+emotion,3

@@ -1,0 +1,63 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Heiligendarstellung,depiction of a saint
+motiv,Motivgattung,Literarische Darstellung,literary representation
+motiv,Motivgattung,Historie,historical narration
+motiv,Motiv,Sophronius Eusebius Hieronymus,Sophronius Eusebius Hieronymus
+motiv,Motiv,Mann,man
+motiv,Motiv,Tier,animal
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Lesender,man reading
+bildelement,Bildelement,Einsiedler,hermit
+bildelement,Bildelement,Ganzfigur,full figure
+bildelement,Bildelement,Dreiviertelprofil,three-quarter profile
+bildelement,Bildelement,Greis,old man
+bildelement,Bildelement,Halbglatze,bald patch
+bildelement,Bildelement,Hautfalte,skin fold
+bildelement,Bildelement,Kutte,frock
+bildelement,Bildelement,Barfüßigkeit,barefootedness
+bildelement,Bildelement,Vollbart,full beard
+bildelement,Bildelement,Buch,book
+bildelement,Bildelement,Fels,rock
+bildelement,Bildelement,Felswand,cliff face
+bildelement,Bildelement,Nagel,nail
+bildelement,Bildelement,Kardinalshut,cardinal's hat
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Buschwerk,shrubbery
+bildelement,Bildelement,Pflanze,plant
+bildelement,Bildelement,Schädel,skull
+bildelement,Bildelement,Sanduhr,hourglass
+bildelement,Bildelement,Grashalm,blade of grass
+bildelement,Bildelement,Stein,stone
+bildelement,Bildelement,Gestein,stone
+bildelement,Bildelement,Felsblock,boulder
+bildelement,Bildelement,Löwe,lion
+bildelement,Bildelement,Hügellandschaft,hilly landscape
+bildelement,Bildelement,Hügel,hill
+bildelement,Bildelement,Baumgruppe,copse
+bildelement,Bildelement,Berg,mountain
+bildelement,Bildelement,Vogel,bird
+bildelement,Bildelement,Heiligenschein,halo
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Lichtreflex,light reflection
+bildelement,Bildelement,Vordergrund,foreground
+bildelement,Bildelement,Mittelgrund,middle ground
+bildelement,Bildelement,Hintergrund,background
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Wüste,desert
+bildelement,Bildelement,Heiliger,saint
+bildelement,Bildelement,Gelehrter,scholar (male)
+assoziation,Assoziation,Kirchenvater,Church Father
+assoziation,Assoziation,Vanitas,vanitas
+assoziation,Assoziation,Chalkis,Chalcis (Syria)
+assoziation,Assoziation,Asket,ascetic
+assoziation,Assoziation,Askese,asceticism
+assoziation,Assoziation,Vulgata,Vulgate
+
+Kategorie,Anzahl der Ergebnisse
+motiv,6
+bildelement,43
+assoziation,6
+atmosphäre,0
+emotion,0

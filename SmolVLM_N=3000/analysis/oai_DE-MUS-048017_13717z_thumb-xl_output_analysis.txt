@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a man. The man is depicted with a serious expression on his face. He is wearing a suit and a bow tie. His hair is short and combed to the side. The background is plain and unadorned. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The artist has captured the man's expression and features with great detail. The overall effect is one of quiet contemplation and seriousness.
+
+Output:
+Summary:
+"the man is depicted with a serious expression on his face . he is wearing a suit and a bow tie . the background is plain and."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, bow tie, detailed description, drawing, fine lines, great detail, his face, his hair, image, man, mans expression, overall effect, pencil drawing, quiet contemplation, realistic style, serious expression, side, suit
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

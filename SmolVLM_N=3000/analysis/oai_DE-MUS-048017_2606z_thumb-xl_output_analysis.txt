@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a window. The window is open and we can see the view from the window. In the background, we can see a tower.
+
+Output:
+Summary:
+"user:imageGive a detailed description of the image . assistant: the image is a pencil drawing of a window . in the background."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, detailed description, image, pencil drawing, tower, view, window
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

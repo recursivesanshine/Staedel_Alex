@@ -1,0 +1,145 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Architektur,architecture
+motiv,Motivgattung,Interieur,interior
+motiv,Motiv,Kathedrale Antwerpen,Antwerp Cathedral
+motiv,Motiv,Innenraum,interior space
+motiv,Motiv,Frau,woman
+motiv,Motiv,Kind,child
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+bildelement,Bildelement,Kathedrale,cathedral
+bildelement,Bildelement,Antwerpen,Antwerp
+bildelement,Bildelement,Kirche (Gebäude),church
+bildelement,Bildelement,Kirchenmöbel,church furnishings
+bildelement,Bildelement,Kircheninterieur,church interior
+bildelement,Bildelement,Innenraum,interior space
+bildelement,Bildelement,Zentralperspektive,central perspective
+bildelement,Bildelement,Blickachse,viewing axis
+bildelement,Bildelement,Mittelschiff,central nave
+bildelement,Bildelement,Seitenschiff,nave aisle
+bildelement,Bildelement,Kirchenschiff,nave
+bildelement,Bildelement,Chor,choir
+bildelement,Bildelement,Lettner,rood screen
+bildelement,Bildelement,Chorschranke,"choir screen, rood screen"
+bildelement,Bildelement,Obergaden,clerestory
+bildelement,Bildelement,Fenster,window
+bildelement,Bildelement,Spitzbogen,pointed arch
+bildelement,Bildelement,Lanzettfenster,lancet window
+bildelement,Bildelement,Dienst,service
+bildelement,Bildelement,Maßwerk,tracery
+bildelement,Bildelement,Hochaltar,high altar
+bildelement,Bildelement,Vierung,crossing
+bildelement,Bildelement,Pfeiler,pillar
+bildelement,Bildelement,Bündelpfeiler,compound pier
+bildelement,Bildelement,Gurtbogen,transverse arch
+bildelement,Bildelement,Kreuzrippengewölbe,cross-ribbed vaulting
+bildelement,Bildelement,Tonnengewölbe,barrel vault
+bildelement,Bildelement,Sockel,base
+bildelement,Bildelement,Sockel,pedestal (sculpture)
+bildelement,Bildelement,Basis,base
+bildelement,Bildelement,Skulptur,sculpture
+bildelement,Bildelement,Plastik,plastic art
+bildelement,Bildelement,Fliesenboden,tile floor
+bildelement,Bildelement,Grabplatte,grave slab
+bildelement,Bildelement,Altar,altar
+bildelement,Bildelement,Altarbild,altarpiece
+bildelement,Bildelement,Kanzel,chancel
+bildelement,Bildelement,Joch,bay (architecture)
+bildelement,Bildelement,Konsole (Architektur),console (architecture)
+bildelement,Bildelement,Kartusche,cartouche
+bildelement,Bildelement,Strebewerk,buttress
+bildelement,Bildelement,Epitaph,epitaph
+bildelement,Bildelement,Kandelaber,candelabrum
+bildelement,Bildelement,Kerzenleuchter,candlestick
+bildelement,Bildelement,Bild-im-Bild,picture-in-picture
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Junge,boy
+bildelement,Bildelement,Säugling,infant
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Betende,orans (female)
+bildelement,Bildelement,Stillen,breastfeeding
+bildelement,Bildelement,Chorhemd,surplice
+bildelement,Bildelement,Chormantel,choir robe
+bildelement,Bildelement,Talar,robe
+bildelement,Bildelement,Lichteinfall,incident light
+bildelement,Bildelement,Tageslicht,daylight
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Grau,grey
+bildelement,Bildelement,Hund,dog
+bildelement,Bildelement,Arkade,arcade
+bildelement,Bildelement,Taufbecken,baptismal font
+bildelement,Bildelement,Spitzenkragen,lace collar
+bildelement,Bildelement,Muff,muff
+bildelement,Bildelement,Pileolus,pileolus
+bildelement,Bildelement,Bleiverglasung,leaded glass
+bildelement,Bildelement,Blendarkade,blind arcade
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Stehende,standing woman (standing people)
+bildelement,Bildelement,Sitzende,seated woman
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Kniender,kneeling man
+bildelement,Bildelement,Kniende,kneeling woman
+bildelement,Bildelement,Mantel,"coat, cloak"
+bildelement,Bildelement,Schürze,apron
+bildelement,Bildelement,Bluse,blouse
+bildelement,Bildelement,Korb,basket
+bildelement,Bildelement,Tuch,cloth
+bildelement,Bildelement,Rock,skirt
+bildelement,Bildelement,Barfüßigkeit,barefootedness
+bildelement,Bildelement,Herrenschuh,man's shoe
+bildelement,Bildelement,Umhang,cloak
+bildelement,Bildelement,Knickerbocker,plus-fours
+bildelement,Bildelement,Strumpf,stocking
+bildelement,Bildelement,Rosette,rosette
+bildelement,Bildelement,Absatzschuh,heeled shoe
+bildelement,Bildelement,Schuh,shoe
+bildelement,Bildelement,Staffage,staffage
+assoziation,Assoziation,Gotik,Gothic style
+assoziation,Assoziation,Struktur,structure
+assoziation,Assoziation,Geistlicher,clergyman
+assoziation,Assoziation,Kleriker,cleric
+assoziation,Assoziation,Mutter,mother
+assoziation,Assoziation,Bettlerin,beggar (female)
+assoziation,Assoziation,Armut,poverty
+assoziation,Assoziation,Adel,nobility
+assoziation,Assoziation,Besucher,visitor
+assoziation,Assoziation,Messfeier,celebration of the Mass
+assoziation,Assoziation,Liturgie,liturgy
+assoziation,Assoziation,Gottesdienst,worship service
+assoziation,Assoziation,Priester,priest
+assoziation,Assoziation,Gläubige,believer
+assoziation,Assoziation,Christentum,Christianity
+assoziation,Assoziation,Katholizismus,Catholicism
+assoziation,Assoziation,Erzählung,narrative
+assoziation,Assoziation,Steinigung,stoning
+assoziation,Assoziation,Anbetung,worship
+assoziation,Assoziation,Stigmatisierung,stigmatising
+assoziation,Assoziation,Verkündigung,annunciation
+assoziation,Assoziation,Neues Testament,New Testament
+assoziation,Assoziation,Altes Testament,Old Testament
+assoziation,Assoziation,Bibel,Bible
+assoziation,Assoziation,Ideal,ideal
+assoziation,Assoziation,Gegenreformation,Counter-Reformation
+assoziation,Assoziation,Dreipass,trefoil
+assoziation,Assoziation,Vierpass,quatrefoil
+assoziation,Assoziation,Gesellschaft,society
+assoziation,Assoziation,Kuppel,cupola
+atmosphäre,Atmosphäre,Kontemplation,contemplation
+atmosphäre,Atmosphäre,Ehrfurcht,reverence
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Pracht,magnificence
+atmosphäre,Atmosphäre,Fülle,abundance
+atmosphäre,Atmosphäre,Starre,rigidity
+atmosphäre,Atmosphäre,Harmonie,harmony
+emotion,Emotion,beruhigend,"soothing, calming"
+emotion,Emotion,andächtig,devout
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,bedrückend,depressing
+
+Kategorie,Anzahl der Ergebnisse
+motiv,8
+bildelement,88
+assoziation,30
+atmosphäre,7
+emotion,4

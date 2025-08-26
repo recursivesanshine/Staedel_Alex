@@ -1,0 +1,206 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Architektur,architecture
+motiv,Motiv,Gebäude,building
+motiv,Motiv,Mann,man
+motiv,Motiv,Frau,woman
+motiv,Motiv,Kind,child
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Certosa di Pavia,Certosa di Pavia
+motiv,Motiv,Pavia,Pavia
+motiv,Motiv,Italien,Italy
+motiv,Motiv,Maria,Mary
+motiv,Motiv,Jesuskind,Christ Child
+motiv,Motiv,Joseph von Nazareth,Joseph of Nazareth
+motiv,Motiv,Jesus Christus,Jesus Christ
+motiv,Motiv,Cäcilia (Heilige),Saint Cecilia
+motiv,Motiv,Christophorus (Heiliger),Saint Christopher
+motiv,Motiv,Sebastian (Heiliger),Saint Sebastian
+motiv,Motiv,Lucia von Syrakus,Saint Lucy
+motiv,Motiv,David (König von Israel),David (King of Israel)
+motiv,Motiv,Goliat,Goliath
+motiv,Motiv,Concordia,Concordia
+motiv,Motiv,Madonna delle Grazie (Certosa di Pavia),Madonna delle Grazie (Certosa di Pavia)
+motiv,Motiv,Agatha (Heilige),Saint Agatha of Sicily
+motiv,Motiv,Helena (Römische Kaiserin),Helen (Roman empress)
+motiv,Motiv,Titus (Römischer Kaiser),Titus (Römischer Kaiser)
+motiv,Motiv,Heraclius I. (Byzantinischer Kaiser),Heraclius I (Byzantine emperor)
+motiv,Motiv,Veronika (Heilige),Saint Veronica
+motiv,Motiv,Marcus Tullius Cicero,Marcus Tullius Cicero
+motiv,Motiv,Gaius Iulius Caesar,Gaius Iulius Caesar
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Kind,child
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Certosa di Pavia,Certosa di Pavia
+bildelement,Bildelement,Madonna delle Grazie (Certosa di Pavia),Madonna delle Grazie (Certosa di Pavia)
+bildelement,Bildelement,Pavia,Pavia
+bildelement,Bildelement,Italien,Italy
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Klosteranlage,monastery
+bildelement,Bildelement,Kloster,monastery
+bildelement,Bildelement,Kirche (Gebäude),church
+bildelement,Bildelement,Fassade,facade
+bildelement,Bildelement,Turm,tower
+bildelement,Bildelement,Dach,roof
+bildelement,Bildelement,Spitzdach,pointed roof
+bildelement,Bildelement,Satteldach,"pitched roof, saddle roof"
+bildelement,Bildelement,Dachgaube,dormer
+bildelement,Bildelement,Dachziegel,roof tile
+bildelement,Bildelement,Kuppel,cupola
+bildelement,Bildelement,Tambour,tambour
+bildelement,Bildelement,Ornament,ornament
+bildelement,Bildelement,Dekoration,decoration
+bildelement,Bildelement,Volute,volute
+bildelement,Bildelement,Pflanzenornament,floral ornament
+bildelement,Bildelement,Blume,flower
+bildelement,Bildelement,Blüte,blossom
+bildelement,Bildelement,Girlande,garland
+bildelement,Bildelement,Kranz,wreath
+bildelement,Bildelement,Blatt,leaf
+bildelement,Bildelement,Akanthusblatt,acanthus leaf
+bildelement,Bildelement,Raute,"rhombus, lozenge"
+bildelement,Bildelement,Blattwerk,foliage
+bildelement,Bildelement,Kreis,circle
+bildelement,Bildelement,Muschel,shell
+bildelement,Bildelement,Muster,pattern
+bildelement,Bildelement,Arabeske,arabesque
+bildelement,Bildelement,Gefäß,vessel
+bildelement,Bildelement,Vase,vase
+bildelement,Bildelement,Schale (Gefäß),dish
+bildelement,Bildelement,Rankenmuster,tendril pattern
+bildelement,Bildelement,Ionisches Kymation,Ionic cymation
+bildelement,Bildelement,Kartusche,cartouche
+bildelement,Bildelement,Medaillon,medallion
+bildelement,Bildelement,Putto,putto
+bildelement,Bildelement,Galerie (Architektur),gallery (architecture)
+bildelement,Bildelement,Säule,column
+bildelement,Bildelement,Halbsäule,half-column
+bildelement,Bildelement,Kapitell,capital (architecture)
+bildelement,Bildelement,Basis,base
+bildelement,Bildelement,Sockel,base
+bildelement,Bildelement,Sockel,pedestal (sculpture)
+bildelement,Bildelement,Arkade,arcade
+bildelement,Bildelement,Bogen (Architektur),arch
+bildelement,Bildelement,Rundbogen,round arch
+bildelement,Bildelement,Pfeiler,pillar
+bildelement,Bildelement,König,king
+bildelement,Bildelement,Krone,crown
+bildelement,Bildelement,Profil,profile
+bildelement,Bildelement,Büste,bust (sculpture)
+bildelement,Bildelement,Rundfenster,oculus
+bildelement,Bildelement,Rundbogenfenster,round-arched window
+bildelement,Bildelement,Reihung,sequence
+bildelement,Bildelement,Fensterrahmen,window frame
+bildelement,Bildelement,Maßwerk,tracery
+bildelement,Bildelement,Nische,niche
+bildelement,Bildelement,Skulptur,sculpture
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Stehende,standing woman (standing people)
+bildelement,Bildelement,Heiliger,saint
+bildelement,Bildelement,Heilige,saint
+bildelement,Bildelement,Bischof,bishop
+bildelement,Bildelement,Gefesselter,captive
+bildelement,Bildelement,Soldat,soldier
+bildelement,Bildelement,Mönch,monk
+bildelement,Bildelement,Engel,angel
+bildelement,Bildelement,Flügel (Engel),wing (angel)
+bildelement,Bildelement,Martyrium,martyrdom
+bildelement,Bildelement,Märtyrer,martyr (male)
+bildelement,Bildelement,Märtyrerin,martyr (female)
+bildelement,Bildelement,Altes Testament,Old Testament
+bildelement,Bildelement,Neues Testament,New Testament
+bildelement,Bildelement,Kopf,head
+bildelement,Bildelement,Toter,corpse (male)
+bildelement,Bildelement,Locke,lock
+bildelement,Bildelement,Frisur,hairstyle
+bildelement,Bildelement,Kopfbedeckung,head covering
+bildelement,Bildelement,Helm,helmet
+bildelement,Bildelement,Harnisch,armour
+bildelement,Bildelement,Mitra,mitre
+bildelement,Bildelement,Kapuze,hood
+bildelement,Bildelement,Vollbart,full beard
+bildelement,Bildelement,Kleidung,clothing
+bildelement,Bildelement,Tuch,cloth
+bildelement,Bildelement,Faltenwurf,drape
+bildelement,Bildelement,Tunika,tunic
+bildelement,Bildelement,Ornat,regalia
+bildelement,Bildelement,Kutte,frock
+bildelement,Bildelement,Manteltuch,coat fabric
+bildelement,Bildelement,Nacktheit,nudity
+bildelement,Bildelement,Muskel,muscle
+bildelement,Bildelement,Kleinkind,toddler
+bildelement,Bildelement,Buch,book
+bildelement,Bildelement,Kreuz,cross
+bildelement,Bildelement,Wanderstock,hiking stick
+bildelement,Bildelement,Gewalt,force
+bildelement,Bildelement,Brust,breast
+bildelement,Bildelement,Schwert,sword
+bildelement,Bildelement,Seil,"rope, cable"
+bildelement,Bildelement,Baumstumpf,stump
+bildelement,Bildelement,Ast,bough
+bildelement,Bildelement,Barfüßigkeit,barefootedness
+bildelement,Bildelement,Schuh,shoe
+bildelement,Bildelement,Geste,gesture
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Gebetsgestus,gesture of prayer
+bildelement,Bildelement,Fingerzeig,pointer
+bildelement,Bildelement,Tier,animal
+bildelement,Bildelement,Adler,eagle
+bildelement,Bildelement,Löwe,lion
+bildelement,Bildelement,Bild-im-Bild,picture-in-picture
+bildelement,Bildelement,Bildzyklus,series of paintings
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Hügel,hill
+bildelement,Bildelement,Esel,donkey
+bildelement,Bildelement,Marienleben,Life of the Virgin
+bildelement,Bildelement,Bewegung (Körperbewegung),movement (of the body)
+bildelement,Bildelement,Stufe,stair
+bildelement,Bildelement,Treppe,stair
+bildelement,Bildelement,Pflasterstein,paving stone
+bildelement,Bildelement,Vorplatz,plaza
+bildelement,Bildelement,Zaun,fence
+bildelement,Bildelement,Einfriedung,enclosure
+bildelement,Bildelement,Gras,grass
+bildelement,Bildelement,Baumkrone,treetop
+bildelement,Bildelement,Laubbaum,deciduous tree
+bildelement,Bildelement,Gesims,cornice
+bildelement,Bildelement,Dachrinne,roof gutter
+bildelement,Bildelement,Fallrohr,Waterspout
+bildelement,Bildelement,Kugel,orb
+bildelement,Bildelement,Mauerstein,building brick
+bildelement,Bildelement,Ziegelbau,brick building
+bildelement,Bildelement,Wasserspeier,gargoyle
+bildelement,Bildelement,Archivolte,archivolt
+bildelement,Bildelement,Zisterzienser,Cistercian
+bildelement,Bildelement,Ordenstracht,habit
+bildelement,Bildelement,Anbetung,worship
+bildelement,Bildelement,Konsul,consul
+assoziation,Assoziation,Portal,portal
+assoziation,Assoziation,Prophet,prophet
+assoziation,Assoziation,Kirchenvater,Church Father
+assoziation,Assoziation,Antike,antiquity
+assoziation,Assoziation,Kartäuser,Carthusian
+assoziation,Assoziation,Denkmal,memorial
+assoziation,Assoziation,Grab,"grave, tomb"
+assoziation,Assoziation,Toga,toga
+assoziation,Assoziation,Sehenswürdigkeit,place of interest
+assoziation,Assoziation,Geschichte,history
+assoziation,Assoziation,Zwillingsfenster,gemel window
+assoziation,Assoziation,Orden,order
+assoziation,Assoziation,Unschuld,innocence
+assoziation,Assoziation,Tod,death
+assoziation,Assoziation,Herrscher,ruler (male)
+atmosphäre,Atmosphäre,Ehrfurcht,reverence
+atmosphäre,Atmosphäre,Fülle,abundance
+atmosphäre,Atmosphäre,Geheimnis,secret
+emotion,Emotion,begeisternd,exciting
+emotion,Emotion,neugierig,curious
+emotion,Emotion,sehnsüchtig,longing
+
+Kategorie,Anzahl der Ergebnisse
+motiv,28
+bildelement,149
+assoziation,15
+atmosphäre,3
+emotion,3

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a landscape. The drawing is done in a realistic style, with fine detail and shading. The image depicts a scene of a river or lake, with a boat docked on the shore. The boat is a small, wooden structure with a single mast and a sail. The boat is docked on the shore, and there are several people standing on the shore near the boat. The people are dressed in traditional clothing, and they are engaged in conversation. The background of the image shows a small village or town, with several houses and buildings. The houses are made of wood and have a simple design. The image is set in a rural area, and the landscape is characterized by rolling hills and a few trees. The sky is clear, and there are no visible clouds. The image is peaceful and serene, and it conveys a sense of calm and tranquility.
+
+Output:
+Summary:
+"the image depicts a scene of a river or lake, with a boat docked on the shore . the background of the image shows a small vil."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, boat, detailed description, drawing, few trees, fine detail, houses, image, landscape, no visible clouds, people, realistic style, river, rolling hills, rural area, sail, scene, sense, several houses, several people, shore, simple design, single mast, sky, small village, traditional clothing
+
+**Keywords for Motive:**
+rural
+
+**Keywords for Association:**
+None
+
+----------------------------------------

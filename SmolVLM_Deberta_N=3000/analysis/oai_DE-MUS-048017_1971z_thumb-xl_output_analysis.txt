@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a rural scene. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The image depicts a small village or town, with several houses and buildings. The houses are simple and modest, with small windows and doors. The buildings are surrounded by trees and greenery, suggesting a rural or countryside setting. The sky is clear, with a few clouds, and the sun is shining, indicating a pleasant day. The drawing is bordered by a thin black line, and the artist has signed the work in the lower right corner. The signature is illegible, but it appears to be the artist's name or initials.
+
+Output:
+Summary:
+"the image is a black and white drawing of a rural scene . the drawing is done in a realistic style, with fine lines and shadi."
+
+**Keywords for Atmosphere:**
+clear, low, white
+
+**Keywords for Emotion:**
+fine, illegible, modest, pleasant, right
+
+**Elements of the Picture:**
+artist, artists name, buildings, detailed description, drawing, few clouds, fine lines, houses, image, pleasant day, realistic style, rural scene, several houses, signature, sky, small village, small windows, sun, work
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, illegible, realistic, rural, simple, small, thin, white
+
+----------------------------------------

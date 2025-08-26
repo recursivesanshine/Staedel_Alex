@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a man and woman embracing. The man is holding the woman's arm and they are kissing. The man is wearing a tunic and the woman is wearing a dress. The background is a landscape with trees and hills. The drawing is done in a classical style with fine lines and shading. The image is signed and dated by the artist.
+
+Output:
+Summary:
+"the image is a pencil drawing of a man and woman embracing . the man is holding the woman's arm and they are kissing ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+fine
+
+**Elements of the Picture:**
+artist, background, classical style, detailed description, drawing, dress, fine lines, image, landscape, man, pencil drawing, tunic, woman, womans arm
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+classical, detailed
+
+----------------------------------------

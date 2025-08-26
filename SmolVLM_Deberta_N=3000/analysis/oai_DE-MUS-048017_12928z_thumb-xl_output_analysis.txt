@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a doorway. The doorway is arched at the top and has a rectangular window in the center. The window is divided into four panes. The doorway is set in a rough stone wall. The drawing is done in a realistic style, with shading to indicate the depth and texture of the doorway and the stone wall. The artist has used a light grey pencil to create the drawing, which gives it a soft and muted appearance. The drawing is signed by the artist, "Badrinath," in the lower right corner. The date of the drawing is also included, "Sept 7 1891," which is written in a handwritten font.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with shading to indicate the depth and texture of the doorway and the stone wall ."
+
+**Keywords for Atmosphere:**
+grey, light, low
+
+**Keywords for Emotion:**
+muted, right, rough, soft
+
+**Elements of the Picture:**
+artist, center, date, depth, detailed description, doorway, drawing, four panes, handwritten font, image, pencil drawing, realistic style, rectangular window, stone wall, top, window
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, rectangular
+
+----------------------------------------

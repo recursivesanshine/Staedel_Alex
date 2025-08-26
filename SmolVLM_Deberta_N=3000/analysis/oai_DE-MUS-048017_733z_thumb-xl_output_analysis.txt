@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a person with long hair and a beard. The person is wearing a robe and has a serious expression on their face. The drawing is done in a realistic style, and the artist has used shading to create depth and texture. The background is plain and unadorned, and the person is the only object in the image.
+
+Output:
+Summary:
+"the image is of a person with long hair and a beard . the person is wearing a robe and has a serious expression on their face."
+
+**Keywords for Atmosphere:**
+plain, unadorned
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, beard, detailed description, drawing, image, long hair, only object, person, realistic style, robe, serious expression, their face
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a landscape. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The image depicts a scene of a rural landscape, with a large tree in the center of the foreground. The tree has a large, full canopy and is surrounded by smaller trees and shrubs. The ground is covered with grass and other vegetation, and there are some hills and mountains in the background. The sky is cloudy, and there are some buildings and structures visible in the distance. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The image is signed by the artist, "M.M. 26/09," and dated "26/09."
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading . it depicts a rural landscape, with a large tree in th."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, center, detailed description, distance, drawing, fine lines, foreground, ground, image, landscape, large tree, other vegetation, pencil drawing, realistic style, rural landscape, scene, sky, smaller trees, some buildings, some hills, tree
+
+**Keywords for Motive:**
+rural
+
+**Keywords for Association:**
+None
+
+----------------------------------------

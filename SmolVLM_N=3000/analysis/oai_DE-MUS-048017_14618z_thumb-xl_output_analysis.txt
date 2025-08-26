@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a person sitting on a rock. The person is depicted with a neutral expression, looking to the left of the frame. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The person is wearing a long-sleeved shirt and pants, with their hair short and neatly combed. The background is a light gray, with grid lines drawn in black to provide a sense of perspective. The drawing is not overly detailed, but it captures the essence of the person's figure and posture.
+
+Output:
+Summary:
+"pencil drawing of a person sitting on a rock . drawing done in a realistic style, with fine lines and shading . background is."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+neutral
+
+**Elements of the Picture:**
+background, detailed description, drawing, essence, fine lines, frame, grid lines, image, left, longsleeved shirt, neutral expression, pencil drawing, person, persons figure, realistic style, rock, sense, their hair
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

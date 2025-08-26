@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a painting of a cityscape at night. The painting is done in a dark blue color palette, with the sky and the buildings being the main focal points. The sky is depicted as a dark, cloudy sky with a full moon shining in the upper left corner. The buildings are depicted as dark silhouettes, with the light from the moon illuminating them. The painting is done in a realistic style, with the artist capturing the details of the cityscape in a detailed and realistic manner. The painting is signed by the artist, "H.M. Plantagenet", and dated "1835".
+
+Output:
+Summary:
+"the painting is done in a dark blue color palette, with the sky and the buildings being the main focal points . the sky is de."
+
+**Keywords for Atmosphere:**
+blue, cloudy, dark
+
+**Keywords for Emotion:**
+main
+
+**Elements of the Picture:**
+artist, buildings, cityscape, dark silhouettes, detailed description, details, full moon, image, light, moon, painting, realistic style, sky
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, left, realistic
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of an arched doorway. The doorway is depicted with a large, ornate door that has intricate metalwork on it. The door is flanked by two columns, and there is an arch above the door. The arch is supported by two columns, and there is a lintel above the door. The lintel is supported by two columns, and there is a small window above the door. The drawing is done in a realistic style, and the artist has used shading to create depth and dimension. The doorway is set against a plain background, and there is no other scenery or objects in the image. The drawing is signed by the artist, and the signature is located in the lower right corner of the image.
+
+Output:
+Summary:
+"the image is a pencil drawing of an arched doorway . the doorway is flanked by two columns, and there is an arch above the do."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+arch, arched doorway, artist, detailed description, door, doorway, drawing, image, intricate metalwork, lintel, no other scenery, pencil drawing, plain background, realistic style, signature, small window, two columns
+
+**Keywords for Motive:**
+intricate
+
+**Keywords for Association:**
+None
+
+----------------------------------------

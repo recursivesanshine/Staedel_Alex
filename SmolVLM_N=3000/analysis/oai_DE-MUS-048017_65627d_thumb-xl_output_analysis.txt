@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black-and-white print of a woodcut by the artist S. Spreitzer. The print features two figures, both of whom are depicted in a stylized manner. The figure on the left is positioned in a seated position, with their head turned to the right. The figure on the right is also seated, but their body is positioned in a more upright manner. Both figures are depicted with elongated limbs and simplified facial features. The background of the print is filled with abstract shapes and patterns, which add to the overall abstract and stylized nature of the image. The print is signed by the artist, S. Spreitzer, in the lower right corner.
+
+Output:
+Summary:
+"the print features two figures, both of whom are depicted in a stylized manner . the print is signed by the artist, S. Spreit."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+abstract shapes, artist, background, blackandwhite print, both figures, detailed description, elongated limbs, facial features, figure, image, left, print, right, s spreitzer, seated position, stylized manner, their body, their head, two figures, woodcut
+
+**Keywords for Motive:**
+upright
+
+**Keywords for Association:**
+None
+
+----------------------------------------

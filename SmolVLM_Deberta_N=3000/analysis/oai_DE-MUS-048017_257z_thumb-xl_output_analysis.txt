@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a woman and an angel. The woman is sitting on the right side of the image and the angel is on the left side of the image. The woman is wearing a dress and the angel is wearing wings.
+
+Output:
+Summary:
+"the image is a drawing of a woman and an angel . the woman is sitting on the right side of the image and the angel is on the."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+right
+
+**Elements of the Picture:**
+angel, detailed description, drawing, dress, image, left side, right side, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, left
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a torn paper with a sketch of a cat on it. The cat is sitting on a bed. The cat is black and white in color. The bed is white in color. The background is white.
+
+Output:
+Summary:
+"image is a torn paper with a sketch of a cat on it . the cat is sitting on a bed. the bed is white in color ."
+
+**Keywords for Atmosphere:**
+white
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, bed, cat, detailed description, image, sketch, torn paper
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, white
+
+----------------------------------------

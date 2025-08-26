@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a medieval procession. The procession consists of several people riding horses, with the people wearing medieval clothing. The people are riding side by side, and the horses are all facing the same direction. The procession is taking place in a forest, with trees and hills in the background. The people are wearing armor and carrying various weapons, including swords, spears, and shields. The people are also wearing hats and other headgear. The procession is moving towards the right of the image. The image is drawn in a realistic style, with fine lines and shading to create depth and texture.
+
+Output:
+Summary:
+"procession consists of several people riding horses, with the people wearing medieval clothing . the people are wearing armor."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+fine
+
+**Elements of the Picture:**
+background, detailed description, fine lines, forest, horses, image, medieval clothing, medieval procession, other headgear, pencil drawing, people, procession, realistic style, right, same direction, several people, various weapons
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, medieval, realistic
+
+----------------------------------------

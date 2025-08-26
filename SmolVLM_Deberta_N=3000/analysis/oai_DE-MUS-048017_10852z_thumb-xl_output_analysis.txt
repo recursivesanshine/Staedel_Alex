@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a castle. The castle is drawn in a realistic style and is surrounded by other buildings. The castle has a large gate and a tower. The castle is drawn in a light grey color. The background is a light grey color. The castle is drawn in a realistic style and is surrounded by other buildings. The castle has a large gate and a tower. The castle is drawn in a light grey color. The background is a light grey color.
+
+Output:
+Summary:
+"the image is a pencil drawing of a castle . the castle is drawn in a realistic style and is surrounded by other buildings . c."
+
+**Keywords for Atmosphere:**
+light
+
+**Keywords for Emotion:**
+large
+
+**Elements of the Picture:**
+background, castle, detailed description, image, large gate, other buildings, pencil drawing, realistic style, tower
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic
+
+----------------------------------------

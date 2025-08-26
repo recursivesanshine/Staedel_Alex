@@ -1,0 +1,24 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Porträt,portrait
+motiv,Motiv,Mann,man
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Brustbild,bust (portrait)
+bildelement,Bildelement,Dreiviertelprofil,three-quarter profile
+bildelement,Bildelement,Blickkontakt,eye contact
+bildelement,Bildelement,Dialog,dialogue
+bildelement,Bildelement,Kopfbedeckung,head covering
+bildelement,Bildelement,Mantel,"coat, cloak"
+bildelement,Bildelement,Kragen,collar
+bildelement,Bildelement,Kinnbart,goatee
+bildelement,Bildelement,Schnurrbart,moustache
+bildelement,Bildelement,Bart,beard
+bildelement,Bildelement,Geistlicher,clergyman
+bildelement,Bildelement,Kleriker,cleric
+bildelement,Bildelement,Oval,oval
+
+Kategorie,Anzahl der Ergebnisse
+motiv,2
+bildelement,14
+assoziation,0
+atmosphäre,0
+emotion,0

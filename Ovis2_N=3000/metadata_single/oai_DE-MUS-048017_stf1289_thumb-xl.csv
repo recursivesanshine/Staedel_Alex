@@ -1,0 +1,144 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Genre,genre
+motiv,Motivgattung,Landschaft,landscape
+motiv,Motiv,Italien,Italy
+motiv,Motiv,Neapel,Naples
+motiv,Motiv,Sorrent,Sorrent
+motiv,Motiv,Piano di Sorrento,Piano di Sorrento
+motiv,Motiv,Sant'Agnello,Sant'Agnello
+motiv,Motiv,Kloster San Francesco (Sorrent),Kloster San Francesco (Sorrent)
+motiv,Motiv,Santa Maria delle Grazie (Sorrent),Santa Maria delle Grazie (Sorrent)
+motiv,Motiv,La Cocumella (Sant'Agnello),La Cocumella (Sant'Agnello)
+motiv,Motiv,Santi Filippo e Giacomo (Sorrent),Santi Filippo e Giacomo (Sorrent)
+motiv,Motiv,Santi Prisco ed Agnello (Sant'Angello),Santi Prisco ed Agnello (Sant'Angello)
+motiv,Motiv,Baum,tree
+motiv,Motiv,Kind,child
+motiv,Motiv,Küstenlandschaft,coastal landscape
+motiv,Motiv,Berg,mountain
+motiv,Motiv,Golf von Neapel,Gulf of Naples
+motiv,Motiv,Kampanien,Campania
+bildelement,Bildelement,Italien,Italy
+bildelement,Bildelement,Neapel,Naples
+bildelement,Bildelement,Piano di Sorrento,Piano di Sorrento
+bildelement,Bildelement,Sant'Agnello,Sant'Agnello
+bildelement,Bildelement,Kloster San Francesco (Sorrent),Kloster San Francesco (Sorrent)
+bildelement,Bildelement,Santa Maria delle Grazie (Sorrent),Santa Maria delle Grazie (Sorrent)
+bildelement,Bildelement,La Cocumella (Sant'Agnello),La Cocumella (Sant'Agnello)
+bildelement,Bildelement,Santi Filippo e Giacomo (Sorrent),Santi Filippo e Giacomo (Sorrent)
+bildelement,Bildelement,Santi Prisco ed Agnello (Sant'Angello),Santi Prisco ed Agnello (Sant'Angello)
+bildelement,Bildelement,Golf von Neapel,Gulf of Naples
+bildelement,Bildelement,Sorrent,Sorrent
+bildelement,Bildelement,Kampanien,Campania
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Berg,mountain
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Kopfbedeckung,head covering
+bildelement,Bildelement,Hut,hat
+bildelement,Bildelement,Hutband,hatband
+bildelement,Bildelement,Haltung (Mensch),posture
+bildelement,Bildelement,Kleidung,clothing
+bildelement,Bildelement,Oberteil,top (clothing)
+bildelement,Bildelement,Falte,fold
+bildelement,Bildelement,Faltenwurf,drape
+bildelement,Bildelement,Hose,trousers
+bildelement,Bildelement,Schuh,shoe
+bildelement,Bildelement,Barfüßigkeit,barefootedness
+bildelement,Bildelement,Strauch,shrub
+bildelement,Bildelement,Pflanze,plant
+bildelement,Bildelement,Ast,bough
+bildelement,Bildelement,Blatt,leaf
+bildelement,Bildelement,Bewegung (Körperbewegung),movement (of the body)
+bildelement,Bildelement,Erde,soil
+bildelement,Bildelement,Grashalm,blade of grass
+bildelement,Bildelement,Stein,stone
+bildelement,Bildelement,Steinplatte,stone slab
+bildelement,Bildelement,Loch,hole
+bildelement,Bildelement,Baumstamm,tree trunk
+bildelement,Bildelement,Baumkrone,treetop
+bildelement,Bildelement,Fels,rock
+bildelement,Bildelement,Anhöhe,rise
+bildelement,Bildelement,Aussicht,view
+bildelement,Bildelement,Fernblick,distant view
+bildelement,Bildelement,Panorama,panorama
+bildelement,Bildelement,Gewässer,body of water
+bildelement,Bildelement,Meer,ocean
+bildelement,Bildelement,Bucht,bay
+bildelement,Bildelement,Spiegelung,mirroring
+bildelement,Bildelement,Wasseroberfläche,water surface
+bildelement,Bildelement,Boot,boat
+bildelement,Bildelement,Segelboot,sailboat
+bildelement,Bildelement,Takelage,rigging
+bildelement,Bildelement,Felswand,cliff face
+bildelement,Bildelement,Haus,house
+bildelement,Bildelement,Profanarchitektur,secular architecture
+bildelement,Bildelement,Stadt,city
+bildelement,Bildelement,Dach,roof
+bildelement,Bildelement,Fenster,window
+bildelement,Bildelement,Pultdach,shed roof
+bildelement,Bildelement,Flachbau,low-rise structure
+bildelement,Bildelement,Etage,level
+bildelement,Bildelement,Fensterladen,shutter
+bildelement,Bildelement,Sprossenfenster,astragal window
+bildelement,Bildelement,Rundbogenfenster,round-arched window
+bildelement,Bildelement,Dachgaube,dormer
+bildelement,Bildelement,Sakralbau,sacred building
+bildelement,Bildelement,Kirche (Gebäude),church
+bildelement,Bildelement,Kloster,monastery
+bildelement,Bildelement,Kirchturm,church tower
+bildelement,Bildelement,Turm,tower
+bildelement,Bildelement,Glockenturm,bell tower
+bildelement,Bildelement,Segmentbogen,segmented arch
+bildelement,Bildelement,Loggia,loggia
+bildelement,Bildelement,Mauer,mural
+bildelement,Bildelement,Putz,render
+bildelement,Bildelement,Baumgruppe,copse
+bildelement,Bildelement,Wald,forest
+bildelement,Bildelement,Abhang,slope
+bildelement,Bildelement,Bogen (Architektur),arch
+bildelement,Bildelement,Zickzacklinie,zigzag line
+bildelement,Bildelement,Hafen,harbour
+bildelement,Bildelement,Anlegeplatz,wharf
+bildelement,Bildelement,Mole,"mole, breakwater"
+bildelement,Bildelement,Satteldach,"pitched roof, saddle roof"
+bildelement,Bildelement,Tür,door
+bildelement,Bildelement,Steilküste,bluff
+bildelement,Bildelement,Küste,coast
+bildelement,Bildelement,Küstenlandschaft,coastal landscape
+bildelement,Bildelement,Hügel,hill
+bildelement,Bildelement,Bergrücken,mountain ridge
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Kind,child
+bildelement,Bildelement,Ruine,ruin
+bildelement,Bildelement,Stadtmauer,city wall
+bildelement,Bildelement,Naturstein,natural stone
+bildelement,Bildelement,Mauerwerk,masonry
+bildelement,Bildelement,Rundbogen,round arch
+bildelement,Bildelement,Fischerboot,fishing boat
+bildelement,Bildelement,Strömung,flow
+bildelement,Bildelement,Campanile,campanile
+bildelement,Bildelement,Berglandschaft,mountain landscape
+assoziation,Assoziation,Treppe,stair
+assoziation,Assoziation,Reise,travel
+assoziation,Assoziation,Dokumentation,documentation
+assoziation,Assoziation,Idylle,idyll
+assoziation,Assoziation,Entspannung,relaxation
+assoziation,Assoziation,Erholung,recovery
+assoziation,Assoziation,Gelassenheit,equanimity
+assoziation,Assoziation,Beisammensein,get-together
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Harmonie,harmony
+atmosphäre,Atmosphäre,Frische,freshness
+atmosphäre,Atmosphäre,Leichtigkeit,ease
+emotion,Emotion,beruhigend,"soothing, calming"
+emotion,Emotion,sehnsüchtig,longing
+emotion,Emotion,ausgeglichen,even-tempered
+emotion,Emotion,unbeschwert,carefree
+
+Kategorie,Anzahl der Ergebnisse
+motiv,18
+bildelement,102
+assoziation,8
+atmosphäre,4
+emotion,4

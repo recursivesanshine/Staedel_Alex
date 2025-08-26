@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a building. The building has a tower and a large archway. There are some people standing in front of the building. The drawing is signed by the artist, "Allegoria 6. Okt. 1899" and dated "Grammar Scheith Yoram".
+
+Output:
+Summary:
+"pencil drawing of a building has a tower and a large archway . drawing is signed by the artist, "allegoria 6. Okt. 1899" and."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+large
+
+**Elements of the Picture:**
+artist, building, detailed description, drawing, grammar scheith yoram, image, large archway, pencil drawing, some people, tower
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a plant with rocks and leaves. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The plant is depicted in a close-up view, with its leaves and stems clearly visible. The rocks are large and prominent, and they appear to be part of the plant's natural environment. The leaves are detailed, with veins and other intricate details visible. The drawing is done in a muted color palette, with shades of brown and gray. The background is a light gray, which helps to make the plant and rocks stand out. The drawing is signed by the artist, "J. Smith," in the lower right corner.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading . the plant and rocks are large and prominent, and they."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, closeup view, detailed description, drawing, fine lines, image, its leaves, leaves, light gray, other intricate details, plant, realistic style, rocks
+
+**Keywords for Motive:**
+intricate, prominent
+
+**Keywords for Association:**
+None
+
+----------------------------------------

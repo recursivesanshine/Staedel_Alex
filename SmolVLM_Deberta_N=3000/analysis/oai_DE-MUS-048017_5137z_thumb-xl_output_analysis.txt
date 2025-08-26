@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a mosque. The mosque has a large dome and a tall minaret. The dome is decorated with intricate patterns and the minaret is topped with a crescent moon. The mosque is surrounded by a wall and there are trees and other buildings in the background. The drawing is done in a realistic style and the artist has used shading to create depth and texture. The image is signed by the artist, "M. Imam Schafai" and dated "25 Jan 20".
+
+Output:
+Summary:
+"the drawing is done in a realistic style and the artist has used shading to create depth and texture. the image is signed by."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+large
+
+**Elements of the Picture:**
+25 jan, artist, background, crescent moon, detailed description, dome, drawing, image, intricate patterns, large dome, minaret, mosque, other buildings, pencil drawing, realistic style, tall minaret, wall
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, intricate, realistic, tall
+
+----------------------------------------

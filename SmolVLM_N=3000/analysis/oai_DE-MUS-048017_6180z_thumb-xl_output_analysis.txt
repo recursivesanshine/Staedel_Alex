@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a man with a beard and a bald head. The man is looking down and has a thoughtful expression on his face. He is wearing a shirt with a collar and has a few curls on his head. The background is plain and there are no other objects in the image. The drawing is done in a realistic style and the artist has used shading to create depth and texture. The image is signed by the artist, "L. Gerolmino" and dated "1999".
+
+Output:
+Summary:
+"the image is a pencil drawing of a man with a beard and a bald head . he is looking down and has a thoughtful expression on h."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+thoughtful
+
+**Elements of the Picture:**
+artist, background, bald head, beard, collar, detailed description, drawing, few curls, his face, his head, image, man, no other objects, pencil drawing, realistic style, shirt, thoughtful expression
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

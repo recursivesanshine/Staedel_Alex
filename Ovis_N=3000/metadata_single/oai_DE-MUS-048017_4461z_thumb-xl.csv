@@ -1,0 +1,73 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Studie,study
+motiv,Motivgattung,Personendarstellung,personal depiction
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Kopf,head
+bildelement,Bildelement,Halbfigur,half-figure
+bildelement,Bildelement,Kniender,kneeling man
+bildelement,Bildelement,Rückenfigur,figure seen from the back
+bildelement,Bildelement,Bogen (Architektur),arch
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Haltung (Mensch),posture
+bildelement,Bildelement,Profil,profile
+bildelement,Bildelement,Detailstudie,detail study
+bildelement,Bildelement,Gebärde,gesturing
+bildelement,Bildelement,Wiederholung,repetition
+bildelement,Bildelement,Greis,old man
+bildelement,Bildelement,Vollbart,full beard
+bildelement,Bildelement,Körperkontakt,physical contact
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Männergruppe,men's group
+bildelement,Bildelement,Ganzfigur,full figure
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Gebeugter,person bent over
+bildelement,Bildelement,Kontur,contour
+bildelement,Bildelement,Architekturdetail,architectural detail
+bildelement,Bildelement,Faltenwurf,drape
+bildelement,Bildelement,Bart,beard
+bildelement,Bildelement,Studie,study
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Kahlköpfigkeit,baldness
+bildelement,Bildelement,Nacktheit,nudity
+bildelement,Bildelement,Hell-Dunkel-Kontrast,light-dark contrast
+bildelement,Bildelement,Handgeste,hand gesture
+assoziation,Assoziation,Grablegung Christi,Entombment of Christ
+assoziation,Assoziation,Sarkophag,sarcophagus
+assoziation,Assoziation,Klagender,lamenting man
+assoziation,Assoziation,Kulisse,backdrop
+assoziation,Assoziation,Reihung,sequence
+assoziation,Assoziation,Beweinung Christi,Lamentation of Christ
+assoziation,Assoziation,Grab,"grave, tomb"
+assoziation,Assoziation,Passion,the Passion
+assoziation,Assoziation,Tod,death
+assoziation,Assoziation,Apostel,apostle
+assoziation,Assoziation,Taufe,baptism
+assoziation,Assoziation,Prediger,preacher
+assoziation,Assoziation,Fackel,torch (fire)
+assoziation,Assoziation,Ruine,ruin
+assoziation,Assoziation,Leichnam,corpse
+assoziation,Assoziation,Demut,humility
+assoziation,Assoziation,Trauernder,mourner (male)
+assoziation,Assoziation,Heiliger,saint
+assoziation,Assoziation,Kreuzabnahme,Descent from the Cross
+assoziation,Assoziation,Toter,corpse (male)
+assoziation,Assoziation,Klage (Religion),lament
+atmosphäre,Atmosphäre,Geheimnis,secret
+atmosphäre,Atmosphäre,Schwere,heaviness
+atmosphäre,Atmosphäre,Unruhe,unrest
+atmosphäre,Atmosphäre,Beklemmung,oppression
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+emotion,Emotion,irritierend,annoying
+emotion,Emotion,nachdenklich,thoughtful
+emotion,Emotion,bedrückend,depressing
+emotion,Emotion,neugierig,curious
+emotion,Emotion,ernsthaft,earnestly
+
+Kategorie,Anzahl der Ergebnisse
+motiv,4
+bildelement,30
+assoziation,21
+atmosphäre,5
+emotion,5

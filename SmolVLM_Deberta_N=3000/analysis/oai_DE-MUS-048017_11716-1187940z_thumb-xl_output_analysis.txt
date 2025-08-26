@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image consists of two drawings placed one above the other. The top drawing is smaller than the bottom drawing. The top drawing depicts a building with a tower and some trees. The bottom drawing depicts a boat sailing on the water with some buildings in the background. The drawings are both in pencil and appear to be sketches. The drawings are placed on a beige-colored background.
+
+Output:
+Summary:
+"the image consists of two drawings placed one above the other . the top drawing depicts a building with a tower and some tree."
+
+**Keywords for Atmosphere:**
+beige
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, beigecolored background, boat, bottom drawing, building, detailed description, drawings, image, some buildings, some trees, top drawing, tower, two drawings, water
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+colored, detailed, small
+
+----------------------------------------

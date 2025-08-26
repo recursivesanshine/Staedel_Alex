@@ -1,0 +1,52 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Stadtansicht,city view
+motiv,Motivgattung,Nachtstück,nocturne
+motiv,Motiv,Rom,Rome
+motiv,Motiv,Peterskirche (Rom),St Peter's Basilica (Rome)
+motiv,Motiv,Gebäude,building
+bildelement,Bildelement,Vollmond,full moon
+bildelement,Bildelement,Stadt,city
+bildelement,Bildelement,Haus,house
+bildelement,Bildelement,Kirche (Gebäude),church
+bildelement,Bildelement,Turm,tower
+bildelement,Bildelement,Kontur,contour
+bildelement,Bildelement,Rom,Rome
+bildelement,Bildelement,Weite,breadth
+bildelement,Bildelement,Aussicht,view
+bildelement,Bildelement,Stadtsilhouette,city silhouette
+bildelement,Bildelement,Lavierung,washing
+bildelement,Bildelement,Nacht,night
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Kuppel,cupola
+bildelement,Bildelement,Säule,column
+bildelement,Bildelement,Silhouette,silhouette
+bildelement,Bildelement,Peterskirche (Rom),St Peter's Basilica (Rome)
+bildelement,Bildelement,Landschaft,landscape
+bildelement,Bildelement,Ferne,far distance
+bildelement,Bildelement,Dunkelheit,darkness
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Horizont,horizon
+assoziation,Assoziation,Christentum,Christianity
+assoziation,Assoziation,Romantik,romanticism
+assoziation,Assoziation,Italien,Italy
+assoziation,Assoziation,Postkarte,postcard
+assoziation,Assoziation,Vatikanstadt,Vatican City
+assoziation,Assoziation,Reise,travel
+assoziation,Assoziation,Romantik (Liebe),romance
+assoziation,Assoziation,Chiaroscuro,chiaroscuro
+atmosphäre,Atmosphäre,Geheimnis,secret
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Vertrauen,trust
+atmosphäre,Atmosphäre,Traum,dream
+atmosphäre,Atmosphäre,Schwere,heaviness
+emotion,Emotion,sehnsüchtig,longing
+emotion,Emotion,melancholisch,melancholic 
+emotion,Emotion,unheimlich,eerie
+
+Kategorie,Anzahl der Ergebnisse
+motiv,5
+bildelement,23
+assoziation,8
+atmosphäre,5
+emotion,3

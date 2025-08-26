@@ -1,0 +1,41 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Porträt,portrait
+motiv,Motiv,Mann,man
+bildelement,Bildelement,Brustbild,bust (portrait)
+bildelement,Bildelement,Dreiviertelprofil,three-quarter profile
+bildelement,Bildelement,Kopfbedeckung,head covering
+bildelement,Bildelement,Ornament,ornament
+bildelement,Bildelement,Hemd,shirt
+bildelement,Bildelement,Plissee,plissé
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Jüngling,boy
+bildelement,Bildelement,Barett,beret
+bildelement,Bildelement,Wams,doublet
+assoziation,Assoziation,Jüngling,boy
+assoziation,Assoziation,Jugend,youth
+assoziation,Assoziation,Androgynität,androgyny
+assoziation,Assoziation,Bürgertum,bourgeoisie
+assoziation,Assoziation,Adel,nobility
+assoziation,Assoziation,Luxus,luxury
+assoziation,Assoziation,Reichtum,wealth
+assoziation,Assoziation,Italien,Italy
+assoziation,Assoziation,Rom,Rome
+assoziation,Assoziation,Venedig,Venice
+assoziation,Assoziation,Schönheit,beauty
+assoziation,Assoziation,Idealbildnis,idealised portrait
+assoziation,Assoziation,Nähe,closeness
+assoziation,Assoziation,Miniaturmalerei,miniature painting
+atmosphäre,Atmosphäre,Nachdenklichkeit,thoughtfulness
+atmosphäre,Atmosphäre,Erhabenheit,grandeur
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Melancholie,melancholy
+emotion,Emotion,nachdenklich,thoughtful
+emotion,Emotion,melancholisch,melancholic 
+emotion,Emotion,beruhigend,"soothing, calming"
+
+Kategorie,Anzahl der Ergebnisse
+motiv,2
+bildelement,10
+assoziation,14
+atmosphäre,4
+emotion,3

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white photograph of a man's face. The man has a beard and is looking at the camera with a serious expression. He is wearing a shirt, but his shoulders are bare. The background is dark, and the photograph is framed in a light-colored border. The photograph is mounted on a piece of paper, which is slightly torn at the edges.
+
+Output:
+Summary:
+"image is a black and white photograph of a man's face . man has a beard and is looking at the camera with a serious expressio."
+
+**Keywords for Atmosphere:**
+bare, dark, light, white
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, beard, camera, detailed description, edges, his shoulders, image, lightcolored border, man, mans face, photograph, piece, serious expression, shirt
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, colored, detailed, white
+
+----------------------------------------

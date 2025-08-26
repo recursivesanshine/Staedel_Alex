@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of two women sitting on the ground. The woman on the left is wearing a long dress and is sitting with her legs crossed. She is holding a piece of fabric in her hands. The woman on the right is wearing a long dress and is sitting with her legs crossed. She is holding a piece of fabric in her hands. The background is a light color.
+
+Output:
+Summary:
+"pencil drawing of two women sitting on the ground . the woman on the left is wearing a long dress and is sitting with her leg."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, detailed description, ground, her hands, her legs, image, left, light color, long dress, pencil drawing, piece, right, two women, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,81 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Historie,historical narration
+motiv,Motivgattung,Mythologische Darstellung,mythological representation
+motiv,Motivgattung,Landschaft,landscape
+motiv,Motiv,Kind,child
+motiv,Motiv,Tier,animal
+motiv,Motiv,Tal,valley
+motiv,Motiv,Berg,mountain
+motiv,Motiv,Flusslandschaft,riverscape
+bildelement,Bildelement,Vogel,bird
+bildelement,Bildelement,Tal,valley
+bildelement,Bildelement,Kleinkind,toddler
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Dorf,village
+bildelement,Bildelement,Brücke,bridge
+bildelement,Bildelement,Turm,tower
+bildelement,Bildelement,Haus,house
+bildelement,Bildelement,Gutshof,estate
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Buschwerk,shrubbery
+bildelement,Bildelement,Wiese,meadow
+bildelement,Bildelement,Bach,brook
+bildelement,Bildelement,Gewässer,body of water
+bildelement,Bildelement,Fluss,river
+bildelement,Bildelement,Weg,route
+bildelement,Bildelement,Kreuzung,crossroads
+bildelement,Bildelement,Pappel,poplar
+bildelement,Bildelement,Flügel (Tier),wing (animal)
+bildelement,Bildelement,Steinbrücke,stone bridge
+bildelement,Bildelement,Bogenbrücke,arched bridge
+bildelement,Bildelement,Kirche (Gebäude),church
+bildelement,Bildelement,Hügel,hill
+bildelement,Bildelement,Straße,street
+bildelement,Bildelement,Pappelallee,avenue of poplars
+bildelement,Bildelement,Allee,avenue
+bildelement,Bildelement,Dach,roof
+bildelement,Bildelement,Giebel,gable
+bildelement,Bildelement,Schornstein,chimney
+bildelement,Bildelement,Bauernhof,farmyard
+bildelement,Bildelement,Nacktheit,nudity
+bildelement,Bildelement,Horizont,horizon
+bildelement,Bildelement,Inkarnat,flesh colour
+bildelement,Bildelement,Hintergrund,background
+bildelement,Bildelement,Mittelgrund,middle ground
+bildelement,Bildelement,Vordergrund,foreground
+bildelement,Bildelement,Mythologie,mythology
+assoziation,Assoziation,Physiognomie,physiognomy
+assoziation,Assoziation,Putto,putto
+assoziation,Assoziation,Engel,angel
+assoziation,Assoziation,Reise,travel
+assoziation,Assoziation,Rabe,raven
+assoziation,Assoziation,Greifvogel,bird of prey
+assoziation,Assoziation,Jugend,youth
+assoziation,Assoziation,Rothenburg ob der Tauber,Rothenburg ob der Tauber
+assoziation,Assoziation,Taubertal,Tauber Valley
+assoziation,Assoziation,Luftbild,aerial photo
+assoziation,Assoziation,Perspektive,perspective
+assoziation,Assoziation,Farbperspektive,colour perspective
+assoziation,Assoziation,Ferne,far distance
+assoziation,Assoziation,Märchen,fairy tale
+assoziation,Assoziation,Vogelperspektive,bird's-eye view
+assoziation,Assoziation,Traum,dream
+assoziation,Assoziation,Fliegen,flying
+assoziation,Assoziation,Frühling,spring
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+atmosphäre,Atmosphäre,Geheimnis,secret
+atmosphäre,Atmosphäre,Leichtigkeit,ease
+atmosphäre,Atmosphäre,Starre,rigidity
+atmosphäre,Atmosphäre,Traum,dream
+emotion,Emotion,beruhigend,"soothing, calming"
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,nachdenklich,thoughtful
+emotion,Emotion,sehnsüchtig,longing
+
+Kategorie,Anzahl der Ergebnisse
+motiv,8
+bildelement,38
+assoziation,18
+atmosphäre,5
+emotion,4

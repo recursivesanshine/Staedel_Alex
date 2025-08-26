@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a castle. The castle has a large tower with a rounded top and a smaller tower with a square top. The castle has a large archway with a door and two windows. There are also two windows on the side of the castle. The castle is drawn in a realistic style and is not very detailed.
+
+Output:
+Summary:
+"the image is a pencil drawing of a castle . the castle has a large tower with a rounded top and a smaller tower . there are a."
+
+**Keywords for Atmosphere:**
+rounded
+
+**Keywords for Emotion:**
+large
+
+**Elements of the Picture:**
+castle, detailed description, door, image, large archway, large tower, pencil drawing, realistic style, rounded top, side, smaller tower, square top, two windows
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, small, square
+
+----------------------------------------

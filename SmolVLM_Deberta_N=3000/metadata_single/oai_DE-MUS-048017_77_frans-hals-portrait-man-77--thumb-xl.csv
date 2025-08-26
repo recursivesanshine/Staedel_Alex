@@ -1,0 +1,39 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Porträt,portrait
+motiv,Motiv,Mann,man
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Handschuh,glove
+bildelement,Bildelement,Halbfigur,half-figure
+bildelement,Bildelement,Hut,hat
+bildelement,Bildelement,Halskrause,ruff
+bildelement,Bildelement,Spitzenkragen,lace collar
+bildelement,Bildelement,Manschette,cuff
+bildelement,Bildelement,Wams,doublet
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Victor-Emanuel-Bart,Victor Emanuel beard
+bildelement,Bildelement,Schnurrbart,moustache
+bildelement,Bildelement,Kinnbart,goatee
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Lichtführung,lighting design
+bildelement,Bildelement,Dreiviertelprofil,three-quarter profile
+bildelement,Bildelement,Oval,oval
+assoziation,Assoziation,Niederlande,Netherlands
+assoziation,Assoziation,Künstlerporträt,artist portrait
+assoziation,Assoziation,Ehepaar,married couple
+assoziation,Assoziation,Sozialstatus,social standing
+assoziation,Assoziation,Bürgertum,bourgeoisie
+atmosphäre,Atmosphäre,Erhabenheit,grandeur
+atmosphäre,Atmosphäre,Heiterkeit,gaiety
+atmosphäre,Atmosphäre,Nüchternheit,sobriety
+atmosphäre,Atmosphäre,Pracht,magnificence
+atmosphäre,Atmosphäre,Ruhe,calm
+emotion,Emotion,nachdenklich,thoughtful
+emotion,Emotion,kühl,cool
+emotion,Emotion,ernsthaft,earnestly
+
+Kategorie,Anzahl der Ergebnisse
+motiv,2
+bildelement,16
+assoziation,5
+atmosphäre,5
+emotion,3

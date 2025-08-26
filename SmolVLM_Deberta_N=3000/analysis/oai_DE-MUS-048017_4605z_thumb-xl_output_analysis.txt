@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a waterfall. The waterfall is located in the center of the image and is surrounded by trees and mountains. The trees are depicted with a variety of leaves and branches, and the mountains are depicted with a variety of peaks and ridges. The image is drawn in a realistic style, and the artist has used shading to create depth and texture. The image is framed by a white border, and the artist has signed the image in the lower right corner.
+
+Output:
+Summary:
+"waterfall is located in the center of the image and is surrounded by trees and mountains . artist has used shading to create."
+
+**Keywords for Atmosphere:**
+low, white
+
+**Keywords for Emotion:**
+right
+
+**Elements of the Picture:**
+artist, center, detailed description, image, mountains, realistic style, trees, variety, waterfall, white border
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, realistic, white
+
+----------------------------------------

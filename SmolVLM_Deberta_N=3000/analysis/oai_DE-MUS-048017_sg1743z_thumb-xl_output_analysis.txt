@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a boat on the water with a man in it. The man is holding a gun and there are other people in the boat. The boat is on the water and there are rocks in the background.
+
+Output:
+Summary:
+"image is a drawing of a boat on the water with a man in it . man is holding a gun and there are other people in the boat ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, boat, detailed description, drawing, gun, image, man, other people, water
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

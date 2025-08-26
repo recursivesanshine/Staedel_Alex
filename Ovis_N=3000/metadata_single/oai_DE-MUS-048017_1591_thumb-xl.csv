@@ -1,0 +1,39 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Porträt,portrait
+motiv,Motiv,Frau,woman
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Kniestück,three-quarter-length portrait
+bildelement,Bildelement,Dreiviertelprofil,three-quarter profile
+bildelement,Bildelement,Sitzende,seated woman
+bildelement,Bildelement,Locke,lock
+bildelement,Bildelement,Welle (Haar),wave (hair)
+bildelement,Bildelement,Hochsteckfrisur,updo
+bildelement,Bildelement,Kragen,collar
+bildelement,Bildelement,Rüschenkragen,ruched collar
+bildelement,Bildelement,Rock,skirt
+bildelement,Bildelement,Mieder,bodice
+bildelement,Bildelement,Rüschenärmel,ruched sleeves
+bildelement,Bildelement,Faltenwurf,drape
+bildelement,Bildelement,Draperie,drapery
+bildelement,Bildelement,Physiognomie,physiognomy
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Inkarnat,flesh colour
+bildelement,Bildelement,Wangenrot,rouge
+bildelement,Bildelement,Blume,flower
+bildelement,Bildelement,Rose,rose
+bildelement,Bildelement,Tisch,table
+bildelement,Bildelement,Stuhllehne,back of a chair
+bildelement,Bildelement,Schnitzerei,carving
+bildelement,Bildelement,Ornament,ornament
+bildelement,Bildelement,Blickkontakt,eye contact
+bildelement,Bildelement,Dialog,dialogue
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Lichtreflex,light reflection
+
+Kategorie,Anzahl der Ergebnisse
+motiv,2
+bildelement,29
+assoziation,0
+atmosphäre,0
+emotion,0

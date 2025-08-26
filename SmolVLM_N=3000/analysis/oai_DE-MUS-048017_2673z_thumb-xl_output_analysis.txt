@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a sketch of three buildings. The first building is a church with a dome and a cross on top. The second building is a castle with a tower and a clock on top. The third building is a church with a dome and a cross on top.
+
+Output:
+Summary:
+"user:imageGive a detailed description of the image . the image is a sketch of three buildings: a church with a dome and a cro."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+castle, church, clock, cross, detailed description, dome, first building, image, second building, sketch, third building, three buildings, tower
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

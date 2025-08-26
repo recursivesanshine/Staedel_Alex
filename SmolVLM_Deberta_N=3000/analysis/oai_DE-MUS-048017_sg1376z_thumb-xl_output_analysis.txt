@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a person lying down. The person is lying on their side, with their head resting on a pillow. The person is wearing a dress. The person is lying on a bed. The bed is covered with a blanket. The blanket is covering the person's legs. The person is lying on their side, with their head resting on a pillow. The person is wearing a dress. The person is lying on a bed. The bed is covered with a blanket. The blanket is covering the person's legs.
+
+Output:
+Summary:
+"pencil drawing of a person lying down . the person is lying on their side, with their head resting on a pillow . person is we."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+bed, blanket, detailed description, dress, image, pencil drawing, person, persons legs, pillow, their head, their side
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

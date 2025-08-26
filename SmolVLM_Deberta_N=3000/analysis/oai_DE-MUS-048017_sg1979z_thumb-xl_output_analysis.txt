@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of three women. The woman in the middle is older than the other two and is wearing a long dark dress. She is sitting down and has her hands on her lap. The two women on the left and right are wearing long dark dresses and are holding a rope in their hands. The background is a blur of trees and the sky.
+
+Output:
+Summary:
+"the image is a black and white drawing of three women . the woman in the middle is older than the other two and is wearing a."
+
+**Keywords for Atmosphere:**
+dark, white
+
+**Keywords for Emotion:**
+right
+
+**Elements of the Picture:**
+background, blur, detailed description, her hands, her lap, image, left, long dark dresses, middle, rope, sky, their hands, three women, two women, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, white
+
+----------------------------------------

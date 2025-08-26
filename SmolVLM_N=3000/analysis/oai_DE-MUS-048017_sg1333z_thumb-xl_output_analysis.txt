@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white sketch of a person lying down. The person is lying on their side, with their head resting on their arm. The person is wearing a shirt and pants. The background is a light gray color. The sketch is done in a loose, sketchy style, with a few lines indicating the person's body and the background.
+
+Output:
+Summary:
+"the image is a black and white sketch of a person lying down . the person is wearing a shirt and pants . give a detailed desc."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, detailed description, few lines, image, person, persons body, shirt, sketch, their arm, their head, their side
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

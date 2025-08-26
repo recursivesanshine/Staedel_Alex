@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a person wearing a hat. The person is smiling and has a cheerful expression. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The person's head is turned slightly to the right, and their hair is short and curly. The hat is large and has a wide brim, and the person is wearing a dark-colored shirt. The background is a light color, and there are no other objects or details in the drawing.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading . the person's hair is short and curly, and the hat is."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+cheerful
+
+**Elements of the Picture:**
+background, cheerful expression, darkcolored shirt, detailed description, drawing, fine lines, hat, image, light color, no other objects, pencil drawing, person, persons head, realistic style, right, their hair, wide brim
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

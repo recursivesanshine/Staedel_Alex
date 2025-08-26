@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of several cherubs and a woman. The cherubs are depicted as small, winged creatures with chubby bodies and large heads. They are arranged around the woman, who is seated and holding a lyre. The woman is depicted with long hair and a serene expression on her face. She is wearing a flowing gown that drapes over her body. The cherubs are depicted as playful and joyful, with their wings outstretched and their arms raised in a joyful manner. The background of the drawing is a simple, neutral color, which allows the figures to stand out. The drawing is done in a classical style, with fine lines and shading to create depth and texture. The overall composition is harmonious and pleasing to the eye.
+
+Output:
+Summary:
+"the image is a drawing of several cherubs and a woman . they are depicted as small, winged creatures with chubby bodies and l."
+
+**Keywords for Atmosphere:**
+harmonious, neutral
+
+**Keywords for Emotion:**
+fine, joyful, large, neutral, overall, playful, pleasing, serene
+
+**Elements of the Picture:**
+background, cherubs, chubby bodies, classical style, detailed description, drawing, eye, figures, fine lines, flowing gown, her body, her face, image, joyful manner, large heads, long hair, lyre, overall composition, serene expression, several cherubs, their arms, their wings, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+chubby, classical, detailed, simple, small
+
+----------------------------------------

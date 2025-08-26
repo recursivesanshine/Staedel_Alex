@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a European cityscape. The drawing is done in a realistic style, with fine detail and shading. The image depicts a large, old European city with many buildings, towers, and spires. The buildings are mostly made of stone and have a medieval appearance. The sky is cloudy and there are a few birds flying in the distance. The drawing is bordered by a thin black line.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine detail and shading . it depicts a large, old european city with many buil."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+buildings, detailed description, distance, drawing, european cityscape, few birds, fine detail, image, many buildings, medieval appearance, realistic style, sky
+
+**Keywords for Motive:**
+medieval
+
+**Keywords for Association:**
+None
+
+----------------------------------------

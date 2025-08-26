@@ -1,0 +1,147 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Genre,genre
+motiv,Motiv,Tanz,dance
+motiv,Motiv,Musiker,musician (male)
+motiv,Motiv,Frau,woman
+motiv,Motiv,Kind,child
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Kind,child
+bildelement,Bildelement,Tanz,dance
+bildelement,Bildelement,Musiker,musician (male)
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Türöffnung,door opening
+bildelement,Bildelement,Rundbogen,round arch
+bildelement,Bildelement,Wirtshaus,"Inn, tavern"
+bildelement,Bildelement,Fassade,facade
+bildelement,Bildelement,Stange,pole
+bildelement,Bildelement,Wirtshausschild,inn sign
+bildelement,Bildelement,Pflanze,plant
+bildelement,Bildelement,Kranz,wreath
+bildelement,Bildelement,Band (Textilien),ribbon
+bildelement,Bildelement,Knoten,knot
+bildelement,Bildelement,Schleife,bow
+bildelement,Bildelement,Fenster,window
+bildelement,Bildelement,Sprossenfenster,astragal window
+bildelement,Bildelement,Stufe,stair
+bildelement,Bildelement,Treppe,stair
+bildelement,Bildelement,Öffnung,opening
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Lichtführung,lighting design
+bildelement,Bildelement,Stehende,standing woman (standing people)
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Kopfbedeckung,head covering
+bildelement,Bildelement,Kopftuch,headscarf
+bildelement,Bildelement,Haube (Kopfbedeckung),bonnet
+bildelement,Bildelement,Dekolleté,décolleté
+bildelement,Bildelement,Kleidung,clothing
+bildelement,Bildelement,Kleid,dress
+bildelement,Bildelement,Mieder,bodice
+bildelement,Bildelement,Rock,skirt
+bildelement,Bildelement,Muster,pattern
+bildelement,Bildelement,Schürze,apron
+bildelement,Bildelement,Essgeschirr,dinner service
+bildelement,Bildelement,Teller,plate
+bildelement,Bildelement,Mimik,facial expression
+bildelement,Bildelement,Geste,gesture
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Hut,hat
+bildelement,Bildelement,Hutfeder,hat feather
+bildelement,Bildelement,Barett,beret
+bildelement,Bildelement,Hautfalte,skin fold
+bildelement,Bildelement,Bart,beard
+bildelement,Bildelement,Dreitagebart,three-day beard
+bildelement,Bildelement,Halstuch,bandanna
+bildelement,Bildelement,Gürtel,belt
+bildelement,Bildelement,Schuh,shoe
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Sandale,sandal
+bildelement,Bildelement,Kette (Schmuck),chain (jewellery)
+bildelement,Bildelement,Waffe,weapon
+bildelement,Bildelement,Säbel,sabre
+bildelement,Bildelement,Scheide (Waffenkunde),sheath
+bildelement,Bildelement,Lanze,lance
+bildelement,Bildelement,Trinkgefäß,drinking vessel
+bildelement,Bildelement,Glas (Trinkgefäß),drinking glass
+bildelement,Bildelement,Berkemeyer,Berkemeyer
+bildelement,Bildelement,Messer,knife
+bildelement,Bildelement,Flüssigkeit,liquid
+bildelement,Bildelement,Wein,wine
+bildelement,Bildelement,Kragen,collar
+bildelement,Bildelement,Stehkragen,stand-up collar
+bildelement,Bildelement,Mütze,close-fitting cap
+bildelement,Bildelement,Pelzmütze,fur cap
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Blasinstrument,wind instrument
+bildelement,Bildelement,Flöte,flute
+bildelement,Bildelement,Greis,old man
+bildelement,Bildelement,Streichinstrument,string instrument
+bildelement,Bildelement,Violine,violin
+bildelement,Bildelement,Violinist,violinist
+bildelement,Bildelement,Violoncello,cello
+bildelement,Bildelement,Cellist,cellist
+bildelement,Bildelement,Blickführung,guiding of one's gaze
+bildelement,Bildelement,Blickkontakt,eye contact
+bildelement,Bildelement,Gespräch,conversation
+bildelement,Bildelement,Knopf,button
+bildelement,Bildelement,Knopfleiste,button facing
+bildelement,Bildelement,Hemd,shirt
+bildelement,Bildelement,Weste,vest
+bildelement,Bildelement,Faltenwurf,drape
+bildelement,Bildelement,Sitzgelegenheit,place to sit
+bildelement,Bildelement,Möbel,furniture
+bildelement,Bildelement,Hocker,stool
+bildelement,Bildelement,Holz,wood
+bildelement,Bildelement,Tisch,table
+bildelement,Bildelement,Holztisch,wooden table
+bildelement,Bildelement,Tischbein,table leg
+bildelement,Bildelement,Tischplatte,tabletop
+bildelement,Bildelement,Brot,bread
+bildelement,Bildelement,Tanzender,man dancing
+bildelement,Bildelement,Tanzende,woman dancing
+bildelement,Bildelement,Fransensaum,fringed hem
+bildelement,Bildelement,Haltung (Mensch),posture
+bildelement,Bildelement,Kniebundhose,"knickerbockers, knee breeches"
+bildelement,Bildelement,Lächeln,smile
+bildelement,Bildelement,Bündel,bundle
+bildelement,Bildelement,Barfüßigkeit,barefootedness
+bildelement,Bildelement,Zügel,rein
+bildelement,Bildelement,Steckenpferd (Spielzeug),hobby horse
+bildelement,Bildelement,Sitzende,seated woman
+bildelement,Bildelement,Greisin,old woman
+bildelement,Bildelement,Korb,basket
+bildelement,Bildelement,Obst,fruit
+bildelement,Bildelement,Gras,grass
+bildelement,Bildelement,Stein,stone
+bildelement,Bildelement,Krug,pitcher
+bildelement,Bildelement,Spiel,game
+bildelement,Bildelement,Spielkarte,playing card
+bildelement,Bildelement,Scherbe,shard
+bildelement,Bildelement,Stock,storey
+bildelement,Bildelement,Gehstock,cane
+bildelement,Bildelement,Gebeugter,person bent over
+bildelement,Bildelement,Gesellschaft,society
+bildelement,Bildelement,Trunkenheit,drunkenness
+bildelement,Bildelement,Betrunkener,drunkard
+bildelement,Bildelement,Mutter,mother
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Lichtreflex,light reflection
+assoziation,Assoziation,Apfel,apple
+assoziation,Assoziation,Birne,pear
+assoziation,Assoziation,Quitte,quince
+assoziation,Assoziation,Prostitution,prostitution
+assoziation,Assoziation,Bettlerin,beggar (female)
+assoziation,Assoziation,Fêtes Galantes,fêtes galantes
+assoziation,Assoziation,Händlerin,"dealer, merchant (female)"
+
+Kategorie,Anzahl der Ergebnisse
+motiv,7
+bildelement,125
+assoziation,7
+atmosphäre,0
+emotion,0

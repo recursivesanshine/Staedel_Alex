@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a painting of a person standing next to a horse. The person is wearing a hat and is holding the horse's reins. The horse is standing next to the person. The background is a bright orange color. The painting is signed by the artist, "T. Wall".
+
+Output:
+Summary:
+"the image is a painting of a person standing next to a horse . the person is wearing a hat and is holding the horse's reins ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, detailed description, hat, horse, horses reins, image, painting, person, t wall
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

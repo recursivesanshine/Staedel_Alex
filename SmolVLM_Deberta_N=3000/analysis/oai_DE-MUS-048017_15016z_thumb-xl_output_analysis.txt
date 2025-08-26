@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a painting of a child. The child is depicted from the side, with his head turned to the right. The child is wearing a shirt with a white collar and a blue jacket. The child's hair is blond and short. The background of the painting is a light brown color. The painting is done in a realistic style, with attention to detail.
+
+Output:
+Summary:
+"child is depicted from the side, with his head turned to the right . child is wearing a shirt with a white collar and a blue."
+
+**Keywords for Atmosphere:**
+blue, brown, light, white
+
+**Keywords for Emotion:**
+short
+
+**Elements of the Picture:**
+background, blue jacket, child, childs hair, detailed description, his head, image, painting, realistic style, right, shirt, side, white collar
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+blond, brown, detailed, realistic, white
+
+----------------------------------------

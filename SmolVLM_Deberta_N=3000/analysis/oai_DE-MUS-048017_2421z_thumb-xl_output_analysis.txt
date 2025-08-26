@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a cow, which is a large mammal with a distinctive udder. The cow is drawn in a simple, cartoonish style, with a few simple lines to indicate its shape and features. The cow is standing on a grassy field, and it is looking down at the ground, as if it is grazing. The cow is drawn in a light brown color, and the background is a light beige color. The drawing is done in a simple, sketchy style, with a few simple lines to indicate the cow's shape and features. The cow is drawn in a simple, cartoonish style, with a few simple lines to indicate its shape and features. The cow is standing on a grassy field, and it is looking down at the ground, as if it is grazing. The cow is drawn in a light brown color, and the background is a light beige color.
+
+Output:
+Summary:
+"cow is drawn in a simple, cartoonish style, with a few simple lines to indicate its shape and features . cow is standing on a."
+
+**Keywords for Atmosphere:**
+brown, grassy, light, sketchy
+
+**Keywords for Emotion:**
+large
+
+**Elements of the Picture:**
+background, cow, cows shape, detailed description, distinctive udder, drawing, grassy field, ground, image, its shape, large mammal
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+brown, cartoonish, detailed, distinctive, simple
+
+----------------------------------------

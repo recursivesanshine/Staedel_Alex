@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman sitting on a chair and sewing. The woman is wearing a long dress and has her hair tied up. She is sitting in front of a table with a sewing machine on it. There is a small dog sitting on the floor next to the woman. The woman is holding a needle and thread in her right hand and is sewing a piece of fabric on the sewing machine. The table is covered with a white cloth. There is a window in the background of the image. The window has a curtain on it. There is a door next to the window. The door is open. There is a chair next to the woman. The chair is empty. There is a rug on the floor. The rug is brown. There is a frame around the image. The frame is made of wood. The frame is decorated with flowers.
+
+Output:
+Summary:
+"pencil drawing of a woman sitting on a chair and sewing . woman is wearing a long dress and has her hair tied . there is a sm."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, chair, curtain, detailed description, door, floor, frame, her hair, her right hand, image, long dress, needle, pencil drawing, piece, rug, sewing machine, small dog, table, white cloth, window, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

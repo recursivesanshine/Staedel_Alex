@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a mountain. The mountain is drawn in a realistic style, with fine lines and shading to create depth and texture. The mountain is depicted as a large, rugged peak with steep sides and a pointed peak. The mountain is set against a clear sky, with no clouds or other features visible. The mountain is the main focus of the image, and there are no other objects or elements present. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The mountain is drawn in a realistic style, with fine lines and shading to create depth and texture. The mountain is set against a clear sky, with no clouds or other features visible. The mountain is the main focus of the image, and there are no other objects or elements present.
+
+Output:
+Summary:
+"mountain is depicted as large, rugged peak with steep sides and a pointed peak . mountain is set against a clear sky, with no."
+
+**Keywords for Atmosphere:**
+clear, present
+
+**Keywords for Emotion:**
+fine, large, main, visible
+
+**Elements of the Picture:**
+clear sky, detailed description, drawing, fine lines, image, main focus, mountain, no clouds, no other objects, other features, pencil drawing, pointed peak, realistic style, steep sides
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, pointed, realistic, rugged, steep
+
+----------------------------------------

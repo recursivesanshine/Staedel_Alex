@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a mountainous landscape. The drawing is done in a realistic style, with fine detail and shading. The mountains are depicted in a variety of colors, including shades of gray, brown, and green. The mountains are in the background of the image, with a large, flat plain in the foreground. The plain is covered in a variety of vegetation, including grass, shrubs, and trees. There is a winding road in the foreground, leading from the bottom of the image to the top. The sky is depicted in a light gray color, with a few clouds. The image is signed by the artist, "Bird Toftoe."
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine detail and shading . the mountains are in the background of the image, wi."
+
+**Keywords for Atmosphere:**
+brown, flat, gray, green, light
+
+**Keywords for Emotion:**
+fine, large
+
+**Elements of the Picture:**
+artist, background, bottom, detailed description, drawing, few clouds, fine detail, foreground, image, mountainous landscape, mountains, pencil drawing, plain, realistic style, sky, top, variety, winding road
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+brown, detailed, mountainous, realistic
+
+----------------------------------------

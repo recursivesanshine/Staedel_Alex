@@ -1,0 +1,97 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Genre,genre
+motiv,Motiv,Reiter,horseman
+motiv,Motiv,Frau,woman
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Tier,animal
+bildelement,Bildelement,Vordergrund,foreground
+bildelement,Bildelement,Hintergrund,background
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Ast,bough
+bildelement,Bildelement,Krug,pitcher
+bildelement,Bildelement,Stehende,standing woman (standing people)
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Gebeugter,person bent over
+bildelement,Bildelement,Rückenfigur,figure seen from the back
+bildelement,Bildelement,Reiter,horseman
+bildelement,Bildelement,Mimik,facial expression
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Horizont,horizon
+bildelement,Bildelement,Ferne,far distance
+bildelement,Bildelement,Zelt,tent
+bildelement,Bildelement,Deckelkrug,tankard
+bildelement,Bildelement,Lächeln,smile
+bildelement,Bildelement,Fass,barrel
+bildelement,Bildelement,Körperkontakt,physical contact
+bildelement,Bildelement,Holztisch,wooden table
+bildelement,Bildelement,Flasche,"flask, bottle"
+bildelement,Bildelement,Teller,plate
+bildelement,Bildelement,Weinglas,wine glass
+bildelement,Bildelement,Wein,wine
+bildelement,Bildelement,Bierkrug,stein
+bildelement,Bildelement,Hund,dog
+bildelement,Bildelement,Mütze,close-fitting cap
+bildelement,Bildelement,Hut,hat
+bildelement,Bildelement,Hutfeder,hat feather
+bildelement,Bildelement,Stein,stone
+bildelement,Bildelement,Gras,grass
+bildelement,Bildelement,Vogel,bird
+bildelement,Bildelement,Degen,rapier
+bildelement,Bildelement,Blickkontakt,eye contact
+bildelement,Bildelement,Blickführung,guiding of one's gaze
+bildelement,Bildelement,Weste,vest
+bildelement,Bildelement,Hemd,shirt
+bildelement,Bildelement,Hose,trousers
+bildelement,Bildelement,Kniestrumpf,knee sock
+bildelement,Bildelement,Herrenschuh,man's shoe
+bildelement,Bildelement,Jacke,coat
+bildelement,Bildelement,Rock,skirt
+bildelement,Bildelement,Schürze,apron
+bildelement,Bildelement,Bluse,blouse
+bildelement,Bildelement,Dekolleté,décolleté
+bildelement,Bildelement,Ohrring,earring
+bildelement,Bildelement,Stiefel,boot
+bildelement,Bildelement,Sporn,spur
+bildelement,Bildelement,Waffengehänge,sheath
+bildelement,Bildelement,Locke,lock
+bildelement,Bildelement,Handschuh,glove
+bildelement,Bildelement,Schleife,bow
+bildelement,Bildelement,Schnauzbart,large moustache
+bildelement,Bildelement,Schnurrbart,moustache
+bildelement,Bildelement,Zaumzeug,bridle
+bildelement,Bildelement,Zügel,rein
+bildelement,Bildelement,Bündel,bundle
+bildelement,Bildelement,Pferdegeschirr,harness
+bildelement,Bildelement,Schimmel,white horse
+bildelement,Bildelement,Pferd,horse
+bildelement,Bildelement,Hügel,hill
+bildelement,Bildelement,Geste,gesture
+bildelement,Bildelement,Reitsattel,riding saddle
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Steigbügel,stirrup
+bildelement,Bildelement,Weg,route
+bildelement,Bildelement,Buschwerk,shrubbery
+bildelement,Bildelement,Marketenderin,sutler
+assoziation,Assoziation,Rotkehlchen,robin
+assoziation,Assoziation,Wirtshaus,"Inn, tavern"
+assoziation,Assoziation,Gastwirt,host
+assoziation,Assoziation,Gastwirtin,hostess
+assoziation,Assoziation,Soldat,soldier
+assoziation,Assoziation,Heerlager,military camp
+assoziation,Assoziation,Fahne,standard
+assoziation,Assoziation,Reisender,traveller (male)
+assoziation,Assoziation,Rast,rest
+
+Kategorie,Anzahl der Ergebnisse
+motiv,6
+bildelement,74
+assoziation,9
+atmosphäre,0
+emotion,0

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a person's head. The person has curly hair and is looking straight at the viewer. The drawing is on a white background. The person's head is facing the right side of the image. The drawing is done in a realistic style, and the person's expression is serious. The drawing is signed by the artist, "N. OLLI".
+
+Output:
+Summary:
+"pencil drawing of a person's head . the person has curly hair and is looking straight at the viewer . drawing is signed by th."
+
+**Keywords for Atmosphere:**
+curly, white
+
+**Keywords for Emotion:**
+right
+
+**Elements of the Picture:**
+artist, curly hair, detailed description, drawing, image, pencil drawing, person, persons expression, persons head, realistic style, right side, viewer, white background
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, white
+
+----------------------------------------

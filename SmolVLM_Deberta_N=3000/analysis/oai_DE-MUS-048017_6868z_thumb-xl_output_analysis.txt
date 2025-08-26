@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a man. The man is standing with his back facing the viewer. The man is muscular and has short hair. He is wearing no shirt and is not wearing any pants. The man is standing on a flat surface. The background is plain and is not detailed. The drawing is done in a realistic style and is not overly detailed.
+
+Output:
+Summary:
+"the image is a pencil drawing of a man . the man is standing with his back facing the viewer . he is wearing no shirt and is."
+
+**Keywords for Atmosphere:**
+flat, plain
+
+**Keywords for Emotion:**
+short
+
+**Elements of the Picture:**
+any pants, background, detailed description, drawing, flat surface, his back, image, man, no shirt, pencil drawing, realistic style, short hair, viewer
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, muscular, realistic
+
+----------------------------------------

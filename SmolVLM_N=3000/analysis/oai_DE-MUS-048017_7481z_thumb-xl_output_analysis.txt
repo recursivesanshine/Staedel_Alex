@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman wearing a hat. The woman is standing and facing the viewer. She is wearing a long dress and a scarf around her neck. She is holding a hat in her hands. The background is a light color. The drawing is done in a realistic style.
+
+Output:
+Summary:
+"pencil drawing of a woman wearing a hat . woman is standing and facing the viewer . background is a light color . drawing is."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, detailed description, drawing, hat, her hands, her neck, image, light color, long dress, pencil drawing, realistic style, scarf, viewer, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

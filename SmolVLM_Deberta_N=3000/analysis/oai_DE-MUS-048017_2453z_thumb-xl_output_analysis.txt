@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a cow. The cow is lying down and facing the left side of the image. The cow has a white patch on its back and a white patch on its belly. The cow has two horns. The cow is drawn in a realistic style.
+
+Output:
+Summary:
+"the image is a drawing of a cow . The cow is lying down and facing the left side of the image . the cow has two horns ."
+
+**Keywords for Atmosphere:**
+white
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+cow, detailed description, drawing, image, its back, its belly, left side, realistic style, two horns, white patch
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, left, realistic, white
+
+----------------------------------------

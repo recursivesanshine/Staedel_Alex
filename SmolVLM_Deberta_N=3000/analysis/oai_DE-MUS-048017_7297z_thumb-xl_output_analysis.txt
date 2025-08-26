@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a mountain landscape. The drawing is done in a realistic style, with fine lines and shading to create depth and detail. The mountains are depicted in the background, with a large, central mountain dominating the scene. The foreground features a river or stream, with trees and shrubs lining the banks. The sky is clear, with a few clouds dotting the horizon. The drawing captures the beauty and grandeur of the mountain landscape, with the mountains providing a sense of scale and depth. The trees and shrubs add a touch of greenery, while the river and stream add a sense of tranquility and natural beauty. The overall composition is well-balanced and pleasing to the eye.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading to create depth and detail . the mountains are depicted."
+
+**Keywords for Atmosphere:**
+balanced, clear, natural
+
+**Keywords for Emotion:**
+fine, large, overall, pleasing
+
+**Elements of the Picture:**
+background, banks, beauty, detailed description, drawing, eye, few clouds, fine lines, foreground, horizon, image, mountain landscape, mountains, natural beauty, overall composition, pencil drawing, realistic style, river, scene, sense, sky, touch, trees
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+central, detailed, realistic
+
+----------------------------------------

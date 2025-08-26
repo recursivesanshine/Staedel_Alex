@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of four men, each with a different name written above them. The names are "S. SERAZ", "CISOS. SCH", "CLARA", and "PAV. CHIC". The men are all wearing long robes and are standing in a row. The robes are long and loose-fitting, and they have a hood at the neck. The men are all holding books in their hands, and they are all looking at the viewer. The background is plain, and there is no other scenery or objects in the image. The drawing is done in a simple, realistic style, and the lines are clear and precise.
+
+Output:
+Summary:
+"the image is a drawing of four men, each with a different name written above them . the men are all wearing long robes and ar."
+
+**Keywords for Atmosphere:**
+clear, plain
+
+**Keywords for Emotion:**
+loose
+
+**Elements of the Picture:**
+background, clara, detailed description, different name, drawing, four men, hood, image, lines, long robes, men, names, neck, no other scenery, robes, row, s seraz, their hands, viewer
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, different, fitting, precise, realistic, simple
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a landscape. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The image depicts a wide, expansive landscape with a river running through the middle. The river is depicted as a winding, narrow waterway, with a few small islands dotting its banks. The banks of the river are covered in trees, which are depicted in a variety of shapes and sizes. The trees are drawn with a variety of line weights and textures, which suggests that they are different types of trees. The background of the image is a series of rolling hills, with a few large rocks scattered around. The hills are depicted in a simple, flat style, with no shading or details. The sky is depicted as a simple, flat area at the top of the image, with no clouds or other details. The image is signed by the artist, "Wittgenstein 1849," in the lower right corner.
+
+Output:
+Summary:
+"the image depicts a wide, expansive landscape with a river running through the middle . the banks of the river are covered in."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, banks, detailed description, different types, drawing, fine lines, hills, image, its banks, landscape, line weights, middle, no clouds, no shading, other details, pencil drawing, realistic style, river, rolling hills, series, sky, top, trees, variety
+
+**Keywords for Motive:**
+expansive, winding
+
+**Keywords for Association:**
+None
+
+----------------------------------------

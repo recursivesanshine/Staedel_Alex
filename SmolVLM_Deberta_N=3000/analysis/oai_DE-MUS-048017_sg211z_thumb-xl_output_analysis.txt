@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a man sitting on a ledge. The man is wearing a hat and has a mustache. He is holding something in his hand. The background is a light brown color.
+
+Output:
+Summary:
+"the image is a drawing of a man sitting on a ledge . the man has a mustache and is holding something in his hand ."
+
+**Keywords for Atmosphere:**
+brown, light
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, detailed description, drawing, hat, his hand, image, ledge, man, mustache
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+brown, detailed
+
+----------------------------------------

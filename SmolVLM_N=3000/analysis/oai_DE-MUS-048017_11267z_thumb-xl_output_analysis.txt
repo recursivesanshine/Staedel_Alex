@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a tree. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The tree is depicted in a simple, yet detailed manner, with its branches and leaves clearly visible. The tree is positioned in the center of the drawing, with its trunk extending towards the left and its branches extending towards the right. The leaves are depicted in a light green color, with some darker green leaves scattered around the tree. The tree is set against a pale background, which helps to make the tree stand out. The drawing is signed by the artist, "Austriem 19 Juli 1872," which indicates that it was created in July 1872.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading . the tree is positioned in the center of the drawing,."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, center, detailed description, drawing, fine lines, image, its branches, its trunk extending, leaves, left, pale background, realistic style, right, tree
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

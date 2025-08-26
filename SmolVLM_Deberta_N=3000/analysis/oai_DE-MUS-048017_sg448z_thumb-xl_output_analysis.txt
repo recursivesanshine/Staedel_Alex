@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of three nude figures. The central figure is a woman standing on top of two other figures. The woman is depicted with long hair and is looking to the left. The two figures below her are both men. The man on the left is lying on his back with his head resting on his arm. The man on the right is kneeling on the ground with his hands on his knees. The background of the image is a landscape with trees and hills. The drawing is done in a realistic style with muted colors.
+
+Output:
+Summary:
+"the drawing is done in a realistic style with muted colors . the background of the image is a landscape with trees and hills."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+muted
+
+**Elements of the Picture:**
+background, central figure, detailed description, drawing, ground, his arm, his back, his hands, his head, his knees, image, landscape, left, long hair, man, muted colors, realistic style, right, three nude figures, two figures, two other figures, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+central, detailed, nude, realistic
+
+----------------------------------------

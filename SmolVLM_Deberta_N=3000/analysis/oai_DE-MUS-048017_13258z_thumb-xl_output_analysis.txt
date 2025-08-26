@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a dog. The dog is standing and looking to the left. The dog is black and white in color. The background is light brown in color.
+
+Output:
+Summary:
+"the image is a drawing of a dog. the dog is standing and looking to the left. the background is light brown in color. give a."
+
+**Keywords for Atmosphere:**
+brown, light, white
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, detailed description, dog, drawing, image, left
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, brown, detailed, white
+
+----------------------------------------

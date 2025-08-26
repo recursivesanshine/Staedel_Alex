@@ -1,0 +1,101 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Altarbild,altarpiece
+motiv,Motivgattung,Heiligendarstellung,depiction of a saint
+motiv,Motivgattung,Literarische Darstellung,literary representation
+motiv,Motivgattung,Historie,historical narration
+motiv,Motiv,Aurelius Augustinus,Aurelius Augustinus
+motiv,Motiv,Ambrosius Mediolanensis,Ambrose
+motiv,Motiv,Monika (Heilige),Saint Monica
+motiv,Motiv,Mann,man
+motiv,Motiv,Frau,woman
+motiv,Motiv,Personengruppe,group of people
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Stehende,standing woman (standing people)
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Männergruppe,men's group
+bildelement,Bildelement,Frauengruppe,group of women
+bildelement,Bildelement,Zuschauer,spectator (male)
+bildelement,Bildelement,Nacktheit,nudity
+bildelement,Bildelement,Lendentuch,waistcloth
+bildelement,Bildelement,Barfüßigkeit,barefootedness
+bildelement,Bildelement,Heiligenschein,halo
+bildelement,Bildelement,Scheibennimbus,disk halo
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Betender,orans (male)
+bildelement,Bildelement,Bischof,bishop
+bildelement,Bildelement,Albe,alb
+bildelement,Bildelement,Chormantel,choir robe
+bildelement,Bildelement,Mitra,mitre
+bildelement,Bildelement,Kanne,"jug, pitcher"
+bildelement,Bildelement,Taufe,baptism
+bildelement,Bildelement,Jüngling,boy
+bildelement,Bildelement,Tonsur,tonsure
+bildelement,Bildelement,Mönch,monk
+bildelement,Bildelement,Diakon,deacon
+bildelement,Bildelement,Kopfbedeckung,head covering
+bildelement,Bildelement,Tunika,tunic
+bildelement,Bildelement,Hut,hat
+bildelement,Bildelement,Fingerzeig,pointer
+bildelement,Bildelement,Kleid,dress
+bildelement,Bildelement,Schleier,veil
+bildelement,Bildelement,Kopftuch,headscarf
+bildelement,Bildelement,Rise,wimple
+bildelement,Bildelement,Betende,orans (female)
+bildelement,Bildelement,Innenraum,interior space
+bildelement,Bildelement,Pfeilerarkade,pier arcade
+bildelement,Bildelement,Pfeiler,pillar
+bildelement,Bildelement,Rundbogenfenster,round-arched window
+bildelement,Bildelement,Rundfenster,oculus
+bildelement,Bildelement,Loggia,loggia
+bildelement,Bildelement,Fliesenmuster,tile pattern
+bildelement,Bildelement,Zentralperspektive,central perspective
+bildelement,Bildelement,Podest,platform
+bildelement,Bildelement,Stufe,stair
+bildelement,Bildelement,Schriftzeichen,"letter, character"
+bildelement,Bildelement,Majuskel,majuscule
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Heiliger,saint
+bildelement,Bildelement,Täufer,baptist
+bildelement,Bildelement,Täufling,child to be baptised
+bildelement,Bildelement,Mimik,facial expression
+bildelement,Bildelement,Handgeste,hand gesture
+bildelement,Bildelement,Inkarnat,flesh colour
+bildelement,Bildelement,Faltenwurf,drape
+bildelement,Bildelement,Kapitell,capital (architecture)
+bildelement,Bildelement,Gesims,cornice
+bildelement,Bildelement,Steinboden,stone floor
+bildelement,Bildelement,Augustiner,Augustinian
+bildelement,Bildelement,Fliesenboden,tile floor
+bildelement,Bildelement,Rückenfigur,figure seen from the back
+assoziation,Assoziation,Bühne,stage
+assoziation,Assoziation,Demut,humility
+assoziation,Assoziation,Andacht,devotional service
+assoziation,Assoziation,Altarflügel,altarpiece wing
+assoziation,Assoziation,Predella,predella
+assoziation,Assoziation,Triptychon,triptych
+assoziation,Assoziation,Versammlung,assembly
+assoziation,Assoziation,Kirchenvater,Church Father
+assoziation,Assoziation,Gelehrter,scholar (male)
+assoziation,Assoziation,Geometrie,geometry
+assoziation,Assoziation,Symmetrie,symmetry
+assoziation,Assoziation,Erzählung,narrative
+assoziation,Assoziation,Heiligenlegende,saint's legend
+assoziation,Assoziation,Legende,legend
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Kontemplation,contemplation
+atmosphäre,Atmosphäre,Harmonie,harmony
+atmosphäre,Atmosphäre,Hoffnung,hope
+atmosphäre,Atmosphäre,Erhabenheit,grandeur
+emotion,Emotion,andächtig,devout
+emotion,Emotion,beruhigend,"soothing, calming"
+emotion,Emotion,nachdenklich,thoughtful
+emotion,Emotion,ernsthaft,earnestly
+
+Kategorie,Anzahl der Ergebnisse
+motiv,10
+bildelement,60
+assoziation,14
+atmosphäre,5
+emotion,4

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a cityscape. The drawing is done in a realistic style, with fine lines and shading to create depth and detail. The city is depicted as a series of buildings, with a bridge in the middle of the image. The buildings are drawn in a variety of shapes and sizes, with some of them being tall and others being shorter. The bridge is drawn in a simple, yet elegant style, with a few arches and a central support structure. The city is drawn in a realistic style, with the buildings and bridges being drawn in a variety of colors. The drawing is done in a light, airy style, with the lines being drawn in a light, sketchy style. The drawing is signed by the artist, with the signature being located in the lower right corner of the image. The drawing is also dated, with the date being located in the lower left corner of the image.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading to create depth and detail . the city is depicted as a."
+
+**Keywords for Atmosphere:**
+airy, elegant, light, low, sketchy
+
+**Keywords for Emotion:**
+fine, right, short
+
+**Elements of the Picture:**
+artist, bridge, buildings, city, cityscape, date, detailed description, drawing, few arches, fine lines, image, lines, middle, pencil drawing, realistic style, series, signature, variety
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+central, detailed, left, realistic, simple, tall
+
+----------------------------------------

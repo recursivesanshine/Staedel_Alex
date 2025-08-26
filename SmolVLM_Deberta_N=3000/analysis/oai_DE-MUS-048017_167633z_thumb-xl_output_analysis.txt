@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a collage of four different drawings. The drawings are all in black ink and appear to be sketches or quick sketches. The drawings are not very detailed, but they are still recognizable as different images. The top left drawing is of a person with a long, curved body and a large head. The person is standing and has their arms outstretched. The top right drawing is of a person with a long, thin body and a small head. The person is standing and has their arms crossed. The bottom left drawing is of a person with a large head and a small body. The person is standing and has their arms outstretched. The bottom right drawing is of a person with a large head and a small body. The person is standing and has their arms crossed.
+
+Output:
+Summary:
+"the image is a collage of four different drawings . the drawings are all in black ink and appear to be sketches . they are no."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+large, right
+
+**Elements of the Picture:**
+black ink, bottom, collage, detailed description, different images, drawings, four different drawings, image, large head, person, quick sketches, small body, small head, their arms
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, curved, detailed, different, quick, recognizable, small, thin
+
+----------------------------------------

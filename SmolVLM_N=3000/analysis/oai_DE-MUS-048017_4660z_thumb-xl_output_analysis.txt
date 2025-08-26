@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a landscape. The drawing depicts a large, rocky cliff face with a river flowing in front of it. The cliff face is covered in trees and shrubs, and there are a few small animals visible on the cliff. The river is depicted as a winding stream, and there are some small hills and trees in the background. The sky is cloudy, and there are a few birds flying in the distance. The drawing is done in a realistic style, and the artist has used shading to create depth and texture.
+
+Output:
+Summary:
+"the drawing depicts a large, rocky cliff face with a river flowing in front of it . there are a few small animals visible on."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, cliff, cliff face, detailed description, distance, drawing, few birds, image, landscape, realistic style, river, sky, some small hills, winding stream
+
+**Keywords for Motive:**
+rocky, winding
+
+**Keywords for Association:**
+None
+
+----------------------------------------

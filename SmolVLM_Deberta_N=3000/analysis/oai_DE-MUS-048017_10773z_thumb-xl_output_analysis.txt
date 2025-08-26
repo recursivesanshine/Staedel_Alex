@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a landscape. The drawing is done in a realistic style, with fine lines and shading to create depth and detail. The image depicts a mountainous landscape with a valley in the foreground. The mountains are depicted in a simple, stylized manner, with a few lines to indicate their shape and form. The valley is filled with trees, which are drawn with a more detailed and realistic approach. The trees are depicted with a variety of shapes and sizes, and their leaves are drawn with a sense of texture and detail. The sky is depicted with a few simple lines to indicate the clouds and the sun, which is not depicted in the image. The image is signed by the artist, "Roi Oeberstein," and dated "23. April 1967."
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading . the image depicts a mountainous landscape with a vall."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+fine
+
+**Elements of the Picture:**
+artist, clouds, detailed description, drawing, few lines, fine lines, foreground, image, landscape, mountainous landscape, mountains, pencil drawing, realistic style, roi oeberstein, sense, sky, sun, their leaves, their shape, trees, valley, variety
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, mountainous, realistic, simple
+
+----------------------------------------

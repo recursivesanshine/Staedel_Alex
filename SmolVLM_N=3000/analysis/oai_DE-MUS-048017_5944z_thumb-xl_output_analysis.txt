@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a scene that includes a person in the foreground and a group of people in the background. The person in the foreground is standing and appears to be looking at the group of people in the background. The group of people in the background consists of a mix of individuals, some of whom are sitting on clouds and others who are standing. The people in the background are depicted in a variety of poses, some of whom are interacting with each other, while others appear to be engaged in different activities. The drawing is done in a sketchy style, with loose lines and a focus on capturing the overall composition and movement of the figures. The background is not detailed, with a simple, neutral background that does not distract from the main focus of the drawing.
+
+Output:
+Summary:
+"drawing of a scene that includes a person in the foreground and a group of people in the background . the background is not d."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, detailed description, different activities, drawing, figures, focus, foreground, group, image, loose lines, main focus, mix, overall composition, people, person, scene, sketchy style, variety
+
+**Keywords for Motive:**
+main
+
+**Keywords for Association:**
+None
+
+----------------------------------------

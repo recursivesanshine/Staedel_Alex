@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a narrow street with a tree in the middle. The street is flanked by buildings on both sides. The buildings are drawn in a simple, sketchy style, with a few details such as windows and doors. The tree is drawn in a more detailed style, with its branches and leaves. The street is drawn in a simple, linear style, with a few details such as the ground and the sky. The sky is drawn in a simple, linear style, with a few details such as the clouds. The image is drawn in a realistic style, with a few details such as the shadows and the reflections.
+
+Output:
+Summary:
+"the image is a pencil drawing of a narrow street with a tree in the middle . the street is flanked by buildings on both sides."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+both sides, buildings, clouds, detailed description, few details, ground, image, its branches, middle, narrow street, pencil drawing, realistic style, reflections, shadows, sky, street, tree
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,38 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Stillleben,still life
+motiv,Motiv,Frucht,progeny
+bildelement,Bildelement,Gefäß,vessel
+bildelement,Bildelement,Schale (Gefäß),dish
+bildelement,Bildelement,Vase,vase
+bildelement,Bildelement,Tisch,table
+bildelement,Bildelement,Bild-im-Bild,picture-in-picture
+bildelement,Bildelement,Rahmung,framing
+bildelement,Bildelement,Obst,fruit
+assoziation,Assoziation,Apfel,apple
+assoziation,Assoziation,Orange (Frucht),orange (fruit)
+assoziation,Assoziation,Ball,ball (sport)
+assoziation,Assoziation,Fauvismus,Fauvism
+assoziation,Assoziation,Blumentopf,flowerpot
+assoziation,Assoziation,Blume,flower
+assoziation,Assoziation,Abstraktion,abstraction
+assoziation,Assoziation,Garten Eden,Garden of Eden
+assoziation,Assoziation,Sündenfall,fall of man
+assoziation,Assoziation,Erlösung,salvation
+assoziation,Assoziation,Gemälde,painting (artwork)
+assoziation,Assoziation,Spiegel,mirror
+assoziation,Assoziation,Fruchtbarkeit,fertility
+assoziation,Assoziation,Unsterblichkeit,immortality
+assoziation,Assoziation,Reinheit,purity
+atmosphäre,Atmosphäre,Unruhe,unrest
+atmosphäre,Atmosphäre,Fülle,abundance
+atmosphäre,Atmosphäre,Frische,freshness
+emotion,Emotion,optimistisch,optimistic
+emotion,Emotion,neugierig,curious
+emotion,Emotion,kühl,cool
+
+Kategorie,Anzahl der Ergebnisse
+motiv,2
+bildelement,7
+assoziation,15
+atmosphäre,3
+emotion,3

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a pencil drawing of a church. The church is depicted in a traditional architectural style, with a central tower and a rectangular base. The tower is topped with a triangular roof and has a small window on its side. The rectangular base of the church features a large arched doorway and several smaller arched windows. The church is surrounded by a fence, and there is a small garden area in front of it. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The artist has used a light grey color for the church and the surrounding area, which gives the image a soft and muted appearance. The drawing is not overly detailed, but it captures the essence of the church's architecture.
+
+Output:
+Summary:
+"the image depicts a pencil drawing of a church . it is done in a realistic style, with fine lines and shading . the artist ha."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, central tower, church, churchs architecture, detailed description, drawing, essence, fence, fine lines, image, its side, pencil drawing, realistic style, rectangular base, small window, surrounding area, tower, triangular roof
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

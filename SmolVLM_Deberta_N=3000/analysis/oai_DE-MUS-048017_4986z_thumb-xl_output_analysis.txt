@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a church. The church is located in a rural area, surrounded by trees. The church has a large tower and a large clock on the front. The church is surrounded by trees and there is a large field in front of it. The drawing is done in a realistic style, and the artist has used shading to create depth and texture. The image is signed by the artist, "P. Girilona".
+
+Output:
+Summary:
+"the image is a pencil drawing of a church . the church is located in a rural area, surrounded by trees . image is signed by t."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+large
+
+**Elements of the Picture:**
+artist, church, detailed description, drawing, front, image, large clock, large field, large tower, p girilona, pencil drawing, realistic style, rural area
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, rural
+
+----------------------------------------

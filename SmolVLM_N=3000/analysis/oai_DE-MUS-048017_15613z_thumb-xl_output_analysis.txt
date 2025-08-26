@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of two people in a church. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The people are depicted in a dramatic moment, with one person kneeling and the other standing. The kneeling person is dressed in a white robe and has their hands raised in the air, while the standing person is dressed in a dark robe and has their hands on their hips. The background of the drawing is a church, with a large archway and a stained glass window. The drawing is signed by Christian Samberg, and the date is 1755.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading . one person is kneeling and the other is standing . th."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+air, background, christian samberg, church, dark robe, date, detailed description, dramatic moment, drawing, fine lines, image, kneeling person, large archway, one person, other standing, people, realistic style, standing person, their hands, their hips, two people, white robe
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,30 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a pencil drawing of a landscape. The drawing is done in a minimalist style, focusing on the basic elements of the scene. The foreground is dominated by a large, flat expanse of land, which appears to be a desert or a plain. The land is depicted with a few scattered hills or mountains in the background, suggesting a vast, open landscape. The sky is depicted as a simple, flat expanse, with no clouds or other atmospheric elements.
+
+The drawing is done in a light, sketchy style, with thin lines and minimal shading. The artist has used a variety of line weights to create depth and texture in the drawing. The foreground is relatively flat, with no significant details, while the background is more detailed, with the hills and mountains being more prominent. The drawing is not overly detailed, but it effectively captures the essence of the landscape.
+
+The image is a simple yet effective representation of a vast, open landscape. The artist has used a minimalist approach to convey the essence of the scene, focusing on the basic elements of the landscape without adding unnecessary details. The drawing is a good example of how a simple, yet effective, pencil drawing can capture the essence of a landscape.
+
+The image does not contain any text, and there are no other objects present in the image besides the landscape. The image is a pure pencil drawing, with no other elements present.
+
+Output:
+Summary:
+"the image depicts a pencil drawing of a vast, open landscape . the foreground is dominated by a large, flat expanse of land ."
+
+**Keywords for Atmosphere:**
+atmospheric, flat, light, present, pure, sketchy
+
+**Keywords for Emotion:**
+good, large, open, unnecessary
+
+**Elements of the Picture:**
+any text, artist, background, basic elements, desert, detailed description, drawing, essence, foreground, good example, hills, image, land, landscape, line weights, minimal shading, minimalist approach, minimalist style, no clouds, no other elements, no other objects, no significant details, other atmospheric elements, pencil drawing, plain, scene, sky, thin lines, unnecessary details, variety
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+basic, detailed, effective, minimalist, prominent, significant, simple, thin, vast
+
+----------------------------------------

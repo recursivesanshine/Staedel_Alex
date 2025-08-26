@@ -1,0 +1,67 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Historie,historical narration
+motiv,Motivgattung,Mythologische Darstellung,mythological representation
+motiv,Motiv,Merkur,Mercury
+motiv,Motiv,Battus,Battus
+motiv,Motiv,Mann,man
+motiv,Motiv,Tier,animal
+bildelement,Bildelement,Kuh,cow
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Locke,lock
+bildelement,Bildelement,Physiognomie,physiognomy
+bildelement,Bildelement,Barfüßigkeit,barefootedness
+bildelement,Bildelement,Landschaft,landscape
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Laubbaum,deciduous tree
+bildelement,Bildelement,Baumstamm,tree trunk
+bildelement,Bildelement,Baumrinde,tree bark
+bildelement,Bildelement,Baumruine,dead tree
+bildelement,Bildelement,Ast,bough
+bildelement,Bildelement,Zweig,branch
+bildelement,Bildelement,Blatt,leaf
+bildelement,Bildelement,Wald,forest
+bildelement,Bildelement,Laubwald,deciduous forest
+bildelement,Bildelement,Hügellandschaft,hilly landscape
+bildelement,Bildelement,Anhöhe,rise
+bildelement,Bildelement,Wiese,meadow
+bildelement,Bildelement,Vordergrund,foreground
+bildelement,Bildelement,Hintergrund,background
+bildelement,Bildelement,Fels,rock
+bildelement,Bildelement,Stein,stone
+bildelement,Bildelement,Stab,staff
+bildelement,Bildelement,Hirte,herdsman
+bildelement,Bildelement,Vollbart,full beard
+bildelement,Bildelement,Geste,gesture
+bildelement,Bildelement,Fingerzeig,pointer
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Greis,old man
+bildelement,Bildelement,Tal,valley
+bildelement,Bildelement,Böschung,embankment
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Kommunikation,communication
+assoziation,Assoziation,Erzählung,narrative
+assoziation,Assoziation,Mythos,myth
+assoziation,Assoziation,Wanderung,hike
+assoziation,Assoziation,Reise,travel
+assoziation,Assoziation,Idylle,idyll
+assoziation,Assoziation,Diebstahl,theft
+assoziation,Assoziation,Verrat,betrayal
+assoziation,Assoziation,Moral,"morals, morality"
+assoziation,Assoziation,Geldbeutel,purse
+assoziation,Assoziation,Götterbote,messenger of the gods
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Frische,freshness
+atmosphäre,Atmosphäre,Geheimnis,secret
+atmosphäre,Atmosphäre,Vertrauen,trust
+emotion,Emotion,ausgeglichen,even-tempered
+emotion,Emotion,neugierig,curious
+emotion,Emotion,unbeschwert,carefree
+
+Kategorie,Anzahl der Ergebnisse
+motiv,6
+bildelement,36
+assoziation,10
+atmosphäre,4
+emotion,3

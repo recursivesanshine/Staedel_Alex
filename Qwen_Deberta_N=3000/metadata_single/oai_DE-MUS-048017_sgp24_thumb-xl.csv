@@ -1,0 +1,31 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Akt,nude
+motiv,Motivgattung,Tierdarstellung,animal depiction
+motiv,Motiv,Kind,child
+motiv,Motiv,Tier,animal
+motiv,Motiv,Peter Gaul,Peter Gaul
+bildelement,Bildelement,Kind,child
+bildelement,Bildelement,Junge,boy
+bildelement,Bildelement,Reiter,horseman
+bildelement,Bildelement,Nacktheit,nudity
+bildelement,Bildelement,Esel,donkey
+bildelement,Bildelement,Haltung (Mensch),posture
+assoziation,Assoziation,Gelassenheit,equanimity
+assoziation,Assoziation,Pferd,horse
+assoziation,Assoziation,Reiterstandbild,equestrian sculpture
+assoziation,Assoziation,Natürlichkeit,naturalness
+assoziation,Assoziation,Ironie,irony
+assoziation,Assoziation,Öffentlicher Raum,public space
+atmosphäre,Atmosphäre,Frische,freshness
+atmosphäre,Atmosphäre,Spannung,tension
+atmosphäre,Atmosphäre,Ruhe,calm
+emotion,Emotion,freudig,joyful
+emotion,Emotion,optimistisch,optimistic
+emotion,Emotion,unbeschwert,carefree
+
+Kategorie,Anzahl der Ergebnisse
+motiv,5
+bildelement,6
+assoziation,6
+atmosphäre,3
+emotion,3

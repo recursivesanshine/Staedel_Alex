@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a landscape. The drawing is done in a realistic style, with fine lines and shading to create depth and detail. The image depicts a wide, open landscape with a mountain range in the background. The mountains are depicted in a simple, stylized manner, with a few peaks and ridges. The foreground of the image is dominated by a large number of trees, which are drawn in a more detailed and realistic manner. The trees are depicted with a variety of shapes and sizes, and their leaves are drawn in a way that suggests a variety of foliage types. The ground is covered with grass and other vegetation, and there are a few small hills or mounds in the foreground. The sky is depicted in a simple, stylized manner, with a few clouds and a gradient from light to dark. The overall composition of the image is balanced and harmonious, with the trees and mountains providing a sense of depth and scale.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading . the image depicts a wide, open landscape with a mount."
+
+**Keywords for Atmosphere:**
+balanced, harmonious
+
+**Keywords for Emotion:**
+fine, large, open, overall
+
+**Elements of the Picture:**
+background, detailed description, drawing, few clouds, few peaks, fine lines, foliage types, foreground, gradient, ground, image, landscape, large number, mountain range, mountains, other vegetation, overall composition, pencil drawing, realistic style, sense, sky, their leaves, trees, variety, way
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, simple, small
+
+----------------------------------------

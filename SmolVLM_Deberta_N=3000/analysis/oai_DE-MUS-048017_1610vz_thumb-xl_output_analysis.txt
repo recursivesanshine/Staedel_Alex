@@ -1,0 +1,32 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a piece of paper with a drawing of an animal on it. The drawing is done in a sketchy style, with visible brush strokes and a limited amount of detail. The animal depicted appears to be a dog or a similar quadruped, with a long, slender body and a head that is slightly turned to the right. The animal's legs are positioned in a relaxed manner, suggesting a calm or resting posture.
+
+The drawing is primarily done in a reddish-brown color, which contrasts with the off-white background of the paper. The background is not detailed, and it appears to be a plain off-white color, which allows the drawing to stand out. The drawing is not overly detailed, with only a few lines and strokes used to capture the animal's form.
+
+There are no additional elements or text on the paper, making the drawing the sole focus of the image. The paper itself is not textured, and it appears to be a standard off-white or cream-colored paper.
+
+Given the sketchy style and the limited detail, it is likely that this drawing was created as a quick sketch or a preliminary work. The artist may have intended to capture the essence of the animal rather than focusing on intricate details.
+
+In summary, the image features a simple drawing of an animal on a plain off-white or cream-colored paper. The drawing is done in a sketchy style with visible brush strokes, and the animal depicted is a quadruped with a long, slender body and a head turned to the right. The background is off-white, and the drawing is primarily done in reddish-brown. The paper itself is not textured, and it appears to be a standard off-white or cream-colored paper.
+
+Output:
+Summary:
+"image depicts a piece of paper with a drawing of an animal on it . drawing is done in a sketchy style, with visible brush str."
+
+**Keywords for Atmosphere:**
+brown, calm, plain, relaxed, sketchy, white
+
+**Keywords for Emotion:**
+additional, likely, relaxed, sole, visible
+
+**Elements of the Picture:**
+animal, animals form, animals legs, artist, background, detailed description, dog, drawing, essence, head, image, intricate details, limited amount, limited detail, no additional elements, offwhite background, paper, piece, preliminary work, quick sketch, reddishbrown color, relaxed manner, right, simple drawing, sketchy style, this drawing, visible brush strokes
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+brown, detailed, intricate, quick, reddish, similar, simple, slender, standard, white
+
+----------------------------------------

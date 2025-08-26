@@ -1,0 +1,161 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Andachtsbild,devotional image
+motiv,Motivgattung,Heiligendarstellung,depiction of a saint
+motiv,Motivgattung,Literarische Darstellung,literary representation
+motiv,Motivgattung,Historie,historical narration
+motiv,Motiv,Heilige Sippe,the Holy Kinship
+motiv,Motiv,Mariendarstellung,depiction of the Virgin
+motiv,Motiv,Maria,Mary
+motiv,Motiv,Jesuskind,Christ Child
+motiv,Motiv,Joseph von Nazareth,Joseph of Nazareth
+motiv,Motiv,Anna (Heilige),Anne (saint)
+motiv,Motiv,Joachim,Joachim
+motiv,Motiv,Gottvater,God the Father
+motiv,Motiv,Heiliger Geist,Holy Spirit
+motiv,Motiv,Frau,woman
+motiv,Motiv,Kind,child
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Engel,angel
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Kind,child
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Engel,angel
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Himmel (Religion),heaven
+bildelement,Bildelement,Wolkenband,band of cloud
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Umhang,cloak
+bildelement,Bildelement,Welle (Haar),wave (hair)
+bildelement,Bildelement,Bart,beard
+bildelement,Bildelement,Vollbart,full beard
+bildelement,Bildelement,Geste,gesture
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Segensgestus,sign of blessing
+bildelement,Bildelement,Handgeste,hand gesture
+bildelement,Bildelement,Lichtstrahl,ray of light
+bildelement,Bildelement,Aureole (Kunst),"halo, aureole"
+bildelement,Bildelement,Vogel,bird
+bildelement,Bildelement,Tier,animal
+bildelement,Bildelement,Taube,dove
+bildelement,Bildelement,Architektur,architecture
+bildelement,Bildelement,Architekturdetail,architectural detail
+bildelement,Bildelement,Ornament,ornament
+bildelement,Bildelement,Pflanzenornament,floral ornament
+bildelement,Bildelement,Blattwerk,foliage
+bildelement,Bildelement,Säule,column
+bildelement,Bildelement,Kapitell,capital (architecture)
+bildelement,Bildelement,Basis,base
+bildelement,Bildelement,Rundnische,roundel
+bildelement,Bildelement,Nische,niche
+bildelement,Bildelement,Skulptur,sculpture
+bildelement,Bildelement,Nacktheit,nudity
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Kopfbedeckung,head covering
+bildelement,Bildelement,Barett,beret
+bildelement,Bildelement,Schaube,dress coat
+bildelement,Bildelement,Beinling,legging
+bildelement,Bildelement,Gürtel,belt
+bildelement,Bildelement,Tasche,bag
+bildelement,Bildelement,Gürteltasche,belt pouch
+bildelement,Bildelement,Stab,staff
+bildelement,Bildelement,Falke,falcon
+bildelement,Bildelement,Globus,globe
+bildelement,Bildelement,Krone,crown
+bildelement,Bildelement,Schuh,shoe
+bildelement,Bildelement,Herrenschuh,man's shoe
+bildelement,Bildelement,Waffe,weapon
+bildelement,Bildelement,Dolch,dagger
+bildelement,Bildelement,Borte,edging
+bildelement,Bildelement,Brokat,brocade
+bildelement,Bildelement,Stickerei,embroidery
+bildelement,Bildelement,Agraffe,fibula
+bildelement,Bildelement,Musikinstrument,musical instrument
+bildelement,Bildelement,Harfe,harp
+bildelement,Bildelement,Faltenwurf,drape
+bildelement,Bildelement,Konsole (Architektur),console (architecture)
+bildelement,Bildelement,Flügel (Engel),wing (angel)
+bildelement,Bildelement,Engelsfeder,angel wings
+bildelement,Bildelement,Landschaft,landscape
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Baumkrone,treetop
+bildelement,Bildelement,Ast,bough
+bildelement,Bildelement,Gebüsch,shrubs
+bildelement,Bildelement,Buschwerk,shrubbery
+bildelement,Bildelement,Fels,rock
+bildelement,Bildelement,Tuch,cloth
+bildelement,Bildelement,Goldbrokat,gold brocade
+bildelement,Bildelement,Blume,flower
+bildelement,Bildelement,Distel,thistle
+bildelement,Bildelement,Veilchen,violet
+bildelement,Bildelement,Blüte,blossom
+bildelement,Bildelement,Blatt,leaf
+bildelement,Bildelement,Stängel,stalk
+bildelement,Bildelement,Heiligenschein,halo
+bildelement,Bildelement,Kleinkind,toddler
+bildelement,Bildelement,Kniender,kneeling man
+bildelement,Bildelement,Knopf,button
+bildelement,Bildelement,Heuke,medieval cloak
+bildelement,Bildelement,Krückstock,walking stick
+bildelement,Bildelement,Brüstung,"parapet, balustrade"
+bildelement,Bildelement,Sitzende,seated woman
+bildelement,Bildelement,Saum,hem
+bildelement,Bildelement,Muster,pattern
+bildelement,Bildelement,Goldstickerei,gold embroidery
+bildelement,Bildelement,Perle,pearl
+bildelement,Bildelement,Pelz,fur
+bildelement,Bildelement,Pelzborte,fur trim
+bildelement,Bildelement,Kragen,collar
+bildelement,Bildelement,Interaktion,interaction
+bildelement,Bildelement,Rise,wimple
+bildelement,Bildelement,Brosche,brooch
+bildelement,Bildelement,Kopftuch,headscarf
+bildelement,Bildelement,Goldschmiedearbeit,goldsmithing
+bildelement,Bildelement,Edelstein,gem
+bildelement,Bildelement,Ärmel,sleeve
+bildelement,Bildelement,Amikt,amice
+bildelement,Bildelement,Albe,alb
+bildelement,Bildelement,Laute,lute
+bildelement,Bildelement,Rasen,lawn
+bildelement,Bildelement,Gras,grass
+bildelement,Bildelement,Grashalm,blade of grass
+bildelement,Bildelement,Gänseblümchen,daisy
+bildelement,Bildelement,Erdbeere,strawberry
+bildelement,Bildelement,Haselwurz,hazelwort
+bildelement,Bildelement,Löwenzahn,dandelion
+bildelement,Bildelement,Akelei,columbine
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Schoß,lap
+bildelement,Bildelement,Hemd,shirt
+bildelement,Bildelement,Buch,book
+bildelement,Bildelement,Schriftzeichen,"letter, character"
+bildelement,Bildelement,Chormantel,choir robe
+bildelement,Bildelement,Schließe,clasp
+bildelement,Bildelement,Streichinstrument,string instrument
+bildelement,Bildelement,Rebec,rebec
+bildelement,Bildelement,Thron,throne
+bildelement,Bildelement,Thronende Madonna,Madonna enthroned
+bildelement,Bildelement,Mariendarstellung,depiction of the Virgin
+bildelement,Bildelement,Junge,boy
+bildelement,Bildelement,Barfüßigkeit,barefootedness
+bildelement,Bildelement,Körperkontakt,physical contact
+bildelement,Bildelement,Rock,skirt
+bildelement,Bildelement,Windel,nappy
+bildelement,Bildelement,Marmor,marble
+bildelement,Bildelement,Ehrentuch,cloth of honour
+assoziation,Assoziation,Spiel,game
+assoziation,Assoziation,Familie,family
+assoziation,Assoziation,Frömmigkeit,piety
+assoziation,Assoziation,Muttergottes,"Mother of God, Virgin Mother"
+assoziation,Assoziation,Legende,legend
+assoziation,Assoziation,Heiligenlegende,saint's legend
+assoziation,Assoziation,Anna selbdritt,Virgin and Child with St Anne
+
+Kategorie,Anzahl der Ergebnisse
+motiv,18
+bildelement,128
+assoziation,7
+atmosphäre,0
+emotion,0

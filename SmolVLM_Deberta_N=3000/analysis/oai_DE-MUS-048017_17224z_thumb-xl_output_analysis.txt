@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a mountain landscape. The drawing is done in black ink on a white background. The mountain is depicted in the center of the image, with a large rock formation on the right side. The rock formation is made up of several large boulders, with a waterfall flowing down the side of the mountain. The waterfall is depicted as a series of small, vertical lines, with the water flowing down in a smooth, even stream. The mountain is depicted as a large, rounded hill, with a few trees growing on the side. The trees are depicted as simple, vertical lines, with a few leaves scattered around the mountain. The sky is depicted as a simple, flat area at the top of the image, with no clouds or other details. The drawing is done in a realistic style, with fine, detailed lines used to create the various textures of the mountain, the rocks, and the trees.
+
+Output:
+Summary:
+"the drawing is done in black ink on a white background . the mountain is depicted as a large, rounded hill, with a few trees."
+
+**Keywords for Atmosphere:**
+flat, rounded, smooth, white
+
+**Keywords for Emotion:**
+fine, large, right
+
+**Elements of the Picture:**
+black ink, center, detailed description, drawing, few leaves, few trees, fine detailed lines, image, mountain, mountain landscape, no clouds, other details, realistic style, right side, rock formation, rocks, series, several large boulders, side, simple vertical lines, sky, small vertical lines, top, trees, various textures, water, waterfall, white background
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, realistic, simple, small, white
+
+----------------------------------------

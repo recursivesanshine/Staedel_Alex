@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a street scene. The drawing is done in a traditional style, with fine lines and shading to create depth and texture. The street is lined with tall buildings, with a variety of architectural styles, including some with domed roofs and others with more traditional shapes. The buildings are mostly made of brick or stone, and they have a variety of windows and doors. There are a few people walking on the street, and they are dressed in traditional clothing. There are also a few horses and carriages, and they are being driven by people. The sky is cloudy, and there is a hint of sunlight breaking through the clouds. The drawing is done in a realistic style, and it captures the details of the street scene in a very detailed and lifelike manner.
+
+Output:
+Summary:
+"the drawing is done in a traditional style, with fine lines and shading . the street is lined with tall buildings, with a var."
+
+**Keywords for Atmosphere:**
+cloudy, domed, lifelike, white
+
+**Keywords for Emotion:**
+fine
+
+**Elements of the Picture:**
+architectural styles, buildings, clouds, detailed description, details, domed roofs, drawing, few horses, few people, fine lines, hint, image, more traditional shapes, realistic style, sky, street, street scene, tall buildings, traditional clothing, traditional style, variety
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+architectural, black, detailed, realistic, tall, traditional, white
+
+----------------------------------------

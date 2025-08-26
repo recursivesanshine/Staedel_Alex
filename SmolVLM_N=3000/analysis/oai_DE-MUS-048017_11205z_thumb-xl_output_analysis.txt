@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a church. The church is small and has a steeply pitched roof. The front of the church has a large door and two windows. The windows are arched at the top and have pointed arches at the bottom. The church is surrounded by trees.
+
+Output:
+Summary:
+"the image is a pencil drawing of a church. the church is small and has a steeply pitched roof . the windows are arched at the."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+bottom, church, detailed description, front, image, large door, pencil drawing, top, two windows, windows
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

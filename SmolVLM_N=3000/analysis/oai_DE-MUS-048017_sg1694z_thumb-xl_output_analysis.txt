@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a rocky landscape. The drawing is done in a realistic style, with fine detail and shading. The main focus of the drawing is on the large rock formation in the foreground, which is depicted in great detail. The rock is textured and has a rough surface, with large cracks and crevices. The rock is also surrounded by smaller rocks and boulders, which are also depicted in detail. The background of the drawing is a forest, with tall trees and a dense underbrush. The trees are depicted in a simple, sketchy style, with a few branches and leaves. The drawing is done in a light, neutral color palette, with the rocks and trees being the main focus. The drawing is signed by the artist, "B.F. Goodrich," in the lower right corner.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine detail and shading . the rock is textured and has a rough surface, with l."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, dense underbrush, detailed description, drawing, few branches, fine detail, foreground, forest, great detail, image, large cracks, main focus, pencil drawing, realistic style, rock, rocks, rocky landscape, rough surface, smaller rocks, tall trees, trees
+
+**Keywords for Motive:**
+main, rocky
+
+**Keywords for Association:**
+None
+
+----------------------------------------

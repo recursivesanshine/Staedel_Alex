@@ -1,0 +1,96 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Architektur,architecture
+motiv,Motiv,Gebäude,building
+motiv,Motiv,Frau,woman
+motiv,Motiv,Minerva,Minerva
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Tempel,temple
+motiv,Motiv,Rom,Rome
+motiv,Motiv,Forum Transitorium (Rom),Forum of Nerva (Rome)
+motiv,Motiv,"Le colonnacce, Forum Transitorium (Rom)","Le colonnacce, Forum of Nerva (Rome)"
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Forum Transitorium (Rom),Forum of Nerva (Rome)
+bildelement,Bildelement,"Le colonnacce, Forum Transitorium (Rom)","Le colonnacce, Forum of Nerva (Rome)"
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Tempel,temple
+bildelement,Bildelement,Rom,Rome
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Dach,roof
+bildelement,Bildelement,Pultdach,shed roof
+bildelement,Bildelement,Dachziegel,roof tile
+bildelement,Bildelement,Architrav,architrave
+bildelement,Bildelement,Fries,frieze
+bildelement,Bildelement,Ornament,ornament
+bildelement,Bildelement,Dekoration,decoration
+bildelement,Bildelement,Ornamentband,ornamental band
+bildelement,Bildelement,Ionisches Kymation,Ionic cymation
+bildelement,Bildelement,Perlstab,bead and reel
+bildelement,Bildelement,Pflanzenornament,floral ornament
+bildelement,Bildelement,Baustein,building stone
+bildelement,Bildelement,Bauschaden,structural damage
+bildelement,Bildelement,Verfall,dilapidation
+bildelement,Bildelement,Riss,crack
+bildelement,Bildelement,Loch,hole
+bildelement,Bildelement,Putz,render
+bildelement,Bildelement,Stütze,support
+bildelement,Bildelement,Pfeiler,pillar
+bildelement,Bildelement,Säule,column
+bildelement,Bildelement,Kapitell,capital (architecture)
+bildelement,Bildelement,Kannelur,fluting
+bildelement,Bildelement,Säulenordnung,column order
+bildelement,Bildelement,Relief,relief
+bildelement,Bildelement,Stehende,standing woman (standing people)
+bildelement,Bildelement,Sitzende,seated woman
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Kleidung,clothing
+bildelement,Bildelement,Tunika,tunic
+bildelement,Bildelement,Manteltuch,coat fabric
+bildelement,Bildelement,Faltenwurf,drape
+bildelement,Bildelement,Helm,helmet
+bildelement,Bildelement,Schild,shield
+bildelement,Bildelement,Tuch,cloth
+bildelement,Bildelement,Haltung (Mensch),posture
+bildelement,Bildelement,Bildzyklus,series of paintings
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Baumstamm,tree trunk
+bildelement,Bildelement,Ast,bough
+bildelement,Bildelement,Blatt,leaf
+bildelement,Bildelement,Fenster,window
+bildelement,Bildelement,Sprossenfenster,astragal window
+bildelement,Bildelement,Fensteröffnung,window opening
+bildelement,Bildelement,Fensterglas,window glass
+bildelement,Bildelement,Fensterrahmen,window frame
+bildelement,Bildelement,Gitter,grille
+bildelement,Bildelement,Tür,door
+bildelement,Bildelement,Öffnung,opening
+bildelement,Bildelement,Holztür,wooden door
+bildelement,Bildelement,Eingang (Architektur),entrance
+bildelement,Bildelement,Schrift,script
+bildelement,Bildelement,Schriftzug,lettering
+bildelement,Bildelement,Buchstabe,letter (typography)
+bildelement,Bildelement,Majuskel,majuscule
+bildelement,Bildelement,Ziffer,digit
+bildelement,Bildelement,Pflasterstein,paving stone
+assoziation,Assoziation,Korinthisches Kapitell,Corinthian capital
+assoziation,Assoziation,Sitzender,seated man
+assoziation,Assoziation,Arbeit,work
+assoziation,Assoziation,Arbeiterin,worker (female)
+assoziation,Assoziation,Kommunikation,communication
+assoziation,Assoziation,Säulenfragment,fragment of a column
+assoziation,Assoziation,Tugend,virtue
+assoziation,Assoziation,Weltkulturerbe,world cultural heritage
+assoziation,Assoziation,Antike,antiquity
+assoziation,Assoziation,Dokument,document
+atmosphäre,Atmosphäre,Erhabenheit,grandeur
+atmosphäre,Atmosphäre,Isolation,isolation
+atmosphäre,Atmosphäre,Ruhe,calm
+emotion,Emotion,ausgeglichen,even-tempered
+emotion,Emotion,beruhigend,"soothing, calming"
+
+Kategorie,Anzahl der Ergebnisse
+motiv,9
+bildelement,64
+assoziation,10
+atmosphäre,3
+emotion,2

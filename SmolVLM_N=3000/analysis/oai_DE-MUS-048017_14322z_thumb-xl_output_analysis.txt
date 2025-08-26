@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a sketch of a painting. The painting depicts a scene with multiple figures. The figures are drawn in a sketchy style, with some figures appearing more detailed than others. The figures are engaged in various activities, such as playing musical instruments, dancing, and interacting with each other. The background of the painting is filled with abstract shapes and lines, which may represent a setting or a backdrop to the scene. The figures are depicted in a variety of poses, some standing, some sitting, and some in motion. The overall composition of the painting is dynamic and engaging, with a sense of movement and energy. The sketch is done in a light, sketchy style, with a focus on the outlines and basic shapes of the figures. The figures are not fully detailed, but they are recognizable as human-like figures. The painting is not overly detailed, but it captures the essence of the scene and the figures' interactions. The sketch is done in a light, sketchy style, with a focus on the outlines and basic shapes of the figures. The figures are not fully detailed, but they are recognizable as human-like figures. The painting is not overly detailed, but it captures the essence of the scene and the figures' interactions.
+
+Output:
+Summary:
+"sketch of a painting depicts a scene with multiple figures . the figures are drawn in a sketchy style, with some figures appe."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+abstract shapes, backdrop, background, basic shapes, detailed description, essence, figures, figures interactions, focus, humanlike figures, image, multiple figures, musical instruments, outlines, overall composition, painting, scene, sense, setting, sketch, sketchy style, some figures, some standing, variety, various activities
+
+**Keywords for Motive:**
+dynamic, musical
+
+**Keywords for Association:**
+None
+
+----------------------------------------

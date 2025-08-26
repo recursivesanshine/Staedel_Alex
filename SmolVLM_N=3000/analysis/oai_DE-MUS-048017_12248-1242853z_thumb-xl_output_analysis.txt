@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a photograph of an old building. The building is made of stone and has a large window. The window is open and there is a wooden beam above it. The building has a large door and there are some wooden beams on the ground.
+
+Output:
+Summary:
+"the image is a photograph of an old building . the building is made of stone and has a large window . give a detailed descrip."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+building, detailed description, ground, image, large door, large window, old building, photograph, some wooden beams, window, wooden beam
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

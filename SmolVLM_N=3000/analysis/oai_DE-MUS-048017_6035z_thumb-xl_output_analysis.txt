@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of two people, one standing and the other sitting. The person standing is wearing a hat and holding a stick in his hand. The person sitting is wearing a hat and is holding a bowl in his hand. The background is plain and there is no other object in the image.
+
+Output:
+Summary:
+"the image is a drawing of two people, one standing and the other sitting . the person standing is wearing a hat and holding a."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, bowl, detailed description, drawing, hat, his hand, image, no other object, one standing, other sitting, person, stick, two people
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

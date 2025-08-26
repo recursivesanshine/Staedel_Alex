@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a girl holding a bowl. The girl is standing and looking down at the bowl. The girl is wearing a dress. The drawing is on a white background.
+
+Output:
+Summary:
+"pencil drawing of a girl holding a bowl. the girl is standing and looking down at the bowl . the drawing is on a white backgr."
+
+**Keywords for Atmosphere:**
+white
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+bowl, detailed description, drawing, dress, girl, image, pencil drawing, white background
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, white
+
+----------------------------------------

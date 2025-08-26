@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a battle scene. The drawing depicts a chaotic and dynamic scene, with multiple figures engaged in combat. The central figure is a man on a horse, who appears to be a military officer, as he is wearing a military uniform and is holding a sword. He is surrounded by several other figures, who are engaged in combat, with some figures on horseback and others on foot. The background of the drawing is a landscape, with a few buildings and trees visible. The drawing is done in a realistic style, with fine detail and shading to depict the figures and their surroundings.
+
+Output:
+Summary:
+"drawing depicts a chaotic and dynamic scene, with multiple figures engaged in combat . the central figure is a man on a horse."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, battle scene, central figure, detailed description, drawing, few buildings, figures, fine detail, horse, image, landscape, man, military officer, military uniform, multiple figures, realistic style, several other figures, some figures, sword, their surroundings
+
+**Keywords for Motive:**
+dynamic, military
+
+**Keywords for Association:**
+None
+
+----------------------------------------

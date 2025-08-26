@@ -1,0 +1,76 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Genre,genre
+motiv,Motiv,Mann,man
+motiv,Motiv,Frau,woman
+motiv,Motiv,Innenraum,interior space
+bildelement,Bildelement,Innenraum,interior space
+bildelement,Bildelement,Wirtshaus,"Inn, tavern"
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Glutbecken,tray for embers
+bildelement,Bildelement,Kohlebecken,brazier
+bildelement,Bildelement,Tasche,bag
+bildelement,Bildelement,Pfeife,pipe
+bildelement,Bildelement,Tabak,tobacco
+bildelement,Bildelement,Krug,pitcher
+bildelement,Bildelement,Zinnkrug,tin jug
+bildelement,Bildelement,Glas (Trinkgefäß),drinking glass
+bildelement,Bildelement,Stein,stone
+bildelement,Bildelement,Stuhl,chair
+bildelement,Bildelement,Tisch,table
+bildelement,Bildelement,Fass,barrel
+bildelement,Bildelement,Bluse,blouse
+bildelement,Bildelement,Rock,skirt
+bildelement,Bildelement,Schürze,apron
+bildelement,Bildelement,Mieder,bodice
+bildelement,Bildelement,Hose,trousers
+bildelement,Bildelement,Hemd,shirt
+bildelement,Bildelement,Hosenschlitz,flies
+bildelement,Bildelement,Bart,beard
+bildelement,Bildelement,Geste,gesture
+bildelement,Bildelement,Grinsen,"grin, smirk"
+bildelement,Bildelement,Weste,vest
+bildelement,Bildelement,Hut,hat
+bildelement,Bildelement,Papier,paper
+bildelement,Bildelement,Brett,board
+bildelement,Bildelement,Frisur,hairstyle
+bildelement,Bildelement,Rundbogen,round arch
+bildelement,Bildelement,Nische,niche
+bildelement,Bildelement,Hell-Dunkel-Kontrast,light-dark contrast
+bildelement,Bildelement,Schattierung,shading
+bildelement,Bildelement,Stofflichkeit,consistency
+assoziation,Assoziation,Bauer,"peasant, farmer (male)"
+assoziation,Assoziation,Bäuerin,"peasant, farmer (female)"
+assoziation,Assoziation,Dirne,"harlot, prostitute"
+assoziation,Assoziation,Schankmagd,barmaid
+assoziation,Assoziation,Lebensalter,age
+assoziation,Assoziation,Altersunterschied,age difference
+assoziation,Assoziation,Alkohol,alcohol
+assoziation,Assoziation,Geldbörse,wallet
+assoziation,Assoziation,Vergnügen,pleasure
+assoziation,Assoziation,Wirtshaus,"Inn, tavern"
+assoziation,Assoziation,Laster,vice (ethics)
+assoziation,Assoziation,Realismus,realism
+assoziation,Assoziation,Naturalismus,naturalism
+assoziation,Assoziation,Niederlande,Netherlands
+assoziation,Assoziation,Trinkgelage,drinking session
+assoziation,Assoziation,Ehepaar,married couple
+assoziation,Assoziation,Armut,poverty
+assoziation,Assoziation,Begierde,desire
+assoziation,Assoziation,Verführung,seduction
+assoziation,Assoziation,Tabak,tobacco
+atmosphäre,Atmosphäre,Vertrauen,trust
+atmosphäre,Atmosphäre,Anzüglichkeit,lewdness
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Spannung,tension
+atmosphäre,Atmosphäre,Geheimnis,secret
+atmosphäre,Atmosphäre,Lust,lust
+emotion,Emotion,freudig,joyful
+emotion,Emotion,unbeschwert,carefree
+
+Kategorie,Anzahl der Ergebnisse
+motiv,4
+bildelement,36
+assoziation,20
+atmosphäre,6
+emotion,2

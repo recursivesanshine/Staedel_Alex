@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a man. The man is facing the viewer and has curly hair. He is wearing a shirt with a high collar. The man has a beard and mustache. The background is plain and there is no other object in the image.
+
+Output:
+Summary:
+"the image is a pencil drawing of a man . the man is facing the viewer and has curly hair . he is wearing a shirt with a high."
+
+**Keywords for Atmosphere:**
+curly, high, plain
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, beard, curly hair, detailed description, high collar, image, man, no other object, pencil drawing, shirt, viewer
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

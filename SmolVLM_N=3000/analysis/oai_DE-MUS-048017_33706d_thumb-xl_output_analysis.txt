@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of the nativity scene. The drawing is done in a realistic style, with fine detail and shading. The main figures in the drawing are Mary, Joseph, and the baby Jesus. Mary is depicted as a young woman with long hair, wearing a simple dress. Joseph is depicted as a middle-aged man with a beard, wearing a long robe. The baby Jesus is depicted as a small child, lying in a manger. There is also a donkey and an ox in the drawing. The drawing is set in a stable, with a stone archway in the background. There are also some plants and flowers in the drawing. The drawing is signed by the artist, "M.S." at the bottom.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine detail and shading . the main figures are Mary, Joseph, and the baby Jesu."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, baby, background, beard, bottom, detailed description, donkey, drawing, fine detail, image, long hair, long robe, main figures, manger, middleaged man, nativity scene, ox, realistic style, simple dress, small child, some plants, stone archway, young woman
+
+**Keywords for Motive:**
+main
+
+**Keywords for Association:**
+None
+
+----------------------------------------

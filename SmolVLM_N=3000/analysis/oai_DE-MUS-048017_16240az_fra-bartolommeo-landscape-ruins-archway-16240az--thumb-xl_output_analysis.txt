@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a landscape. The drawing is done in a sketchy style, with loose lines and a few details. The drawing depicts a large, flat plain with a hill in the background. The hill is covered with trees and shrubs, and there is a large body of water in the foreground. The water is depicted with a few ripples. The sky is depicted with a few clouds. The drawing is framed in a simple, brown frame.
+
+Output:
+Summary:
+"the drawing is done in a sketchy style, with loose lines and a few details . the drawing depicts a large, flat plain with a h."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, detailed description, drawing, few clouds, few details, few ripples, foreground, hill, image, landscape, large body, loose lines, sketchy style, sky, water
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

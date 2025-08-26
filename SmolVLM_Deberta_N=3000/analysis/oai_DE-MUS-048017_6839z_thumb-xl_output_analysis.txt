@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a scene, likely depicting a classical or mythological theme. The drawing is framed and has a beige border. The central part of the drawing shows a group of people, likely gods or heroes, standing on clouds. The people are depicted in various poses, some sitting, some standing, and some in between. They are all wearing classical clothing, with some wearing armor and others wearing flowing robes. The people are engaged in various activities, such as talking, holding objects, and gesturing. There are also some animals present in the drawing, such as a dog and a bird. The background of the drawing is filled with clouds and there are some other figures in the background, possibly representing other gods or heroes. The drawing is detailed and captures the classical style of the depicted scene.
+
+Output:
+Summary:
+"the image is a black and white drawing of a scene, likely depicting a classical or mythological theme . the central part of t."
+
+**Keywords for Atmosphere:**
+beige, present, white
+
+**Keywords for Emotion:**
+likely
+
+**Elements of the Picture:**
+background, beige border, bird, central part, classical clothing, classical style, depicted scene, detailed description, dog, drawing, flowing robes, group, holding objects, image, likely gods, other gods, people, scene, some animals, some other figures, some sitting, some standing, some wearing armor, various activities, various poses
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, central, classical, detailed, mythological, white
+
+----------------------------------------

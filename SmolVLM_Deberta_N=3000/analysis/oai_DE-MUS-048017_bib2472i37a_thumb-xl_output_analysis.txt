@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a building. The drawing is done in a realistic style, and the artist has used shading to create depth and dimension. The building is large and imposing, with a high ceiling and a large number of columns. The columns are arranged in a symmetrical pattern, and they support the roof of the building. The roof is also large and imposing, and it is decorated with a number of arches and other architectural details. The building is surrounded by a number of other buildings, and there are a number of people walking around. The people are all dressed in traditional clothing, and they are all engaged in conversation. The image is very detailed, and the artist has used shading to create a sense of depth and realism.
+
+Output:
+Summary:
+"the image is a pencil drawing of a building, done in a realistic style . the building is large and imposing, with a high ceil."
+
+**Keywords for Atmosphere:**
+high
+
+**Keywords for Emotion:**
+large
+
+**Elements of the Picture:**
+artist, building, columns, detailed description, drawing, high ceiling, image, large number, number, other architectural details, other buildings, pencil drawing, people, realistic style, roof, sense, symmetrical pattern, traditional clothing
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+architectural, detailed, realistic, symmetrical, traditional
+
+----------------------------------------

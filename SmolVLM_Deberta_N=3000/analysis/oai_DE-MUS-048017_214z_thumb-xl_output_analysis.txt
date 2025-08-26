@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a sketch of a landscape, featuring a mountainous terrain with a castle on top of the highest peak. The foreground shows a group of people, possibly a family, with a woman holding a child and another child standing beside her. The woman is wearing a long dress, and the children are wearing simple clothing. The family is walking through a forest, with trees and shrubs visible on either side. The background shows a mountain range, with peaks and valleys, and a river flowing through the valley. The sky is clear, with a few clouds visible. The image is drawn in a realistic style, with fine lines and shading to depict the details of the landscape.
+
+Output:
+Summary:
+"sketch shows mountainous terrain with a castle on top of the highest peak . foreground shows a group of people, possibly a fa."
+
+**Keywords for Atmosphere:**
+clear, high
+
+**Keywords for Emotion:**
+fine, visible
+
+**Elements of the Picture:**
+another child, background, castle, child, children, detailed description, details, either side, family, few clouds, fine lines, foreground, forest, group, highest peak, image, landscape, long dress, mountain range, mountainous terrain, possibly a family, realistic style, river, simple clothing, sketch, sky, valley, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, mountainous, realistic, simple
+
+----------------------------------------

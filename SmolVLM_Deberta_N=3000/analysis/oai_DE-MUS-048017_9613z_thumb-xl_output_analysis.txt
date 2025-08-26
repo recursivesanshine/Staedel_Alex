@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image displays a piece of paper with two drawings on it. The drawings are of architectural elements, specifically an arched doorway and a rectangular door. The drawings are done in a simple, line-based style, with no shading or color. The paper is off-white in color, and the drawings are in black ink. The drawings are positioned side by side, with the arched doorway on the right and the rectangular door on the left. The arched doorway has a pointed arch at the top and a rectangular door below it. The rectangular door has a rectangular frame with a small, square window in the upper part. The drawings are both labeled with the word "Armonia" in the lower right corner. The word "Armonia" is written in a cursive script, and it is positioned in the lower right corner of the drawing. The drawing of the arched doorway is positioned slightly higher than the drawing of the rectangular door. The drawings are both drawn in a simple, line-based style, with no shading or color. The paper is off-white in color, and the drawings are in black ink. The drawings are positioned side by side, with the arched doorway on the right and the rectangular door on the left. The arched doorway has a pointed arch at the top and a rectangular door below it. The rectangular door has a rectangular frame with a small, square window in the upper part. The drawings are both labeled with the word "Armonia" in the lower right corner. The word "Armonia" is written in a cursive script, and it is positioned in the lower right corner of the drawing.
+
+Output:
+Summary:
+"drawings are of architectural elements, specifically an arched doorway and a rectangular door . drawings are done in a simple."
+
+**Keywords for Atmosphere:**
+arched, high, low, white
+
+**Keywords for Emotion:**
+right
+
+**Elements of the Picture:**
+arched doorway, architectural elements, black ink, cursive script, detailed description, drawing, drawings, image, left, no shading, paper, piece, pointed arch, positioned side, rectangular door, rectangular frame, right, top, two drawings, upper part, word
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+architectural, black, cursive, detailed, pointed, rectangular, simple, small, square, white
+
+----------------------------------------

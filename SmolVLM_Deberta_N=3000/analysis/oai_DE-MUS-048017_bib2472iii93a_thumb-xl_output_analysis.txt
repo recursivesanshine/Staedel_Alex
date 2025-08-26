@@ -1,0 +1,32 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a drawing of a person, likely a religious figure, on a piece of paper. The drawing is done in a sketchy style, with loose lines and a focus on capturing the essence of the subject rather than intricate details. The person depicted is dressed in a traditional robe, with a large, ornate hat or headpiece that resembles a halo. The person's face is serene, with a slight smile and a thoughtful expression. The drawing is done in a medium that appears to be graphite or charcoal, as the lines are dark and distinct.
+
+The background of the drawing is a solid, light brown color, which contrasts with the darker lines of the subject. The drawing is not overly detailed, with only the most essential features of the person's face and clothing being depicted. The person's hands are positioned in front of their chest, with the left hand holding a staff or some other object. The staff is not clearly defined, but it appears to be a long, thin object with a rounded top.
+
+The drawing is signed in the lower right corner, with the signature appearing to be "L.P." This could be the initials of the artist or the name of the person depicted in the drawing. The signature is written in a cursive script, which adds to the personal and intimate feel of the piece.
+
+The drawing is likely intended to be a representation of a religious figure, possibly a saint or a holy person. The halo and the serene expression suggest a connection to divinity or a state of spiritual enlightenment. The use of a traditional robe and a staff or some other object in the hands could be symbolic of the person's role or status.
+
+In summary, the image is a sketch of a religious figure, likely a saint or a holy person, depicted in a traditional robe with a large, ornate hat or headpiece. The drawing is done in a sketchy style, with loose lines and a focus on capturing the essence of the subject. The person's serene expression and the staff they are holding suggest a connection to divinity or a state of spiritual enlightenment. The drawing is signed in the lower right corner, with the signature "L.P." likely being the initials of the artist or the name of the person depicted.
+
+Output:
+Summary:
+"the drawing depicts a person, likely a religious figure, on a piece of paper . the person is dressed in a traditional robe, w."
+
+**Keywords for Atmosphere:**
+brown, dark, light, low, rounded, serene, sketchy, slight
+
+**Keywords for Emotion:**
+intimate, large, loose, personal, right, serene, thoughtful
+
+**Elements of the Picture:**
+artist, background, connection, cursive script, darker lines, detailed description, drawing, essence, focus, halo, hands, holy person, image, initials, intricate details, left hand, likely a saint, lines, loose lines, medium, name, person, persons face, persons hands, persons role, piece, possibly a saint, religious figure, representation, rounded top, serene expression, signature, signature lp, sketch, sketchy style, slight smile, some other object, spiritual enlightenment, staff, state, subject, their chest, thoughtful expression, traditional robe, use
+
+**Keywords for Motive:**
+religious
+
+**Keywords for Association:**
+brown, connection, cursive, detailed, distinct, essential, intricate, left, ornate, solid, symbolic, thin, traditional
+
+----------------------------------------

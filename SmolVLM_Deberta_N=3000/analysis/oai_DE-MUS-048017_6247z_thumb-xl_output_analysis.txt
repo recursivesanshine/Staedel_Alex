@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of two human faces. The drawing is done in a realistic style, with attention to detail and shading. The faces are depicted in profile, with the left face looking slightly towards the right and the right face looking slightly towards the left. The left face has short hair, while the right face has longer hair. The left face is slightly more detailed, with more shading and more defined features, while the right face is less detailed, with less shading and less defined features. The background is a light beige color, with no other objects or details. The drawing is done in a minimalist style, with the focus on the faces and their expressions.
+
+Output:
+Summary:
+"the image is a pencil drawing of two human faces . the faces are depicted in profile, with the left face looking towards the."
+
+**Keywords for Atmosphere:**
+light
+
+**Keywords for Emotion:**
+left, right, short
+
+**Elements of the Picture:**
+background, detailed description, drawing, faces, focus, image, left, left face, less defined features, less shading, longer hair, minimalist style, more defined features, more shading, no other objects, pencil drawing, realistic style, right, right face, short hair, their expressions, two human faces
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, human, minimalist, realistic
+
+----------------------------------------

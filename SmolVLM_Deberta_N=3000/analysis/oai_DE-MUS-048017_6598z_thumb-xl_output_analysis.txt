@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of two women sitting next to each other. The women are depicted in a classical style, with long, flowing gowns and elaborate hairstyles. They are both seated on a bench, with the woman on the left holding a book and the woman on the right playing a lute. The background is a simple, neutral color, with no other details or objects present. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The overall composition is simple and elegant, with the focus on the two women and their interaction.
+
+Output:
+Summary:
+"pencil drawing of two women sitting next to each other . background is simple, neutral color, with no other details or object."
+
+**Keywords for Atmosphere:**
+elegant, neutral, present
+
+**Keywords for Emotion:**
+elaborate, fine, neutral, overall, right
+
+**Elements of the Picture:**
+background, bench, book, classical style, detailed description, drawing, elaborate hairstyles, fine lines, focus, image, left, lute, no other details, overall composition, pencil drawing, realistic style, their interaction, two women, woman, women
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+classical, detailed, realistic, simple
+
+----------------------------------------

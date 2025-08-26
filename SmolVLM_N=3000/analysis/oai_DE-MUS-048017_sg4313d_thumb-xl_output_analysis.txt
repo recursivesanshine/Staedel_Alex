@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a framed drawing of a person with a child. The drawing is done in black and white. The person is sitting on the ground and is holding the child in their arms. The child is leaning against the person's chest. The person is wearing a long coat and the child is wearing a short dress. The background is a light brown color.
+
+Output:
+Summary:
+"image is a framed drawing of a person with a child . the person is sitting on the ground and is holding the child in their ar."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, child, detailed description, drawing, framed drawing, ground, image, long coat, person, persons chest, short dress, their arms
+
+**Keywords for Motive:**
+framed
+
+**Keywords for Association:**
+None
+
+----------------------------------------

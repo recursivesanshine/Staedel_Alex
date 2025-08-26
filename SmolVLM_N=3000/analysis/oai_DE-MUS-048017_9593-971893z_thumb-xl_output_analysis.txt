@@ -1,0 +1,36 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a collection of four pencil sketches, each on a separate sheet of paper, arranged in a grid-like format. The sketches are all drawn in a minimalist style, with simple lines and minimal shading. The sheets are placed side by side, with a small gap between each one.
+
+The top left sketch is a portrait of a person, drawn in a realistic style. The person is depicted from the shoulders up, with a hat on their head. The person's face is slightly turned to the right, and they have a neutral expression. The sketch is drawn in a realistic style, with attention to detail in the person's facial features and clothing.
+
+The top right sketch is a geometric shape, drawn in a more abstract style. The shape is a combination of rounded and angular lines, and it appears to be a stylized representation of a human figure. The sketch is drawn in a minimalist style, with a focus on the overall shape and form of the figure.
+
+The bottom left sketch is a small, detailed depiction of a person. The person is shown from the waist up, and they are wearing a traditional-style outfit. The person's face is partially obscured by the clothing, and they have a serene expression. The sketch is drawn in a realistic style, with attention to the details of the person's clothing and facial features.
+
+The bottom right sketch is a detailed depiction of a decorative element, drawn in a more abstract style. The element is a combination of geometric shapes and floral motifs, and it appears to be a stylized representation of a plant or flower. The sketch is drawn in a minimalist style, with a focus on the overall shape and form of the decorative element.
+
+The background of the image is a solid gray color, which provides a neutral backdrop for the sketches. The sketches are all drawn on white paper, and they are all in the same size and orientation.
+
+The image is a collection of four pencil sketches, each with a different subject matter and style. The sketches are arranged in a grid-like format, with a small gap between each one. The overall aesthetic of the image is simple and minimalistic, with a focus on the individual sketches rather than the background.
+
+Output:
+Summary:
+"the image is a collection of four pencil sketches, each on a separate sheet of paper . the sketches are all drawn in a minima."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+neutral, serene
+
+**Elements of the Picture:**
+background, clothing, collection, combination, decorative element, detailed depiction, detailed description, details, element, figure, floral motifs, focus, four pencil sketches, geometric shape, geometric shapes, gridlike format, hat, human figure, image, individual sketches, minimal shading, minimalist style, neutral backdrop, neutral expression, overall aesthetic, overall shape, person, persons face, plant, portrait, realistic style, right, same size, separate sheet, serene expression, shape, sheets, shoulders, simple lines, sketch, sketches, small gap, stylized representation, their head, traditionalstyle outfit, waist, white paper
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+angular
+
+----------------------------------------

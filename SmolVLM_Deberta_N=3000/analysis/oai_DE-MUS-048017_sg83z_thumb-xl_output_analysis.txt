@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a tree. The tree is drawn in a simple, minimalist style, with a few lines to indicate the basic shape of the tree. The tree has a thick trunk and a few branches, and its leaves are drawn with a few lines to indicate the basic shape of the leaves. The tree is drawn in a light grey color, and the background is a light beige color. The drawing is done in a simple, minimalist style, with a few lines to indicate the basic shape of the tree. The tree is drawn in a light grey color, and the background is a light beige color.
+
+Output:
+Summary:
+"the tree is drawn in a simple, minimalist style, with a few lines to indicate the basic shape of the tree . the tree has a th."
+
+**Keywords for Atmosphere:**
+light
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, basic shape, detailed description, drawing, few branches, few lines, image, its leaves, leaves, thick trunk, tree
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+basic, detailed, minimalist, simple, thick
+
+----------------------------------------

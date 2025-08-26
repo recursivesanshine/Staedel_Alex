@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a house. The house is located in the middle of the image. The house has a roof and a chimney. The house is surrounded by trees. The trees are bare. The ground is covered with grass. There is a road in front of the house. There is a person standing on the road. The person is wearing a hat.
+
+Output:
+Summary:
+"pencil drawing of a house in the middle of the image . the house has a roof and a chimney. the trees are bare. the ground is."
+
+**Keywords for Atmosphere:**
+bare
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+chimney, detailed description, ground, hat, house, image, middle, pencil drawing, person, road, roof, trees
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

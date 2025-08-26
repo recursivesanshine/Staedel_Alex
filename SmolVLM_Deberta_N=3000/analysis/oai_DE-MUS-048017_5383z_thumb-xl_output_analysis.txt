@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a sketch of a mountainous landscape. The foreground shows a large, flat area with a few buildings and trees. The background features a mountain range, with peaks and valleys. The mountains are depicted in a simple, sketchy style, with lines indicating their contours. The buildings are also drawn in a sketchy manner, with simple lines to indicate their shapes and structures. The trees are drawn with simple lines, and they are positioned around the buildings. The sky is depicted with a few lines, indicating the presence of clouds. The overall composition of the image is simple and focused on the mountainous landscape.
+
+Output:
+Summary:
+"the image is a sketch of a mountainous landscape . the mountains are depicted in a simple, sketchy style . buildings are also."
+
+**Keywords for Atmosphere:**
+flat, sketchy
+
+**Keywords for Emotion:**
+large, overall
+
+**Elements of the Picture:**
+background, buildings, detailed description, few buildings, few lines, foreground, image, mountain range, mountainous landscape, mountains, overall composition, presence, simple lines, sketch, sketchy manner, sky, their contours, their shapes, trees
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, mountainous, simple
+
+----------------------------------------

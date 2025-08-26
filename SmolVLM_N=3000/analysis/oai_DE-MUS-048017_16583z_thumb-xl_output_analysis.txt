@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a man. The man is looking at the viewer and has a beard.
+
+Output:
+Summary:
+"the image is a black and white drawing of a man . the man is looking at the viewer and has a beard ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+beard, detailed description, image, man, viewer
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

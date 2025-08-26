@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a woman holding a candle. The woman is standing on a circular platform. She is wearing a long dress with a high collar and a wreath of leaves on her head. She is holding a candle in her right hand. The candle is lit and has a flame at the top. The background is plain and there are no other objects in the image.
+
+Output:
+Summary:
+"the image is a black and white drawing of a woman holding a candle . the woman is wearing a long dress with a high collar and."
+
+**Keywords for Atmosphere:**
+high, plain, white
+
+**Keywords for Emotion:**
+right
+
+**Elements of the Picture:**
+background, candle, circular platform, detailed description, flame, her head, her right hand, high collar, image, long dress, no other objects, top, woman, wreath
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, circular, detailed, white
+
+----------------------------------------

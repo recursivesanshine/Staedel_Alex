@@ -1,0 +1,30 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a piece of paper with a drawing of a plant on it. The drawing is done in a sketchy style, with visible pencil lines. The plant appears to be a flowering plant, with multiple flowers and leaves. The flowers are small and delicate, with a few petals visible. The leaves are also detailed, with visible veins and serrated edges. The drawing is oriented in a way that suggests the plant is viewed from above, with the flowers and leaves extending outward.
+
+The paper itself is slightly yellowed, indicating that it might be old or has been exposed to light over time. There are some stains or marks on the paper, which could be due to age, use, or other factors. The overall appearance of the drawing suggests that it was created by an artist who was focused on capturing the details of the plant in a realistic manner.
+
+The text at the bottom of the image is written in a handwritten font and reads "2-10". This could be the date or a label indicating the creation date or the artist's initials. The handwriting is neat and legible, suggesting that the artist was careful in their work.
+
+In summary, the image is a detailed drawing of a flowering plant, likely created by an artist focused on capturing the intricate details of the plant. The paper is old and slightly yellowed, with visible pencil lines and stains, and the drawing is oriented in a way that suggests the plant is viewed from above. The text at the bottom of the image indicates that it was created on the 2nd of October.
+
+Output:
+Summary:
+"the image depicts a piece of paper with a drawing of a plant on it . the plant appears to be a flowering plant, with multiple."
+
+**Keywords for Atmosphere:**
+sketchy, yellowed
+
+**Keywords for Emotion:**
+delicate, multiple, overall, visible
+
+**Elements of the Picture:**
+2nd, artist, artists initials, bottom, creation date, date, detailed description, detailed drawing, details, drawing, few petals, flowering plant, flowers, handwriting, handwritten font, image, intricate details, label, leaves, multiple flowers, other factors, overall appearance, paper, piece, plant, realistic manner, serrated edges, sketchy style, some stains, text, their work, visible pencil lines, visible veins, way
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+careful, detailed, intricate, legible, neat, realistic, small
+
+----------------------------------------

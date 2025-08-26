@@ -1,0 +1,133 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Altarbild,altarpiece
+motiv,Motivgattung,Heiligendarstellung,depiction of a saint
+motiv,Motiv,Maria,Mary
+motiv,Motiv,Jesuskind,Christ Child
+motiv,Motiv,Engel,angel
+motiv,Motiv,Michael (Erzengel),Michael (archangel)
+motiv,Motiv,Teufel,devil
+motiv,Motiv,Sophronius Eusebius Hieronymus,Sophronius Eusebius Hieronymus
+motiv,Motiv,Verkündigung,annunciation
+motiv,Motiv,Gabriel (Erzengel),Gabriel
+motiv,Motiv,Heiliger Geist,Holy Spirit
+motiv,Motiv,Frau,woman
+motiv,Motiv,Kind,child
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Tier,animal
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Sitzende,seated woman
+bildelement,Bildelement,Kniende,kneeling woman
+bildelement,Bildelement,Betende,orans (female)
+bildelement,Bildelement,Gebetsgestus,gesture of prayer
+bildelement,Bildelement,Kleid,dress
+bildelement,Bildelement,Umhang,cloak
+bildelement,Bildelement,Goldsaum,gold hem
+bildelement,Bildelement,Edelstein,gem
+bildelement,Bildelement,Perle,pearl
+bildelement,Bildelement,Krone,crown
+bildelement,Bildelement,Scheibennimbus,disk halo
+bildelement,Bildelement,Heiligenschein,halo
+bildelement,Bildelement,Rise,wimple
+bildelement,Bildelement,Junge,boy
+bildelement,Bildelement,Kleinkind,toddler
+bildelement,Bildelement,Nacktheit,nudity
+bildelement,Bildelement,Segensgestus,sign of blessing
+bildelement,Bildelement,Kreuznimbus,cross-shaped nimbus
+bildelement,Bildelement,Tuch,cloth
+bildelement,Bildelement,Stieglitz,goldfinch
+bildelement,Bildelement,Vogel,bird
+bildelement,Bildelement,Engel,angel
+bildelement,Bildelement,Flügel (Engel),wing (angel)
+bildelement,Bildelement,Albe,alb
+bildelement,Bildelement,Haarband,hairband
+bildelement,Bildelement,Diadem,diadem
+bildelement,Bildelement,Mantel,"coat, cloak"
+bildelement,Bildelement,Kreuz,cross
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Innenraum,interior space
+bildelement,Bildelement,Rundfenster,oculus
+bildelement,Bildelement,Maßwerk,tracery
+bildelement,Bildelement,Aussicht,view
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Stadt,city
+bildelement,Bildelement,Thron,throne
+bildelement,Bildelement,Statuette,statuette
+bildelement,Bildelement,Baldachin,baldachin
+bildelement,Bildelement,Stufe,stair
+bildelement,Bildelement,Goldgrund,gold background
+bildelement,Bildelement,Punzierung,hallmark
+bildelement,Bildelement,Kniekachel,knee guard
+bildelement,Bildelement,Rahmung,framing
+bildelement,Bildelement,Architekturdetail,architectural detail
+bildelement,Bildelement,Drache,dragon
+bildelement,Bildelement,Flamme,flame
+bildelement,Bildelement,Feuer,fire
+bildelement,Bildelement,Rüstung,suit of armour
+bildelement,Bildelement,Schild (Rüstung),shield
+bildelement,Bildelement,Schwert,sword
+bildelement,Bildelement,Waffenrock,tunic (uniform)
+bildelement,Bildelement,Brustpanzer,breastplate (armour)
+bildelement,Bildelement,Goldfarbe,gold colour
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Heiliger,saint
+bildelement,Bildelement,Kardinalshut,cardinal's hat
+bildelement,Bildelement,Schreibfeder,pen
+bildelement,Bildelement,Modell (Technik),model (technique)
+bildelement,Bildelement,Architekturmodell,architect's model
+bildelement,Bildelement,Kirche (Gebäude),church
+bildelement,Bildelement,Architektur,architecture
+bildelement,Bildelement,Kirchturm,church tower
+bildelement,Bildelement,Löwe,lion
+bildelement,Bildelement,Fliesenboden,tile floor
+bildelement,Bildelement,Gebet,prayer
+bildelement,Bildelement,Menschenmenge,crowd of people
+bildelement,Bildelement,Triptychon,triptych
+assoziation,Assoziation,Privatraum,private room
+assoziation,Assoziation,Königin,queen
+assoziation,Assoziation,Jungfrau,virgin
+assoziation,Assoziation,Anbetung,worship
+assoziation,Assoziation,Stifterin,donor
+assoziation,Assoziation,Stifterbild,donor portrait
+assoziation,Assoziation,Verkündigung,annunciation
+assoziation,Assoziation,Valencia,Valencia
+assoziation,Assoziation,Spätgotik,Late Gothic
+assoziation,Assoziation,Nonne,nun
+assoziation,Assoziation,Frömmigkeit,piety
+assoziation,Assoziation,Stifteraltar,donor altar
+assoziation,Assoziation,Gottessohn,Son of God
+assoziation,Assoziation,Muttergottes,"Mother of God, Virgin Mother"
+assoziation,Assoziation,Passion,the Passion
+assoziation,Assoziation,Hölle,hell
+assoziation,Assoziation,Kampf,combat
+assoziation,Assoziation,Sieg,victory
+assoziation,Assoziation,Soldat,soldier
+assoziation,Assoziation,Schutzpatron,patron saint (male)
+assoziation,Assoziation,Kirchenvater,Church Father
+assoziation,Assoziation,Herrschaft,rule
+assoziation,Assoziation,Versammlung,assembly
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Erhabenheit,grandeur
+atmosphäre,Atmosphäre,Pracht,magnificence
+atmosphäre,Atmosphäre,Fülle,abundance
+atmosphäre,Atmosphäre,Vertrauen,trust
+atmosphäre,Atmosphäre,Liebe,love
+atmosphäre,Atmosphäre,Kontemplation,contemplation
+atmosphäre,Atmosphäre,Hoffnung,hope
+atmosphäre,Atmosphäre,Harmonie,harmony
+atmosphäre,Atmosphäre,Gefahr,danger
+atmosphäre,Atmosphäre,Ehrfurcht,reverence
+emotion,Emotion,andächtig,devout
+emotion,Emotion,ausgeglichen,even-tempered
+emotion,Emotion,beruhigend,"soothing, calming"
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,geborgen,safe and sound
+emotion,Emotion,liebevoll,loving
+emotion,Emotion,nachdenklich,thoughtful
+
+Kategorie,Anzahl der Ergebnisse
+motiv,16
+bildelement,68
+assoziation,23
+atmosphäre,11
+emotion,7

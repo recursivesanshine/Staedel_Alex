@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of two sheep standing on a brown background. The sheep are drawn in a simple, cartoonish style, with a few details such as the ears and hooves. The sheep are both white, and the one on the left is slightly smaller than the one on the right. The sheep are standing next to each other, and the one on the right is looking down at the one on the left. The drawing is done in a light, sketchy style, with a few areas of shading to indicate the texture of the sheep's fur. The background is a solid brown color, with no other details or shading. The drawing is signed by the artist, "Kunst-Nachlass," which is a reference to the fact that the drawing is part of an artist's collection or exhibition.
+
+Output:
+Summary:
+"the drawing is of two sheep standing on a brown background . the sheep are drawn in a simple, cartoonish style . it is signed."
+
+**Keywords for Atmosphere:**
+brown, light, sketchy, white
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, artists collection, background, brown background, detailed description, drawing, ears, fact, few areas, few details, image, kunstnachlass, left, no other details, one, reference, right, sheep, sheeps fur, texture, two sheep
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+brown, cartoonish, detailed, simple, small, solid, white
+
+----------------------------------------

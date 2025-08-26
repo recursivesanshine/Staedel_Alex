@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a landscape. The drawing is done in a realistic style, with fine lines and shading to create depth and detail. The foreground of the drawing is dominated by a large, rolling hill, which is depicted with a few trees and shrubs. The hill is depicted in a simple, almost abstract manner, with a few lines to indicate its shape and texture. The background of the drawing is a plain, featureless expanse, which is also depicted with a few lines to indicate its shape and texture. The drawing is done in a light, neutral color palette, with the lines and shading used to create a sense of depth and atmosphere. The overall composition of the drawing is simple and uncluttered, with the focus on the rolling hill and the plain background.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading to create depth and detail . the foreground of the draw."
+
+**Keywords for Atmosphere:**
+abstract, featureless, light, neutral, plain, uncluttered
+
+**Keywords for Emotion:**
+fine, large, neutral, overall
+
+**Elements of the Picture:**
+background, detailed description, drawing, few lines, few trees, fine lines, focus, foreground, hill, image, its shape, landscape, lines, overall composition, pencil drawing, plain background, realistic style, rolling hill, sense, simple
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, simple
+
+----------------------------------------

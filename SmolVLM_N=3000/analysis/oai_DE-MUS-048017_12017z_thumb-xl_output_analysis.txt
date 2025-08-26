@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a landscape. The drawing is done in a realistic style, with fine lines and shading to create depth and detail. The main focus of the drawing is a large, low-lying tree in the center of the image. The tree has a thick trunk and a full, rounded canopy. The leaves are depicted with a variety of shapes and sizes, giving the tree a lush appearance. The tree is surrounded by other trees and shrubs, which are depicted in a similar style. The ground is covered with grass and other plants, which are also drawn in a realistic manner. In the background, there is a building, which is drawn in a more abstract style. The building is simple in design, with a rectangular shape and a few windows. The sky is depicted with a few clouds, which are drawn in a simple, stylized manner. The overall composition of the drawing is balanced and pleasing to the eye.
+
+Output:
+Summary:
+"the main focus of the drawing is a large, low-lying tree in the center of the image . the leaves are depicted with a variety."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, building, center, detailed description, drawing, eye, few clouds, few windows, fine lines, ground, image, landscape, leaves, lush appearance, main focus, other plants, other trees, overall composition, pencil drawing, realistic manner, realistic style, rectangular shape, similar style, sky, thick trunk, tree, variety
+
+**Keywords for Motive:**
+main
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,23 @@
+Input:
+The image is a watercolor painting of a dog lying down, facing to the right. The dog has a short, smooth coat with a fawn or light brown color, and a darker muzzle and ears. Its muscular build and broad head suggest it may be a breed like a Mastiff or a similar type. The dog is wearing a collar, and its eyes are focused intently on something out of view. The background is minimalistic, with a pale, neutral color that suggests an open space, possibly a field or a plain. The painting style is loose and impressionistic, with visible brush strokes and a soft blending of colors. The dog's position and the direction of its gaze give a sense of alertness and attentiveness. The painting is framed with a thin black border, and there is a signature in the bottom right corner, which appears to be "e.g."
+
+Output:
+Summary:
+"the dog has a short, smooth coat with a fawn or light brown color, and darker muzzle and ears . muscular build and broad head."
+
+**Keywords for Atmosphere:**
+brown, dark, light, neutral, pale, smooth
+
+**Keywords for Emotion:**
+impressionistic, loose, neutral, open, right, short, soft, visible
+
+**Elements of the Picture:**
+background, breed, broad head, collar, darker muzzle, direction, dog, dogs position, image, its eyes, its gaze, its muscular build, mastiff, open space, painting, painting style, plain, possibly a field, right, sense, signature, similar type, soft blending, visible brush strokes, watercolor painting
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, broad, brown, minimalistic, muscular, similar, thin
+
+----------------------------------------

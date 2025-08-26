@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image displays two drawings on a paper. The top drawing is of a ruined building with trees and the bottom drawing is of an archway. The drawings are done in pencil and are on a light-colored paper. The top drawing is larger than the bottom drawing. The top drawing has a tree on the left side and the bottom drawing has a tree on the right side.
+
+Output:
+Summary:
+"the image displays two drawings on a paper. the top drawing is of a ruined building with trees and the bottom drawing of an a."
+
+**Keywords for Atmosphere:**
+light
+
+**Keywords for Emotion:**
+large, right
+
+**Elements of the Picture:**
+archway, bottom drawing, detailed description, drawings, image, left side, lightcolored paper, paper, right side, ruined building, top drawing, tree, two drawings
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+colored, detailed, left
+
+----------------------------------------

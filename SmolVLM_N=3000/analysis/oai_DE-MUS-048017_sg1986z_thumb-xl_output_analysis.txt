@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a page from a book that has a box in the middle with the word February at the bottom.
+
+Output:
+Summary:
+"image is a page from a book that has a box in the middle with the word February at the bottom . give a detailed description o."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+book, bottom, box, detailed description, image, middle, page, word
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a piece of paper with a drawing on it. The drawing is done in pencil and features three animals, which appear to be cows. The animals are drawn in a simple, cartoonish style, with a few details such as the outlines of their bodies and facial features. The cows are depicted in a relaxed manner, with one cow lying down on the ground, another standing, and the third cow sitting down. The background of the drawing is a simple, abstract scene with no additional details. The drawing is signed by the artist, "H. Lew," and dated "52." The signature and date are written in pencil at the bottom left corner of the drawing. The paper itself is off-white and appears to be old and worn, with some stains and creases visible.
+
+Output:
+Summary:
+"the drawing is done in pencil and features three animals, which appear to be cows . the cows are depicted in a relaxed manner."
+
+**Keywords for Atmosphere:**
+abstract, relaxed, white
+
+**Keywords for Emotion:**
+additional, facial, relaxed, visible
+
+**Elements of the Picture:**
+animals, another standing, artist, background, bottom, cows, detailed description, drawing, facial features, few details, ground, h lew, image, left corner, no additional details, one cow, outlines, paper, piece, relaxed manner, signature, some stains, their bodies, third cow, three animals
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+cartoonish, detailed, simple, white, worn
+
+----------------------------------------

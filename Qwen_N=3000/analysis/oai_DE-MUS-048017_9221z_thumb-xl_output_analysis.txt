@@ -1,0 +1,60 @@
+Input:
+system
+You are a helpful assistant.
+user
+Give a detailed description of the image.
+assistant
+The image is a pencil sketch on paper, depicting an architectural scene with natural elements in the background. Here is a detailed description:
+
+### **General Layout and Composition:**
+- The sketch is vertically oriented, with a rectangular format.
+- It appears to be a study or preliminary drawing, characterized by loose, expressive lines and shading.
+
+### **Foreground:**
+- The foreground features two prominent vertical structures that resemble columns or pillars. These are drawn with thick, dark lines, suggesting solidity and weight.
+- The columns have a textured appearance, indicated by cross-hatching and shading, giving them a sense of depth and materiality (possibly stone).
+- Between the columns, there is a gap that frames the view into the background.
+
+### **Midground:**
+- Through the opening between the columns, a landscape is visible. This includes:
+  - A cluster of trees or foliage, depicted with light, sketchy lines and varying shades of gray. The trees appear dense and somewhat abstract, contributing to a naturalistic feel.
+  - A structure or building is partially visible behind the trees. It seems to have a flat roof and a rectangular shape, possibly a small house or chapel. Its details are minimal but suggest a simple, rustic design.
+  - A figure can be seen standing near this structure, adding a human element to the scene. The figure is small and lightly sketched, emphasizing its distance from the viewer.
+
+### **Background:**
+- Beyond the midground, the background features a hazy, mountainous landscape. The mountains are drawn with soft, horizontal lines and subtle shading, creating a sense of depth and distance.
+- The overall atmosphere of the background is serene and slightly misty, as suggested by the lighter tones and lack of sharp detail.
+
+### **Lighting and Shading:**
+- The sketch employs a range of shading techniques:
+  - Darker areas are used for the columns and some parts of the trees to create contrast.
+  - Lighter strokes and open spaces represent the sky and distant elements, enhancing the feeling of openness.
+  - Cross-hatching is used to add texture to the columns and other solid surfaces.
+
+### **Style and Technique:**
+- The style is loose and impressionistic, focusing more on capturing the essence of the scene rather than precise details.
+- The use of line work varies in thickness and pressure, indicating different textures and depths.
+- The overall tone is monochromatic, relying solely on grayscale values.
+
+### **Text at the Bottom
+
+Output:
+Summary:
+"sketch depicts architectural scene with natural elements in the background . foreground features two prominent vertical struc."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+expressive
+
+**Elements of the Picture:**
+architectural scene, background, bottom, cluster, columns, darker areas, detailed description, different textures, distant elements, essence, feeling, figure, flat roof, foreground, gap, general layout, grayscale values, helpful assistant, human element, image, its details, its distance, landscape, light sketchy lines, lighter strokes, lighter tones, line work, loose expressive lines, midground, mountains, natural elements, naturalistic feel, open spaces, opening, other solid surfaces, overall atmosphere, overall tone, pencil sketch, possibly stone, precise details, preliminary drawing, range, rectangular format, rectangular shape, scene, sense, shading techniques, sharp detail, sketch, sky, soft horizontal lines, some parts, structure, study, style, subtle shading, text, textured appearance, thick dark lines, this structure, trees, use, varying shades, view, viewer
+
+**Keywords for Motive:**
+cross, prominent
+
+**Keywords for Association:**
+None
+
+----------------------------------------

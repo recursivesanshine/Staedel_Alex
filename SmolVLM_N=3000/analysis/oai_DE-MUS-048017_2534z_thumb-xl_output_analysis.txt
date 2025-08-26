@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a castle. The castle is drawn in a realistic style, with fine lines and shading to create depth and texture. The castle is depicted as a large, imposing structure with a central tower and several smaller towers and turrets. The castle is surrounded by trees and other buildings, and there is a large gatehouse with two arched openings. The drawing is done in a light, sketchy style, with a few details left to the imagination of the viewer. The castle is drawn in a traditional style, with a focus on the architectural details of the building. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The castle is drawn in a light, sketchy style, with a few details left to the imagination of the viewer.
+
+Output:
+Summary:
+"the drawing is done in a light, sketchy style, with a few details left to the imagination of the viewer . the castle is depic."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+architectural details, building, castle, central tower, detailed description, drawing, few details, fine lines, focus, image, imagination, large gatehouse, other buildings, pencil drawing, realistic style, several smaller towers, traditional style, two arched openings, viewer
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

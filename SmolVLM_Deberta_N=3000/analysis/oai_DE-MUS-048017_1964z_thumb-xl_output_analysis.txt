@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of two men, one on the left and one on the right, both wearing robes and holding candles. The man on the left is holding a book and the man on the right is holding a cross. The background is a wall with a window. The drawing is done in a realistic style and the colors are muted.
+
+Output:
+Summary:
+"drawing of two men wearing robes and holding candles . drawing is done in a realistic style and the colors are muted . backgr."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, book, colors, cross, detailed description, drawing, holding candles, image, left, man, realistic style, right, two men, wall, window
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic
+
+----------------------------------------

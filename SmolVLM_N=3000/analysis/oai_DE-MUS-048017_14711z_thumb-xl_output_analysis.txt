@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a man wearing a hat. The man is standing with his arms outstretched to the sides. He is wearing a hat and has a neutral expression on his face. The drawing is done in a realistic style, with shading to indicate the contours of the man's body. The background is a light beige color, which makes the drawing stand out.
+
+Output:
+Summary:
+"the image is a pencil drawing of a man wearing a hat . the man is standing with his arms outstretched to the sides ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+neutral
+
+**Elements of the Picture:**
+background, contours, detailed description, drawing, hat, his arms, his face, image, man, mans body, neutral expression, pencil drawing, realistic style, sides
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

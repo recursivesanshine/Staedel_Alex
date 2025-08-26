@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a painting of a person sitting on a blue cloth. The person is depicted with a head in their hands, and the background is a grayish-blue color. The person is sitting in a hunched position, with their elbows on their knees. The painting is done in a realistic style, with the person's skin tones and hair being rendered in detail. The person's hair is short and blond, and their skin is pale. The person's clothing is not visible, as they are sitting with their hands on their head. The background is a grayish-blue color, which may be a wall or a piece of fabric. The painting is done in a realistic style, with the person's skin tones and hair being rendered in detail.
+
+Output:
+Summary:
+"painting of a person sitting on a blue cloth . background is a grayish-blue color . person is sitting in a hunched position,."
+
+**Keywords for Atmosphere:**
+blue, grayish, pale
+
+**Keywords for Emotion:**
+short, visible
+
+**Elements of the Picture:**
+background, blue cloth, detailed description, grayishblue color, head, hunched position, image, painting, person, persons clothing, persons hair, piece, realistic style, their elbows, their hands, their head, their knees, their skin, wall
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+blond, detailed, realistic
+
+----------------------------------------

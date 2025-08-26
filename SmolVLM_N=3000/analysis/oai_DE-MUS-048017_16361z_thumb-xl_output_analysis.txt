@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a rural scene. The drawing depicts a farmhouse with a large, round roof. The house is surrounded by a wooden fence and there is a gate in the foreground. The background of the drawing shows a few trees and a cloudy sky.
+
+Output:
+Summary:
+"the drawing depicts a farmhouse with a large, round roof . the house is surrounded by a wooden fence and there is a gate in t."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, cloudy sky, detailed description, drawing, farmhouse, few trees, foreground, gate, house, image, pencil drawing, rural scene, wooden fence
+
+**Keywords for Motive:**
+rural
+
+**Keywords for Association:**
+None
+
+----------------------------------------

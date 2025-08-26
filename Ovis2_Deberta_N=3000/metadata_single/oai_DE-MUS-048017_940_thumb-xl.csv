@@ -1,0 +1,102 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Genre,genre
+motiv,Motiv,Gebäude,building
+motiv,Motiv,Mann,man
+motiv,Motiv,Kind,child
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Tier,animal
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Kumuluswolke,cumulus cloud
+bildelement,Bildelement,Gewässer,body of water
+bildelement,Bildelement,Wasser,water
+bildelement,Bildelement,Ufer,shore
+bildelement,Bildelement,Böschung,embankment
+bildelement,Bildelement,Fels,rock
+bildelement,Bildelement,Berg,mountain
+bildelement,Bildelement,Anhöhe,rise
+bildelement,Bildelement,Hügel,hill
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Stall,stall
+bildelement,Bildelement,Ziegel,brick
+bildelement,Bildelement,Pflanze,plant
+bildelement,Bildelement,Fenster,window
+bildelement,Bildelement,Fensterbank,window seat
+bildelement,Bildelement,Gefäß,vessel
+bildelement,Bildelement,Segmentbogen,segmented arch
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Tier,animal
+bildelement,Bildelement,Pferd,horse
+bildelement,Bildelement,Schimmel,white horse
+bildelement,Bildelement,Reitsattel,riding saddle
+bildelement,Bildelement,Zaumzeug,bridle
+bildelement,Bildelement,Pferdegeschirr,harness
+bildelement,Bildelement,Zügel,rein
+bildelement,Bildelement,Pferdedecke,horse blanket
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Rückenfigur,figure seen from the back
+bildelement,Bildelement,Reiter,horseman
+bildelement,Bildelement,Handschuh,glove
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Kopfbedeckung,head covering
+bildelement,Bildelement,Hut,hat
+bildelement,Bildelement,Hutfeder,hat feather
+bildelement,Bildelement,Hose,trousers
+bildelement,Bildelement,Schuh,shoe
+bildelement,Bildelement,Stiefel,boot
+bildelement,Bildelement,Gamasche,gaiters
+bildelement,Bildelement,Wams,doublet
+bildelement,Bildelement,Hemd,shirt
+bildelement,Bildelement,Halstuch,bandanna
+bildelement,Bildelement,Tuch,cloth
+bildelement,Bildelement,Mütze,close-fitting cap
+bildelement,Bildelement,Knecht,farmhand
+bildelement,Bildelement,Steigbügel,stirrup
+bildelement,Bildelement,Kind,child
+bildelement,Bildelement,Junge,boy
+bildelement,Bildelement,Jacke,coat
+bildelement,Bildelement,Hund,dog
+bildelement,Bildelement,Geste,gesture
+bildelement,Bildelement,Hufschmied,farrier
+bildelement,Bildelement,Huf,hoof
+bildelement,Bildelement,Hufeisen,horseshoe
+bildelement,Bildelement,Werkzeug,tool
+bildelement,Bildelement,Baumstamm,tree trunk
+bildelement,Bildelement,Stein,stone
+bildelement,Bildelement,Gras,grass
+bildelement,Bildelement,Bettler,beggar (male)
+bildelement,Bildelement,Weidenbaum,willow tree
+bildelement,Bildelement,Bettlerin,beggar (female)
+bildelement,Bildelement,Familie,family
+bildelement,Bildelement,Sitzende,seated woman
+bildelement,Bildelement,Weg,route
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Ast,bough
+bildelement,Bildelement,Zweig,branch
+bildelement,Bildelement,Blatt,leaf
+bildelement,Bildelement,Baumwurzel,tree root
+bildelement,Bildelement,Vordergrund,foreground
+bildelement,Bildelement,Mittelgrund,middle ground
+bildelement,Bildelement,Hintergrund,background
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Ruine,ruin
+bildelement,Bildelement,Zaun,fence
+bildelement,Bildelement,Beschädigung,damage
+bildelement,Bildelement,Schmiede,smithy
+bildelement,Bildelement,Stirnband,headband
+bildelement,Bildelement,Arbeit,work
+bildelement,Bildelement,Handwerker,craftsman
+bildelement,Bildelement,Bündel,bundle
+bildelement,Bildelement,Korb,basket
+bildelement,Bildelement,Spiel,game
+bildelement,Bildelement,Deichsel,shaft
+assoziation,Assoziation,Alltag,everyday life
+
+Kategorie,Anzahl der Ergebnisse
+motiv,6
+bildelement,87
+assoziation,1
+atmosphäre,0
+emotion,0

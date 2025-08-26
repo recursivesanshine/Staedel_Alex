@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a landscape. The drawing depicts a scene of a body of water, with two large trees standing on an island in the foreground. The trees are depicted with great detail, showing their branches, leaves, and bark. The water is depicted as calm and still, with a few small boats floating on it. In the background, there is a large building, which appears to be a castle or a palace, with a tower and a large courtyard. The sky is depicted as cloudy, with a few rays of light breaking through the clouds. The drawing is done in a realistic style, with fine detail and shading.
+
+Output:
+Summary:
+"the drawing depicts a body of water, with two large trees standing on an island in the foreground . the water is depicted as."
+
+**Keywords for Atmosphere:**
+calm, cloudy, white
+
+**Keywords for Emotion:**
+fine, great, large
+
+**Elements of the Picture:**
+background, body, castle, clouds, detailed description, drawing, few rays, fine detail, foreground, great detail, image, island, landscape, large building, large courtyard, palace, realistic style, scene, sky, their branches, tower, trees, two large trees, water
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, realistic, small, white
+
+----------------------------------------

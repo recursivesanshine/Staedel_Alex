@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a sketch of three people, likely depicting Jesus, with a sword in the middle. The people are standing close to each other, with Jesus in the middle holding the sword. The people are dressed in long robes, and the background is plain. The image is drawn in a simple, sketchy style, with lines indicating the contours of the figures and the sword. The image is not colored, and the background is a light beige color. The image is not dated, but it appears to be from the 17th or 18th century, given the style and the lack of color.
+
+Output:
+Summary:
+"the image is a sketch of three people, likely depicting Jesus, with a sword in the middle . the people are dressed in long ro."
+
+**Keywords for Atmosphere:**
+light, plain, sketchy
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, contours, detailed description, figures, image, lack, long robes, middle, people, sketch, style, sword, three people
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, simple
+
+----------------------------------------

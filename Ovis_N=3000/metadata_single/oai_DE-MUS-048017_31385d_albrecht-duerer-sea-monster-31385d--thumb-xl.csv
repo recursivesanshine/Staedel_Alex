@@ -1,0 +1,154 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Mythologische Darstellung,mythological representation
+motiv,Motivgattung,Historie,historical narration
+motiv,Motivgattung,Akt,nude
+motiv,Motivgattung,Landschaft,landscape
+motiv,Motiv,Gewalt,force
+motiv,Motiv,Paar,couple
+motiv,Motiv,Frau,woman
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Flusslandschaft,riverscape
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Flusslandschaft,riverscape
+bildelement,Bildelement,Körperteil (Tier),body part (animal)
+bildelement,Bildelement,Nacktheit,nudity
+bildelement,Bildelement,Liegende,recumbent (female)
+bildelement,Bildelement,Diadem,diadem
+bildelement,Bildelement,Perlenschnur,string of pearls
+bildelement,Bildelement,Hochsteckfrisur,updo
+bildelement,Bildelement,Profil,profile
+bildelement,Bildelement,Mischwesen,hybrid
+bildelement,Bildelement,Geweih,antlers
+bildelement,Bildelement,Schild (Rüstung),shield
+bildelement,Bildelement,Schuppe,scale
+bildelement,Bildelement,Kordel,cord
+bildelement,Bildelement,Vollbart,full beard
+bildelement,Bildelement,Raub,robbery
+bildelement,Bildelement,Ufer,shore
+bildelement,Bildelement,Gewässer,body of water
+bildelement,Bildelement,Zopf,plait
+bildelement,Bildelement,Stiefel,boot
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Gürteltuch,waist scarf
+bildelement,Bildelement,Schiff,ship
+bildelement,Bildelement,Fahne,standard
+bildelement,Bildelement,Tor,gate
+bildelement,Bildelement,Mauerwerk,masonry
+bildelement,Bildelement,Haus,house
+bildelement,Bildelement,Stadt,city
+bildelement,Bildelement,Fachwerk,half-timbering
+bildelement,Bildelement,Satteldach,"pitched roof, saddle roof"
+bildelement,Bildelement,Weg,route
+bildelement,Bildelement,Fels,rock
+bildelement,Bildelement,Leiter,"ladder, leader"
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Burg,castle
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Schattierung,shading
+bildelement,Bildelement,Dachgaube,dormer
+bildelement,Bildelement,Anhöhe,rise
+bildelement,Bildelement,Berg,mountain
+bildelement,Bildelement,Gewalt,force
+bildelement,Bildelement,Penis,penis
+bildelement,Bildelement,Nadelbaum,conifer
+bildelement,Bildelement,Takelage,rigging
+bildelement,Bildelement,Weidenbaum,willow tree
+bildelement,Bildelement,Segel,sail
+bildelement,Bildelement,Zugbrücke,railway bridge
+bildelement,Bildelement,Torbogen,archway
+bildelement,Bildelement,Stadtmauer,city wall
+bildelement,Bildelement,Felswand,cliff face
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Fluss,river
+bildelement,Bildelement,Paar,couple
+bildelement,Bildelement,Barfüßigkeit,barefootedness
+bildelement,Bildelement,Kopfschmuck,head ornament
+bildelement,Bildelement,Perle,pearl
+bildelement,Bildelement,Edelstein,gem
+bildelement,Bildelement,Locke,lock
+bildelement,Bildelement,Welle (Haar),wave (hair)
+bildelement,Bildelement,Flosse,fin
+bildelement,Bildelement,Panzer (Tier),carapace
+bildelement,Bildelement,Knochen (Mensch),bone
+bildelement,Bildelement,Geschlechtsorgan,sex organ
+bildelement,Bildelement,Bart,beard
+bildelement,Bildelement,Schwimmen,swimming
+bildelement,Bildelement,Welle (Wasser),wave (water)
+bildelement,Bildelement,Gras,grass
+bildelement,Bildelement,Bucht,bay
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Schwert,sword
+bildelement,Bildelement,Turban,turban
+bildelement,Bildelement,Hügel,hill
+bildelement,Bildelement,Segelschiff,sailing ship
+bildelement,Bildelement,Brücke,bridge
+bildelement,Bildelement,Mauer,mural
+bildelement,Bildelement,Turm,tower
+bildelement,Bildelement,Schornstein,chimney
+bildelement,Bildelement,Fenster,window
+bildelement,Bildelement,Erker,oriel
+bildelement,Bildelement,Walmdach,hip roof
+bildelement,Bildelement,Kirche (Gebäude),church
+bildelement,Bildelement,Zaun,fence
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Tuch,cloth
+bildelement,Bildelement,Abhang,slope
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Schraffur,hatching
+bildelement,Bildelement,Rundturm,round tower
+bildelement,Bildelement,Fingerzeig,pointer
+bildelement,Bildelement,Grashalm,blade of grass
+bildelement,Bildelement,Gebirge,mountain range
+bildelement,Bildelement,Laubbaum,deciduous tree
+bildelement,Bildelement,Schilf,reeds
+bildelement,Bildelement,Gebärde,gesturing
+bildelement,Bildelement,Segelmast,sailing mast
+bildelement,Bildelement,Kirchturm,church tower
+bildelement,Bildelement,Rundbogen,round arch
+bildelement,Bildelement,Dach,roof
+bildelement,Bildelement,Physiognomie,physiognomy
+bildelement,Bildelement,Geste,gesture
+assoziation,Assoziation,Nürnberg,Nuremberg
+assoziation,Assoziation,Prinzessin,princess
+assoziation,Assoziation,Alpen,Alps
+assoziation,Assoziation,Fantasie,fantasy 
+assoziation,Assoziation,Nymphe,nymph
+assoziation,Assoziation,Ungeheuer,behemoth
+assoziation,Assoziation,Antike,antiquity
+assoziation,Assoziation,Argolis,Argolis
+assoziation,Assoziation,Argo,Argo
+assoziation,Assoziation,Legende,legend
+assoziation,Assoziation,Entführung,abduction
+assoziation,Assoziation,Pegnitz (Fluss),Pegnitz (river)
+assoziation,Assoziation,Italienreise,Italian journey
+assoziation,Assoziation,Sage,saga
+assoziation,Assoziation,Schildkröte,tortoise
+assoziation,Assoziation,Nereide,Nereid
+assoziation,Assoziation,Meerjungfrau,mermaid
+assoziation,Assoziation,Mittelalter,Middle Ages
+assoziation,Assoziation,Satyr,satyr
+assoziation,Assoziation,Königin,queen
+assoziation,Assoziation,Mythologie,mythology
+atmosphäre,Atmosphäre,Schmerz,pain
+atmosphäre,Atmosphäre,Schock,shock
+atmosphäre,Atmosphäre,Geheimnis,secret
+atmosphäre,Atmosphäre,Provokation,provocation
+atmosphäre,Atmosphäre,Gefahr,danger
+atmosphäre,Atmosphäre,Anzüglichkeit,lewdness
+atmosphäre,Atmosphäre,Spannung,tension
+emotion,Emotion,sinnlich,sensuous
+emotion,Emotion,unheimlich,eerie
+emotion,Emotion,aufwühlend,churning
+emotion,Emotion,neugierig,curious
+emotion,Emotion,irritierend,annoying
+emotion,Emotion,bedrückend,depressing
+
+Kategorie,Anzahl der Ergebnisse
+motiv,10
+bildelement,102
+assoziation,21
+atmosphäre,7
+emotion,6

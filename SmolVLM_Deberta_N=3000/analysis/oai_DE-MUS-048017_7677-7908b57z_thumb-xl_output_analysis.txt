@@ -1,0 +1,32 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a piece of paper with a drawing on it. The paper is white and appears to be slightly textured, with a smooth, flat surface. The drawing on the paper is a simple, black-and-white sketch. The drawing depicts a landscape with a few trees and a body of water. The trees are depicted in a simple, linear fashion, with a few lines representing their trunks and branches. The water is depicted with a few curved lines, suggesting a body of water such as a river or lake. The overall composition of the drawing is simple and uncluttered, with the trees and water being the main focal points.
+
+The paper is not torn or folded, and it appears to be securely attached to the surface below it. The paper is not glossy, and it has a matte finish. The drawing is not overly detailed, but it is clear and legible. The lines are simple and straightforward, and the overall composition is straightforward and easy to understand.
+
+The paper is not dated, and there is no visible text or writing on it. The drawing is not signed, and there is no indication of the artist's identity. The paper is not damaged or torn, and it appears to be in good condition.
+
+The image is a still life, and it does not appear to be a photograph or a 3D rendering. The drawing is a simple, minimalist representation of a landscape, and it is likely intended to be a study or a sketch. The image is not overly detailed, and it is clear that the artist was focused on capturing the basic elements of the landscape.
+
+In summary, the image depicts a piece of paper with a simple, black-and-white drawing of a landscape. The paper is white and textured, with a smooth, flat surface. The drawing depicts a body of water with a few trees, and the overall composition is simple and uncluttered. The paper is not dated, and there is no visible text or writing on it. The drawing is not signed, and there is no indication of the artist's identity. The paper is not damaged or torn, and it appears to be in good condition.
+
+Output:
+Summary:
+"image depicts a piece of paper with a simple, black-and-white drawing of a landscape . the drawing depicts trees and a body o."
+
+**Keywords for Atmosphere:**
+clear, flat, glossy, smooth, straightforward, uncluttered, white
+
+**Keywords for Emotion:**
+good, main, overall, torn, visible
+
+**Elements of the Picture:**
+3d rendering, artist, artists identity, basic elements, body, detailed description, drawing, few lines, few trees, good condition, image, landscape, lines, matte finish, no indication, no visible text, overall composition, paper, photograph, piece, river, sketch, still life, study, surface, their trunks, trees, water
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+basic, black, curved, detailed, easy, legible, linear, minimalist, simple, straightforward, white
+
+----------------------------------------

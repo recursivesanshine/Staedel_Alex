@@ -1,0 +1,78 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Landschaft,landscape
+motiv,Motivgattung,Dokumentarfotografie,documentary photography
+motiv,Motiv,Vesuv,Mount Vesuvius
+motiv,Motiv,Mittelmeer,Mediterranean Sea
+motiv,Motiv,Neapel,Naples
+motiv,Motiv,Italien,Italy
+motiv,Motiv,Berg,mountain
+motiv,Motiv,Golf von Neapel,Gulf of Naples
+motiv,Motiv,Küstenlandschaft,coastal landscape
+bildelement,Bildelement,Mittelmeer,Mediterranean Sea
+bildelement,Bildelement,Neapel,Naples
+bildelement,Bildelement,Berg,mountain
+bildelement,Bildelement,Golf von Neapel,Gulf of Naples
+bildelement,Bildelement,Italien,Italy
+bildelement,Bildelement,Küstenlandschaft,coastal landscape
+bildelement,Bildelement,Dampfboot,steamboat
+bildelement,Bildelement,Schiff,ship
+bildelement,Bildelement,Segelmast,sailing mast
+bildelement,Bildelement,Gewässer,body of water
+bildelement,Bildelement,Welle (Wasser),wave (water)
+bildelement,Bildelement,Stadtsilhouette,city silhouette
+bildelement,Bildelement,Stadt,city
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Meer,ocean
+bildelement,Bildelement,Bucht,bay
+bildelement,Bildelement,Kampanien,Campania
+bildelement,Bildelement,Küste,coast
+bildelement,Bildelement,Atrio del Cavallo (Vesuv),Atrio di Cavallo (Mount Vesuvius)
+bildelement,Bildelement,Ebene (Geografie),plain
+bildelement,Bildelement,Horizont,horizon
+bildelement,Bildelement,Bergrücken,mountain ridge
+bildelement,Bildelement,Landzunge,tongue of land
+bildelement,Bildelement,Rauch,smoke
+bildelement,Bildelement,Rauchwolke,cloud of smoke
+bildelement,Bildelement,Vulkanausbruch,volcanic eruption
+bildelement,Bildelement,Reflexion (Physik),reflection (light)
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Segelschiff,sailing ship
+bildelement,Bildelement,Vulkan,volcano
+bildelement,Bildelement,Asche,ash
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Haus,house
+assoziation,Assoziation,Explosion,explosion
+assoziation,Assoziation,Naturgewalt,force of nature
+assoziation,Assoziation,Naturkatastrophe,natural disaster
+assoziation,Assoziation,Pompeji,Pompeii
+assoziation,Assoziation,Vergänglichkeit,transience
+assoziation,Assoziation,Dämmerung,twilight
+assoziation,Assoziation,Erde,soil
+assoziation,Assoziation,Feuer,fire
+assoziation,Assoziation,Lava,lava
+assoziation,Assoziation,Lavastrom,stream of lava
+assoziation,Assoziation,Forschung,"study, research"
+assoziation,Assoziation,Geologe,geologist
+assoziation,Assoziation,Geologie,geology
+assoziation,Assoziation,Zerstörung,demolition
+assoziation,Assoziation,Fruchtbarkeit,fertility
+assoziation,Assoziation,Beobachtung,observation
+assoziation,Assoziation,Beobachter,observer (male)
+assoziation,Assoziation,Distanz (Geografie),distance
+assoziation,Assoziation,Naturschauspiel,natural spectacle
+atmosphäre,Atmosphäre,Erhabenheit,grandeur
+atmosphäre,Atmosphäre,Gefahr,danger
+atmosphäre,Atmosphäre,Schwere,heaviness
+atmosphäre,Atmosphäre,Unruhe,unrest
+emotion,Emotion,aufwühlend,churning
+emotion,Emotion,beängstigend,alarming
+emotion,Emotion,unheimlich,eerie
+emotion,Emotion,bedrückend,depressing
+
+Kategorie,Anzahl der Ergebnisse
+motiv,9
+bildelement,34
+assoziation,19
+atmosphäre,4
+emotion,4

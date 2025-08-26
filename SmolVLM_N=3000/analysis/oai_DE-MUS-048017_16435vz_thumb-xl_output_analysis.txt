@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white sketch of a person sitting on a chair. The person is sitting in a relaxed position with their legs crossed and their hands resting on their lap. The person is wearing a long-sleeved shirt and a pair of pants. The chair is a simple wooden chair with a back and four legs. The person is sitting in a room with a white background. The room is not very large, and there are no other objects in it. The person is looking at the viewer with a calm expression. The sketch is done in a realistic style, and the artist has used shading to create depth and texture. The image is signed by the artist in the lower right corner.
+
+Output:
+Summary:
+"the sketch is a black and white sketch of a person sitting on a chair . the person is wearing a long-sleeved shirt and a pair."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+calm
+
+**Elements of the Picture:**
+artist, calm expression, chair, detailed description, image, longsleeved shirt, no other objects, pair, person, realistic style, relaxed position, room, sketch, their hands, their lap, their legs, viewer, white background
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

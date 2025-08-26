@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a street scene. The drawing is done in a realistic style, with fine detail and shading. The image depicts a street scene with a church in the background. The church is large and imposing, with a tall steeple and a large facade. The church is surrounded by trees, which are depicted in great detail. The trees are tall and leafy, and they add to the sense of depth and atmosphere in the image. The street is lined with a fence, which is made of wood and is painted white. The street is empty, except for a few people and a horse-drawn carriage. The people are dressed in period clothing, and they are walking along the street. The horse-drawn carriage is also in period clothing, and it is being driven by a man. The image is set in a rural area, and the background is a clear sky with a few clouds. The image is drawn in a realistic style, and it captures the beauty of the rural landscape.
+
+Output:
+Summary:
+"the image depicts a street scene with a church in the background . the church is surrounded by trees, which are depicted in g."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, beauty, church, clear sky, detailed description, drawing, fence, few clouds, few people, fine detail, great detail, horsedrawn carriage, image, large facade, man, people, period clothing, realistic style, rural area, rural landscape, sense, street, street scene, tall steeple, trees
+
+**Keywords for Motive:**
+leafy, rural
+
+**Keywords for Association:**
+None
+
+----------------------------------------

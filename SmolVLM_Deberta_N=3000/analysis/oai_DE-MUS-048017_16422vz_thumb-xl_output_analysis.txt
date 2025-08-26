@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a cat and a child. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The child is depicted as a young girl with long hair, and she is looking down at the cat. The cat is sitting on the girl's shoulder, and it is looking up at her. The girl is wearing a dress, and she has a serene expression on her face. The cat is sitting on her shoulder, and it is looking up at her. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The background is a simple, neutral color, which helps to focus attention on the figures.
+
+Output:
+Summary:
+"child is depicted as a young girl with long hair . cat is sitting on the girl's shoulder, and it is looking up at her . drawi."
+
+**Keywords for Atmosphere:**
+neutral
+
+**Keywords for Emotion:**
+fine, neutral, serene
+
+**Elements of the Picture:**
+background, cat, child, detailed description, drawing, dress, figures, fine lines, girl, girls shoulder, her face, her shoulder, image, long hair, pencil drawing, realistic style, serene expression, young girl
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, simple, young
+
+----------------------------------------

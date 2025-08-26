@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of an archway with a tree in front of it. The drawing is done in a simple, sketchy style, with a few lines indicating the archway and the tree. The archway is arched at the top and has a rounded top. The tree is small and has a few branches. The drawing is done in black and white, with the lines being the main focus. The drawing is signed by the artist, Wolfgang, and dated 8th of August 1860.
+
+Output:
+Summary:
+"drawing of an archway with a tree in front of it . done in a simple, sketchy style . signed by the artist, and dated 8th of a."
+
+**Keywords for Atmosphere:**
+rounded, sketchy, white
+
+**Keywords for Emotion:**
+main
+
+**Elements of the Picture:**
+archway, artist, detailed description, drawing, few branches, few lines, image, lines, main focus, rounded top, top, tree
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, simple, small, white
+
+----------------------------------------

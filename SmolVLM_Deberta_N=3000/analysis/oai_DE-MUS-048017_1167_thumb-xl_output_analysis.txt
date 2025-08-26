@@ -1,0 +1,32 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a painting of the Virgin Mary and Child Jesus. The painting is done in a traditional style, with the figures depicted in a realistic manner. The Virgin Mary is shown seated on a throne, wearing a dark robe with a white veil over her head. She has a serene expression on her face and is looking down at the Christ Child. The Christ Child is depicted as a young boy, standing in front of the Virgin Mary. He is wearing a red robe and has a halo around his head. He is holding a small bird in his left hand and is looking up at the Virgin Mary.
+
+In the background, there are two angels. The angel on the left is depicted as a young boy with a halo around his head. He is wearing a white robe and has his hands raised in a gesture of praise. The angel on the right is depicted as a young girl with a halo around her head. She is wearing a white robe and has her hands raised in a gesture of prayer.
+
+The painting is framed by a gold border, which adds to the overall aesthetic of the piece. The background is plain, with no other details or decorations.
+
+The painting is likely intended to be a devotional piece, meant to inspire devotion and reverence for the Virgin Mary and Christ Jesus. The figures are depicted in a realistic manner, with attention to detail and shading, which suggests that the painting was created by a skilled artist.
+
+In summary, the image depicts a painting of the Virgin Mary and Christ Jesus, with two angels in the background. The figures are depicted in a traditional style, with the Virgin Mary seated on a throne and the Christ Child standing in front of her. The background is plain, with no other details or decorations. The painting is likely intended to be a devotional piece, meant to inspire devotion and reverence for the Virgin Mary and Christ Jesus.
+
+Output:
+Summary:
+"the image depicts a traditional painting of the Virgin Mary and Christ Jesus . the figures are depicted in a realistic manner."
+
+**Keywords for Atmosphere:**
+aesthetic, dark, plain, red, white
+
+**Keywords for Emotion:**
+devotional, overall, serene
+
+**Elements of the Picture:**
+angel, background, child jesus, christ child, christ jesus, dark robe, detailed description, devotional piece, figures, gesture, gold border, halo, her face, her hands, her head, his hands, his head, his left hand, image, left, no other details, painting, piece, realistic manner, red robe, right, serene expression, skilled artist, small bird, throne, traditional style, two angels, virgin mary, white robe, white veil, young boy, young girl
+
+**Keywords for Motive:**
+devotional
+
+**Keywords for Association:**
+detailed, left, realistic, red, skilled, small, traditional, white, young
+
+----------------------------------------

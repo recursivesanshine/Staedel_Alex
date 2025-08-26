@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a girl. The girl is standing and facing the left side of the image. She is wearing a dress with a pleated skirt and a scarf tied around her head. The girl has long hair and is looking down at her hands. The background of the image is plain and unadorned.
+
+Output:
+Summary:
+"pencil drawing of a girl . the girl is wearing a dress with a pleated skirt and a scarf tied around her head. the background."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+pleated
+
+**Elements of the Picture:**
+background, detailed description, dress, girl, her hands, her head, image, left side, long hair, pencil drawing, pleated skirt, scarf
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

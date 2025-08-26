@@ -1,0 +1,84 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Andachtsbild,devotional image
+motiv,Motivgattung,Heiligendarstellung,depiction of a saint
+motiv,Motivgattung,Historie,historical narration
+motiv,Motivgattung,Literarische Darstellung,literary representation
+motiv,Motiv,Gewalt,force
+motiv,Motiv,Antonius Abbas,Anthony the Great
+motiv,Motiv,Mann,man
+bildelement,Bildelement,Heiliger,saint
+bildelement,Bildelement,Halbglatze,bald patch
+bildelement,Bildelement,Mantel,"coat, cloak"
+bildelement,Bildelement,Knüppel,cudgel
+bildelement,Bildelement,Fels,rock
+bildelement,Bildelement,Mischwesen,hybrid
+bildelement,Bildelement,Chimäre,chimera
+bildelement,Bildelement,Stachel,spine
+bildelement,Bildelement,Klaue,talon
+bildelement,Bildelement,Maul,"mouth, jaws"
+bildelement,Bildelement,Huf,hoof
+bildelement,Bildelement,Horn (Tier),horn
+bildelement,Bildelement,Fell,pelt
+bildelement,Bildelement,Zunge (Tier),tongue (animal)
+bildelement,Bildelement,Vogelfeder,bird's feather
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Vollbart,full beard
+bildelement,Bildelement,Kutte,frock
+bildelement,Bildelement,Stock,storey
+bildelement,Bildelement,Beutelbuch,girdle book
+bildelement,Bildelement,Gestein,stone
+bildelement,Bildelement,Flosse,fin
+bildelement,Bildelement,Rüssel,proboscis
+bildelement,Bildelement,Kralle,claw
+bildelement,Bildelement,Flügel (Mythologie),wing (mythology)
+bildelement,Bildelement,Schnabel,beak
+bildelement,Bildelement,Schuppe,scale
+bildelement,Bildelement,Angriff,attack
+bildelement,Bildelement,Schwimmhaut,webbing
+bildelement,Bildelement,Gürtel,belt
+assoziation,Assoziation,Asket,ascetic
+assoziation,Assoziation,Wanderstock,hiking stick
+assoziation,Assoziation,Luft,air
+assoziation,Assoziation,Dämon,demon
+assoziation,Assoziation,Hexe,witch
+assoziation,Assoziation,Vogel Greif,griffin
+assoziation,Assoziation,Fisch,fish
+assoziation,Assoziation,Reptil,reptile
+assoziation,Assoziation,Gebirge,mountain range
+assoziation,Assoziation,Qual,torment
+assoziation,Assoziation,Schmerz,pain
+assoziation,Assoziation,Aggression,aggression
+assoziation,Assoziation,Vogel,bird
+assoziation,Assoziation,Mönch,monk
+assoziation,Assoziation,Einsiedler,hermit
+assoziation,Assoziation,Himmel,sky
+assoziation,Assoziation,Wolke,cloud
+assoziation,Assoziation,Ungeheuer,behemoth
+assoziation,Assoziation,Drache,dragon
+assoziation,Assoziation,Harpyie,Harpy
+assoziation,Assoziation,Echse,saurian
+assoziation,Assoziation,Drolerie,drollery
+assoziation,Assoziation,Versuchung,temptation
+assoziation,Assoziation,Folter,torture
+assoziation,Assoziation,Martyrium,martyrdom
+assoziation,Assoziation,Wut,rage
+atmosphäre,Atmosphäre,Beklemmung,oppression
+atmosphäre,Atmosphäre,Gefahr,danger
+atmosphäre,Atmosphäre,Leid,suffering
+atmosphäre,Atmosphäre,Schmerz,pain
+atmosphäre,Atmosphäre,Schwere,heaviness
+atmosphäre,Atmosphäre,Unruhe,unrest
+atmosphäre,Atmosphäre,Kontemplation,contemplation
+atmosphäre,Atmosphäre,Dramatik,drama
+emotion,Emotion,beängstigend,alarming
+emotion,Emotion,befremdend,disconcerting
+emotion,Emotion,aufwühlend,churning
+emotion,Emotion,bedrückend,depressing
+emotion,Emotion,unheimlich,eerie
+
+Kategorie,Anzahl der Ergebnisse
+motiv,7
+bildelement,30
+assoziation,26
+atmosphäre,8
+emotion,5

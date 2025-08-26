@@ -1,0 +1,61 @@
+Input:
+system
+You are a helpful assistant.
+user
+Give a detailed description of the image.
+assistant
+The image is a pencil sketch depicting two figures dressed in historical or traditional attire, likely from a specific cultural or regional context. Here is a detailed description:
+
+### **Overall Composition**
+- The drawing appears to be done in pencil on light-colored paper.
+- There are two human figures standing side by side, facing slightly towards each other but not directly interacting.
+
+---
+
+### **Figure 1 (Left)**
+- **Headwear**: Wears a flat, rounded cap that sits snugly on the head.
+- **Hair**: Short, neatly styled hair visible beneath the cap.
+- **Facial Features**: The face is drawn with minimal detail, showing only basic features like eyes and a nose.
+- **Clothing**:
+  - **Outer Garment**: A long, loose-fitting robe or tunic that reaches below the knees. It has a simple design with no elaborate patterns or embellishments.
+  - **Belt**: A belt is visible around the waist, holding the garment closed.
+  - **Pockets**: Small, triangular flaps or pockets are visible at the front of the garment.
+  - **Undergarment**: Appears to be a fitted shirt or vest underneath the robe.
+- **Legwear**: Long, baggy trousers that extend down to the ankles. The trousers have a slight flare near the bottom.
+- **Footwear**: Simple shoes or slippers, depicted as flat and functional.
+- **Pose**: Standing upright with one hand resting near the chest and the other hanging by the side.
+
+---
+
+### **Figure 2 (Right)**
+- **Headwear**: Wears a wide-brimmed hat, possibly made of straw or a similar material. The brim is broad and extends outward.
+- **Hair**: Short hair is visible beneath the hat.
+- **Facial Features**: Similar to Figure 1, the face is minimally detailed.
+- **Clothing**:
+  - **Outer Garment**: A shorter, knee-length tunic or robe. The garment is loose and simple, with a straight hemline.
+  - **Belt**: A thin belt is visible around the waist.
+  - **Undergarment**: Appears to be a fitted shirt or vest underneath the tunic.
+- **Legwear**: No distinct legwear is visible; the lower body appears bare or covered by very short pants.
+- **Footwear**: Simple, flat shoes or sandals.
+- **Pose**: Standing upright with hands resting near the sides of the
+
+Output:
+Summary:
+"the image is a pencil sketch depicting two figures dressed in historical or traditional attire . there are two human figures."
+
+**Keywords for Atmosphere:**
+baggy, bare, flat, light, low, rounded, slight, straight
+
+**Keywords for Emotion:**
+elaborate, helpful, historical, loose, short, visible
+
+**Elements of the Picture:**
+ankles, belt, bottom, brim, cap, chest, clothing, detailed description, drawing, face, figure, fitted shirt, footwear, front, garment, hair, hat, head, helpful assistant, image, knees, legwear, lightcolored paper, lower body, minimal detail, no distinct legwear, no elaborate patterns, nose, one hand, only basic features, outer garment, overall composition, pencil sketch, pockets, pose, robe, short hair, side, sides, similar material, simple design, simple shoes, slight flare, small triangular flaps, straight hemline, thin belt, trousers, tunic, two figures, two human figures, undergarment, very short pants, waist, widebrimmed hat
+
+**Keywords for Motive:**
+upright
+
+**Keywords for Association:**
+basic, broad, colored, cultural, detailed, distinct, functional, human, outer, regional, similar, simple, small, thin, traditional
+
+----------------------------------------

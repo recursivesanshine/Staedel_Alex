@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a man wearing a hat and holding a stick. The man is standing on a step and leaning against a wall. The man is wearing a long coat and a shirt. The man is holding a stick in his left hand and a hat in his right hand. The man is standing on a step and leaning against a wall. The man is wearing a long coat and a shirt. The man is holding a stick in his left hand and a hat in his right hand.
+
+Output:
+Summary:
+"the image is a pencil drawing of a man wearing a hat and holding a stick . the man is standing on a step and leaning against."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+right
+
+**Elements of the Picture:**
+detailed description, hat, his left hand, his right hand, image, long coat, man, pencil drawing, shirt, step, stick, wall
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, left
+
+----------------------------------------

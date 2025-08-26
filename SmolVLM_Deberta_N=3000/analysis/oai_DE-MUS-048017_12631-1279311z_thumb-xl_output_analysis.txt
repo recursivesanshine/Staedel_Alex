@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a triptych, consisting of three individual panels. Each panel features a detailed pencil drawing of a building. The drawings are all in a similar style, with a focus on architectural details and the overall structure of the buildings. The first panel shows a tall, narrow building with a peaked roof and a small window on the right side. The second panel depicts a more elaborate building with a large, arched doorway and a tall, narrow window on the left side. The third panel features a building with a large, arched doorway and a tall, narrow window on the right side. The drawings are all done in a realistic style, with fine attention to detail. The artist has used shading to create depth and dimension in the buildings, and the overall composition of each panel is well-balanced and visually pleasing. The drawings are all signed by the artist, with the first panel signed "Alonso, 1616" and the second panel signed "Alonso, 1616" and the third panel signed "Alonso, 1616". The drawings are all mounted on a light-colored backing, which is slightly textured and has a few small marks and stains.
+
+Output:
+Summary:
+"the image is a triptych, consisting of three individual panels . each panel features a detailed pencil drawing of a building."
+
+**Keywords for Atmosphere:**
+arched, balanced, light
+
+**Keywords for Emotion:**
+elaborate, fine, individual, large, overall, peaked, pleasing, right
+
+**Elements of the Picture:**
+architectural details, artist, building, buildings, detailed description, drawings, each panel, fine attention, first panel, focus, image, left side, lightcolored backing, overall composition, overall structure, peaked roof, realistic style, right side, second panel, similar style, small window, third panel, three individual panels, triptych
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+architectural, colored, detailed, left, narrow, realistic, second, similar, small, tall
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of an old man. The drawing is signed by the artist, "Sigismund Schlumberger". The drawing is dated 197.
+
+Output:
+Summary:
+"the image is a black and white drawing of an old man . the drawing is signed by the artist, "sigismund Schlumberger"."
+
+**Keywords for Atmosphere:**
+white
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, detailed description, drawing, image, old man, sigismund schlumberger
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, white
+
+----------------------------------------

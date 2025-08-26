@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a painting. The painting depicts a scene with two human figures. The first figure is standing on the right side of the painting. The figure is wearing a red robe and has a halo above its head. The figure is looking at the second figure, which is kneeling on the ground. The second figure is wearing a white robe and is holding a plate with a small white object on it. The background of the painting is a landscape with a mountain and a body of water. The painting is done in a realistic style, with fine detail and shading.
+
+Output:
+Summary:
+"the painting depicts a scene with two human figures . the painting is done in a realistic style, with fine detail and shading."
+
+**Keywords for Atmosphere:**
+red, white
+
+**Keywords for Emotion:**
+fine, right
+
+**Elements of the Picture:**
+background, body, detailed description, figure, fine detail, first figure, ground, halo, image, its head, landscape, mountain, painting, plate, realistic style, red robe, right side, scene, second figure, two human figures, white robe
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, human, realistic, red, second, small, white
+
+----------------------------------------

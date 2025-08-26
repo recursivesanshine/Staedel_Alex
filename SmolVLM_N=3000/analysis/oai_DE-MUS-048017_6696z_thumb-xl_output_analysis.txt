@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a sketch of a horse running. The horse is drawn in a simple, sketchy style, with a few lines indicating the horse's body and legs. The horse is running with its legs outstretched, suggesting a sense of movement and energy. The background is plain, with no other details or objects present. The horse is facing the right side of the image, and its head is turned slightly to the left, giving it a dynamic and engaging appearance. The horse's body is elongated, with its legs spread wide, indicating a sense of speed and agility. The horse's tail is flowing behind it, adding to the sense of movement and grace. The image captures the essence of a horse in motion, with its powerful stride and dynamic form.
+
+Output:
+Summary:
+"horse is drawn in a simple, sketchy style, with a few lines indicating the horse's body and legs . horse is running with its."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, detailed description, essence, few lines, horse, horses body, horses tail, image, its head, its legs, left, no other details, right side, sense, sketch
+
+**Keywords for Motive:**
+dynamic, powerful, present
+
+**Keywords for Association:**
+None
+
+----------------------------------------

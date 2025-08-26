@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a church. The church has a steeply pitched roof and a large cross on top. The church is surrounded by trees and there is a small building to the left of the church.
+
+Output:
+Summary:
+"the image is a pencil drawing of a church . the church has a steeply pitched roof and a large cross on top ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+large
+
+**Elements of the Picture:**
+church, detailed description, image, large cross, left, pencil drawing, small building
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, small
+
+----------------------------------------

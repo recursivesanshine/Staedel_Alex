@@ -1,0 +1,43 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a drawing of a person, likely a child, done in a sketchy style. The drawing is primarily in black and white, with some light shading to indicate depth and form. The person is depicted standing, facing the viewer, with a cheerful expression on their face. They are wearing a hat, a shirt, and shorts. The person's hair is short and curly, and they have a small smile on their face.
+
+The drawing is set against a neutral background, which could be a wall or a piece of paper. There are no other objects or elements in the drawing, which makes the person the sole focus. The drawing is not overly detailed, but it captures the essence of the person's appearance and expression.
+
+The drawing is signed in the upper right corner, with the letters "W.B." The signature is in a cursive script, which suggests that the artist was likely the person who created the drawing. The signature is small and unobtrusive, but it adds a personal touch to the piece.
+
+The drawing is not dated, so it is unclear when it was created. However, the style and medium suggest that it was likely created in the 19th or early 20th century.
+
+In summary, the image is a simple yet expressive drawing of a person, likely a child, done in a sketchy style. The person is depicted standing, facing the viewer, with a cheerful expression on their face. They are wearing a hat, a shirt, and shorts. The drawing is set against a neutral background, and the artist has used light shading to indicate depth and form. The drawing is not overly detailed, but it captures the essence of the person's appearance and expression. The drawing is signed in the upper right corner, with the letters "W.B." The signature is in a cursive script, which suggests that the artist was likely the person who created the drawing. The signature is small and unobtrusive, but it adds a personal touch to the piece.
+
+Given the description, if someone were to ask questions about the image, they could be answered as follows:
+
+**What is the drawing depicting?**
+The drawing depicts a person, likely a child, standing and facing the viewer.
+
+**What is the person wearing?**
+The person is wearing a hat, a shirt, and shorts.
+
+**What is the background of the drawing?**
+The background of the
+
+Output:
+Summary:
+"image depicts a drawing of a person, likely a child, done in a sketchy style . the person is depicted standing, facing the vi."
+
+**Keywords for Atmosphere:**
+curly, neutral, sketchy, unobtrusive, white
+
+**Keywords for Emotion:**
+cheerful, early, expressive, likely, neutral, personal, right, short, sole, unclear
+
+**Elements of the Picture:**
+artist, background, cheerful expression, cursive script, description, detailed description, drawing, drawing depicting, essence, hat, image, letters wb, light shading, likely a child, neutral background, no other objects, person, personal touch, persons appearance, persons hair, piece, shirt, signature, sketchy style, small smile, some light, style, their face, viewer, wall
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, cursive, detailed, simple, small, white
+
+----------------------------------------

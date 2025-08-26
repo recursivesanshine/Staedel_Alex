@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of an animal lying on its back. The animal is drawn in a realistic style, with detailed anatomy and musculature. The animal is positioned in a way that suggests it is in a state of rest or relaxation. The animal's legs are splayed out in a way that suggests it is comfortable. The animal's head is turned to the side, and its eyes are closed. The animal's fur is short and smooth. The background of the drawing is a light brown color, which suggests that the animal is lying on a surface that is not visible in the drawing. The drawing is done in a realistic style, with fine lines and shading that suggest the animal's fur and musculature. The drawing is signed by the artist, "F.B. Britton 1761".
+
+Output:
+Summary:
+"the animal is drawn in a realistic style, with detailed anatomy and musculature . the drawing is signed by the artist, "F.B."
+
+**Keywords for Atmosphere:**
+brown, comfortable, light, smooth
+
+**Keywords for Emotion:**
+comfortable, fine, short, visible
+
+**Elements of the Picture:**
+animal, animals fur, animals head, animals legs, artist, background, detailed anatomy, detailed description, drawing, fine lines, image, its back, its eyes, realistic style, side, state, surface, way
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+brown, detailed, realistic
+
+----------------------------------------

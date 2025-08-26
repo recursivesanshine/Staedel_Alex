@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a building. The drawing is done in a simple, sketchy style, with a few details and shading. The building is drawn in a classical style, with a large, rectangular base and a steeply pitched roof. The building has a large door and a large window on the front, and there is a smaller window on the side. The roof is steeply pitched and has a chimney. The drawing is done in a light, sketchy style, with a few details and shading. The drawing is signed and dated in the lower right corner. The signature is illegible, but the date is 1875.
+
+Output:
+Summary:
+"the drawing is done in a simple, sketchy style, with a few details and shading . the building has a large, rectangular base a."
+
+**Keywords for Atmosphere:**
+light, low, sketchy
+
+**Keywords for Emotion:**
+illegible, large, right
+
+**Elements of the Picture:**
+building, chimney, classical style, date, detailed description, drawing, few details, front, image, large door, large window, pencil drawing, roof, side, signature, smaller window
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+classical, detailed, illegible, rectangular, simple, small
+
+----------------------------------------

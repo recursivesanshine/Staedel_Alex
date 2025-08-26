@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white print of a woman in a room. The woman is depicted in a simplistic style, with a focus on her facial expression and body language. She is shown from the waist up, with her arms resting on a surface in front of her. Her hair is long and flowing, and she is wearing a simple dress. The background of the image is a room, with a window and a door visible. The window is depicted with a simple frame, and the door is shown with a simple handle. The room is sparsely decorated, with no other objects or furniture visible. The image is framed with a white border, and the artist's signature is visible in the lower right corner. The signature reads "Handbuch" and is written in a simple, handwritten font. The image is a minimalist representation of a woman in a room, with a focus on the simplicity of the lines and shapes used to depict the woman and the room.
+
+Output:
+Summary:
+"the image is a black and white print of a woman in a room . the woman is depicted from the waist up, with her arms resting on."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+facial
+
+**Elements of the Picture:**
+artists signature, background, body language, detailed description, door, focus, her arms, her facial expression, her hair, image, lines, minimalist representation, no other objects, room, signature, simple dress, simple frame, simple handle, simplicity, simplistic style, surface, waist, white border, window, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

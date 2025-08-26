@@ -1,0 +1,48 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a sketch of a scene, likely depicting a biblical or religious event. The sketch is drawn in a simple, sketchy style, with a few notable elements.
+
+**Foreground:**
+1. **People:**
+   - **Central Figure:** A person lying on a bed, possibly a patient or a deceased individual.
+   - **Surrounding Individuals:** There are several people standing around the bed, possibly family members, friends, or medical personnel.
+   - **Additional Figures:** There are two figures on the left side of the bed, one of whom is holding a bowl or container, possibly a medical instrument or a religious offering.
+
+2. **Background:**
+   - **Wall:** There is a wall behind the bed, which might be part of a hospital or a religious structure.
+   - **Objects:** There are a few objects on the wall, including a statue or a painting, which could be religious iconography.
+   - **Additional Figures:** There are two figures on the right side of the bed, one of whom is holding a book or a scroll, which might be a religious text or a medical document.
+
+**Additional Elements:**
+- **Scenery:** The background includes a few trees or plants, suggesting a natural setting.
+- **Text:** There is a small text in the bottom right corner of the image, possibly indicating the artist's name or the date of creation.
+
+**Analysis:**
+The sketch captures a moment of grief or mourning, likely following a significant event, such as a death or a medical procedure. The central figure on the bed is likely in a state of deep sadness or despair, while the surrounding figures are likely in a state of grief or support. The presence of religious iconography and the use of a natural setting suggest a religious or spiritual context.
+
+**Chain of Thought (CoT):**
+1. **Observation:** The sketch is drawn in a simple, sketchy style, typical of many religious or historical artworks.
+2. **Identification:** The central figure on the bed is likely a patient or a deceased individual, as indicated by their position and the presence of medical instruments or religious symbols.
+3. **Contextual Analysis:** The surrounding figures are likely family members or friends, providing support and comfort to the patient.
+4. **Historical Context:** The use of religious iconography and the natural setting suggests a religious or spiritual context, possibly a biblical or religious event.
+
+Output:
+Summary:
+"sketch captures a moment of grief or mourning, likely following a significant event . the central figure on the bed is likely."
+
+**Keywords for Atmosphere:**
+natural, sketchy
+
+**Keywords for Emotion:**
+additional, deceased, deep, historical, likely, right
+
+**Elements of the Picture:**
+2 background, 2 identification, 3 contextual analysis, 4 historical context, additional elements, additional figures, artists name, background, bed, book, bowl, central figure, date, death, deceased individual, deep sadness, detailed description, few objects, few trees, hospital, image, left side, likely family members, medical document, medical instruments, medical personnel, medical procedure, moment, natural setting, objects, painting, patient, person, possibly a patient, possibly family members, presence, religious iconography, religious structure, religious symbols, religious text, right side, scene, scroll, several people, significant event, sketch, small text, state, statue, surrounding figures, surrounding individuals, their position, two figures, use, wall
+
+**Keywords for Motive:**
+religious
+
+**Keywords for Association:**
+biblical, central, detailed, left, medical, significant, simple, small, typical
+
+----------------------------------------

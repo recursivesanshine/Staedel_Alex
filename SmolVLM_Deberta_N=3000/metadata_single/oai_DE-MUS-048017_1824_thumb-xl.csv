@@ -1,0 +1,91 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Porträt,portrait
+motiv,Motiv,Margarete Stralenberg,Margarete Stralenberg
+motiv,Motiv,Frau,woman
+bildelement,Bildelement,Stehende,standing woman (standing people)
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Hüftbild,half-length portrait
+bildelement,Bildelement,Dreiviertelprofil,three-quarter profile
+bildelement,Bildelement,Physiognomie,physiognomy
+bildelement,Bildelement,Blickführung,guiding of one's gaze
+bildelement,Bildelement,Inkarnat,flesh colour
+bildelement,Bildelement,Goldschmuck,gold jewellery
+bildelement,Bildelement,Edelstein,gem
+bildelement,Bildelement,Ring (Schmuck),ring
+bildelement,Bildelement,Nelke,carnation
+bildelement,Bildelement,Blumenstrauß,bouquet
+bildelement,Bildelement,Stickerei,embroidery
+bildelement,Bildelement,Ornament,ornament
+bildelement,Bildelement,Perlenkette,pearl necklace
+bildelement,Bildelement,Goldkette,gold chain
+bildelement,Bildelement,Halskette,necklace
+bildelement,Bildelement,Kette (Schmuck),chain (jewellery)
+bildelement,Bildelement,Knopf,button
+bildelement,Bildelement,Perle,pearl
+bildelement,Bildelement,Stehkragen,stand-up collar
+bildelement,Bildelement,Kleid,dress
+bildelement,Bildelement,Schulterkragen,shoulder cape
+bildelement,Bildelement,Hemd,shirt
+bildelement,Bildelement,Goldstickerei,gold embroidery
+bildelement,Bildelement,Haube (Kopfbedeckung),bonnet
+bildelement,Bildelement,Schleier,veil
+bildelement,Bildelement,Fransensaum,fringed hem
+bildelement,Bildelement,Kopftuch,headscarf
+bildelement,Bildelement,Borte,edging
+bildelement,Bildelement,Vordergrund,foreground
+bildelement,Bildelement,Hintergrund,background
+bildelement,Bildelement,Flusslandschaft,riverscape
+bildelement,Bildelement,Fluss,river
+bildelement,Bildelement,Flusslauf,watercourse
+bildelement,Bildelement,Flussgabelung,fork in a river
+bildelement,Bildelement,Fels,rock
+bildelement,Bildelement,Insel,island
+bildelement,Bildelement,Weg,route
+bildelement,Bildelement,Gestein,stone
+bildelement,Bildelement,Torbogen,archway
+bildelement,Bildelement,Steinbrücke,stone bridge
+bildelement,Bildelement,Wiese,meadow
+bildelement,Bildelement,Badende,bather (female)
+bildelement,Bildelement,Badender,bather (male)
+bildelement,Bildelement,Nacktheit,nudity
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Buschwerk,shrubbery
+bildelement,Bildelement,Pferd,horse
+bildelement,Bildelement,Reiter,horseman
+bildelement,Bildelement,Pflug,plough
+bildelement,Bildelement,Feld,field
+bildelement,Bildelement,Wald,forest
+bildelement,Bildelement,Gebirgszug,mountain chain
+bildelement,Bildelement,Berglandschaft,mountain landscape
+bildelement,Bildelement,Berg,mountain
+bildelement,Bildelement,Gebirge,mountain range
+bildelement,Bildelement,Schnee,snow
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Horizont,horizon
+bildelement,Bildelement,Weide,pasture
+bildelement,Bildelement,Schafherde,herd of sheep
+bildelement,Bildelement,Schaf,sheep
+bildelement,Bildelement,Bauernhaus,farmhouse
+bildelement,Bildelement,Weidezaun,pasture fence
+bildelement,Bildelement,Bauer,"peasant, farmer (male)"
+bildelement,Bildelement,Abhang,slope
+bildelement,Bildelement,Haus,house
+bildelement,Bildelement,Kahn,rowing boat
+bildelement,Bildelement,Boot,boat
+bildelement,Bildelement,Ferne,far distance
+bildelement,Bildelement,Luftperspektive,aerial view
+bildelement,Bildelement,Perspektive,perspective
+bildelement,Bildelement,Ufer,shore
+assoziation,Assoziation,Allianzbildnis,alliance portrait
+assoziation,Assoziation,Ehefrau,wife
+assoziation,Assoziation,Hochzeit,wedding
+assoziation,Assoziation,Hörnerhaube,horned headdress
+assoziation,Assoziation,Repräsentationsbild,representational picture
+assoziation,Assoziation,Repräsentation,social image
+
+Kategorie,Anzahl der Ergebnisse
+motiv,3
+bildelement,74
+assoziation,6
+atmosphäre,0
+emotion,0

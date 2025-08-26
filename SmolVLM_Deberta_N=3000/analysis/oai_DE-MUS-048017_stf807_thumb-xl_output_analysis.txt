@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white photograph of a building with a balcony and a fence. The building is tall and has many windows. The balcony is made of stone and has a railing. The fence is made of metal and has a decorative design. The building is reflected in the water below.
+
+Output:
+Summary:
+"the image is a black and white photograph of a building with a balcony and a fence . the building is tall and has many window."
+
+**Keywords for Atmosphere:**
+white
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+balcony, building, decorative design, detailed description, fence, image, many windows, railing, water
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, decorative, detailed, tall, white
+
+----------------------------------------

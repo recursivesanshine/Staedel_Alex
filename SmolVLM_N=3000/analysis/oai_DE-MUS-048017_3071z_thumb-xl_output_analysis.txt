@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a house with trees and water. The house is large and has many windows and chimneys. The trees are tall and leafy, and the water is calm and still. The drawing is done in a realistic style, and the artist has used shading to create depth and texture. The image is peaceful and serene, and it evokes a sense of calm and tranquility.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, and the artist has used shading to create depth and texture . the image is peaceful."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, detailed description, drawing, house, image, many windows, realistic style, sense, trees, water
+
+**Keywords for Motive:**
+leafy
+
+**Keywords for Association:**
+None
+
+----------------------------------------

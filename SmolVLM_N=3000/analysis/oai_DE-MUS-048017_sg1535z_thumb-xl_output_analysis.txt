@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a sketch of two people. The person on the left is sitting on a chair and the person on the right is standing and holding the head of the person on the left.
+
+Output:
+Summary:
+"user:imageGive a detailed description of the image . image is a sketch of two people . the person on the left is sitting on a."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+chair, detailed description, head, image, left, person, right, sketch, two people
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

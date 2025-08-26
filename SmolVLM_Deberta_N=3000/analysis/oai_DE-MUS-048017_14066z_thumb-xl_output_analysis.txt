@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of three people in a scene. The drawing is done in a sketchy style, with loose lines and a focus on the overall composition rather than the details of the figures. The people are arranged in a triangular formation, with the central figure, who is taller than the other two, positioned slightly behind them. The central figure is wearing a cape and a hat, and has a large, exaggeratedly expressive face. The person to the left is wearing a dress and has a smaller, more subdued face. The person to the right is also wearing a cape and has a large, exaggeratedly expressive face. The background is a simple, neutral color, with no other details or objects present. The drawing is done in a realistic style, with attention to the anatomy and proportions of the figures. The figures are depicted in a three-dimensional space, with the central figure appearing to be slightly in front of the other two. The drawing captures the dynamic and expressive nature of the figures, with the central figure's exaggerated features and the other two figures' more subdued expressions creating a sense of tension and movement. The drawing is likely intended to be a representation of a scene from a play or a story, with the figures engaged in a conversation or interaction.
+
+Output:
+Summary:
+"the drawing is done in a sketchy style, with loose lines and a focus on the overall composition rather than the details of th."
+
+**Keywords for Atmosphere:**
+neutral, present, sketchy, subdued
+
+**Keywords for Emotion:**
+exaggerated, expressive, large, loose, neutral, overall, small, subdued
+
+**Elements of the Picture:**
+anatomy, background, cape, central figure, conversation, detailed description, details, drawing, dress, figures, focus, hat, image, left, loose lines, no other details, overall composition, pencil drawing, people, person, play, realistic style, representation, right, scene, sense, sketchy style, story, three people, threedimensional space, triangular formation
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+central, detailed, dimensional, dynamic, realistic, simple, tall
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of three different objects. The top object is a sarcophagus with a cross on the top and the words "HIC VIMV" on the left side. The middle object is a sarcophagus with a cross on the top and the words "VIRATIS SERVI" on the left side. The bottom object is a sarcophagus with a cross on the top and the words "PISCUPVS" on the left side.
+
+Output:
+Summary:
+"pencil drawing of three different objects . top object is a sarcophagus with a cross on the top and the words "HIC VIMV" on t."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+bottom object, cross, detailed description, hic vimv, image, left side, middle object, pencil drawing, sarcophagus, three different objects, top, top object, viratis servi, words
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, different, left
+
+----------------------------------------

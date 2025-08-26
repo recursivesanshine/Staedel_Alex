@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman and a child. The woman is sitting on a chair and has a halo above her head. The child is sitting on her lap and is reaching out to her. The drawing is done in a realistic style and the figures are well-proportioned. The background is plain and unadorned. The drawing is signed "945" in the lower right corner.
+
+Output:
+Summary:
+"the image is a pencil drawing of a woman and a child . the woman is sitting on a chair and has a halo above her head ."
+
+**Keywords for Atmosphere:**
+low, plain, unadorned
+
+**Keywords for Emotion:**
+right
+
+**Elements of the Picture:**
+background, chair, child, detailed description, drawing, figures, halo, her head, her lap, image, pencil drawing, realistic style, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic
+
+----------------------------------------

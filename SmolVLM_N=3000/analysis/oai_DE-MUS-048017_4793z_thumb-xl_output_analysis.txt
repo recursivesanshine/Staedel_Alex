@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a landscape. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The image depicts a scene of a mountainous landscape with a river running through it. The river is depicted in the foreground, with a small waterfall and a rocky bank. The mountains are in the background, with a few trees and shrubs scattered around them. The sky is depicted as a light grey, with a few clouds. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The image is signed by the artist, "M. 4193."
+
+Output:
+Summary:
+"the image depicts a mountainous landscape with a river running through it . the drawing is done in a realistic style, with fi."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, detailed description, drawing, few clouds, few trees, fine lines, foreground, image, landscape, light grey, mountainous landscape, mountains, pencil drawing, realistic style, river, rocky bank, scene, sky, small waterfall
+
+**Keywords for Motive:**
+rocky
+
+**Keywords for Association:**
+None
+
+----------------------------------------

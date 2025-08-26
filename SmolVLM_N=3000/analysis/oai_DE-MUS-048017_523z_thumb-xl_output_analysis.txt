@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a framed drawing of a man in a robe, with the name Francesco Mazzuoli at the bottom.
+
+Output:
+Summary:
+"user:imageGive a detailed description of the image . image is a drawing of a man in a robe, with the name francesco mazzuoli."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+bottom, detailed description, framed drawing, francesco mazzuoli, image, man, name, robe
+
+**Keywords for Motive:**
+framed
+
+**Keywords for Association:**
+None
+
+----------------------------------------

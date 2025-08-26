@@ -1,0 +1,36 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a piece of paper with a simple drawing of a person. The drawing is done in black ink and is quite minimalistic. The person depicted is standing and is wearing a hat. The person's head is round and has a small, simple face with a small nose and closed eyes. The person's body is also quite simple, with a round torso and two arms and legs. The person is wearing a long coat that covers their body. The person's legs are slightly bent, and their arms are hanging at their sides. The person is standing on a flat surface, which is likely the ground.
+
+The drawing is done in a simple, cartoonish style. The lines are not very detailed, and the person's features are not very expressive. The person's hat is a simple, round shape, and the person's coat is a simple, long shape. The person's legs and arms are also quite simple, with no shading or details.
+
+The paper is old and worn, with some stains and marks on it. The paper is not very thick, and it is slightly yellowed. The paper is not very large, and it is not very wide. The paper is not very tall, and it is not very tall.
+
+The image is a simple drawing of a person. The person is standing and is wearing a hat. The person's head is round and has a small, simple face with a small nose and closed eyes. The person's body is also quite simple, with a round torso and two arms and legs. The person is wearing a long coat that covers their body. The person's legs are slightly bent, and their arms are hanging at their sides. The person is standing on a flat surface, which is likely the ground.
+
+The drawing is done in a simple, cartoonish style. The lines are not very detailed, and the person's features are not very expressive. The person's hat is a simple, round shape, and the person's coat is a simple, long shape. The person's legs and arms are also quite simple, with no shading or details.
+
+The paper is old and worn, with some stains and marks on it. The paper is not very thick, and it is slightly yellowed. The paper is not very large, and it is not very wide. The paper is not very tall, and it is not very tall.
+
+The image is a simple drawing of a person
+
+Output:
+Summary:
+"image depicts a piece of paper with a simple drawing of a person . the drawing is done in black ink and is quite minimalistic."
+
+**Keywords for Atmosphere:**
+flat
+
+**Keywords for Emotion:**
+closed, expressive, large, likely, simple, small
+
+**Elements of the Picture:**
+black ink, closed eyes, detailed description, drawing, flat surface, ground, hat, image, lines, long coat, no shading, paper, person, persons body, persons coat, persons features, persons hat, persons head, persons legs, piece, round torso, simple drawing, small nose, some stains, their arms, their body, their sides, two arms
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+bent, black, cartoonish, detailed, minimalistic, round, simple, small, tall, thick, worn
+
+----------------------------------------

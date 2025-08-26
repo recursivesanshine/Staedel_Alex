@@ -1,0 +1,35 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Landschaft,landscape
+motiv,Motivgattung,Architektur,architecture
+motiv,Motiv,Ruine,ruin
+motiv,Motiv,Baum,tree
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Hügel,hill
+bildelement,Bildelement,Torbogen,archway
+bildelement,Bildelement,Strauch,shrub
+bildelement,Bildelement,Anhöhe,rise
+assoziation,Assoziation,Renaissance,Renaissance
+assoziation,Assoziation,Naturstudium,nature study
+assoziation,Assoziation,Unfertigkeit,incompleteness
+assoziation,Assoziation,Schnelligkeit,rapidity
+assoziation,Assoziation,en plein air,en plein air
+assoziation,Assoziation,Italien,Italy
+assoziation,Assoziation,Spontanität,spontaneity
+assoziation,Assoziation,Bildausschnitt,image detail
+assoziation,Assoziation,Andeutung,hint
+assoziation,Assoziation,Verfall,dilapidation
+assoziation,Assoziation,Skizze,sketch
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Erhabenheit,grandeur
+atmosphäre,Atmosphäre,Nüchternheit,sobriety
+atmosphäre,Atmosphäre,Leichtigkeit,ease
+emotion,Emotion,melancholisch,melancholic 
+emotion,Emotion,unbeschwert,carefree
+emotion,Emotion,sehnsüchtig,longing
+
+Kategorie,Anzahl der Ergebnisse
+motiv,4
+bildelement,5
+assoziation,11
+atmosphäre,4
+emotion,3

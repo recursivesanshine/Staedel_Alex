@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a stormy beach scene. The foreground shows a group of people standing near a boat in the water. The boat is being pulled by two men, one of whom is wearing a hat. The boat is being pulled towards a large building, which is located on the beach. The building is a large, rectangular structure with a tower on top. The tower has a conical roof and is topped with a flag. The building is surrounded by a fence. In the background, there are several other boats on the beach. The sky is cloudy and there are dark clouds in the background.
+
+Output:
+Summary:
+"black and white drawing of a stormy beach scene . the foreground shows a group of people standing near a boat in the water ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, beach, boat, building, conical roof, dark clouds, detailed description, fence, flag, foreground, group, hat, image, large building, several other boats, sky, tower, two men, water
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

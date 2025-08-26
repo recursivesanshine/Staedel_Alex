@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image displays two drawings on a beige background. The drawings are both in black and white, and they depict different scenes. The top drawing shows a castle or a large building with trees and a large body of water in the background. The bottom drawing shows a tree with a small structure or bench in front of it. The drawings are simple and appear to be done in a sketchy style. The drawings are not very detailed, but they capture the essence of the scenes they depict.
+
+Output:
+Summary:
+"the image displays two drawings on a beige background . the drawings are simple and appear to be done in a sketchy style . th."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, beige background, bottom drawing, castle, detailed description, different scenes, drawings, essence, image, large body, large building, scenes, sketchy style, small structure, top drawing, tree, two drawings
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

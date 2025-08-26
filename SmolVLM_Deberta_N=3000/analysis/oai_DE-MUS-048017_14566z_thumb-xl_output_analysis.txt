@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman kneeling on the ground. The woman is wearing a long dress and has her arms raised in the air. The drawing is done in a realistic style, and the artist has used shading to create depth and dimension. The woman's face is serene, and she appears to be in a state of contemplation or meditation. The background is a light color, and there are no other objects or details in the image.
+
+Output:
+Summary:
+"the image is a pencil drawing of a woman kneeling on the ground . the woman is wearing a long dress and has her arms raised i."
+
+**Keywords for Atmosphere:**
+light, serene
+
+**Keywords for Emotion:**
+serene
+
+**Elements of the Picture:**
+air, artist, background, detailed description, drawing, ground, her arms, image, light color, long dress, no other objects, pencil drawing, realistic style, state, woman, womans face
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic
+
+----------------------------------------

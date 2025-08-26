@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The painting is of a girl holding flowers.
+
+Output:
+Summary:
+"user:imageGive a detailed description of the image . assistant: the painting is of a girl holding flowers . description: a pi."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+detailed description, girl, image, painting
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

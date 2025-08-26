@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image displays a pencil drawing of a house. The drawing is done in a simple, sketchy style, with a focus on the outline of the house and its features. The house is depicted with a triangular roof, a rectangular body, and a small, square window on the front. The drawing is done in a light, sketchy style, with a few details such as the window and the chimney clearly visible. The drawing is signed by the artist, "Audenren 4 May 1885," indicating the date and the artist's name. The drawing is placed on a textured background, which adds to the overall aesthetic of the image.
+
+Output:
+Summary:
+"the drawing displays a pencil drawing of a house . the house is depicted with a triangular roof, a rectangular body, and a sm."
+
+**Keywords for Atmosphere:**
+aesthetic, light, sketchy
+
+**Keywords for Emotion:**
+overall, visible
+
+**Elements of the Picture:**
+artist, artists name, chimney, date, detailed description, drawing, few details, focus, front, house, image, its features, outline, pencil drawing, rectangular body, textured background, triangular roof, window
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, rectangular, simple, small, square, textured
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman's arm and shoulder. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The woman's arm is depicted in three different positions, each showing a different angle and detail of the arm. The first position shows the arm from the elbow down, with the hand resting on the woman's hip. The second position shows the arm from the shoulder down, with the hand extended towards the viewer. The third position shows the arm from the shoulder up, with the hand resting on the woman's shoulder. The drawing is done in a light, sketchy style, with the lines varying in thickness and darkness to create a sense of depth and texture. The background is a light beige color, which helps to make the drawing stand out. The drawing is signed by the artist in the lower right corner, but the signature is not legible in the image.
+
+Output:
+Summary:
+"pencil drawing of a woman's arm and shoulder . drawing is done in a realistic style, with fine lines and shading . signed by."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+arm, artist, background, detailed description, different angle, drawing, elbow, fine lines, first position, hand, image, lines, pencil drawing, realistic style, second position, sense, shoulder, signature, third position, three different positions, viewer, womans arm, womans hip, womans shoulder
+
+**Keywords for Motive:**
+legible
+
+**Keywords for Association:**
+None
+
+----------------------------------------

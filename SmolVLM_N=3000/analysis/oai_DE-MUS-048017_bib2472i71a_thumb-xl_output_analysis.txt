@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a cityscape. The drawing is done in a realistic style, with fine lines and shading to create depth and detail. The city is depicted as a series of buildings, with a few trees and other natural elements. The buildings are mostly two or three stories tall, with some of them having towers or spires. The drawing is done in a perspective view, with the buildings receding into the distance. The sky is clear, with a few clouds. The drawing is signed by the artist, "Tivoli 1819 8."
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading . the city is depicted as a series of buildings, with a."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, buildings, city, cityscape, detailed description, distance, drawing, few clouds, few trees, fine lines, image, other natural elements, pencil drawing, perspective view, realistic style, series, sky
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

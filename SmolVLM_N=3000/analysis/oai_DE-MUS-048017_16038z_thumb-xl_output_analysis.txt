@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a mountain landscape. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The mountains are depicted in the background, with a few trees and shrubs in the foreground. The sky is clear, with a few clouds. The drawing is signed by the artist, "F.H.Morgenstern."
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading . the mountains are depicted in the background, with a."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, detailed description, drawing, few clouds, few trees, fine lines, foreground, image, mountain landscape, mountains, pencil drawing, realistic style, sky
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,60 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Tierdarstellung,animal depiction
+motiv,Motiv,Fisch,fish
+motiv,Motiv,Tier,animal
+bildelement,Bildelement,Flosse,fin
+bildelement,Bildelement,Rückenflosse,dorsal fin
+bildelement,Bildelement,Maul,"mouth, jaws"
+bildelement,Bildelement,Brustflosse,pectoral fin
+bildelement,Bildelement,Kiemendeckelstachel,gill raker
+bildelement,Bildelement,Pupille (Tier),pupil (animal)
+bildelement,Bildelement,Schuppe,scale
+bildelement,Bildelement,Fisch,fish
+bildelement,Bildelement,Stachel,spine
+bildelement,Bildelement,Schwanzflosse,tail fin
+bildelement,Bildelement,Schriftzeichen,"letter, character"
+bildelement,Bildelement,Kiemendeckel,gill cover
+bildelement,Bildelement,Auge (Tier),eye (animal)
+bildelement,Bildelement,Seitenlinienorgan,lateral line organ
+bildelement,Bildelement,Petermännchen,greater weever
+assoziation,Assoziation,Barschfische,perch
+assoziation,Assoziation,Toxizität,toxicity
+assoziation,Assoziation,Gefahr,danger
+assoziation,Assoziation,Meer,ocean
+assoziation,Assoziation,Atlantischer Ozean,Atlantic Ocean
+assoziation,Assoziation,Natur,nature
+assoziation,Assoziation,Naturstudium,nature study
+assoziation,Assoziation,Wissenschaft,science
+assoziation,Assoziation,Freizeit,leisure time
+assoziation,Assoziation,Meereskunde,oceanography
+assoziation,Assoziation,Warnung,warning
+assoziation,Assoziation,Geruch,smell
+assoziation,Assoziation,Gift,poison
+assoziation,Assoziation,Vergiftung,poisoning
+assoziation,Assoziation,Karnivoren,carnivore
+assoziation,Assoziation,Wasser,water
+assoziation,Assoziation,Studie,study
+assoziation,Assoziation,Naturalismus,naturalism
+assoziation,Assoziation,Naturwissenschaft,natural science
+assoziation,Assoziation,Zoologie,zoology
+assoziation,Assoziation,Angeln,fishing
+assoziation,Assoziation,Speise,food
+atmosphäre,Atmosphäre,Irritation,irritation
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+atmosphäre,Atmosphäre,Frische,freshness
+atmosphäre,Atmosphäre,Pracht,magnificence
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Starre,rigidity
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,neugierig,curious
+emotion,Emotion,anekelnd,disgusting
+emotion,Emotion,befremdend,disconcerting
+emotion,Emotion,kühl,cool
+emotion,Emotion,irritierend,annoying
+
+Kategorie,Anzahl der Ergebnisse
+motiv,3
+bildelement,15
+assoziation,22
+atmosphäre,6
+emotion,6

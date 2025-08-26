@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a fish on a piece of paper. The fish is drawn in a realistic style, with detailed scales and fins. The fish is positioned horizontally across the page, with its head facing the left side of the image. The fish has a large eye, a small mouth, and a long, pointed tail. The fish is colored in shades of gray and brown, with some darker shading on its fins and tail. The background of the image is a light beige color, with some darker shading around the edges of the paper. The drawing is signed in the upper right corner in black ink, with the signature illegible.
+
+Output:
+Summary:
+"the fish is drawn in a realistic style, with detailed scales and fins . the fish has a large eye, a small mouth, and a long,."
+
+**Keywords for Atmosphere:**
+brown, gray, light
+
+**Keywords for Emotion:**
+large, right
+
+**Elements of the Picture:**
+background, black ink, detailed description, detailed scales, drawing, edges, fish, image, its fins, its head, large eye, left side, page, paper, piece, realistic style, signature illegible, small mouth, some darker
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, brown, detailed, left, realistic, small
+
+----------------------------------------

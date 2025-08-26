@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a watercolor painting of a long, covered walkway. The walkway is supported by a series of columns that are painted in a light brown color. The columns are arranged in a symmetrical pattern, with two columns on each side of the walkway. The walkway is open to the sky, with a clear view of the sky and the ocean in the background. The painting is done in a realistic style, with fine detail and shading. The walkway is depicted as being long and wide, with a high ceiling. The columns are painted in a light brown color, and the walkway is painted in a light tan color. The sky is painted in a light blue color, and the ocean is painted in a dark blue color. The painting is done in a realistic style, with fine detail and shading. The walkway is depicted as being long and wide, with a high ceiling. The columns are painted in a light brown color, and the walkway is painted in a light tan color. The sky is painted in a light blue color, and the ocean is painted in a dark blue color.
+
+Output:
+Summary:
+"walkway is supported by columns that are painted in a light brown color . walkway is open to the sky, with a clear view of th."
+
+**Keywords for Atmosphere:**
+blue, brown, clear, dark, high, light
+
+**Keywords for Emotion:**
+fine, open
+
+**Elements of the Picture:**
+background, clear view, columns, detailed description, each side, fine detail, high ceiling, image, ocean, painting, realistic style, series, sky, symmetrical pattern, two columns, walkway, watercolor painting
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+brown, detailed, realistic, symmetrical
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a mountain landscape. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The mountains are depicted in a variety of shapes and sizes, with some appearing to be more rugged and others more rounded. The sky is depicted with a few clouds, and there is a hint of sunlight breaking through the clouds. The foreground of the drawing features some trees and shrubs, which add a sense of scale and depth to the scene. The overall composition of the drawing is well-balanced and creates a sense of harmony and tranquility.
+
+Output:
+Summary:
+"the image is a pencil drawing of a mountain landscape . the drawing is done in a realistic style, with fine lines and shading."
+
+**Keywords for Atmosphere:**
+rounded
+
+**Keywords for Emotion:**
+fine, overall
+
+**Elements of the Picture:**
+clouds, detailed description, drawing, few clouds, fine lines, foreground, hint, image, mountain landscape, mountains, overall composition, pencil drawing, realistic style, scene, sense, sky, some trees, variety
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, rugged
+
+----------------------------------------

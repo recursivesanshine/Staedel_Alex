@@ -1,0 +1,65 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Altarbild,altarpiece
+motiv,Motivgattung,Biblische Darstellung,Biblical portrayal
+motiv,Motivgattung,Historie,historical narration
+motiv,Motiv,Passion,the Passion
+motiv,Motiv,Jesus Christus,Jesus Christ
+motiv,Motiv,Simon von Cyrene,Simon of Cyrene
+motiv,Motiv,Ölberg,Mount of Olives
+motiv,Motiv,Gethsemane,Gethsemane
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Kreuz,cross
+bildelement,Bildelement,Heiligenschein,halo
+bildelement,Bildelement,Kreuznimbus,cross-shaped nimbus
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Betender,orans (male)
+bildelement,Bildelement,Kreuzstab,cross staff
+bildelement,Bildelement,Zyklus,series
+bildelement,Bildelement,Kreuztragung Christi,Christ Carrying the Cross
+bildelement,Bildelement,Auferstehung,resurrection
+bildelement,Bildelement,Neues Testament,New Testament
+bildelement,Bildelement,Helm,helmet
+bildelement,Bildelement,Wächter,guard
+bildelement,Bildelement,Mantel,"coat, cloak"
+bildelement,Bildelement,Passion,the Passion
+bildelement,Bildelement,Gebet,prayer
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Gürtel,belt
+bildelement,Bildelement,Faltenwurf,drape
+bildelement,Bildelement,Kopf,head
+bildelement,Bildelement,Gesicht,face
+bildelement,Bildelement,Hand,hand
+bildelement,Bildelement,Bart,beard
+bildelement,Bildelement,Soldat,soldier
+bildelement,Bildelement,Ölberg,Mount of Olives
+bildelement,Bildelement,Gethsemane,Gethsemane
+bildelement,Bildelement,Christus am Ölberg,Christ on the Mount of Olives
+assoziation,Assoziation,Krieger,warrior (male)
+assoziation,Assoziation,Folter,torture
+assoziation,Assoziation,Heiliger,saint
+assoziation,Assoziation,Jerusalem,Jerusalem
+assoziation,Assoziation,Grab,"grave, tomb"
+assoziation,Assoziation,Zeichnung,drawing
+atmosphäre,Atmosphäre,Kontemplation,contemplation
+atmosphäre,Atmosphäre,Beklemmung,oppression
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+atmosphäre,Atmosphäre,Dramatik,drama
+atmosphäre,Atmosphäre,Unruhe,unrest
+atmosphäre,Atmosphäre,Schwere,heaviness
+atmosphäre,Atmosphäre,Leid,suffering
+emotion,Emotion,andächtig,devout
+emotion,Emotion,bedrückend,depressing
+emotion,Emotion,kühl,cool
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,nachdenklich,thoughtful
+emotion,Emotion,traurig,sad
+
+Kategorie,Anzahl der Ergebnisse
+motiv,10
+bildelement,28
+assoziation,6
+atmosphäre,7
+emotion,6

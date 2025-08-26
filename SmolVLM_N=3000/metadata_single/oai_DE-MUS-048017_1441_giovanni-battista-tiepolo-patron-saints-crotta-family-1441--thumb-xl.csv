@@ -1,0 +1,127 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Historie,historical narration
+motiv,Motivgattung,Heiligendarstellung,depiction of a saint
+motiv,Motiv,Crotta (Familie),Crotta
+motiv,Motiv,Lupus von Bergamo (Fürst),Lupus di Bergamo (prince)
+motiv,Motiv,Adelaide von Bergamo,Adelaide of Bergamo
+motiv,Motiv,Grata von Bergamo (Heilige),Saint Grata of Bergamo
+motiv,Motiv,Alexander von Bergamo (Heiliger),Alexander of Bergamo (saint)
+motiv,Motiv,Rusticus (Heiliger),Saint Rusticus
+motiv,Motiv,Firmus (Heiliger),Saint Firmus
+motiv,Motiv,Frau,woman
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Innenraum,interior space
+bildelement,Bildelement,Heilige,saint
+bildelement,Bildelement,Heiliger,saint
+bildelement,Bildelement,Familie,family
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Vollbart,full beard
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Mantel,"coat, cloak"
+bildelement,Bildelement,Pelerine,pelerine
+bildelement,Bildelement,Phrygische Mütze,Phrygian cap
+bildelement,Bildelement,Goldkette,gold chain
+bildelement,Bildelement,Stuhl,chair
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Untergewand,undergarment
+bildelement,Bildelement,Borte,edging
+bildelement,Bildelement,Brokat,brocade
+bildelement,Bildelement,Cape,cape
+bildelement,Bildelement,Kapuze,hood
+bildelement,Bildelement,Hochsteckfrisur,updo
+bildelement,Bildelement,Perlenschnur,string of pearls
+bildelement,Bildelement,Tuch,cloth
+bildelement,Bildelement,Kopf,head
+bildelement,Bildelement,Blume,flower
+bildelement,Bildelement,Architektur,architecture
+bildelement,Bildelement,Sockel,base
+bildelement,Bildelement,Säule,column
+bildelement,Bildelement,Säulenhalle,columned hall
+bildelement,Bildelement,Relief,relief
+bildelement,Bildelement,Kompositkapitell,composite capital
+bildelement,Bildelement,Stufe,stair
+bildelement,Bildelement,Loggia,loggia
+bildelement,Bildelement,Rundbogen,round arch
+bildelement,Bildelement,Schlussstein,keystone
+bildelement,Bildelement,Wappen,coat of arms
+bildelement,Bildelement,Amphore,amphora
+bildelement,Bildelement,Aussicht,view
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Halskrause,ruff
+bildelement,Bildelement,Kopfbedeckung,head covering
+bildelement,Bildelement,Beinling,legging
+bildelement,Bildelement,Strumpfband,garter
+bildelement,Bildelement,Locke,lock
+bildelement,Bildelement,Umhang,cloak
+bildelement,Bildelement,Hand,hand
+bildelement,Bildelement,Schwert,sword
+bildelement,Bildelement,Palmzweig,palm frond
+bildelement,Bildelement,Kreuzanhänger,cross pendant
+bildelement,Bildelement,Kragen,collar
+bildelement,Bildelement,Hose,trousers
+bildelement,Bildelement,Lanze,lance
+bildelement,Bildelement,Bart,beard
+bildelement,Bildelement,Degen,rapier
+bildelement,Bildelement,Stiefel,boot
+bildelement,Bildelement,Herrenschuh,man's shoe
+bildelement,Bildelement,Ärmel,sleeve
+bildelement,Bildelement,Tonsur,tonsure
+bildelement,Bildelement,Unterkleid,petticoat
+bildelement,Bildelement,Fliese,tile
+assoziation,Assoziation,Bergamo,Bergamo
+assoziation,Assoziation,Schutzpatronin,patron saint (female)
+assoziation,Assoziation,Heide (Religion),heathen
+assoziation,Assoziation,Märtyrer,martyr (male)
+assoziation,Assoziation,König,king
+assoziation,Assoziation,Kolorit,colouring
+assoziation,Assoziation,Bühne,stage
+assoziation,Assoziation,Venedig,Venice
+assoziation,Assoziation,Patrizier,patrician (male)
+assoziation,Assoziation,Anbetung,worship
+assoziation,Assoziation,Bekehrung,conversion
+assoziation,Assoziation,Christentum,Christianity
+assoziation,Assoziation,Ahnenreihe,line of ancestors
+assoziation,Assoziation,Monumentalität,monumentality
+assoziation,Assoziation,Auftragsarbeit,commissioned work
+assoziation,Assoziation,Blume,flower
+assoziation,Assoziation,Antikenrezeption,appreciation of antiquity
+assoziation,Assoziation,Thron,throne
+assoziation,Assoziation,Prestige,prestige
+assoziation,Assoziation,Parvenü,"parvenu, upstart"
+assoziation,Assoziation,Sozialstatus,social standing
+assoziation,Assoziation,Reichtum,wealth
+assoziation,Assoziation,Gefolgschaft,following
+assoziation,Assoziation,Tempel,temple
+assoziation,Assoziation,Erlösung,salvation
+assoziation,Assoziation,Wunder,miracle
+assoziation,Assoziation,Todesstrafe,death penalty
+assoziation,Assoziation,Renaissance,Renaissance
+assoziation,Assoziation,Willkür,despotism
+assoziation,Assoziation,Macht,power
+assoziation,Assoziation,Reue,regret
+assoziation,Assoziation,Ahnenbild,ancestral portrait
+assoziation,Assoziation,Legende,legend
+assoziation,Assoziation,Repräsentationsbild,representational picture
+assoziation,Assoziation,Patriotismus,patriotism
+assoziation,Assoziation,Wettstreit,rivalry
+assoziation,Assoziation,Palast,palace
+assoziation,Assoziation,Familienwappen,family coat of arms
+assoziation,Assoziation,Amtskette,chain of office
+atmosphäre,Atmosphäre,Erhabenheit,grandeur
+atmosphäre,Atmosphäre,Unruhe,unrest
+atmosphäre,Atmosphäre,Ehrfurcht,reverence
+atmosphäre,Atmosphäre,Pracht,magnificence
+emotion,Emotion,anekelnd,disgusting
+emotion,Emotion,provozierend,provocative
+emotion,Emotion,bedrückend,depressing
+emotion,Emotion,aufwühlend,churning
+emotion,Emotion,wütend,enraged
+emotion,Emotion,befremdend,disconcerting
+
+Kategorie,Anzahl der Ergebnisse
+motiv,13
+bildelement,57
+assoziation,39
+atmosphäre,4
+emotion,6

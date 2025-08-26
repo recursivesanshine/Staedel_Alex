@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a woman in a dress. The woman is facing away from the viewer, and she is wearing a long dress. The dress is made of a light-colored fabric, and it is draped over her body. The woman's hair is pulled back, and she is wearing a small hat. The background of the image is a light brown color.
+
+Output:
+Summary:
+"the image is a drawing of a woman in a dress . the woman is wearing a long dress, and she is facing away from the viewer ."
+
+**Keywords for Atmosphere:**
+brown, light
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, detailed description, drawing, dress, her body, image, lightcolored fabric, long dress, small hat, viewer, woman, womans hair
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+brown, detailed, small
+
+----------------------------------------

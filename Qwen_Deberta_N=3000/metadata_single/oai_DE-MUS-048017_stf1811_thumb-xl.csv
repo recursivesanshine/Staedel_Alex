@@ -1,0 +1,65 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Architektur,architecture
+motiv,Motivgattung,Mythologische Darstellung,mythological representation
+motiv,Motivgattung,Historie,historical narration
+motiv,Motiv,Pompeji,Pompeii
+motiv,Motiv,Tempio di Vespasiano (Pompeji),Tempio di Vespasiano (Pompeii)
+motiv,Motiv,Region 7 (Pompeji),Region 7 (Pompeii)
+motiv,Motiv,Frau,woman
+motiv,Motiv,Tier,animal
+bildelement,Bildelement,Kapitell,capital (architecture)
+bildelement,Bildelement,Ausgrabungsstätte,excavation site
+bildelement,Bildelement,Bild-im-Bild,picture-in-picture
+bildelement,Bildelement,Fragment,fragment
+bildelement,Bildelement,Fabelwesen,mythical creature
+bildelement,Bildelement,Mauerwerk,masonry
+bildelement,Bildelement,Mauer,mural
+bildelement,Bildelement,Mauerstein,building brick
+bildelement,Bildelement,Flügel (Mythologie),wing (mythology)
+bildelement,Bildelement,Frisur,hairstyle
+bildelement,Bildelement,Locke,lock
+bildelement,Bildelement,Vogel,bird
+bildelement,Bildelement,Schnabel,beak
+bildelement,Bildelement,Brust,breast
+bildelement,Bildelement,Nacktheit,nudity
+bildelement,Bildelement,Schmuck,jewellery
+bildelement,Bildelement,Halskette,necklace
+bildelement,Bildelement,Diadem,diadem
+bildelement,Bildelement,Haarschmuck,hair accessory
+bildelement,Bildelement,Steinblock,block of stone
+bildelement,Bildelement,Sphinx,sphinx
+bildelement,Bildelement,Mythologie,mythology
+bildelement,Bildelement,Mischwesen,hybrid
+bildelement,Bildelement,Pompeji,Pompeii
+bildelement,Bildelement,Italien,Italy
+bildelement,Bildelement,Tempel,temple
+bildelement,Bildelement,Tempio di Vespasiano (Pompeji),Tempio di Vespasiano (Pompeii)
+bildelement,Bildelement,Brustbild,bust (portrait)
+assoziation,Assoziation,Säule,column
+assoziation,Assoziation,Antike,antiquity
+assoziation,Assoziation,Archäologie,archaeology
+assoziation,Assoziation,Vesuv,Mount Vesuvius
+assoziation,Assoziation,Naturkatastrophe,natural disaster
+assoziation,Assoziation,Vulkanausbruch,volcanic eruption
+assoziation,Assoziation,Dokumentation,documentation
+assoziation,Assoziation,Geschichte,history
+assoziation,Assoziation,Kultur,culture
+assoziation,Assoziation,Ausgrabung,excavation
+assoziation,Assoziation,Zerstörung,demolition
+assoziation,Assoziation,Rekonstruktion,reconstruction
+assoziation,Assoziation,Welterbe,world heritage
+assoziation,Assoziation,Weltkulturerbe,world cultural heritage
+assoziation,Assoziation,Vergänglichkeit,transience
+atmosphäre,Atmosphäre,Nachdenklichkeit,thoughtfulness
+atmosphäre,Atmosphäre,Geheimnis,secret
+atmosphäre,Atmosphäre,Ruhe,calm
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,neugierig,curious
+emotion,Emotion,nachdenklich,thoughtful
+
+Kategorie,Anzahl der Ergebnisse
+motiv,8
+bildelement,28
+assoziation,15
+atmosphäre,3
+emotion,3

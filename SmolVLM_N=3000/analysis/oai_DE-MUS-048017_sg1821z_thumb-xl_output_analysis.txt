@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a horse and a person on a horse. The drawing is done in a sketchy style, with loose, sketchy lines. The horse is standing on a grassy field, and the person is sitting on its back. The person is wearing a long dress, and their hair is flowing behind them. The horse is standing on its hind legs, and its front legs are raised in the air. The person is holding the reins of the horse, and they are looking back at the horse. The background of the drawing is a simple, grassy field. The drawing is done in a realistic style, and the artist has used shading to create depth and texture.
+
+Output:
+Summary:
+"the drawing is done in a sketchy style, with loose, sketchy lines . the horse is standing on its hind legs, and the person is."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+air, artist, background, detailed description, drawing, grassy field, horse, image, its back, its front legs, its hind legs, long dress, loose sketchy lines, pencil drawing, person, realistic style, reins, sketchy style, their hair
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

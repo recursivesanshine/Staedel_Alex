@@ -1,0 +1,40 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Porträt,portrait
+motiv,Motivgattung,Abstraktion,abstraction
+motiv,Motiv,Frau,woman
+motiv,Motiv,Kind,child
+motiv,Motiv,Familie,family
+bildelement,Bildelement,Kind,child
+bildelement,Bildelement,Familie,family
+bildelement,Bildelement,Neffe,nephew
+bildelement,Bildelement,Profil,profile
+bildelement,Bildelement,Blickkontakt,eye contact
+bildelement,Bildelement,Kleidung,clothing
+bildelement,Bildelement,Streifenmuster,striped pattern
+bildelement,Bildelement,Grau,grey
+bildelement,Bildelement,Schwarz,black
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Junge,boy
+bildelement,Bildelement,Tante,aunt
+bildelement,Bildelement,Abstraktion,abstraction
+bildelement,Bildelement,Mimik,facial expression
+bildelement,Bildelement,Blickführung,guiding of one's gaze
+bildelement,Bildelement,Streifen,stripe
+bildelement,Bildelement,Hell-Dunkel-Kontrast,light-dark contrast
+bildelement,Bildelement,Weiß,white
+assoziation,Assoziation,Verwandtschaft,relationship
+assoziation,Assoziation,Körperkontakt,physical contact
+assoziation,Assoziation,Figur,figure
+assoziation,Assoziation,Erinnerung,remembrance
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Schwere,heaviness
+emotion,Emotion,nachdenklich,thoughtful
+emotion,Emotion,ernsthaft,earnestly
+
+Kategorie,Anzahl der Ergebnisse
+motiv,5
+bildelement,18
+assoziation,4
+atmosphäre,3
+emotion,2

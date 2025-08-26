@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of four religious figures. The figures are arranged in a row, with a bishop on the left, a woman in the middle, and another woman on the right. The figures are all wearing long robes and have their heads covered. The bishop is holding a staff in his left hand and a book in his right hand. The woman in the middle is holding a branch with flowers in her left hand and a book in her right hand. The woman on the right is holding a book in her left hand and her right hand is raised. The background is plain, with no other objects or decorations. The drawing is done in a simple, linear style, with no shading or other embellishments. The figures are all drawn in a realistic manner, with attention to detail. The drawing is signed by the artist, "M. Chida 14. St. Francesco a Cagli 978".
+
+Output:
+Summary:
+"the image is a black and white drawing of four religious figures . the figures are arranged in a row, with a bishop on the le."
+
+**Keywords for Atmosphere:**
+plain, white
+
+**Keywords for Emotion:**
+right
+
+**Elements of the Picture:**
+another woman, artist, background, bishop, book, branch, cagli, detailed description, drawing, figures, four religious figures, her left hand, her right hand, his left hand, his right hand, image, left, long robes, middle, no other objects, no shading, other embellishments, realistic manner, right, row, st francesco, staff, their heads, woman
+
+**Keywords for Motive:**
+religious
+
+**Keywords for Association:**
+black, detailed, left, linear, realistic, simple, white
+
+----------------------------------------

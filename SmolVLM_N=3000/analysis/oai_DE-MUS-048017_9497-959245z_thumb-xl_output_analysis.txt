@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image displays two drawings on a beige background. The drawings are both in black and white, and they depict two different scenes. The top drawing shows a house with a peaked roof and a chimney, while the bottom drawing shows a large tree with many branches. The drawings are simple and unadorned, with no shading or other details. The drawings are placed side by side, with the top drawing slightly offset to the left of the bottom drawing. The drawings are both small, and they are not very detailed. The drawings are not signed or dated, and there is no other text in the image.
+
+Output:
+Summary:
+"the image displays two drawings on a beige background . the drawings are simple and unadorned, with no shading or other detai."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+peaked
+
+**Elements of the Picture:**
+beige background, bottom drawing, chimney, detailed description, drawings, house, image, large tree, left, many branches, no other text, no shading, other details, peaked roof, top drawing, two different scenes, two drawings
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a person's face. The person has curly hair and is smiling.
+
+Output:
+Summary:
+"user:imageGive a detailed description of the image . assistant: the image is a pencil drawing of a person's face ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+curly hair, detailed description, image, pencil drawing, person, persons face
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

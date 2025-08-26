@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a painting of a rural scene. The painting is done in a realistic style, with muted colors and a focus on the natural beauty of the landscape. The scene depicts a small, rustic house situated on the edge of a body of water. The house is made of wood and has a thatched roof. The front of the house is open, with a wooden fence in front of it. There is a small boat tied to the edge of the water, and a person is standing near the boat. The person is wearing a hat and is looking out at the water. The background of the painting is a landscape of rolling hills and trees. The sky is cloudy, and the water is calm. The painting is done in a muted palette of greens, browns, and blues. The overall mood of the painting is peaceful and serene.
+
+Output:
+Summary:
+"scene depicts a small, rustic house situated on the edge of a body of water . painting is done in a realistic style, with mut."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+overall
+
+**Elements of the Picture:**
+background, boat, body, detailed description, edge, focus, front, hat, house, image, landscape, muted colors, muted palette, natural beauty, overall mood, painting, person, realistic style, rolling hills, rural scene, scene, sky, small boat, thatched roof, water, wooden fence
+
+**Keywords for Motive:**
+rural
+
+**Keywords for Association:**
+None
+
+----------------------------------------

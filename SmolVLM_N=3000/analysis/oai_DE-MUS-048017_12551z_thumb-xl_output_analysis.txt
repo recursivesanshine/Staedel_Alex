@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a bridge over a river. The drawing is done in a minimalist style, with simple lines and shading to create the image. The bridge is in the center of the image, with trees and foliage on both sides. The trees are tall and leafy, and the foliage is dense. The river is narrow and shallow, and the water is calm. The bridge is made of stone and has a simple design, with a few arches supporting the structure. The sky is clear, with a few clouds in the distance. The drawing is done in a realistic style, with attention to detail and shading to create depth and texture. The image is signed by the artist, "B.J.B. 1885".
+
+Output:
+Summary:
+"the image is a black and white drawing of a bridge over a river . the bridge is made of stone and has a simple design, with a."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, both sides, bridge, center, detailed description, distance, drawing, few arches, few clouds, foliage, image, minimalist style, realistic style, river, simple design, simple lines, sky, structure, trees, water
+
+**Keywords for Motive:**
+leafy
+
+**Keywords for Association:**
+None
+
+----------------------------------------

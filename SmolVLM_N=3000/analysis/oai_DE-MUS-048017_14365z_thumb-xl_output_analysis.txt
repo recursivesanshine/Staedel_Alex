@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a scene, likely depicting a historical or mythological event. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The scene is set in a large, open space, with a central figure standing in the foreground. The figure is dressed in a long, flowing robe, with a cape or cloak draped over their shoulders. They are holding a staff or some other long object in their right hand, and their left hand is extended towards the viewer. The figure is surrounded by a group of people, who are dressed in similar attire. The background of the scene is filled with large, imposing structures, possibly buildings or ruins. The structures are depicted in a somewhat abstract manner, with large, angular shapes and lines. The overall composition of the drawing is dynamic and engaging, with a sense of movement and energy. The drawing is done in a medium that resembles pencil or charcoal, with a fine, detailed linework. The artist has used shading to create depth and texture, with highlights and shadows to indicate the contours of the figures and the structures. The drawing is not overly detailed, but it captures the essence of the scene and conveys a sense of drama and movement.
+
+Output:
+Summary:
+"drawing of a scene, likely depicting a historical or mythological event . scene is set in a large, open space, with a central."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, cape, central figure, contours, detailed description, drawing, essence, figure, figures, fine lines, foreground, group, image, large angular shapes, medium, overall composition, pencil drawing, realistic style, scene, sense, similar attire, staff, structures, their left hand, their right hand, their shoulders, viewer
+
+**Keywords for Motive:**
+dynamic, mythological
+
+**Keywords for Association:**
+angular
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a building. The building has an arched doorway and a rectangular window above the doorway. The doorway is flanked by two columns. There are steps leading up to the doorway. The building is topped by a decorative element. The drawing is done in a simple, sketchy style. The artist has used a light touch to create a sense of depth and atmosphere. The drawing is not overly detailed, but it captures the essential features of the building. The artist has used a variety of line weights to create a sense of depth and texture. The lines are loose and expressive, which gives the drawing a sense of movement and energy. The drawing is not overly detailed, but it captures the essential features of the building. The artist has used a variety of line weights to create a sense of depth and texture. The lines are loose and expressive, which gives the drawing a sense of movement and energy.
+
+Output:
+Summary:
+"the drawing is done in a simple, sketchy style . artist has used a light touch to create a sense of depth and atmosphere . th."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+expressive
+
+**Elements of the Picture:**
+arched doorway, artist, building, decorative element, detailed description, doorway, drawing, essential features, image, light touch, line weights, lines, pencil drawing, rectangular window, sense, two columns, variety
+
+**Keywords for Motive:**
+essential
+
+**Keywords for Association:**
+None
+
+----------------------------------------

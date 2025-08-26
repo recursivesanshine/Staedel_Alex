@@ -1,0 +1,32 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a drawing of a person's face in a sketchy style. The drawing is done in a medium that resembles pencil or charcoal, giving it a soft and sketchy appearance. The person depicted is facing to the left of the viewer, with their head slightly tilted down. The face is detailed, with visible features such as the nose, eyes, and mouth. The person's hair is long and appears to be tied back, with a few strands falling loose around the face.
+
+The background of the drawing is plain, with no additional details or elements. The medium used for the drawing is likely charcoal or pencil, as the lines are visible and distinct. The drawing is not overly detailed, focusing more on capturing the general features and expressions of the person.
+
+There are no other objects or elements in the image, such as clothing, accessories, or additional figures. The focus is solely on the person's face and the medium used for the drawing.
+
+Given the sketchy style and medium, it is likely that this drawing was created for artistic purposes, possibly as a study or a piece of art. The medium and the lack of detail suggest that the artist aimed to capture the essence of the person's face rather than focusing on intricate details.
+
+In summary, the image is a sketch of a person's face, done in a medium resembling pencil or charcoal. The person is facing to the left, with their head slightly tilted down, and their hair tied back. The background is plain, and the drawing is not overly detailed. The medium used is likely charcoal or pencil, and the drawing is likely created for artistic purposes.
+
+Output:
+Summary:
+"the image depicts a drawing of a person's face in a sketchy style . the medium used for the drawing is likely charcoal or pen."
+
+**Keywords for Atmosphere:**
+general, plain, sketchy
+
+**Keywords for Emotion:**
+additional, artistic, likely, loose, medium, soft, visible
+
+**Elements of the Picture:**
+additional figures, artistic purposes, background, detailed description, drawing, essence, face, few strands, focus, general features, image, intricate details, lack, left, likely charcoal, lines, medium, no additional details, no other objects, nose, person, persons face, persons hair, piece, sketch, sketchy style, study, their hair, their head, this drawing, viewer, visible features
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, distinct, intricate
+
+----------------------------------------

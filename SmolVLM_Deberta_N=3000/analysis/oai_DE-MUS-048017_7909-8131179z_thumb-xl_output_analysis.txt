@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image displays two drawings placed side by side. The drawings are both in black and white, and they depict scenes of landscapes. The top drawing shows a mountainous landscape with a few trees and a building. The bottom drawing shows a more detailed landscape with a river running through it, and a few trees and buildings. The drawings are both done in a realistic style, and they are both quite detailed. The drawings are both signed by the artist, and the top drawing is signed "S.J." while the bottom drawing is signed "S.J. 1897".
+
+Output:
+Summary:
+"the drawings are both in black and white, and they depict scenes of landscapes . the top drawing shows a mountainous landscap."
+
+**Keywords for Atmosphere:**
+white
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, bottom drawing, building, detailed description, drawings, few trees, image, mountainous landscape, realistic style, river, top drawing, two drawings
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, mountainous, realistic, white
+
+----------------------------------------

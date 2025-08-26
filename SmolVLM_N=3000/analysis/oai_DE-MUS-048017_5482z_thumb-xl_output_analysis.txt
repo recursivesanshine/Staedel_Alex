@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a landscape. The drawing depicts a scene of a large building with a tower and a large tree to the left of the building. The building has a large, flat roof and a large, arched doorway. The doorway is flanked by two large columns. The building is surrounded by trees and shrubs. The drawing is done in a realistic style, with fine detail and shading.
+
+Output:
+Summary:
+"the image is a black and white drawing of a landscape . it depicts a large building with a tower and large tree to the left o."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+building, detailed description, doorway, drawing, fine detail, image, landscape, large building, large tree, left, realistic style, scene, tower, two large columns
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

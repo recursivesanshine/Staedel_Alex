@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of three people. The person in the middle is sitting on a chair and has a sword in his hand. The person on the left is wearing a crown and is holding a sword. The person on the right is wearing a robe and is holding a foot.
+
+Output:
+Summary:
+"user:imageGive a detailed description of the image . image is a drawing of three people. the person in the middle is sitting."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+chair, crown, detailed description, drawing, foot, his hand, image, left, middle, person, right, robe, sword, three people
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

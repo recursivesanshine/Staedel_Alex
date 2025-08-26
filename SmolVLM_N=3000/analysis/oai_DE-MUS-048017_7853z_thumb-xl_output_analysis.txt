@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a landscape. The drawing is done in a minimalist style, with simple lines and shapes. The drawing depicts a wide, flat expanse of land, with a few trees scattered across it. The trees are depicted in a simple, stylized manner, with a few branches and leaves. The land is depicted in a simple, flat manner, with no shading or depth. The drawing is done in a light, neutral color palette, with the land and trees being the main focus of the drawing. The drawing is signed by the artist, "A. Brighton," and dated 1843.
+
+Output:
+Summary:
+"the drawing is done in a minimalist style, with simple lines and shapes . it depicts a wide, flat expanse of land, with a few."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, detailed description, drawing, few branches, few trees, image, land, landscape, main focus, minimalist style, no shading, simple lines, trees
+
+**Keywords for Motive:**
+main
+
+**Keywords for Association:**
+None
+
+----------------------------------------

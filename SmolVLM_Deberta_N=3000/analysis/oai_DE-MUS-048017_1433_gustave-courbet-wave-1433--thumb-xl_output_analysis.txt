@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a painting of a rough sea with a large wave crashing against a rocky shore. The wave is depicted in shades of green and white, with the white foam of the wave crashing against the rocks. The rocks are dark and textured, with some smaller rocks scattered around the larger ones. The sky above is cloudy, with shades of grey and a hint of blue peeking through. The painting is done in a realistic style, with fine brushstrokes that capture the details of the wave and the rocks. The overall composition of the painting is dynamic, with the wave crashing against the rocks creating a sense of movement and energy. The painting is signed by the artist, S. Asabi, in the lower left corner.
+
+Output:
+Summary:
+"painting depicts a rough sea with a large wave crashing against a rocky shore . the painting is done in a realistic style, wi."
+
+**Keywords for Atmosphere:**
+cloudy, dark, green, low, rocky, white
+
+**Keywords for Emotion:**
+fine, large, overall, rough
+
+**Elements of the Picture:**
+artist, detailed description, details, fine brushstrokes, hint, image, large wave, larger ones, overall composition, painting, realistic style, rocks, rocky shore, rough sea, s asabi, sense, sky, some smaller rocks, wave, white foam
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, dynamic, left, realistic, small, white
+
+----------------------------------------

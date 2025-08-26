@@ -1,0 +1,36 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a piece of paper with a drawing on it. The drawing is done in a simple, sketchy style, and it appears to be a representation of a scene or a building. The drawing is primarily composed of black ink lines, with some areas shaded to provide depth and dimension.
+
+The central part of the drawing depicts a building, which could be a house or a small structure. The building has a rectangular shape, with a peaked roof and a porch. The porch appears to have two columns supporting the roof, and there are two figures standing inside the porch. The figures are not clearly defined, but they appear to be engaged in some activity or conversation.
+
+Above the building, there is a hand holding a paintbrush. The hand is positioned in the upper right corner of the drawing, and it is holding the paintbrush in a way that suggests it is in the process of painting or drawing. The paintbrush is positioned in a way that implies it is in motion, as if the artist is in the middle of creating a design or drawing.
+
+In the background, there are some trees and foliage. The trees are depicted with simple lines, and they appear to be in a natural setting. The foliage is also depicted with simple lines, and it adds to the overall natural and serene atmosphere of the drawing.
+
+At the top of the drawing, there is a date written in a large, bold font. The date is "1900," and it is written in a sans-serif font, which is a type of font that does not have small lines at the ends of the strokes. The date is positioned in the upper center of the drawing, and it is clear and easy to read.
+
+The overall style of the drawing is simple and straightforward, with a focus on the main elements of the scene. The use of black ink lines and simple shading provides a clear and concise representation of the scene. The drawing is likely intended to be a quick sketch or a simple representation of a moment in time, rather than a detailed and realistic depiction.
+
+In summary, the image is a drawing of a building with a porch and two figures inside it, above which a hand is holding a paintbrush, and in the background, there are trees and foliage. The drawing is done in a simple, sketchy style, and the date "1900" is prominently displayed at the top.
+
+Output:
+Summary:
+"the image depicts a piece of paper with a drawing on it . the drawing is primarily composed of black ink lines . it appears t."
+
+**Keywords for Atmosphere:**
+clear, natural, serene, sketchy, straightforward
+
+**Keywords for Emotion:**
+bold, large, main, overall, peaked, right, serene
+
+**Elements of the Picture:**
+artist, background, black ink lines, building, central part, date, design, detailed description, drawing, ends, figures, focus, foliage, hand, house, image, main elements, middle, moment, natural setting, overall style, paintbrush, peaked roof, piece, porch, process, quick sketch, rectangular shape, representation, roof, sansserif font, scene, simple lines, simple representation, simple shading, small lines, small structure, some activity, some areas, some trees, strokes, top, trees, two columns, two figures, type, upper center, use, way
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, central, concise, detailed, easy, quick, realistic, rectangular, simple, small, straightforward
+
+----------------------------------------

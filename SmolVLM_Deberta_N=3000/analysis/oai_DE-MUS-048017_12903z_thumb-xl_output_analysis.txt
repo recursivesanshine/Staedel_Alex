@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a house and trees. The drawing is done in a realistic style, with fine detail and shading. The house is small and simple, with a thatched roof and a wooden frame. The trees are tall and leafy, and they are depicted in a naturalistic style. The drawing is done on a white background, and the artist has used a light grey pencil to create the image. The drawing is signed by the artist, "Heidelberg 7. Aug. 1891".
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine detail and shading . the house is small and simple, with a thatched roof."
+
+**Keywords for Atmosphere:**
+grey, leafy, light, naturalistic, white, wooden
+
+**Keywords for Emotion:**
+fine
+
+**Elements of the Picture:**
+artist, detailed description, drawing, fine detail, house, image, naturalistic style, pencil drawing, realistic style, thatched roof, trees, white background, wooden frame
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, simple, small, tall, white, wooden
+
+----------------------------------------

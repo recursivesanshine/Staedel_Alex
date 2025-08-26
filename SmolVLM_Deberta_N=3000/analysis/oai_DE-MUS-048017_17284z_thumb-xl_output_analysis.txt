@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pen drawing of a landscape. The drawing is done in black ink on a white background. The image depicts a scene of a rocky hill with a tree in the foreground. The tree is depicted with a few branches and leaves, and it is positioned on the right side of the image. The hill is depicted with a few rocks and appears to be a rugged terrain. The sky is depicted with a few clouds, and the overall scene is one of a natural landscape. The drawing is done in a realistic style, and the artist has used shading to create depth and texture in the image.
+
+Output:
+Summary:
+"the drawing is done in black ink on a white background . it depicts a scene of a rocky hill with a tree in the foreground . t."
+
+**Keywords for Atmosphere:**
+natural, rocky, white
+
+**Keywords for Emotion:**
+overall, right
+
+**Elements of the Picture:**
+artist, black ink, detailed description, drawing, few branches, few clouds, few rocks, foreground, hill, image, landscape, natural landscape, overall scene, pen drawing, realistic style, right side, rocky hill, rugged terrain, scene, sky, tree, white background
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, realistic, rugged, white
+
+----------------------------------------

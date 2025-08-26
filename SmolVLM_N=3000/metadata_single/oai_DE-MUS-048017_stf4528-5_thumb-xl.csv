@@ -1,0 +1,116 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Architektur,architecture
+motiv,Motivgattung,Heiligendarstellung,depiction of a saint
+motiv,Motivgattung,Historie,historical narration
+motiv,Motivgattung,Biblische Darstellung,Biblical portrayal
+motiv,Motiv,Kreuz,cross
+motiv,Motiv,Kreuzigung,crucifixion
+motiv,Motiv,Passion,the Passion
+motiv,Motiv,Gekreuzigter,crucified man
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Mann,man
+motiv,Motiv,Frau,woman
+motiv,Motiv,Sankt Bartholomäus (Frankfurt am Main),Sankt Bartholomäus (Frankfurt am Main)
+motiv,Motiv,Frankfurt am Main,Frankfurt am Main
+motiv,Motiv,Deutschland,Germany
+motiv,Motiv,Dismas (Heiliger),Saint Dismas
+motiv,Motiv,Gestas,the impenitent thief
+motiv,Motiv,Maria,Mary
+motiv,Motiv,Maria Magdalena,Mary Magdalene
+motiv,Motiv,Longinus,Longinus
+motiv,Motiv,Jesus Christus,Jesus Christ
+motiv,Motiv,Johannes der Evangelist,Saint John the Evangelist
+bildelement,Bildelement,Kreuz,cross
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Sankt Bartholomäus (Frankfurt am Main),Sankt Bartholomäus (Frankfurt am Main)
+bildelement,Bildelement,Frankfurt am Main,Frankfurt am Main
+bildelement,Bildelement,Deutschland,Germany
+bildelement,Bildelement,Kirche (Gebäude),church
+bildelement,Bildelement,Dom,duomo
+bildelement,Bildelement,Fenster,window
+bildelement,Bildelement,Bleiverglasung,leaded glass
+bildelement,Bildelement,Gesims,cornice
+bildelement,Bildelement,Nische,niche
+bildelement,Bildelement,Rundbogen,round arch
+bildelement,Bildelement,Sockel,base
+bildelement,Bildelement,Skulptur,sculpture
+bildelement,Bildelement,Mauerstein,building brick
+bildelement,Bildelement,Bauschaden,structural damage
+bildelement,Bildelement,Gebüsch,shrubs
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Baumkrone,treetop
+bildelement,Bildelement,Ast,bough
+bildelement,Bildelement,Zweig,branch
+bildelement,Bildelement,Blatt,leaf
+bildelement,Bildelement,Dach,roof
+bildelement,Bildelement,Dachziegel,roof tile
+bildelement,Bildelement,Kreuzigung,crucifixion
+bildelement,Bildelement,Gekreuzigter,crucified man
+bildelement,Bildelement,Nacktheit,nudity
+bildelement,Bildelement,Martyrium,martyrdom
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Stehende,standing woman (standing people)
+bildelement,Bildelement,Kniende,kneeling woman
+bildelement,Bildelement,Kniender,kneeling man
+bildelement,Bildelement,Krone,crown
+bildelement,Bildelement,Dornenkrone,crown of thorns
+bildelement,Bildelement,Lendenschurz,loincloth
+bildelement,Bildelement,Fesseln,shackles
+bildelement,Bildelement,Kopftuch,headscarf
+bildelement,Bildelement,Heiligenschein,halo
+bildelement,Bildelement,Schädel,skull
+bildelement,Bildelement,Mutter,mother
+bildelement,Bildelement,Sohn,son
+bildelement,Bildelement,Hose,trousers
+bildelement,Bildelement,Nagel,nail
+bildelement,Bildelement,Hemd,shirt
+bildelement,Bildelement,Schuh,shoe
+bildelement,Bildelement,Betende,orans (female)
+bildelement,Bildelement,Pflanze,plant
+bildelement,Bildelement,Strauch,shrub
+bildelement,Bildelement,Hut,hat
+bildelement,Bildelement,Weste,vest
+bildelement,Bildelement,Gehrock,frock coat
+bildelement,Bildelement,Gießkanne,watering can
+bildelement,Bildelement,Spiegelung,mirroring
+bildelement,Bildelement,Reflexion (Physik),reflection (light)
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Golgathagruppe,group of people at Golgotha
+assoziation,Assoziation,Dokumentation,documentation
+assoziation,Assoziation,Architekturdetail,architectural detail
+assoziation,Assoziation,Andacht,devotional service
+assoziation,Assoziation,Religion,religion
+assoziation,Assoziation,Glaube,belief
+assoziation,Assoziation,Christentum,Christianity
+assoziation,Assoziation,Gebet,prayer
+assoziation,Assoziation,Friedhof,cemetery
+assoziation,Assoziation,Trauer,mourning
+assoziation,Assoziation,Tod,death
+assoziation,Assoziation,Todesstrafe,death penalty
+assoziation,Assoziation,Hinrichtung,execution
+assoziation,Assoziation,Strafe,punishment
+assoziation,Assoziation,Rechtsprechung,administration of justice
+assoziation,Assoziation,Bibel,Bible
+assoziation,Assoziation,Gärtner,gardener
+assoziation,Assoziation,Golgatha,Golgotha
+atmosphäre,Atmosphäre,Erhabenheit,grandeur
+atmosphäre,Atmosphäre,Geheimnis,secret
+atmosphäre,Atmosphäre,Melancholie,melancholy
+atmosphäre,Atmosphäre,Trauer,mourning
+atmosphäre,Atmosphäre,Irritation,irritation
+emotion,Emotion,unheimlich,eerie
+emotion,Emotion,bedrückend,depressing
+emotion,Emotion,neugierig,curious
+emotion,Emotion,andächtig,devout
+
+Kategorie,Anzahl der Ergebnisse
+motiv,21
+bildelement,61
+assoziation,17
+atmosphäre,5
+emotion,4

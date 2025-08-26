@@ -1,0 +1,34 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a pencil drawing of a dog's head, facing the left side of the image. The dog appears to be in a state of agitation or aggression, with its mouth open and teeth exposed. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The background of the drawing is plain, with no additional elements or scenery.
+
+The dog's head is positioned in the center of the image, with its snout and ears prominently displayed. The ears are erect, indicating that the dog is alert and possibly aggressive. The dog's mouth is open, exposing its teeth, which are sharp and pointed. The dog's eyes are also visible, with a dark, focused gaze, suggesting that it is alert and possibly aggressive.
+
+The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The artist has used a variety of techniques to create the dog's fur, including cross-hatching and stippling. The fur is depicted in a way that suggests it is short and well-groomed.
+
+The dog's head is positioned in the center of the image, with its snout and ears prominently displayed. The ears are erect, indicating that the dog is alert and possibly aggressive. The dog's mouth is open, exposing its teeth, which are sharp and pointed. The dog's eyes are also visible, with a dark, focused gaze, suggesting that it is alert and possibly aggressive.
+
+The background of the drawing is plain, with no additional elements or scenery. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The artist has used a variety of techniques to create the dog's fur, including cross-hatching and stippling. The fur is depicted in a way that suggests it is short and well-groomed.
+
+The image is a pencil drawing of a dog's head, facing the left side of the image. The dog appears to be in a state of agitation or aggression, with its mouth open and teeth exposed. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The artist has used a variety of techniques to create the dog's fur, including cross-hatching and stippling. The fur is depicted in a way that suggests it is short and well-groomed.
+
+Output:
+Summary:
+"image depicts a pencil drawing of a dog's head, facing the left side of the image . the dog appears to be in a state of agita."
+
+**Keywords for Atmosphere:**
+dark, plain
+
+**Keywords for Emotion:**
+additional, aggressive, alert, erect, fine, open, short, visible
+
+**Elements of the Picture:**
+artist, background, center, detailed description, dog, dogs eyes, dogs fur, dogs head, dogs mouth, drawing, ears, fine lines, fur, image, its mouth, its snout, its teeth, left side, no additional elements, pencil drawing, realistic style, state, variety, way
+
+**Keywords for Motive:**
+focused
+
+**Keywords for Association:**
+cross, detailed, left, realistic, sharp
+
+----------------------------------------

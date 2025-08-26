@@ -1,0 +1,68 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Seestück,seascape
+motiv,Motiv,Schiff,ship
+motiv,Motiv,Welle (Wasser),wave (water)
+motiv,Motiv,Tier,animal
+bildelement,Bildelement,Schiff,ship
+bildelement,Bildelement,Segelschiff,sailing ship
+bildelement,Bildelement,Segel,sail
+bildelement,Bildelement,Schiffsmast,ship's mast
+bildelement,Bildelement,Fahne,standard
+bildelement,Bildelement,Takelage,rigging
+bildelement,Bildelement,Ruder,rudder
+bildelement,Bildelement,Boot,boat
+bildelement,Bildelement,Segelboot,sailboat
+bildelement,Bildelement,Anker,anchor
+bildelement,Bildelement,Seil,"rope, cable"
+bildelement,Bildelement,Tau,rope
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Seemann,seaman
+bildelement,Bildelement,Seefahrer,seafarer
+bildelement,Bildelement,Kopfbedeckung,head covering
+bildelement,Bildelement,Wams,doublet
+bildelement,Bildelement,Gewässer,body of water
+bildelement,Bildelement,Wasser,water
+bildelement,Bildelement,Meer,ocean
+bildelement,Bildelement,Welle (Wasser),wave (water)
+bildelement,Bildelement,Woge,surge
+bildelement,Bildelement,Meereswelle,ocean wave
+bildelement,Bildelement,Brandung,breakers
+bildelement,Bildelement,Gischt,spray
+bildelement,Bildelement,Flagge,flag
+bildelement,Bildelement,Vogel,bird
+bildelement,Bildelement,Fisch,fish
+bildelement,Bildelement,Flosse,fin
+bildelement,Bildelement,Möwe,seagull
+bildelement,Bildelement,Küste,coast
+bildelement,Bildelement,Stadt,city
+bildelement,Bildelement,Kirchturm,church tower
+bildelement,Bildelement,Treibgut,flotsam
+bildelement,Bildelement,Planke,gangplank
+bildelement,Bildelement,Brett,board
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Lichteinfall,incident light
+bildelement,Bildelement,Sonnenstrahl,ray of sunlight
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Horizont,horizon
+bildelement,Bildelement,Bewölkung,cloud cover
+bildelement,Bildelement,Regen,rain
+bildelement,Bildelement,Wind,wind
+bildelement,Bildelement,Sturm,storm
+bildelement,Bildelement,Unwetter,tempest
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Ufer,shore
+bildelement,Bildelement,Ferne,far distance
+assoziation,Assoziation,Schiffbruch,shipwreck
+assoziation,Assoziation,Insel,island
+assoziation,Assoziation,Matrose,sailor
+assoziation,Assoziation,Niederlande,Netherlands
+
+Kategorie,Anzahl der Ergebnisse
+motiv,4
+bildelement,52
+assoziation,4
+atmosphäre,0
+emotion,0

@@ -1,0 +1,67 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Porträt,portrait
+motiv,Motiv,Mann,man
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Dreiviertelprofil,three-quarter profile
+bildelement,Bildelement,Physiognomie,physiognomy
+bildelement,Bildelement,Doppelkinn,double chin
+bildelement,Bildelement,Brustbild,bust (portrait)
+bildelement,Bildelement,Hut,hat
+bildelement,Bildelement,Barett,beret
+bildelement,Bildelement,Wams,doublet
+bildelement,Bildelement,Hemd,shirt
+bildelement,Bildelement,Brokat,brocade
+bildelement,Bildelement,Kragen,collar
+bildelement,Bildelement,Borte,edging
+bildelement,Bildelement,Goldstickerei,gold embroidery
+bildelement,Bildelement,Stickerei,embroidery
+bildelement,Bildelement,Ornament,ornament
+bildelement,Bildelement,Arabeske,arabesque
+bildelement,Bildelement,Meerjungfrau,mermaid
+bildelement,Bildelement,Drachenkopf,dragon's head
+bildelement,Bildelement,Schlangenkopf,snake's head
+bildelement,Bildelement,Hundepfeife,dog whistle
+bildelement,Bildelement,Kordel,cord
+bildelement,Bildelement,Band (Textilien),ribbon
+bildelement,Bildelement,Quaste,tassel
+bildelement,Bildelement,Schleife,bow
+bildelement,Bildelement,Plissee,plissé
+bildelement,Bildelement,Anhänger (Schmuck),pendant
+bildelement,Bildelement,Ring (Schmuck),ring
+bildelement,Bildelement,Wappen,coat of arms
+bildelement,Bildelement,Waffe,weapon
+bildelement,Bildelement,Degen,rapier
+bildelement,Bildelement,Spangenkorb,hand guard
+bildelement,Bildelement,Degengriff,hilt
+bildelement,Bildelement,Nelke,carnation
+bildelement,Bildelement,Blume,flower
+bildelement,Bildelement,Grün,green
+bildelement,Bildelement,Schriftzeichen,"letter, character"
+bildelement,Bildelement,Goldschmuck,gold jewellery
+assoziation,Assoziation,Familienwappen,family coat of arms
+assoziation,Assoziation,Verlöbnis,engagement
+assoziation,Assoziation,Ehemann,husband
+assoziation,Assoziation,Hochzeit,wedding
+assoziation,Assoziation,Verliebtheit,infatuation
+assoziation,Assoziation,Gegenstück,counterpart
+assoziation,Assoziation,Seide,silk
+assoziation,Assoziation,Samt,velvet
+assoziation,Assoziation,Vorhang,drapery
+assoziation,Assoziation,Gesellschaft,society
+assoziation,Assoziation,Bürgertum,bourgeoisie
+atmosphäre,Atmosphäre,Starre,rigidity
+atmosphäre,Atmosphäre,Erhabenheit,grandeur
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+atmosphäre,Atmosphäre,Nüchternheit,sobriety
+atmosphäre,Atmosphäre,Ruhe,calm
+emotion,Emotion,kühl,cool
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,nachdenklich,thoughtful
+emotion,Emotion,befremdend,disconcerting
+
+Kategorie,Anzahl der Ergebnisse
+motiv,2
+bildelement,37
+assoziation,11
+atmosphäre,5
+emotion,4

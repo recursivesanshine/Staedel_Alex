@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a landscape. The drawing is done in a realistic style, with fine detail and shading. The foreground of the drawing is dominated by a large, white tree, which is depicted in great detail. The tree is surrounded by a number of smaller trees, which are also depicted in detail. The background of the drawing is a large, flat expanse of land, which is depicted in a more abstract style. The sky is depicted in a light blue color, with a few clouds. The drawing is mounted on a piece of paper, which is off-white in color. The paper is mounted on a brown cardboard backing.
+
+Output:
+Summary:
+"drawing is done in a realistic style, with fine detail and shading . foreground is dominated by a large, white tree, which is."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, detailed description, drawing, few clouds, fine detail, foreground, great detail, image, landscape, number, paper, pencil drawing, piece, realistic style, sky, smaller trees, tree
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a man and a child. The man is standing on the left side of the image and is wearing a long robe. He has a beard and is holding a spear in his right hand. The child is standing on the right side of the image and is wearing a short tunic. The child is holding a spear in his left hand. There is a building in the background.
+
+Output:
+Summary:
+"the image is a black and white drawing of a man and a child . the man is standing on the left side of the image and is wearin."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, beard, building, child, detailed description, his left hand, his right hand, image, left side, long robe, man, right side, short tunic, spear
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

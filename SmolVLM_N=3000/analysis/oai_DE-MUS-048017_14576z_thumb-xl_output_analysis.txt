@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman and a child. The woman is standing and holding the child's hand. The woman is wearing a long dress and a bonnet. The child is wearing a long dress. The background is plain.
+
+Output:
+Summary:
+"the image is a pencil drawing of a woman and a child . the woman is standing and holding the child's hand ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, bonnet, child, childs hand, detailed description, image, long dress, pencil drawing, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

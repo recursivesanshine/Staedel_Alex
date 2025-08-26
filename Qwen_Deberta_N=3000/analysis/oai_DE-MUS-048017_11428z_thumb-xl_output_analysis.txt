@@ -1,0 +1,65 @@
+Input:
+system
+You are a helpful assistant.
+user
+Give a detailed description of the image.
+assistant
+The image is a pencil sketch depicting two carved stone figures, likely from an architectural or sculptural context. Here is a detailed description:
+
+### **General Layout**
+- The drawing is rendered in pencil on a light beige or off-white paper.
+- There are two distinct figures shown side by side, each with unique features and postures.
+
+### **Left Figure**
+1. **Head**:
+   - The head resembles that of a lion or a similar feline creature.
+   - It has pointed ears and a mane-like texture around the neck, which is depicted with small, circular patterns.
+   - The face appears to have a somewhat stylized or abstract expression, with visible eyes and a snout.
+
+2. **Body**:
+   - The body is robust and muscular, with a textured surface resembling scales or overlapping plates.
+   - The arms are bent at the elbows, resting near the body, giving it a seated or crouched posture.
+   - The legs are also bent, with the feet flat on the ground, suggesting a grounded stance.
+
+3. **Details**:
+   - The figure is attached to a vertical rectangular block, possibly indicating that it is part of a larger structure like a column or wall.
+   - The overall style is somewhat primitive or medieval, with an emphasis on bold, simple lines and textures.
+
+### **Right Figure**
+1. **Head**:
+   - This figure's head is more bird-like, possibly representing an eagle or another large bird of prey.
+   - The head is elongated, with a prominent beak and what appear to be tufts of feathers or hair on top.
+   - The eyes are visible, and the head is turned slightly to one side.
+
+2. **Body**:
+   - Similar to the left figure, the body is covered in a textured pattern resembling scales or feathers.
+   - The wings are folded close to the body, giving it a compact appearance.
+   - The legs are bent, and the feet are positioned similarly to those of the left figure, suggesting a crouched or seated pose.
+
+3. **Details**:
+   - Like the left figure, this one is also attached to a vertical rectangular block, reinforcing the idea that these carvings are architectural elements.
+   - The overall design is consistent with the left figure, maintaining a similar level of detail and style.
+
+### **Background and Context**
+- The background is plain and unadorned, focusing attention entirely on the two figures.
+
+Output:
+Summary:
+"sketch of two carved stone figures, likely from an architectural or sculptural context . two distinct figures shown side by s."
+
+**Keywords for Atmosphere:**
+abstract, flat, plain, unadorned, white
+
+**Keywords for Emotion:**
+bold, helpful, large, like, overall, right, visible
+
+**Elements of the Picture:**
+2 body, another large bird, architectural elements, arms, background, body, bold simple lines, column, compact appearance, detailed description, drawing, eagle, elbows, emphasis, eyes, face, feet, figure, general layout, ground, grounded stance, head, helpful assistant, idea, image, larger structure, left figure, legs, lion, manelike texture, neck, one side, overall design, overall style, overlapping plates, pencil sketch, prominent beak, right figure, similar level, small circular patterns, snout, textured pattern, textured surface, these carvings, this figures head, this one, two distinct figures, two figures, unique features, visible eyes, wings
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+architectural, bent, circular, compact, consistent, crouched, detailed, distinct, feline, left, medieval, muscular, primitive, prominent, rectangular, robust, sculptural, seated, similar, simple, small, textured, white
+
+----------------------------------------

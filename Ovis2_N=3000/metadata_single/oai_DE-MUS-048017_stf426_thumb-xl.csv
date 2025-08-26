@@ -1,0 +1,137 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Architektur,architecture
+motiv,Motivgattung,Stadtansicht,city view
+motiv,Motiv,Gebäude,building
+motiv,Motiv,Brücke,bridge
+motiv,Motiv,Italien,Italy
+motiv,Motiv,Venedig,Venice
+motiv,Motiv,Dogenpalast (Venedig),Doge's Palace (Venice)
+motiv,Motiv,Palazzo delle Prigioni (Venedig),Palazzo delle Prigioni (Venice)
+motiv,Motiv,Rio di Palazzo (Venedig),Rio di Palazzo (Venice)
+motiv,Motiv,Seufzerbrücke (Venedig),Bridge of Sighs (Venice)
+motiv,Motiv,Ponte della Canonica (Venedig),Ponte della Canonica (Venedig)
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Brücke,bridge
+bildelement,Bildelement,Dogenpalast (Venedig),Doge's Palace (Venice)
+bildelement,Bildelement,Palazzo delle Prigioni (Venedig),Palazzo delle Prigioni (Venice)
+bildelement,Bildelement,Rio di Palazzo (Venedig),Rio di Palazzo (Venice)
+bildelement,Bildelement,Seufzerbrücke (Venedig),Bridge of Sighs (Venice)
+bildelement,Bildelement,Ponte della Canonica (Venedig),Ponte della Canonica (Venedig)
+bildelement,Bildelement,Venedig,Venice
+bildelement,Bildelement,Italien,Italy
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Dach,roof
+bildelement,Bildelement,Schornstein,chimney
+bildelement,Bildelement,Fassade,facade
+bildelement,Bildelement,Baustein,building stone
+bildelement,Bildelement,Schmutz,dirt
+bildelement,Bildelement,Fenster,window
+bildelement,Bildelement,Fensteröffnung,window opening
+bildelement,Bildelement,Sprossenfenster,astragal window
+bildelement,Bildelement,Fensterladen,shutter
+bildelement,Bildelement,Fensterlaibung,window jamb
+bildelement,Bildelement,Vorhang,drapery
+bildelement,Bildelement,Gitter,grille
+bildelement,Bildelement,Balkon,balcony
+bildelement,Bildelement,Geländer,banister
+bildelement,Bildelement,Rohr,tube
+bildelement,Bildelement,Ornament,ornament
+bildelement,Bildelement,Dekoration,decoration
+bildelement,Bildelement,Ornamentband,ornamental band
+bildelement,Bildelement,Pflanzenornament,floral ornament
+bildelement,Bildelement,Blume,flower
+bildelement,Bildelement,Blüte,blossom
+bildelement,Bildelement,Körper (Geometrie),solid
+bildelement,Bildelement,Volute,volute
+bildelement,Bildelement,Arabeske,arabesque
+bildelement,Bildelement,Rankenmuster,tendril pattern
+bildelement,Bildelement,Blatt,leaf
+bildelement,Bildelement,Gefäß,vessel
+bildelement,Bildelement,Relief,relief
+bildelement,Bildelement,Skulptur,sculpture
+bildelement,Bildelement,Liegender,recumbent (male)
+bildelement,Bildelement,Frisur,hairstyle
+bildelement,Bildelement,Vollbart,full beard
+bildelement,Bildelement,Kopf,head
+bildelement,Bildelement,Kopf (Tier),head (animal)
+bildelement,Bildelement,Löwe,lion
+bildelement,Bildelement,Sitzende,seated woman
+bildelement,Bildelement,Kleidung,clothing
+bildelement,Bildelement,Sockel,base
+bildelement,Bildelement,Kartusche,cartouche
+bildelement,Bildelement,Nebengebäude,outbuilding
+bildelement,Bildelement,Tür,door
+bildelement,Bildelement,Rundbogen,round arch
+bildelement,Bildelement,Ufer,shore
+bildelement,Bildelement,Pfahl,post
+bildelement,Bildelement,Fluss,river
+bildelement,Bildelement,Boot,boat
+bildelement,Bildelement,Gondel,gondola
+bildelement,Bildelement,Plane,tarp
+bildelement,Bildelement,Fußgängerbrücke,pedestrian bridge
+bildelement,Bildelement,Hell-Dunkel-Kontrast,light-dark contrast
+bildelement,Bildelement,Arkade,arcade
+bildelement,Bildelement,Arkadenfenster,Arcade window
+bildelement,Bildelement,Medaillon (Architektur),Medaillon (architecture)
+bildelement,Bildelement,Konsole (Architektur),console (architecture)
+bildelement,Bildelement,Steinbrücke,stone bridge
+bildelement,Bildelement,Palast,palace
+bildelement,Bildelement,Balustrade,balustrade
+bildelement,Bildelement,Baluster (Architektur),baluster (architecture)
+bildelement,Bildelement,Ruderboot,rowboat
+bildelement,Bildelement,Brückenbogen,bridge arch
+bildelement,Bildelement,Wappen,coat of arms
+bildelement,Bildelement,Löwenkopf,lion's head
+bildelement,Bildelement,Pilaster,pilaster
+bildelement,Bildelement,Säule,column
+bildelement,Bildelement,Pfeiler,pillar
+bildelement,Bildelement,Portal,portal
+bildelement,Bildelement,Eingang (Architektur),entrance
+bildelement,Bildelement,Rundbogenfenster,round-arched window
+bildelement,Bildelement,Kymation,cymatium
+bildelement,Bildelement,Blattwerk,foliage
+bildelement,Bildelement,Architrav,architrave
+bildelement,Bildelement,Fries,frieze
+bildelement,Bildelement,Gesims,cornice
+bildelement,Bildelement,Stoff,fabric
+bildelement,Bildelement,Anlegeplatz,wharf
+bildelement,Bildelement,Segmentbogen,segmented arch
+bildelement,Bildelement,Steinquader,ashlar
+bildelement,Bildelement,Spiegelung,mirroring
+bildelement,Bildelement,Reflexion (Physik),reflection (light)
+bildelement,Bildelement,Dachziegel,roof tile
+bildelement,Bildelement,Kapitell,capital (architecture)
+bildelement,Bildelement,Basis,base
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Bogen (Architektur),arch
+bildelement,Bildelement,Kanal,canal
+bildelement,Bildelement,Profanarchitektur,secular architecture
+bildelement,Bildelement,Bogenbrücke,arched bridge
+bildelement,Bildelement,Brückengeländer,bridge railing
+assoziation,Assoziation,Gefängnis,prison
+assoziation,Assoziation,Ponte della Paglia (Venedig),Ponte della Paglia (Venice)
+assoziation,Assoziation,Lagune von Venedig,Venetian Lagoon
+assoziation,Assoziation,Mythologische Gestalt,mythological figure
+assoziation,Assoziation,Geschichte,history
+assoziation,Assoziation,Sehenswürdigkeit,place of interest
+assoziation,Assoziation,Politik,politics
+assoziation,Assoziation,Macht,power
+assoziation,Assoziation,Herrschaft,rule
+assoziation,Assoziation,Repräsentation,social image
+assoziation,Assoziation,Doge,doge
+assoziation,Assoziation,Dokumentation,documentation
+assoziation,Assoziation,Dokument,document
+atmosphäre,Atmosphäre,Erhabenheit,grandeur
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+atmosphäre,Atmosphäre,Leichtigkeit,ease
+emotion,Emotion,ausgeglichen,even-tempered
+emotion,Emotion,begeisternd,exciting
+emotion,Emotion,neugierig,curious
+
+Kategorie,Anzahl der Ergebnisse
+motiv,11
+bildelement,99
+assoziation,13
+atmosphäre,3
+emotion,3

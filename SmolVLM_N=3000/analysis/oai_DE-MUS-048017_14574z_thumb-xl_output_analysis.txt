@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a child wearing a coat and a bonnet. The child is standing with their arms outstretched. The drawing is done in a simple, sketchy style with a few lines to indicate the child's features. The background is plain and unadorned.
+
+Output:
+Summary:
+"the image is a pencil drawing of a child wearing a coat and a bonnet . the child is standing with their arms outstretched ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, bonnet, child, childs features, coat, detailed description, drawing, few lines, image, pencil drawing, their arms
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

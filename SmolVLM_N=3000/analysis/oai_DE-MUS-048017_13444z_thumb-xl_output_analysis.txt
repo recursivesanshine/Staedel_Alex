@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a person lying on a bed with a woman standing next to them. The person lying on the bed is nude, and the woman standing next to them is wearing a long dress. The woman is holding a piece of paper in her hand. The background of the image is a wall with a window. The drawing is done in a realistic style, and the artist has used shading to create depth and texture.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, and the artist has used shading to create depth and texture. the background of the."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, bed, detailed description, drawing, her hand, image, long dress, person, piece, realistic style, wall, window, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

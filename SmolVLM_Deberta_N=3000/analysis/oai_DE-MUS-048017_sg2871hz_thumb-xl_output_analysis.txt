@@ -1,0 +1,30 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a pencil drawing of a man standing next to a donkey. The man is depicted in a simple, sketchy style, with a long beard and a hat. He is wearing a long robe or cloak, and his posture suggests he is in motion, possibly walking or standing still. The donkey is standing next to the man, facing the viewer, and is also drawn in a simple, sketchy style. The man's expression is serious and contemplative, and he appears to be in a state of deep thought or reflection.
+
+The background of the image is plain, with no additional details or scenery. The drawing is done in black and white, with no shading or color. The image is likely intended to be a simple, minimalist representation of a scene from a biblical story or a religious narrative.
+
+The text at the bottom of the image reads "t.s.r." in cursive handwriting. This text could be the initials of the artist or the name of the person who created the drawing.
+
+In summary, the image is a pencil drawing of a man standing next to a donkey, likely depicting a biblical scene or a religious narrative. The man is in a serious and contemplative state, and the donkey is standing next to him, both in a simple, sketchy style. The background is plain, and the image is done in black and white. The text at the bottom of the image reads "t.s.r." in cursive handwriting.
+
+Output:
+Summary:
+"image depicts a pencil drawing of a man standing next to a donkey . the background of the image is plain, with no additional."
+
+**Keywords for Atmosphere:**
+plain, sketchy, white
+
+**Keywords for Emotion:**
+additional, contemplative, deep
+
+**Elements of the Picture:**
+artist, background, biblical scene, biblical story, bottom, cursive handwriting, deep thought, detailed description, donkey, drawing, hat, his posture, image, initials, long beard, long robe, man, mans expression, name, no additional details, no shading, pencil drawing, person, religious narrative, scene, state, text, this text, viewer
+
+**Keywords for Motive:**
+religious
+
+**Keywords for Association:**
+biblical, black, cursive, detailed, minimalist, simple, white
+
+----------------------------------------

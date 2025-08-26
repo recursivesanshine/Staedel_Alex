@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black-and-white drawing of two people standing next to each other. The drawing is done in a sketchy style, with loose lines and a few areas of shading. The two people are depicted in a simple, almost abstract manner, with no facial features or details. The person on the left is wearing a hat and has a long coat, while the person on the right is wearing a shorter coat and has a shorter hat. The background is a simple, neutral color, with no other details or objects. The drawing is done in a minimalist style, with a few simple lines and shapes used to create the image.
+
+Output:
+Summary:
+"the image is a black-and-white drawing of two people standing next to each other . the drawing is done in a sketchy style, wi."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, blackandwhite drawing, detailed description, drawing, few areas, hat, image, left, long coat, loose lines, minimalist style, no facial features, no other details, person, right, shorter coat, shorter hat, sketchy style, two people
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a person. The person is depicted with a serious expression on their face. They are wearing a jacket with a high collar and have their arms crossed in front of them. The background is plain and unadorned. The drawing is done in a realistic style, with fine detail and shading. The person's hair is short and wavy, and they have a small, defined nose and a slightly upturned mouth. The drawing is signed "Fredson in May 1821" in the lower right corner.
+
+Output:
+Summary:
+"the drawing is signed "fredson in may 1821" in the lower right corner . the person's hair is short and wavy, and they have a."
+
+**Keywords for Atmosphere:**
+high, low, plain, unadorned, wavy
+
+**Keywords for Emotion:**
+fine, right, short
+
+**Elements of the Picture:**
+background, detailed description, drawing, fine detail, high collar, image, jacket, pencil drawing, person, persons hair, realistic style, serious expression, their arms, their face
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, small
+
+----------------------------------------

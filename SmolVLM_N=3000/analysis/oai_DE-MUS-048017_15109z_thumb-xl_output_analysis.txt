@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a painting of a woman. The woman is depicted in profile, with her head turned slightly to the right. She has dark hair that is pulled back into a bun. Her face is pale and her expression is serious. She is wearing a dark-colored dress with a red collar. The background of the painting is dark, which makes the woman's face stand out. The painting is done in a realistic style, with attention to detail in the woman's features and clothing.
+
+Output:
+Summary:
+"the woman is depicted in profile, with her head turned slightly to the right . she has dark hair that is pulled back into a b."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, bun, dark hair, darkcolored dress, detailed description, her expression, her face, her head, image, painting, realistic style, red collar, right, woman, womans face, womans features
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

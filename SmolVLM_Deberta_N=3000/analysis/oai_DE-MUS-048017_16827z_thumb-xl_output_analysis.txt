@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a group of people and an elephant. The elephant is lying down and the people are standing around it. The people are wearing hats and the elephant is wearing a scarf.
+
+Output:
+Summary:
+"the image is a pencil drawing of a group of people and an elephant . the elephant is lying down and the people are standing a."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+detailed description, elephant, group, image, pencil drawing, people, scarf
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

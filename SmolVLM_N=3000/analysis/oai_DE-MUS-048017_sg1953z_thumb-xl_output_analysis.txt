@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a man. The man is facing the right side of the image. He has long hair and a beard. He is wearing a shirt.
+
+Output:
+Summary:
+"image is a pencil drawing of a man . the man is facing the right side of the image . he has long hair and a beard ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+beard, detailed description, image, long hair, man, pencil drawing, right side, shirt
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

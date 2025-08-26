@@ -1,0 +1,38 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a pencil drawing of a scene, likely from a play or a story. The drawing is done in a sketchy style, with loose lines and a focus on capturing the essence of the scene rather than intricate details. The drawing is set in a grand hall or chamber, with a large open space in the center.
+
+In the foreground, there are several characters. On the left side, there is a group of people, including a man and a woman. The man is wearing a tunic with a cape, and the woman is wearing a dress with a long skirt. They are both standing, and the man is holding a staff or a weapon of some kind. The woman is looking at the man with a serious expression.
+
+In the middle of the scene, there is a person standing in front of a large, ornate object. This person is wearing a long robe or cloak, and they are holding a book or a scroll. They are looking at the viewer with a stern expression.
+
+On the right side of the scene, there is another group of people. This group is larger than the one on the left, and they are all wearing elaborate costumes. They are standing in a semi-circle around the central figure, and they are all looking at the central figure with various expressions, ranging from curiosity to awe.
+
+Above the scene, there is a handwritten note written in cursive script. The note is written in a language that is not immediately recognizable, but it appears to be a form of script. The note is written in a flowing, cursive style, and it is difficult to read.
+
+The background of the scene is a large, open space with a high ceiling. The walls are decorated with intricate carvings and paintings, and there are large windows that let in light. The floor is made of stone, and there are several large pillars supporting the roof.
+
+The overall mood of the scene is one of seriousness and contemplation. The central figure is the focal point of the scene, and they are surrounded by a group of people who are looking at them with various expressions. The scene is set in a grand hall or chamber, and the architecture is elaborate and opulent.
+
+The image is a detailed and well-executed pencil drawing. The artist has used a variety of techniques to create a sense of depth and perspective, and the overall composition is well-balanced and engaging. The drawing captures the essence of the scene
+
+Output:
+Summary:
+"image depicts a pencil drawing of a scene, likely from a play or a story . the drawing is done in a sketchy style, with loose."
+
+**Keywords for Atmosphere:**
+balanced, grand, high, opulent, sketchy
+
+**Keywords for Emotion:**
+difficult, elaborate, engaging, large, likely, loose, open, overall, right, stern
+
+**Elements of the Picture:**
+another group, architecture, artist, background, book, cape, center, central figure, cursive script, detailed description, drawing, dress, elaborate costumes, essence, floor, focal point, focus, foreground, form, grand hall, group, handwritten note, high ceiling, image, intricate carvings, intricate details, language, large windows, left, left side, long robe, long skirt, loose lines, man, middle, note, one, overall composition, overall mood, pencil drawing, person, play, right side, roof, scene, scroll, sense, serious expression, several characters, several large pillars, sketchy style, some kind, staff, stern expression, story, this group, this person, tunic, variety, various expressions, viewer, walls, weapon, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+central, cursive, detailed, intricate, left, ornate, recognizable, semi
+
+----------------------------------------

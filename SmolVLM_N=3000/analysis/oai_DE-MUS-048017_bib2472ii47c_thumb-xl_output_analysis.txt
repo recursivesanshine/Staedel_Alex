@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a person lying on a bed. The person is wearing a long robe with decorative patterns and has a serene expression on their face. The bed is covered with a blanket or sheet, and there are decorative elements at the head of the bed. The drawing is done in a simple, sketchy style, with a few lines indicating the contours of the person's body and the bed. The background is plain, with no other objects or details. The drawing is signed and dated "388.1" in the lower right corner.
+
+Output:
+Summary:
+"pencil drawing of a person lying on a bed . background is plain, with no other objects or details . signed and dated "388.1"."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+serene
+
+**Elements of the Picture:**
+background, bed, blanket, contours, decorative elements, decorative patterns, detailed description, drawing, few lines, head, image, long robe, no other objects, pencil drawing, person, persons body, serene expression, their face
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

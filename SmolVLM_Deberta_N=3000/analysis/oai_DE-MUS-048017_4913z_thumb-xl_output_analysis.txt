@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a building with trees and a tower. The drawing is done in a simple, sketchy style, with a few details and shading. The building is large and has a tower on top, with a few windows and a door visible. The trees are small and are located in front of the building. The tower is tall and has a rounded top. The drawing is done in a light, sketchy style, with a few details and shading. The image is not very detailed, but it is clear and easy to understand.
+
+Output:
+Summary:
+"the image is a pencil drawing of a building with trees and a tower . the drawing is done in a simple, sketchy style, with a f."
+
+**Keywords for Atmosphere:**
+clear, light, rounded, sketchy
+
+**Keywords for Emotion:**
+large, visible
+
+**Elements of the Picture:**
+building, detailed description, door, drawing, few details, few windows, image, pencil drawing, rounded top, tower, trees
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, easy, simple, small, tall
+
+----------------------------------------

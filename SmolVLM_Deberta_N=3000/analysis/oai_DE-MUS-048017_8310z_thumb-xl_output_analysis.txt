@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a castle. The castle is drawn in a simple, cartoon style, with a few details. The castle has a tower with a round window and a square tower with a square window. The castle is surrounded by trees and there is a body of water in the background. The drawing is done in a light, sketchy style, with a few details. The castle is drawn in a simple, cartoon style, with a few details. The castle is surrounded by trees and there is a body of water in the background. The drawing is done in a light, sketchy style, with a few details.
+
+Output:
+Summary:
+"the image is a pencil drawing of a castle . the castle is drawn in a simple, cartoon style, with a few details ."
+
+**Keywords for Atmosphere:**
+light, sketchy
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, body, castle, detailed description, drawing, few details, image, pencil drawing, round window, square tower, square window, tower
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, round, simple, square
+
+----------------------------------------

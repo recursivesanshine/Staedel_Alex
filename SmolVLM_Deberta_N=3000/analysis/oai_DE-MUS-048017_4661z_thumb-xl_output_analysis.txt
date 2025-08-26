@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a landscape. The drawing depicts a scene of a mountainous landscape with a river running through it. The river is depicted as a thin line of water flowing from left to right across the middle of the image. The river is surrounded by rocky terrain, with large boulders and cliffs. The cliffs are depicted as large, angular rock formations, with some vegetation growing on them. The vegetation consists of a few trees and shrubs, which are depicted as simple, stylized shapes. The sky is depicted as a cloudy sky, with some clouds scattered across the top of the image. There are two people sitting on the rocks in the foreground. The people are depicted as simple, stylized figures, with no facial features. The image is drawn in a realistic style, with fine detail and shading.
+
+Output:
+Summary:
+"the drawing depicts a mountainous landscape with a river running through it . the river is depicted as a thin line of water f."
+
+**Keywords for Atmosphere:**
+cloudy, rocky, white
+
+**Keywords for Emotion:**
+facial, fine, large
+
+**Elements of the Picture:**
+cliffs, cloudy sky, detailed description, drawing, few trees, fine detail, foreground, image, landscape, large boulders, middle, mountainous landscape, no facial features, people, realistic style, river, rocks, rocky terrain, scene, simple stylized figures, simple stylized shapes, sky, some clouds, some vegetation, thin line, top, two people, vegetation
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+angular, black, detailed, mountainous, realistic, simple, thin, white
+
+----------------------------------------

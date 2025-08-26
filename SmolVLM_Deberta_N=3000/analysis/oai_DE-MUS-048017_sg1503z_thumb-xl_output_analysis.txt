@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman and a man. The woman is standing on the left side of the image, while the man is standing on the right side. The woman is wearing a dress and has long hair. The man is wearing a shirt and pants. The woman is looking at the man. The man is looking at the woman. The background of the image is a white wall.
+
+Output:
+Summary:
+"pencil drawing of a woman and a man . woman is wearing a dress and has long hair . man is standing on the right side of the i."
+
+**Keywords for Atmosphere:**
+white
+
+**Keywords for Emotion:**
+right
+
+**Elements of the Picture:**
+background, detailed description, dress, image, left side, long hair, man, pencil drawing, right side, shirt, white wall, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, left, white
+
+----------------------------------------

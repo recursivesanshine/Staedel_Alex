@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a painting of a landscape. The painting is done in a realistic style, with fine detail and shading. The foreground of the painting is dominated by a large body of water, which is depicted in shades of blue and green. The water is surrounded by a series of rolling hills, which are depicted in shades of gray and brown. The hills are dotted with trees, which are depicted in shades of green and brown. The sky is depicted in shades of gray and white, with a few clouds. The painting is framed by a light gray border.
+
+Output:
+Summary:
+"the painting is done in a realistic style, with fine detail and shading . foreground is dominated by a large body of water, w."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+detailed description, few clouds, fine detail, foreground, hills, image, landscape, large body, painting, realistic style, rolling hills, series, sky, water
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

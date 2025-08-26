@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a cathedral. The cathedral is large and has a very tall steeple. The drawing is done in a realistic style and the artist has used shading to create depth and detail. The cathedral is surrounded by trees and there is a small building to the left of it. The drawing is signed by the artist and dated 2nd July 1888.
+
+Output:
+Summary:
+"pencil drawing of a cathedral . the cathedral is large and has a very tall steeple . drawing is signed by the artist and date."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, cathedral, dated 2nd july, detailed description, drawing, image, left, pencil drawing, realistic style, small building
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a watercolor painting of a little girl carrying a bundle of wheat on her head. The girl is depicted in a traditional setting, with a simple dress and a serene expression on her face. She is carrying the wheat in a large bundle, which is supported by her arms. The painting is done in muted colors, with a focus on the girl's expression and the simplicity of her surroundings. The background is a simple, neutral color, which allows the girl to stand out as the central figure. The painting is signed by the artist, W.A. Beard, in the lower right corner.
+
+Output:
+Summary:
+"watercolor painting of a little girl carrying a bundle of wheat on her head . girl is depicted in a traditional setting, with."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+serene
+
+**Elements of the Picture:**
+artist, background, bundle, central figure, detailed description, focus, girl, girls expression, her arms, her face, her head, her surroundings, image, large bundle, little girl, muted colors, painting, serene expression, simple dress, simplicity, traditional setting, wa beard, watercolor painting, wheat
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

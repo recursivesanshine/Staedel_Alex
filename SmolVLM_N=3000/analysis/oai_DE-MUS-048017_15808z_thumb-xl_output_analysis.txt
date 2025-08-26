@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of two men, one of whom is kneeling and the other standing. The man who is kneeling is wearing a tunic and has curly hair. He is sitting on a stone or wooden bench. The man who is standing is wearing a tunic and has curly hair. He is holding a staff in his left hand and is looking at the man who is kneeling. The background is a grid of lines.
+
+Output:
+Summary:
+"drawing of two men, one of whom is kneeling and the other standing . the man who is standing is wearing a tunic and has curly."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, curly hair, detailed description, drawing, grid, his left hand, image, man, staff, tunic, two men
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

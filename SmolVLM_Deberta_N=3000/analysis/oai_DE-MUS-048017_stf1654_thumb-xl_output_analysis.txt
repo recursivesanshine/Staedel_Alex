@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a sepia-toned photograph of a statue of a deity, likely a Hindu god, with a curled trunk, standing on a pedestal. The deity is surrounded by ornate carvings and is positioned in front of a building with two windows. The statue is carved in a classical style, with intricate details and a serene expression. The building behind the statue is made of stone and has a classical architectural style, with columns and arches. The windows are framed with ornate curtains, adding to the classical aesthetic of the building. The photograph is taken from a slightly elevated angle, providing a clear view of the statue and the building. The statue is the main focus of the image, and the building is secondary, providing a backdrop that enhances the overall composition.
+
+Output:
+Summary:
+"sepia-toned photograph shows a statue of a deity, likely a Hindu god . the deity is surrounded by ornate carvings and is posi."
+
+**Keywords for Atmosphere:**
+clear, elevated
+
+**Keywords for Emotion:**
+main, overall, serene
+
+**Elements of the Picture:**
+backdrop, building, classical aesthetic, classical style, clear view, curled trunk, deity, detailed description, image, intricate details, main focus, ornate carvings, ornate curtains, overall composition, pedestal, photograph, sepiatoned photograph, serene expression, statue, two windows, windows
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+architectural, classical, detailed, intricate, ornate, secondary
+
+----------------------------------------

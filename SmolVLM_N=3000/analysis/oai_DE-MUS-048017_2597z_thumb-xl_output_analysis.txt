@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a church. The church has a tall steeple and a large door. The steeple is decorated with angels and crosses. The door is flanked by two statues of angels. The church is surrounded by a fence. The fence is decorated with angels and flowers.
+
+Output:
+Summary:
+"the image is a drawing of a church. the steeple is decorated with angels and crosses. the door is flanked by two statues of a."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+church, detailed description, door, drawing, fence, image, large door, steeple, tall steeple, two statues
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

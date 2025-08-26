@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a man and a woman in a room. The man is standing on the right side of the image, and the woman is standing on the left side. The man is wearing a long coat and a hat, and the woman is wearing a long dress. The man is holding a book in his left hand, and the woman is holding a book in her left hand. The man is looking at the woman, and the woman is looking at the man. The room is furnished with a table, a chair, and a sofa. The table is in the middle of the room, and the chair is to the right of the table. The sofa is to the left of the table. The room is decorated with a curtain, and there is a window in the background. The curtain is to the right of the window. The window is in the background of the image.
+
+Output:
+Summary:
+"pencil drawing of a man and a woman in a room . man is wearing a coat and hat, and the woman is wearing long dress . room is."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, book, chair, curtain, detailed description, hat, her left hand, his left hand, image, left, left side, long coat, long dress, man, middle, pencil drawing, right, right side, room, sofa, table, window, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a woman kneeling on the ground. The woman is wearing a long dress and has her hands on her head. She is surrounded by a few objects, including a bowl, a broom, and a stick. In the background, there is a building with a window and a door. The drawing is done in a realistic style, and the artist has used shading to create depth and texture. The image is a powerful depiction of a woman in a difficult situation, and it conveys a sense of isolation and despair.
+
+Output:
+Summary:
+"the image is a black and white drawing of a woman kneeling on the ground . she is surrounded by objects, including a bowl, a."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, bowl, broom, building, detailed description, difficult situation, door, drawing, few objects, ground, her hands, her head, image, long dress, powerful depiction, realistic style, sense, stick, window, woman
+
+**Keywords for Motive:**
+difficult, powerful
+
+**Keywords for Association:**
+None
+
+----------------------------------------

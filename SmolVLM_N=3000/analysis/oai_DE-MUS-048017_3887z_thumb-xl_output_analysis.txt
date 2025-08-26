@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a man sitting on a lion. The man is holding a spear in his right hand and is sitting on the lion's back. The lion is lying on the ground. The man is wearing a loincloth. The man has a beard. The man is looking at the skeleton. The skeleton is standing on the ground. The skeleton is holding a bow and arrow. The skeleton is wearing a hat. The skeleton is pointing at the man. The drawing is done in a realistic style. The drawing is signed by the artist.
+
+Output:
+Summary:
+"drawing of a man sitting on a lion . man is holding a spear in his right hand and is sitting on the lion's back . drawing is."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, beard, bow, detailed description, drawing, ground, hat, his right hand, image, lion, lions back, loincloth, man, realistic style, skeleton, spear
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

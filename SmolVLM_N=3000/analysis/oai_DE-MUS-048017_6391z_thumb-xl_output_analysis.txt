@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a man wearing a hat. The man is standing with his hands clasped in front of him. He is wearing a jacket, pants, and shoes. The drawing is done in a sketchy style, with loose lines and shading. The background is plain, with no other objects or details. The man's face is not clearly visible, but his head is turned slightly to the left. The drawing is done in a realistic style, with attention to detail and shading.
+
+Output:
+Summary:
+"the drawing is done in a sketchy style, with loose lines and shading . the man's face is not clearly visible, but his head is."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, detailed description, drawing, hat, his hands, his head, image, jacket, left, loose lines, man, mans face, no other objects, realistic style, sketchy style
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

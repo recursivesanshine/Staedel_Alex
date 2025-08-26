@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of religious figures. The central figure is a woman with long hair and a crown, sitting on a cloud. She is flanked by two men, one on either side. The man on the left is kneeling and holding a book, while the man on the right is standing and holding a staff. Above the woman, there is a bird and a woman with a halo. There are also several angels surrounding the central figures. The drawing is done in a classical style, with fine lines and shading.
+
+Output:
+Summary:
+"the central figure is a woman with long hair and a crown, sitting on a cloud . there are also several angels surrounding the."
+
+**Keywords for Atmosphere:**
+white
+
+**Keywords for Emotion:**
+fine
+
+**Elements of the Picture:**
+bird, book, central figure, central figures, classical style, cloud, crown, detailed description, drawing, either side, fine lines, halo, image, left, long hair, man, religious figures, right, several angels, staff, two men, woman
+
+**Keywords for Motive:**
+religious
+
+**Keywords for Association:**
+black, central, classical, detailed, white
+
+----------------------------------------

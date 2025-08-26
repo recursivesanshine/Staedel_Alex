@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a church. The church has a large door and a cross on the top of it.
+
+Output:
+Summary:
+"user:imageGive a detailed description of the image . the image is a pencil drawing of a church with a large door and a cross."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+large
+
+**Elements of the Picture:**
+church, cross, detailed description, image, large door, pencil drawing, top
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

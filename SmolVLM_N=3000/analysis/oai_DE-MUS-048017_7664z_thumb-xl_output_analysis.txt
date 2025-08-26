@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a house. The house is drawn in a simple, cartoonish style. The house has a grey roof and a brown body. The house has two windows and a door. The door is open. The house is drawn in a light grey color. The drawing is signed by the artist, "Braichbach 18 Sept 1839".
+
+Output:
+Summary:
+"the drawing is signed by the artist, "braichbach 18 sept 1839" the house has a grey roof and a brown body ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, brown body, detailed description, door, drawing, grey roof, house, image, two windows
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

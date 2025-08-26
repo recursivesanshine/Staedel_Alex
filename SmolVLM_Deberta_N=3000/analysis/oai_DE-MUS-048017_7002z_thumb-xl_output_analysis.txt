@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a person's hands. The drawing is done in a realistic style, with fine detail and shading. The hands are positioned in different ways, showing different angles and positions. The drawing captures the hands in a moment of movement, with the fingers slightly spread and the joints flexed. The hands are depicted in a naturalistic way, with the veins and tendons clearly visible. The drawing is done in black and white, with the shading used to create depth and texture. The background is a light gray, which helps to make the hands stand out. The drawing is signed by the artist, "A. Jones," in the lower right corner.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine detail and shading . the hands are positioned in different ways, showing."
+
+**Keywords for Atmosphere:**
+light, low, naturalistic, white
+
+**Keywords for Emotion:**
+fine, right, visible
+
+**Elements of the Picture:**
+artist, background, detailed description, different angles, different ways, drawing, fine detail, fingers, hands, image, joints, jones, light gray, moment, naturalistic way, pencil drawing, persons hands, realistic style, shading, veins
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, different, realistic, white
+
+----------------------------------------

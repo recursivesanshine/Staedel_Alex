@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a religious scene. The central figure is Jesus Christ, depicted on the cross. He is surrounded by two figures, one on the left and one on the right. The figure on the left is a man, and the figure on the right is a woman. The man is kneeling and praying, while the woman is standing and looking at Jesus. There is also a small child kneeling on the right side of the drawing. The background of the drawing is a simple archway. The drawing is done in a realistic style, with fine detail and shading. The figures are all drawn in a realistic manner, with accurate anatomy and clothing. The drawing is also very detailed, with many small details such as the folds in the clothing and the expressions on the faces of the figures. The drawing is done in a very realistic style, with fine detail and shading. The figures are all drawn in a realistic manner, with accurate anatomy and clothing. The drawing is also very detailed, with many small details such as the folds in the clothing and the expressions on the faces of the figures.
+
+Output:
+Summary:
+"the drawing is done in a very realistic style, with fine detail and shading . the figures are all drawn in an accurate manner."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+accurate anatomy, background, central figure, clothing, cross, detailed description, drawing, expressions, faces, figure, figures, fine detail, folds, image, jesus christ, left, man, many small details, pencil drawing, realistic manner, realistic style, religious scene, right, right side, simple archway, two figures, woman
+
+**Keywords for Motive:**
+religious
+
+**Keywords for Association:**
+None
+
+----------------------------------------

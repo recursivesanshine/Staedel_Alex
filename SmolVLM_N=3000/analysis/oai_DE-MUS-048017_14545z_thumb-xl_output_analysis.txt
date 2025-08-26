@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman holding an apple. The woman is wearing a long dress and has a bun hairstyle. The drawing is done in a realistic style, and the artist has used shading to create depth and texture. The background is a light color, and there are no other objects in the image.
+
+Output:
+Summary:
+"pencil drawing of a woman holding an apple . background is a light color and there are no other objects in the image . artist."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+apple, artist, background, bun hairstyle, detailed description, drawing, image, light color, long dress, no other objects, pencil drawing, realistic style, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

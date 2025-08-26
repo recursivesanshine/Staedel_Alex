@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a scene, likely depicting a battle or a historical event. The drawing is done in a sketchy style, with loose lines and a focus on the figures and their interactions. The central figure is a man, who is dressed in a tunic and a helmet. He is standing in the middle of the drawing, surrounded by other figures, some of whom are on horseback. The man in the center is holding a sword, and he appears to be engaged in a conversation or a fight with another figure. The other figures are dressed in similar attire, and they are all engaged in various activities, such as fighting, running, or standing in different poses. The background of the drawing is a landscape, with trees and hills, suggesting that the scene is set in a natural environment. The drawing is done in a realistic style, with attention to detail and shading, but it is not overly detailed. The figures are not highly detailed, but they are recognizable as people, and their expressions and poses are clear. The drawing is not overly detailed, but it captures the essence of the scene, with a focus on the central figure and the interactions between the figures.
+
+Output:
+Summary:
+"the drawing is done in a sketchy style, with loose lines and a focus on the figures . the man in the center is holding a swor."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+another figure, background, battle, center, central figure, conversation, detailed description, different poses, drawing, essence, fight, figures, focus, helmet, historical event, image, interactions, landscape, loose lines, man, middle, natural environment, other figures, realistic style, scene, similar attire, sketchy style, sword, their expressions, their interactions, tunic, various activities
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

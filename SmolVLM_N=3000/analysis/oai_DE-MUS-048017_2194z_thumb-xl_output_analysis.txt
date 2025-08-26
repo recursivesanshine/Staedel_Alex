@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a sketch of a group of people, likely a meeting or a gathering. The people are drawn in a simple, sketchy style, with a few details such as clothing and facial expressions. The background is a simple, neutral color, which helps to focus attention on the people. The people are arranged in a semi-circle, with some standing and some sitting. The people are engaged in conversation, with some gesturing and some listening. The people are dressed in a variety of ways, suggesting that they are from different backgrounds or are from different time periods. The people are all wearing formal clothing, suggesting that the meeting is a formal one. The people are all looking at each other, suggesting that they are engaged in a discussion or a debate. The people are all standing, suggesting that they are in a formal setting. The people are all looking at each other, suggesting that they are engaged in a discussion or a debate. The people are all wearing formal clothing, suggesting that the meeting is a formal one. The people are all looking at each other, suggesting that they are engaged in a discussion or a debate. The people are all standing, suggesting that they are in a formal setting.
+
+Output:
+Summary:
+"the image is a sketch of a group of people, likely a meeting or a gathering . the people are drawn in a simple, sketchy style."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, debate, detailed description, different backgrounds, different time periods, discussion, few details, formal clothing, formal setting, gathering, group, image, likely a meeting, meeting, people, sketch, some gesturing, some listening, some sitting, some standing, variety
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

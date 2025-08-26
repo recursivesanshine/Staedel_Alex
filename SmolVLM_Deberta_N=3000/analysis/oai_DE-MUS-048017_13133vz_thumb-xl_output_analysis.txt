@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a person on a piece of paper. The drawing is not very detailed, but it is clear that the person is standing and has a muscular build. The person is not wearing any clothes, and their body is facing the left side of the image. The person's head is turned to the right, and they have short hair. The person's arms are bent at the elbows, and their hands are resting on their hips. The person's legs are straight, and their feet are together. The person's feet are not visible, but the person's knees are bent. The person's face is not visible, but the person's eyes are open and looking straight ahead. The person's nose is small and their lips are closed. The person's hair is short and brown. The person's skin is light brown. The person's body is not very detailed, but the person's muscles are visible. The person's body is not very detailed, but the person's muscles are visible. The person's body is not very detailed, but the person's muscles are visible. The person's body is not very detailed, but the person's muscles are visible. The person's body is not very detailed, but the person's muscles are visible. The person's body is not very detailed, but the person's muscles are visible. The person's body is not very detailed, but the person's muscles are visible. The person's body is not very detailed, but the person's muscles are visible. The person's body is not very detailed, but the person's muscles are visible. The person's body is not very detailed, but the person's muscles are visible. The person's body is not very detailed, but the person's muscles are visible. The person's body is not very detailed, but the person's muscles are visible. The person's body is not very detailed, but the person's muscles are visible. The person's body is not very detailed, but the person's muscles are visible. The person's body is not very detailed, but the person's muscles are visible. The person's body is not very detailed, but the person's muscles are visible. The person's body is not very detailed, but the person's muscles are visible. The person's body is not very detailed, but the person's muscles are visible. The person's body is not very detailed, but the person's muscles are visible. The person's body is not very
+
+Output:
+Summary:
+"the person is standing and has a muscular build . person's arms are bent at the elbows, and their hands are resting on their."
+
+**Keywords for Atmosphere:**
+brown, clear, light, straight
+
+**Keywords for Emotion:**
+closed, open, short, visible
+
+**Elements of the Picture:**
+any clothes, detailed description, drawing, elbows, image, left side, muscular build, pencil drawing, person, persons arms, persons body, persons eyes, persons face, persons feet, persons hair, persons head, persons knees, persons legs, persons muscles, persons nose, persons skin, piece, right, short hair, their body, their feet, their hands, their hips, their lips
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+bent, brown, detailed, left, muscular, small
+
+----------------------------------------

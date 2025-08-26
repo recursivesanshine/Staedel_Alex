@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a bull. The bull is standing and facing the left side of the image. The drawing is made with brown colored pencil. The background of the image is white.
+
+Output:
+Summary:
+"image is a drawing of a bull . the bull is standing and facing the left side of the image . drawing is made with brown colore."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, brown colored pencil, bull, detailed description, drawing, image, left side
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

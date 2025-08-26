@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a landscape. The drawing depicts a scene of a hill with a large tree in the middle. The tree is depicted with a large, full canopy and a thick trunk. The hill is depicted with a few rocks and stones scattered around. There are some ruins of buildings on the hill. The ruins are depicted with a few walls and pillars. There are some trees and plants depicted around the ruins. There is a large cross on the hill. There is a person standing near the cross. The person is depicted with a long cloak or robe. There is a large building in the background. The building is depicted with a few towers and a large dome. There are some trees and plants depicted around the building. The sky is depicted with a few clouds. The drawing is done in a realistic style, with fine detail and shading. The artist has used a variety of techniques to create depth and texture in the drawing. The overall composition of the drawing is balanced and harmonious.
+
+Output:
+Summary:
+"the drawing depicts a scene of a hill with a large tree in the middle . there are some ruins of buildings on the hill . the a."
+
+**Keywords for Atmosphere:**
+balanced, harmonious
+
+**Keywords for Emotion:**
+fine, large, overall
+
+**Elements of the Picture:**
+artist, background, building, cross, detailed description, drawing, few clouds, few rocks, few towers, few walls, fine detail, hill, image, landscape, large building, large cross, large dome, large tree, long cloak, middle, overall composition, pencil drawing, person, realistic style, ruins, scene, sky, some ruins, some trees, thick trunk, tree, variety
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, thick
+
+----------------------------------------

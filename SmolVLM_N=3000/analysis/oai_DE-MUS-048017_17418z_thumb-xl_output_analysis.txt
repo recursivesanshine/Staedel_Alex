@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a mountain. The mountain is large and has a lot of rocks and trees on it. The mountain is in the middle of the image. There is a river in front of the mountain. The river is long and has a lot of water in it. There are some trees on the river. There is a lot of grass on the mountain. There are some clouds in the sky.
+
+Output:
+Summary:
+"the image is a pencil drawing of a mountain . the mountain is large and has a lot of rocks and trees on it. the river in fron."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+detailed description, image, lot, middle, mountain, pencil drawing, river, sky, some clouds, some trees
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

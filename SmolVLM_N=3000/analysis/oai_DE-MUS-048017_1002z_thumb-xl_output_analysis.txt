@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a man and a child. The man is pointing to something. The child is standing next to the man.
+
+Output:
+Summary:
+"image is a drawing of a man and a child . the man is pointing to something. the child is standing next to the man."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+child, detailed description, drawing, image, man
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

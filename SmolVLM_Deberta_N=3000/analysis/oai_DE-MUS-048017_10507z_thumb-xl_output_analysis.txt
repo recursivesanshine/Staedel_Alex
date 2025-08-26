@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a tree and some other trees. The drawing is signed by the artist, "3 Sept. 1864".
+
+Output:
+Summary:
+"image is a black and white drawing of a tree and some other trees . drawing is signed by the artist, "3 sept. 1864"."
+
+**Keywords for Atmosphere:**
+white
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, detailed description, drawing, image, some other trees, tree
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, white
+
+----------------------------------------

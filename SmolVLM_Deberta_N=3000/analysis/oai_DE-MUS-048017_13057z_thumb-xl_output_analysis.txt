@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a horse and carriage. The horse is standing in the foreground, facing the viewer. The horse is wearing a bridle and a harness. The carriage is behind the horse and is being pulled by two horses. The carriage is made of wood and has a large wheel in the front and a smaller wheel in the back. The carriage is carrying a person. The person is sitting in the carriage and is wearing a hat. The background of the image is a street with buildings and people. The buildings are made of brick and have large windows. The people are walking on the street and are wearing clothes. The image is drawn in a realistic style and is very detailed.
+
+Output:
+Summary:
+"the image is a pencil drawing of a horse and carriage . the horse is wearing a bridle and a harness. the carriage is behind t."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+large
+
+**Elements of the Picture:**
+back, background, bridle, buildings, carriage, detailed description, foreground, front, harness, hat, horse, image, large wheel, large windows, pencil drawing, people, person, realistic style, smaller wheel, street, two horses, viewer
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, small
+
+----------------------------------------

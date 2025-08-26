@@ -1,0 +1,88 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Andachtsbild,devotional image
+motiv,Motivgattung,Heiligendarstellung,depiction of a saint
+motiv,Motiv,Anbetung,worship
+motiv,Motiv,Jesuskind,Christ Child
+motiv,Motiv,Maria,Mary
+motiv,Motiv,Paulus (Apostel),Paul (apostle)
+motiv,Motiv,Petrus (Apostel),Peter (apostle)
+motiv,Motiv,Frau,woman
+motiv,Motiv,Kind,child
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Tier,animal
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Junge,boy
+bildelement,Bildelement,Kleinkind,toddler
+bildelement,Bildelement,Dreiviertelprofil,three-quarter profile
+bildelement,Bildelement,Halbfigur,half-figure
+bildelement,Bildelement,Nacktheit,nudity
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Betende,orans (female)
+bildelement,Bildelement,Vollbart,full beard
+bildelement,Bildelement,Locke,lock
+bildelement,Bildelement,Greis,old man
+bildelement,Bildelement,Halbglatze,bald patch
+bildelement,Bildelement,Hautfalte,skin fold
+bildelement,Bildelement,Schlüssel,key
+bildelement,Bildelement,Buch,book
+bildelement,Bildelement,Waffe,weapon
+bildelement,Bildelement,Schwert,sword
+bildelement,Bildelement,Heiligenschein,halo
+bildelement,Bildelement,Punzierung,hallmark
+bildelement,Bildelement,Goldgrund,gold background
+bildelement,Bildelement,Schleier,veil
+bildelement,Bildelement,Mantel,"coat, cloak"
+bildelement,Bildelement,Kleid,dress
+bildelement,Bildelement,Gebetsgestus,gesture of prayer
+bildelement,Bildelement,Vogel,bird
+bildelement,Bildelement,Stieglitz,goldfinch
+bildelement,Bildelement,Faden,thread
+bildelement,Bildelement,Schnur,lace
+bildelement,Bildelement,Gürtel,belt
+bildelement,Bildelement,Stickerei,embroidery
+bildelement,Bildelement,Saum,hem
+bildelement,Bildelement,Brüstung,"parapet, balustrade"
+bildelement,Bildelement,Dialog,dialogue
+bildelement,Bildelement,Blickführung,guiding of one's gaze
+bildelement,Bildelement,Apostel,apostle
+bildelement,Bildelement,Heiliger,saint
+bildelement,Bildelement,Scheibennimbus,disk halo
+assoziation,Assoziation,Samt,velvet
+assoziation,Assoziation,Glaube,belief
+assoziation,Assoziation,Passion,the Passion
+assoziation,Assoziation,Christentum,Christianity
+assoziation,Assoziation,Mutter,mother
+assoziation,Assoziation,Gebet,prayer
+assoziation,Assoziation,Muttergottes,"Mother of God, Virgin Mother"
+assoziation,Assoziation,Attribut,attribute
+assoziation,Assoziation,Symbol,symbol
+assoziation,Assoziation,Fruchtbarkeit,fertility
+assoziation,Assoziation,Jungfrau,virgin
+assoziation,Assoziation,Empfängnis,conception
+assoziation,Assoziation,Beschützerin,protectress
+assoziation,Assoziation,Schutzpatron,patron saint (male)
+assoziation,Assoziation,Gottessohn,Son of God
+assoziation,Assoziation,Frömmigkeit,piety
+assoziation,Assoziation,Maria Umiltà,Maria Umiltà
+atmosphäre,Atmosphäre,Ehrfurcht,reverence
+atmosphäre,Atmosphäre,Hoffnung,hope
+atmosphäre,Atmosphäre,Liebe,love
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Vertrauen,trust
+atmosphäre,Atmosphäre,Kontemplation,contemplation
+emotion,Emotion,beruhigend,"soothing, calming"
+emotion,Emotion,optimistisch,optimistic
+emotion,Emotion,geborgen,safe and sound
+emotion,Emotion,andächtig,devout
+emotion,Emotion,liebevoll,loving
+emotion,Emotion,ernsthaft,earnestly
+
+Kategorie,Anzahl der Ergebnisse
+motiv,12
+bildelement,39
+assoziation,17
+atmosphäre,6
+emotion,6

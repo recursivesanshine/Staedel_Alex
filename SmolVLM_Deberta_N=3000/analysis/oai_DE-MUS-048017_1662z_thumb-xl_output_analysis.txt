@@ -1,0 +1,36 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a landscape. The drawing is done in a realistic style, with fine lines and shading to create depth and detail. The foreground of the drawing is dominated by a large, rocky cliff. The cliff is depicted in a light brown color, with a few dark brown lines to indicate shadows and texture. The cliff is uneven and jagged, with a few small trees growing on it. The cliff is also covered in a few small rocks and boulders.
+
+In the middle ground of the drawing, there is a large body of water. The water is depicted in a light blue color, with a few small waves indicated by the shading. There are a few small boats floating on the water, and there are a few small islands in the distance. The water is also depicted in a light blue color, with a few small waves indicated by the shading.
+
+In the background of the drawing, there is a large mountain range. The mountains are depicted in a light brown color, with a few dark brown lines to indicate shadows and texture. The mountains are also covered in a few small trees and shrubs. The mountains are also depicted in a light blue color, with a few small waves indicated by the shading.
+
+At the top of the drawing, there is a light blue sky. The sky is depicted in a light blue color, with a few small clouds indicated by the shading.
+
+The drawing is done in a realistic style, with fine lines and shading to create depth and detail. The foreground of the drawing is dominated by a large, rocky cliff. The cliff is depicted in a light brown color, with a few dark brown lines to indicate shadows and texture. The cliff is also covered in a few small trees and shrubs. The cliff is also depicted in a light blue color, with a few small waves indicated by the shading.
+
+In the middle ground of the drawing, there is a large body of water. The water is depicted in a light blue color, with a few small waves indicated by the shading. There are a few small boats floating on the water, and there are a few small islands in the distance. The water is also depicted in a light blue color, with a few small waves indicated by the shading.
+
+In the background of the drawing, there is a large mountain range. The mountains are depicted in a light brown color, with a few dark brown lines to indicate shadows and texture. The mountains are also covered
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading to create depth and detail . foreground is dominated by."
+
+**Keywords for Atmosphere:**
+blue, brown, dark, light, rocky
+
+**Keywords for Emotion:**
+fine, large
+
+**Elements of the Picture:**
+background, cliff, detailed description, distance, drawing, fine lines, foreground, image, landscape, large body, middle ground, mountains, realistic style, shading, sky, top, water
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+brown, detailed, jagged, realistic, small, uneven
+
+----------------------------------------

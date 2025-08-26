@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a building. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The building is depicted as a ruined structure, with a large window and a doorway. The window is arched and has a pointed top, typical of Gothic architecture. The doorway is also pointed and has a small door frame. The building is surrounded by trees, and there is a small figure standing in front of it. The figure is wearing a long dress and has long hair. The drawing is signed by the artist, "Frauenstein," and dated "2 Aug. 1873."
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading to create depth and texture . the building is depicted."
+
+**Keywords for Atmosphere:**
+gothic
+
+**Keywords for Emotion:**
+fine, large
+
+**Elements of the Picture:**
+2 aug, artist, building, detailed description, doorway, drawing, figure, fine lines, gothic architecture, image, large window, long dress, long hair, pencil drawing, pointed top, realistic style, ruined structure, small figure, window
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, pointed, realistic, small, typical
+
+----------------------------------------

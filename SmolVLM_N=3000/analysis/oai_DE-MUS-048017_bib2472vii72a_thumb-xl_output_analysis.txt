@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of two men, one with a halo above his head.
+
+Output:
+Summary:
+"image is a drawing of two men, one with a halo above his head . give a detailed description of the image ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+detailed description, drawing, halo, his head, image, two men
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

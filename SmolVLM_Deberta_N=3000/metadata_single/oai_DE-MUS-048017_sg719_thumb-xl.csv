@@ -1,0 +1,51 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Studie,study
+motiv,Motivgattung,Porträt,portrait
+motiv,Motiv,Mann,man
+motiv,Motiv,John Hebdon,John Hebdon
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Schulterstück,shoulder-length portrait
+bildelement,Bildelement,Dreiviertelprofil,three-quarter profile
+bildelement,Bildelement,Locke,lock
+bildelement,Bildelement,Kragen,collar
+bildelement,Bildelement,Linie,line
+bildelement,Bildelement,Bef,bands
+bildelement,Bildelement,Wangenrot,rouge
+bildelement,Bildelement,Doppelkinn,double chin
+bildelement,Bildelement,Hautfalte,skin fold
+bildelement,Bildelement,Physiognomie,physiognomy
+bildelement,Bildelement,Blickkontakt,eye contact
+bildelement,Bildelement,Dialog,dialogue
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Schatten,shadow
+assoziation,Assoziation,Kopie,copy
+assoziation,Assoziation,Wiederholung,repetition
+assoziation,Assoziation,Übung,exercise
+assoziation,Assoziation,Detail,detail
+assoziation,Assoziation,Unvollkommenheit,imperfection
+assoziation,Assoziation,Fragment,fragment
+assoziation,Assoziation,Fokussierung,focus
+assoziation,Assoziation,Maler,painter
+assoziation,Assoziation,Amsterdam,Amsterdam
+assoziation,Assoziation,England,England
+assoziation,Assoziation,Mimik,facial expression
+assoziation,Assoziation,Schaffensprozess,creative process
+assoziation,Assoziation,Prozesshaftigkeit,processuality
+assoziation,Assoziation,Repräsentation,social image
+assoziation,Assoziation,Adel,nobility
+assoziation,Assoziation,Reichtum,wealth
+assoziation,Assoziation,Bart,beard
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+atmosphäre,Atmosphäre,Nachdenklichkeit,thoughtfulness
+atmosphäre,Atmosphäre,Spannung,tension
+atmosphäre,Atmosphäre,Schwere,heaviness
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,neugierig,curious
+emotion,Emotion,irritierend,annoying
+
+Kategorie,Anzahl der Ergebnisse
+motiv,4
+bildelement,15
+assoziation,17
+atmosphäre,4
+emotion,3

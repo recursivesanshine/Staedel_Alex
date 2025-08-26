@@ -1,0 +1,86 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Architektur,architecture
+motiv,Motiv,Gebäude,building
+motiv,Motiv,"Cronstetten Stift (Rossmarkt 17, Frankfurt am Main)","Cronstetten Stift (Rossmarkt 17, Frankfurt am Main)"
+motiv,Motiv,Kranichhof (Frankfurt am Main),Kranichhof (Frankfurt am Main)
+motiv,Motiv,Frankfurt am Main,Frankfurt am Main
+motiv,Motiv,Deutschland,Germany
+motiv,Motiv,Frau,woman
+motiv,Motiv,Mann,man
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,"Cronstetten Stift (Rossmarkt 17, Frankfurt am Main)","Cronstetten Stift (Rossmarkt 17, Frankfurt am Main)"
+bildelement,Bildelement,Kranichhof (Frankfurt am Main),Kranichhof (Frankfurt am Main)
+bildelement,Bildelement,Frankfurt am Main,Frankfurt am Main
+bildelement,Bildelement,Deutschland,Germany
+bildelement,Bildelement,Dach,roof
+bildelement,Bildelement,Dachgaube,dormer
+bildelement,Bildelement,Dachreiter,ridge turret
+bildelement,Bildelement,Schornstein,chimney
+bildelement,Bildelement,Fenster,window
+bildelement,Bildelement,Segmentbogen,segmented arch
+bildelement,Bildelement,Sprossenfenster,astragal window
+bildelement,Bildelement,Fensterladen,shutter
+bildelement,Bildelement,Tür,door
+bildelement,Bildelement,Eingang (Architektur),entrance
+bildelement,Bildelement,Treppe,stair
+bildelement,Bildelement,Stufe,stair
+bildelement,Bildelement,Hof,court
+bildelement,Bildelement,Innenhof,inner courtyard
+bildelement,Bildelement,Blumentopf,flowerpot
+bildelement,Bildelement,Pflanze,plant
+bildelement,Bildelement,Dachrinne,roof gutter
+bildelement,Bildelement,Fallrohr,Waterspout
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Stehende,standing woman (standing people)
+bildelement,Bildelement,Sitzende,seated woman
+bildelement,Bildelement,Kleid,dress
+bildelement,Bildelement,Schirm,screen
+bildelement,Bildelement,Mantel,"coat, cloak"
+bildelement,Bildelement,Haube,Haube
+bildelement,Bildelement,Tasche,bag
+bildelement,Bildelement,Bank,bench
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Blickführung,guiding of one's gaze
+bildelement,Bildelement,Blickkontakt,eye contact
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Glocke,bell
+bildelement,Bildelement,Öffnung,opening
+bildelement,Bildelement,Türöffnung,door opening
+bildelement,Bildelement,Fensteröffnung,window opening
+bildelement,Bildelement,Innenraum,interior space
+bildelement,Bildelement,Außenraum,exterior space
+bildelement,Bildelement,Walmdach,hip roof
+bildelement,Bildelement,Satteldach,"pitched roof, saddle roof"
+bildelement,Bildelement,Dachziegel,roof tile
+bildelement,Bildelement,Frauenstift,Frauenstift
+bildelement,Bildelement,Markise,awning
+bildelement,Bildelement,Stadt,city
+assoziation,Assoziation,Dokument,document
+assoziation,Assoziation,Gesellschaft,society
+assoziation,Assoziation,Stiftung,foundation
+assoziation,Assoziation,Stifterin,donor
+assoziation,Assoziation,Patriziat,aristocracy
+assoziation,Assoziation,Adel,nobility
+assoziation,Assoziation,Lebensalter,age
+assoziation,Assoziation,Lebensabend,twilight years
+assoziation,Assoziation,Geschichte,history
+assoziation,Assoziation,Sommer,summer
+assoziation,Assoziation,Religion,religion
+assoziation,Assoziation,Glaube,belief
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Harmonie,harmony
+atmosphäre,Atmosphäre,Frische,freshness
+atmosphäre,Atmosphäre,Leichtigkeit,ease
+emotion,Emotion,ausgeglichen,even-tempered
+emotion,Emotion,beruhigend,"soothing, calming"
+emotion,Emotion,neugierig,curious
+
+Kategorie,Anzahl der Ergebnisse
+motiv,8
+bildelement,51
+assoziation,12
+atmosphäre,4
+emotion,3

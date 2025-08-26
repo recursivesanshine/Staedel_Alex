@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a bearded man holding a quill in his right hand and sitting on a chair. He is wearing a long robe and is writing on a book. In the background, there is a wall.
+
+Output:
+Summary:
+"the image is a black and white drawing of a bearded man holding a quill in his right hand and sitting on a chair ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, bearded man, book, chair, detailed description, his right hand, image, long robe, quill, wall
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

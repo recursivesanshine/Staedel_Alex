@@ -1,0 +1,75 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Porträt,portrait
+motiv,Motivgattung,Wappen,coat of arms
+motiv,Motivgattung,Architektur,architecture
+motiv,Motiv,Familienwappen,family coat of arms
+motiv,Motiv,Mann,man
+motiv,Motiv,Frau,woman
+motiv,Motiv,Tier,animal
+motiv,Motiv,Günther von Schwarzburg,Günther von Schwarzburg
+motiv,Motiv,Katharina von Alexandria (Heilige),Saint Catherine of Alexandria
+motiv,Motiv,Maria Magdalena,Mary Magdalene
+motiv,Motiv,Günther von Niederaltaich (Heiliger),Günther von Niederaltaich (Heiliger)
+motiv,Motiv,Mauritius (Heiliger),Mauritius (Heiliger)
+motiv,Motiv,Frankfurt am Main,Frankfurt am Main
+motiv,Motiv,Deutschland,Germany
+motiv,Motiv,Sankt Bartholomäus (Frankfurt am Main),Sankt Bartholomäus (Frankfurt am Main)
+bildelement,Bildelement,Frankfurt am Main,Frankfurt am Main
+bildelement,Bildelement,Deutschland,Germany
+bildelement,Bildelement,Sankt Bartholomäus (Frankfurt am Main),Sankt Bartholomäus (Frankfurt am Main)
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Ritter,knight
+bildelement,Bildelement,Helm,helmet
+bildelement,Bildelement,Wappen,coat of arms
+bildelement,Bildelement,Familienwappen,family coat of arms
+bildelement,Bildelement,Grabplatte,grave slab
+bildelement,Bildelement,Fiale,pinnacle
+bildelement,Bildelement,Leopard,leopard
+bildelement,Bildelement,Adler,eagle
+bildelement,Bildelement,Maßwerk,tracery
+bildelement,Bildelement,Spitzbogen,pointed arch
+bildelement,Bildelement,Vierpass,quatrefoil
+bildelement,Bildelement,Wimperg,wimperg
+bildelement,Bildelement,Schwert,sword
+bildelement,Bildelement,Löwe,lion
+bildelement,Bildelement,Rüstung,suit of armour
+bildelement,Bildelement,Dolch,dagger
+bildelement,Bildelement,Gürtel,belt
+bildelement,Bildelement,Muster,pattern
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Hemd,shirt
+bildelement,Bildelement,Armschiene,bracer
+bildelement,Bildelement,Handschuh,glove
+bildelement,Bildelement,Beckenhaube,bascinet
+bildelement,Bildelement,Halsbrünne,gorget
+bildelement,Bildelement,Schutzkleidung,protective clothing
+bildelement,Bildelement,Schutzausrüstung,protective equipment
+bildelement,Bildelement,Schutzhelm,protective helmet
+bildelement,Bildelement,Schnurrbart,moustache
+bildelement,Bildelement,Auge (Mensch),eye (human)
+bildelement,Bildelement,Rankenmuster,tendril pattern
+bildelement,Bildelement,Faltenwurf,drape
+bildelement,Bildelement,Beinling,legging
+bildelement,Bildelement,Baldachin,baldachin
+assoziation,Assoziation,König,king
+assoziation,Assoziation,Gegenkönig,antiking
+assoziation,Assoziation,Heiliges Römisches Reich,Heiliges Römisches Reich
+assoziation,Assoziation,Mittelalter,Middle Ages
+assoziation,Assoziation,Erinnerung,remembrance
+assoziation,Assoziation,Kampf,combat
+assoziation,Assoziation,Adel,nobility
+assoziation,Assoziation,Militär,military
+atmosphäre,Atmosphäre,Starre,rigidity
+atmosphäre,Atmosphäre,Ehrfurcht,reverence
+atmosphäre,Atmosphäre,Spannung,tension
+atmosphäre,Atmosphäre,Erhabenheit,grandeur
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,befremdend,disconcerting
+emotion,Emotion,nachdenklich,thoughtful
+
+Kategorie,Anzahl der Ergebnisse
+motiv,15
+bildelement,37
+assoziation,8
+atmosphäre,4
+emotion,3

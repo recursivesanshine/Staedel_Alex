@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a baby sleeping on a bed. The baby is depicted in a realistic style, with detailed features and shading. The baby is lying on its side, with its head turned to the right. The baby's eyes are closed, and its mouth is slightly open. The baby's body is covered in a light-colored blanket. The blanket has a pattern of small circles. The baby's legs are slightly curled up, and its feet are resting on the blanket. The background of the image is a light-colored wall. The wall is not detailed, and it is only used to provide a neutral background for the baby. The image is drawn in a realistic style, with fine lines and shading to create depth and texture. The image is not overly detailed, but it captures the essential features of the baby and its surroundings.
+
+Output:
+Summary:
+"pencil drawing of a baby sleeping on a bed . background is a light-colored wall . image captures essential features of the ba."
+
+**Keywords for Atmosphere:**
+light, neutral
+
+**Keywords for Emotion:**
+closed, fine, neutral, open
+
+**Elements of the Picture:**
+baby, babys body, babys eyes, babys legs, background, bed, blanket, detailed description, detailed features, essential features, fine lines, image, its feet, its head, its mouth, its side, its surroundings, lightcolored blanket, lightcolored wall, neutral background, pattern, pencil drawing, realistic style, right, small circles, wall
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+colored, detailed, essential, realistic, small
+
+----------------------------------------

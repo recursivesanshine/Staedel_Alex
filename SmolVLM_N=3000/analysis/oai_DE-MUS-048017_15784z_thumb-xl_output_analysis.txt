@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman standing with her hands on her hips. The woman is wearing a long dress and has a serene expression on her face. She is standing in front of a tree. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The background is a simple, neutral color, which helps to focus attention on the woman. The drawing is not overly detailed, but it captures the woman's figure and expression well.
+
+Output:
+Summary:
+"pencil drawing of a woman standing with her hands on her hips . drawing done in a realistic style, with fine lines and shadin."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+serene
+
+**Elements of the Picture:**
+background, detailed description, drawing, fine lines, her face, her hands, her hips, image, long dress, pencil drawing, realistic style, serene expression, tree, woman, womans figure
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

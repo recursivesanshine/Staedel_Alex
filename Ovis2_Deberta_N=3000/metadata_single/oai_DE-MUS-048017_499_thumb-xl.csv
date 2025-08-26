@@ -1,0 +1,67 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Seestück,seascape
+motiv,Motiv,Welle (Wasser),wave (water)
+motiv,Motiv,Schiff,ship
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Tier,animal
+bildelement,Bildelement,Schiff,ship
+bildelement,Bildelement,Boot,boat
+bildelement,Bildelement,Segelschiff,sailing ship
+bildelement,Bildelement,Segelboot,sailboat
+bildelement,Bildelement,Schiffsrumpf,ship's hull
+bildelement,Bildelement,Takelage,rigging
+bildelement,Bildelement,Tau,rope
+bildelement,Bildelement,Seil,"rope, cable"
+bildelement,Bildelement,Segel,sail
+bildelement,Bildelement,Segelmast,sailing mast
+bildelement,Bildelement,Schiffsmast,ship's mast
+bildelement,Bildelement,Fahnenmast,flagpole
+bildelement,Bildelement,Flagge,flag
+bildelement,Bildelement,Fahne,standard
+bildelement,Bildelement,Fischerboot,fishing boat
+bildelement,Bildelement,Meer,ocean
+bildelement,Bildelement,Welle (Wasser),wave (water)
+bildelement,Bildelement,Meereswelle,ocean wave
+bildelement,Bildelement,Woge,surge
+bildelement,Bildelement,Wasser,water
+bildelement,Bildelement,Gewässer,body of water
+bildelement,Bildelement,Vogel,bird
+bildelement,Bildelement,Möwe,seagull
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Horizont,horizon
+bildelement,Bildelement,Bewölkung,cloud cover
+bildelement,Bildelement,Gewitterwolke,storm cloud
+bildelement,Bildelement,Sturm,storm
+bildelement,Bildelement,Regen,rain
+bildelement,Bildelement,Gewitter,thunderstorm
+bildelement,Bildelement,Unwetter,tempest
+bildelement,Bildelement,Wind,wind
+bildelement,Bildelement,Sonnenstrahl,ray of sunlight
+bildelement,Bildelement,Lichtführung,lighting design
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Männergruppe,men's group
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Kopfbedeckung,head covering
+bildelement,Bildelement,Jacke,coat
+bildelement,Bildelement,Seemann,seaman
+bildelement,Bildelement,Seefahrer,seafarer
+bildelement,Bildelement,Matrose,sailor
+bildelement,Bildelement,Fischer,fisherman
+bildelement,Bildelement,Vordergrund,foreground
+bildelement,Bildelement,Mittelgrund,middle ground
+bildelement,Bildelement,Hintergrund,background
+bildelement,Bildelement,Gischt,spray
+bildelement,Bildelement,Silhouette,silhouette
+assoziation,Assoziation,Kriegsschiff,warship
+assoziation,Assoziation,Niederlande,Netherlands
+
+Kategorie,Anzahl der Ergebnisse
+motiv,6
+bildelement,51
+assoziation,2
+atmosphäre,0
+emotion,0

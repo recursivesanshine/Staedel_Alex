@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a medieval scene. The drawing is done in a simple, sketchy style, with a few lines indicating the basic shapes of the figures. The figures are arranged in a line, with the central figure being the most prominent. The central figure is a man with a beard and a crown on his head. He is standing in front of a group of other figures, who are mostly men and women. The figures are all wearing medieval clothing, and they are all engaged in various activities. Some of the figures are holding objects, such as a staff or a sword. The background of the drawing is a simple, neutral color, which does not distract from the figures. The drawing is signed at the top left corner, with the year 1559.
+
+Output:
+Summary:
+"drawing of a medieval scene is done in a simple, sketchy style . central figure is a man with a beard and a crown on his head."
+
+**Keywords for Atmosphere:**
+neutral, sketchy
+
+**Keywords for Emotion:**
+neutral
+
+**Elements of the Picture:**
+background, basic shapes, beard, central figure, crown, detailed description, drawing, few lines, figures, group, his head, image, line, man, medieval clothing, medieval scene, other figures, staff, sword, various activities, year
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+basic, central, detailed, left, medieval, prominent, simple
+
+----------------------------------------

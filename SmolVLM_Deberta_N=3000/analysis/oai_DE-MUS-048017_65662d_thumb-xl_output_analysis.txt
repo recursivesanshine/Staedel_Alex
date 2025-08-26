@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a person's face. The person is bald and has a stern expression. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The person's face is turned slightly to the right, and their eyes are looking down. The person's nose is prominent and their lips are slightly parted. The background is a light color, and the drawing is bordered by a thin black line. The drawing is signed by the artist, "R. W. Ginsberg."
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading . the person is bald and has a stern expression . it is."
+
+**Keywords for Atmosphere:**
+light, white
+
+**Keywords for Emotion:**
+fine, stern
+
+**Elements of the Picture:**
+artist, background, detailed description, drawing, fine lines, image, light color, person, persons face, persons nose, realistic style, right, stern expression, their eyes, their lips
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+bald, black, detailed, prominent, realistic, thin, white
+
+----------------------------------------

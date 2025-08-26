@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a person's hands and feet. The drawing is done in a realistic style, with fine detail and shading. The person's hands are positioned with the fingers curled inwards, and the feet are resting on the ground. The drawing is signed by the artist, "Kammie", in the lower right corner.
+
+Output:
+Summary:
+"pencil drawing of a person's hands and feet . drawing is done in a realistic style, with fine detail and shading . signed by."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, detailed description, drawing, feet, fine detail, fingers, ground, image, pencil drawing, persons hands, realistic style
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

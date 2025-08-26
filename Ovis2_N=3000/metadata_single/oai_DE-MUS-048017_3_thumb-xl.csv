@@ -1,0 +1,104 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Genre,genre
+motiv,Motiv,Tischgesellschaft,company at table
+motiv,Motiv,Familie,family
+motiv,Motiv,Frau,woman
+motiv,Motiv,Kind,child
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Innenraum,interior space
+bildelement,Bildelement,Innenraum,interior space
+bildelement,Bildelement,Familie,family
+bildelement,Bildelement,Tisch,table
+bildelement,Bildelement,Tischdecke,tablecloth
+bildelement,Bildelement,Brot,bread
+bildelement,Bildelement,Fleisch,meat
+bildelement,Bildelement,Teller,plate
+bildelement,Bildelement,Stuhl,chair
+bildelement,Bildelement,Deckelkrug,tankard
+bildelement,Bildelement,Messer,knife
+bildelement,Bildelement,Betender,orans (male)
+bildelement,Bildelement,Betende,orans (female)
+bildelement,Bildelement,Wiege,cradle
+bildelement,Bildelement,Tuch,cloth
+bildelement,Bildelement,Textilien,textiles
+bildelement,Bildelement,Decke (Textilien),"cover, blanket"
+bildelement,Bildelement,Mädchen,girl
+bildelement,Bildelement,Gebetsgestus,gesture of prayer
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Sitzende,seated woman
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Hut,hat
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Mütze,close-fitting cap
+bildelement,Bildelement,Hemd,shirt
+bildelement,Bildelement,Kamin,"chimney, fireplace"
+bildelement,Bildelement,Rauch,smoke
+bildelement,Bildelement,Feuer,fire
+bildelement,Bildelement,Glut,glow
+bildelement,Bildelement,Holzscheit,log
+bildelement,Bildelement,Brennholz,firewood
+bildelement,Bildelement,Zange,pliers
+bildelement,Bildelement,Werkzeug,tool
+bildelement,Bildelement,Tonpfeife,pitchpipe
+bildelement,Bildelement,Korb,basket
+bildelement,Bildelement,Strumpf,stocking
+bildelement,Bildelement,Kerzenleuchter,candlestick
+bildelement,Bildelement,Schrank,cabinet
+bildelement,Bildelement,Zinnteller,pewter plate
+bildelement,Bildelement,Glasflasche,glass bottle
+bildelement,Bildelement,Laterne,lantern
+bildelement,Bildelement,Rundbogenfenster,round-arched window
+bildelement,Bildelement,Bleiverglasung,leaded glass
+bildelement,Bildelement,Butzenscheibe,bullseye pane
+bildelement,Bildelement,Rundbogen,round arch
+bildelement,Bildelement,Buch,book
+bildelement,Bildelement,Nische,niche
+bildelement,Bildelement,Karaffe,carafe
+bildelement,Bildelement,Alkoven,alcove
+bildelement,Bildelement,Weihwasserbecken,stoup
+bildelement,Bildelement,Bild-im-Bild,picture-in-picture
+bildelement,Bildelement,Bild,image
+bildelement,Bildelement,Gekreuzigter,crucified man
+bildelement,Bildelement,Kreuzigungsdarstellung,depiction of the Crucifixion
+bildelement,Bildelement,Kreuzigung Christi,crucifixion of Christ
+bildelement,Bildelement,Haube (Kopfbedeckung),bonnet
+bildelement,Bildelement,Schürze,apron
+bildelement,Bildelement,Schulterkragen,shoulder cape
+bildelement,Bildelement,Mieder,bodice
+bildelement,Bildelement,Rock,skirt
+bildelement,Bildelement,Pantoffel,slipper
+bildelement,Bildelement,Damenschuh,woman's shoe
+bildelement,Bildelement,Herrenschuh,man's shoe
+bildelement,Bildelement,Kleid,dress
+bildelement,Bildelement,Axt,axe
+bildelement,Bildelement,Lichteinfall,incident light
+bildelement,Bildelement,Tischgesellschaft,company at table
+bildelement,Bildelement,Bottich,keg
+bildelement,Bildelement,Bretterwand,wooden wall
+bildelement,Bildelement,Vorhang,drapery
+bildelement,Bildelement,Holzdecke,wooden ceiling
+bildelement,Bildelement,Flüssigkeit,liquid
+bildelement,Bildelement,Holztür,wooden door
+bildelement,Bildelement,Kerze,candle
+bildelement,Bildelement,Hocker,stool
+bildelement,Bildelement,Windel,nappy
+bildelement,Bildelement,Wäsche,linen
+bildelement,Bildelement,Stube,parlour
+bildelement,Bildelement,Steingut,earthenware
+bildelement,Bildelement,Mahlzeit,meal
+bildelement,Bildelement,Familienleben,family life
+assoziation,Assoziation,Mutter,mother
+assoziation,Assoziation,Vater,father
+assoziation,Assoziation,Bäuerlichkeit,rusticity
+assoziation,Assoziation,Bauernhaus,farmhouse
+
+Kategorie,Anzahl der Ergebnisse
+motiv,8
+bildelement,84
+assoziation,4
+atmosphäre,0
+emotion,0

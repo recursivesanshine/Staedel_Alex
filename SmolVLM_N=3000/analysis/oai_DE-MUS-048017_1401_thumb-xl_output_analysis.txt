@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a painting of a man holding a hat. The man is standing in front of a plain background. The man is wearing a dark suit and a light-colored shirt. He has a beard and a mustache. He is holding a hat in his right hand. The hat is dark in color. The man is looking at the viewer. The painting is signed by O.S. Scholder.
+
+Output:
+Summary:
+"image is a painting of a man holding a hat . the man is wearing a dark suit and a light-colored shirt . he is looking at the."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+beard, dark suit, detailed description, hat, his right hand, image, lightcolored shirt, man, mustache, os scholder, painting, plain background, viewer
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,23 @@
+Input:
+The image is a detailed pencil sketch depicting a religious scene, likely a crucifixion. At the center, Jesus is crucified on a cross, with his arms outstretched and head tilted downward. Below the cross, a pedestal bears the inscription "ENDE" and some illegible text. Surrounding the cross are four figures: a woman in a long dress with her hands clasped in prayer, a man in a hat and tunic, a kneeling woman, and a kneeling man. The background features an archway and a mountainous landscape, adding depth to the scene. The sketch is executed in a fine, delicate style, with soft shading and minimal detail, emphasizing the emotional and spiritual aspects of the scene.
+
+Output:
+Summary:
+"the image is a detailed pencil sketch depicting a religious scene . Jesus is crucified on a cross, with his arms outstretched."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+delicate, emotional, illegible, soft
+
+**Elements of the Picture:**
+archway, background, center, cross, four figures, hat, her hands, his arms, image, inscription, kneeling man, kneeling woman, likely a crucifixion, long dress, man, minimal detail, mountainous landscape, pedestal, religious scene, scene, sketch, soft shading, some illegible text, woman
+
+**Keywords for Motive:**
+religious
+
+**Keywords for Association:**
+detailed, illegible, mountainous
+
+----------------------------------------

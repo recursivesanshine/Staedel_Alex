@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a long, narrow hallway. The walls are made of stone and the ceiling is arched. There is a wooden cart in the foreground. The cart has a large wheel and a wooden body. There is a small window in the background.
+
+Output:
+Summary:
+"pencil drawing of a long, narrow hallway . the walls are made of stone and the ceiling is arched . there is a wooden cart in."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, cart, ceiling, detailed description, foreground, image, large wheel, pencil drawing, small window, walls, wooden body, wooden cart
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

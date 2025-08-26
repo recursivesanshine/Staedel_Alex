@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a Gothic window. The window is arched at the top and has a pointed arch at the bottom. The window is decorated with intricate carvings and designs. The carvings include quatrefoils, rosettes, and other geometric shapes. The window is also decorated with a quatrefoil window above the main window. The quatrefoil window is also decorated with intricate carvings and designs. The window is surrounded by a stone frame. The stone frame is decorated with carvings of leaves and flowers. The window is located in a stone wall. The stone wall is decorated with carvings of leaves and flowers. The window is located in a church. The church is made of stone and has a large door. The door is decorated with carvings of leaves and flowers. The church is located in a forest. The forest is made of trees and has a large amount of underbrush. The forest is located in a valley. The valley is surrounded by mountains. The mountains are made of rock and have a large amount of underbrush.
+
+Output:
+Summary:
+"the window is decorated with intricate carvings and designs . the carvings include quatrefoils, rosettes, and other geometric."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+bottom, carvings, church, detailed description, door, drawing, forest, gothic window, image, intricate carvings, large amount, large door, main window, mountains, other geometric shapes, pointed arch, quatrefoil window, stone frame, stone wall, top, valley, window
+
+**Keywords for Motive:**
+intricate, main
+
+**Keywords for Association:**
+None
+
+----------------------------------------

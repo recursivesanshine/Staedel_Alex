@@ -1,0 +1,32 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a watercolor painting of a mountain landscape. The painting is done in a realistic style, focusing on the natural beauty of the scene. The main feature of the painting is a large, snow-capped mountain, which is positioned in the center of the frame. The mountain is depicted with a light blue sky and a light green foreground, which suggests a clear and sunny day. The mountain is surrounded by a light green hill, which is slightly lower in elevation than the mountain. The hill is covered in patches of snow, indicating that the scene takes place in a high-altitude region.
+
+The painting is bordered by a light gray frame, which helps to frame the image and draw attention to the central mountain. The frame is simple and unadorned, allowing the viewer to focus on the beauty of the mountain and its surroundings.
+
+The painting is signed in the lower right corner, with the artist's name and the date of creation. The signature is written in a cursive script, and the date is written in a clear, legible font. The signature and date are positioned in a small, unobtrusive area, which does not detract from the main focus of the painting.
+
+The painting is a beautiful and serene depiction of a mountain landscape. The artist has captured the natural beauty of the scene with a delicate and detailed brushstroke. The use of light and shadow creates a sense of depth and atmosphere, making the painting feel immersive and lifelike.
+
+The painting is a valuable piece of art that captures the essence of a mountain landscape. It is a beautiful and serene work of art that would be a welcome addition to any home or gallery.
+
+Output:
+Summary:
+"image depicts a watercolor painting of a mountain landscape . main feature of the painting is a large, snow-capped mountain ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+sunny
+
+**Elements of the Picture:**
+any home, artist, artists name, beauty, center, central mountain, cursive script, date, detailed description, essence, frame, highaltitude region, hill, image, its surroundings, main feature, main focus, mountain, mountain landscape, natural beauty, painting, realistic style, scene, sense, signature, use, valuable piece, viewer, watercolor painting, welcome addition
+
+**Keywords for Motive:**
+legible, lifelike, main, valuable
+
+**Keywords for Association:**
+None
+
+----------------------------------------

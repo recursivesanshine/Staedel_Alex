@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman. The woman is facing the right side of the image. She has short hair and is wearing a necklace. The drawing is done in a realistic style and captures the woman's expression and features well. The background is plain and unadorned, allowing the viewer to focus on the woman's face. The drawing is signed by the artist, "F. F. 31," indicating that it was created by the artist in the year 1931.
+
+Output:
+Summary:
+"the woman is facing the right side of the image . she has short hair and is wearing a necklace . the drawing is signed by the."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, detailed description, drawing, image, necklace, pencil drawing, realistic style, right side, short hair, viewer, woman, womans expression, womans face, year
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

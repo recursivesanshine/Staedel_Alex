@@ -1,0 +1,135 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Landschaft,landscape
+motiv,Motivgattung,Genre,genre
+motiv,Motiv,Brunnen,well
+motiv,Motiv,Ruine,ruin
+motiv,Motiv,Frau,woman
+motiv,Motiv,Mann,man
+motiv,Motiv,Paar,couple
+motiv,Motiv,Tier,animal
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Horizont,horizon
+bildelement,Bildelement,Italien,Italy
+bildelement,Bildelement,Ruine,ruin
+bildelement,Bildelement,Berg,mountain
+bildelement,Bildelement,Gebirge,mountain range
+bildelement,Bildelement,Fels,rock
+bildelement,Bildelement,Felswand,cliff face
+bildelement,Bildelement,Gebüsch,shrubs
+bildelement,Bildelement,Stein,stone
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Geste,gesture
+bildelement,Bildelement,Kopfbedeckung,head covering
+bildelement,Bildelement,Hut,hat
+bildelement,Bildelement,Tier,animal
+bildelement,Bildelement,Kuh,cow
+bildelement,Bildelement,Horn (Tier),horn
+bildelement,Bildelement,Kuhherde,herd of cows
+bildelement,Bildelement,Herde,herd
+bildelement,Bildelement,Anhöhe,rise
+bildelement,Bildelement,Hügel,hill
+bildelement,Bildelement,Paar,couple
+bildelement,Bildelement,Hirte,herdsman
+bildelement,Bildelement,Hirtin,shepherdess
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Sitzende,seated woman
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Rückenfigur,figure seen from the back
+bildelement,Bildelement,Blickführung,guiding of one's gaze
+bildelement,Bildelement,Gespräch,conversation
+bildelement,Bildelement,Frisur,hairstyle
+bildelement,Bildelement,Hochsteckfrisur,updo
+bildelement,Bildelement,Haarband,hairband
+bildelement,Bildelement,Haarschmuck,hair accessory
+bildelement,Bildelement,Band (Textilien),ribbon
+bildelement,Bildelement,Hemd,shirt
+bildelement,Bildelement,Kleid,dress
+bildelement,Bildelement,Bluse,blouse
+bildelement,Bildelement,Ärmel,sleeve
+bildelement,Bildelement,Papier,paper
+bildelement,Bildelement,Zettel,slip of paper
+bildelement,Bildelement,Kragen,collar
+bildelement,Bildelement,Weste,vest
+bildelement,Bildelement,Jacke,coat
+bildelement,Bildelement,Gürtel,belt
+bildelement,Bildelement,Hose,trousers
+bildelement,Bildelement,Strumpf,stocking
+bildelement,Bildelement,Schuh,shoe
+bildelement,Bildelement,Herrenschuh,man's shoe
+bildelement,Bildelement,Schuhsohle,shoe sole
+bildelement,Bildelement,Hund,dog
+bildelement,Bildelement,Hundehalsband,dog collar
+bildelement,Bildelement,Gefäß,vessel
+bildelement,Bildelement,Krug,pitcher
+bildelement,Bildelement,Stab,staff
+bildelement,Bildelement,Stock,storey
+bildelement,Bildelement,Hirtenstab,shepherd's crook
+bildelement,Bildelement,Holzstück,piece of wood
+bildelement,Bildelement,Baumrinde,tree bark
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Ast,bough
+bildelement,Bildelement,Baumstamm,tree trunk
+bildelement,Bildelement,Zweig,branch
+bildelement,Bildelement,Gras,grass
+bildelement,Bildelement,Blume,flower
+bildelement,Bildelement,Blüte,blossom
+bildelement,Bildelement,Euter,udder
+bildelement,Bildelement,Schaf,sheep
+bildelement,Bildelement,Widder,ram
+bildelement,Bildelement,Lamm,lamb
+bildelement,Bildelement,Schafherde,herd of sheep
+bildelement,Bildelement,Lichtreflex,light reflection
+bildelement,Bildelement,Brunnen,well
+bildelement,Bildelement,Relief,relief
+bildelement,Bildelement,Architekturdetail,architectural detail
+bildelement,Bildelement,Fries,frieze
+bildelement,Bildelement,Kreuz,cross
+bildelement,Bildelement,Loch,hole
+bildelement,Bildelement,Riss,crack
+bildelement,Bildelement,Beschädigung,damage
+bildelement,Bildelement,Brunnenbecken,fountain basin
+bildelement,Bildelement,Ionisches Kymation,Ionic cymation
+bildelement,Bildelement,Ornament,ornament
+bildelement,Bildelement,Wasser,water
+bildelement,Bildelement,Wasserstrahl,water jet
+bildelement,Bildelement,Brunnenfigur,fountain figure
+bildelement,Bildelement,Skulptur,sculpture
+bildelement,Bildelement,Kind,child
+bildelement,Bildelement,Nacktheit,nudity
+bildelement,Bildelement,Putto,putto
+bildelement,Bildelement,Fisch,fish
+bildelement,Bildelement,Zahn (Tier),tooth (animal)
+bildelement,Bildelement,Maul,"mouth, jaws"
+bildelement,Bildelement,Mauer,mural
+bildelement,Bildelement,Wand,wall
+bildelement,Bildelement,Steinquader,ashlar
+bildelement,Bildelement,Mauerwerk,masonry
+bildelement,Bildelement,Blatt,leaf
+bildelement,Bildelement,Steinblock,block of stone
+bildelement,Bildelement,Vordergrund,foreground
+bildelement,Bildelement,Mittelgrund,middle ground
+bildelement,Bildelement,Hintergrund,background
+bildelement,Bildelement,Säule,column
+bildelement,Bildelement,Säulenstumpf,truncated column
+bildelement,Bildelement,Fragment,fragment
+bildelement,Bildelement,Aussicht,view
+bildelement,Bildelement,Berglandschaft,mountain landscape
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Lichteinfall,incident light
+bildelement,Bildelement,Schlaf,sleep
+bildelement,Bildelement,Gebirgszug,mountain chain
+bildelement,Bildelement,Ranke,tendril
+bildelement,Bildelement,Obst,fruit
+assoziation,Assoziation,Ideallandschaft,idealised landscape
+assoziation,Assoziation,Campagna Romana,Campagna Romana
+assoziation,Assoziation,Rom,Rome
+
+Kategorie,Anzahl der Ergebnisse
+motiv,8
+bildelement,116
+assoziation,3
+atmosphäre,0
+emotion,0

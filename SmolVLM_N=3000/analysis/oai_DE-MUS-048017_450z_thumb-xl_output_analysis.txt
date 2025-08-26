@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a man. The man is standing and holding a staff in his left hand. He is wearing a long robe. The drawing is done in a realistic style. The background is plain. The drawing is signed by the artist, "F. Bartolomeo di S. Marco".
+
+Output:
+Summary:
+"pencil drawing of a man is signed by the artist, "f. bartolomeo di s. Marco" the man is standing and holding a staff in his l."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, detailed description, drawing, his left hand, image, long robe, man, pencil drawing, realistic style, staff
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

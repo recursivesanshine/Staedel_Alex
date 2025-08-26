@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a dog sleeping on a paper. The dog is drawn in a realistic style, with its head resting on its paws. The dog's fur is short and smooth, and its eyes are closed. The background of the drawing is a light color, which makes the dog stand out. The drawing is done in pencil, and the artist has used shading to create depth and texture. The drawing is signed by the artist, and the signature is located in the lower right corner.
+
+Output:
+Summary:
+"the image is a drawing of a dog sleeping on a paper . the dog is drawn in a realistic style, with its head resting on its paw."
+
+**Keywords for Atmosphere:**
+light, low, smooth
+
+**Keywords for Emotion:**
+right, short
+
+**Elements of the Picture:**
+artist, background, detailed description, dog, dogs fur, drawing, image, its eyes, its head, its paws, light color, paper, realistic style, signature
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic
+
+----------------------------------------

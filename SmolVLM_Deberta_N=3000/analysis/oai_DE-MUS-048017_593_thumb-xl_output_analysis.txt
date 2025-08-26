@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a painting of a rough sea with two boats sailing on it. The boats are depicted in a realistic manner, with their sails billowing in the wind and the waves crashing against them. The water is depicted with a variety of colors, including shades of blue and white, and the waves are depicted with a variety of shapes and sizes. The sky is depicted with a mix of blue and white, with clouds scattered throughout. The painting is done in a realistic style, with the artist capturing the details of the boats and the sea in great detail. The boats are depicted in a realistic manner, with their sails billowing in the wind and the waves crashing against them. The water is depicted with a variety of colors, including shades of blue and white, and the waves are depicted with a variety of shapes and sizes. The sky is depicted with a mix of blue and white, with clouds scattered throughout. The painting is done in a realistic style, with the artist capturing the details of the boats and the sea in great detail.
+
+Output:
+Summary:
+"the image depicts a painting of a rough sea with two boats sailing on it . the boats are depicted in a realistic manner, with."
+
+**Keywords for Atmosphere:**
+blue, white
+
+**Keywords for Emotion:**
+great, rough
+
+**Elements of the Picture:**
+artist, boats, detailed description, details, great detail, image, mix, painting, realistic manner, realistic style, rough sea, sea, sky, their sails, two boats, variety, water, waves, wind
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, white
+
+----------------------------------------

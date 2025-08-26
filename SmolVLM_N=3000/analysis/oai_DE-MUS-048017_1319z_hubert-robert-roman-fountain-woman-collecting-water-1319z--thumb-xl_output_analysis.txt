@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a framed painting. The painting depicts a scene of a woman washing clothes at a fountain. The fountain is made of stone and has three spouts from which water is flowing. The woman is standing on the left side of the painting and is wearing a traditional dress. She is bent over and is washing clothes in a basin placed on the ground. The basin is made of metal and is filled with water. The fountain is located in a courtyard surrounded by stone walls. The walls are made of large blocks of stone and have a rough texture. The painting is done in a realistic style and the colors are muted and earthy. The background of the painting is a cloudy sky. The painting is signed by the artist, "M. Robert" in the lower right corner.
+
+Output:
+Summary:
+"painting depicts a scene of a woman washing clothes at a fountain . fountain is made of stone and has three spouts from which."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, basin, cloudy sky, colors, courtyard, detailed description, fountain, framed painting, ground, image, large blocks, left side, m robert, painting, realistic style, rough texture, scene, stone walls, three spouts, traditional dress, walls, woman
+
+**Keywords for Motive:**
+framed
+
+**Keywords for Association:**
+None
+
+----------------------------------------

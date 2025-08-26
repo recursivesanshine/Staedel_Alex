@@ -1,0 +1,48 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Porträt,portrait
+motiv,Motiv,Frau,woman
+motiv,Motiv,Innenraum,interior space
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Stuhl,chair
+bildelement,Bildelement,Polsternagel,Upholstery nail
+bildelement,Bildelement,Physiognomie,physiognomy
+bildelement,Bildelement,Sitzende,seated woman
+bildelement,Bildelement,Blickkontakt,eye contact
+bildelement,Bildelement,Dialog,dialogue
+bildelement,Bildelement,Dreiviertelprofil,three-quarter profile
+bildelement,Bildelement,Halbfigur,half-figure
+bildelement,Bildelement,Inkarnat,flesh colour
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Lichteinfall,incident light
+bildelement,Bildelement,Haube (Kopfbedeckung),bonnet
+bildelement,Bildelement,Fibel (Gewandnadel),fibula
+bildelement,Bildelement,Schulterkragen,shoulder cape
+bildelement,Bildelement,Kleid,dress
+bildelement,Bildelement,Streifenmuster,striped pattern
+bildelement,Bildelement,Schleife,bow
+bildelement,Bildelement,Spitze,lace
+bildelement,Bildelement,Borte,edging
+bildelement,Bildelement,Falte,fold
+bildelement,Bildelement,Lederstuhl,leather chair
+bildelement,Bildelement,Lehnstuhl,reclining chair
+bildelement,Bildelement,Stuhllehne,back of a chair
+bildelement,Bildelement,Wand,wall
+bildelement,Bildelement,Architrav,architrave
+bildelement,Bildelement,Pilaster,pilaster
+bildelement,Bildelement,Bogen (Architektur),arch
+bildelement,Bildelement,Rundbogen,round arch
+bildelement,Bildelement,Architektur,architecture
+bildelement,Bildelement,Nische,niche
+bildelement,Bildelement,Gesims,cornice
+bildelement,Bildelement,Geste,gesture
+bildelement,Bildelement,Innenraum,interior space
+bildelement,Bildelement,Lippenrot,vermilion
+bildelement,Bildelement,Haarspange,hair clip
+
+Kategorie,Anzahl der Ergebnisse
+motiv,3
+bildelement,37
+assoziation,0
+atmosphäre,0
+emotion,0

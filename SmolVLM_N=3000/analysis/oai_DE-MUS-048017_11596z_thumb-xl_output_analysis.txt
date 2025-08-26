@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a church. The church has a large tower with a dome on top. The tower is flanked by two smaller towers. The church has a large door and a large window. The church is surrounded by trees and a fence. The drawing is done in a realistic style and captures the details of the church.
+
+Output:
+Summary:
+"the image is a pencil drawing of a church . the church has a large tower with a dome on top. the tower is flanked by two smal."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+church, detailed description, details, dome, drawing, fence, image, large door, large tower, large window, pencil drawing, realistic style, tower, two smaller towers
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

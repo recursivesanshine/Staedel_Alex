@@ -1,0 +1,44 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a pencil drawing of four animals, likely horses or donkeys, arranged in a row. The animals are depicted in a simple, cartoonish style, with minimalistic details. Each animal is drawn with a few lines, capturing their basic forms and features.
+
+Starting from the left, the first animal is standing with its head facing downward, grazing on the ground. Its body is elongated, with a long neck and a small head. The second animal is slightly larger, standing with its head facing forward, also grazing. It has a more pronounced neck and a larger head compared to the first animal. The third animal is the largest of the four, standing with its head facing forward and slightly to the right. It has a long neck and a large head, similar to the second animal but with a more pronounced and rounded shape. The fourth animal is the smallest of the four, standing with its head facing forward and slightly to the left. It has a short neck and a small head, similar to the first animal but with a more rounded and compact shape.
+
+The animals are all drawn with simple lines, capturing their basic forms and features. The background is a light, neutral color, which allows the animals to stand out clearly. There is no shading or additional details in the background, keeping the focus on the animals.
+
+The image is drawn in a minimalist style, with a focus on the animals' forms and shapes rather than their textures or details. The animals are depicted in a straightforward manner, without any additional elements or context.
+
+### Analysis and Description
+
+The image is a simple pencil drawing, likely created by an artist focused on capturing the essence of the animals rather than their intricate details. The animals are drawn with a few lines, which gives them a simple yet recognizable appearance. The animals are arranged in a row, which suggests a group or herd. The animals are depicted in a neutral, non-distracting background, which allows the viewer to focus on the animals themselves.
+
+### Chain of Thought (CoT)
+
+- **Observation:** The animals are drawn with simple lines, capturing their basic forms and features.
+- **Analysis:** The animals are arranged in a row, suggesting a group or herd.
+- **Contextual Understanding:** The background is a light, neutral color, which allows the animals to stand out clearly.
+
+### Conclusion
+
+The image is a simple pencil drawing of four animals
+
+Output:
+Summary:
+"the image depicts a pencil drawing of four animals, likely horses or donkeys . the animals are depicted in a cartoonish style."
+
+**Keywords for Atmosphere:**
+light, neutral, rounded, straightforward
+
+**Keywords for Emotion:**
+additional, distracting, large, likely, neutral, pronounced, short
+
+**Elements of the Picture:**
+additional details, analysis, animals, animals forms, any additional elements, artist, background, chain, conclusion, contextual understanding, detailed description, each animal, essence, few lines, first animal, focus, four animals, fourth animal, ground, group, image, its body, its head, large head, larger head, left, likely horses, long neck, minimalist style, minimalistic details, no shading, pencil drawing, right, row, second animal, short neck, simple lines, small head, straightforward manner, their basic forms, their intricate details, their textures, third animal, viewer
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+basic, cartoonish, compact, contextual, detailed, intricate, minimalist, minimalistic, recognizable, second, similar, simple, small, straightforward
+
+----------------------------------------

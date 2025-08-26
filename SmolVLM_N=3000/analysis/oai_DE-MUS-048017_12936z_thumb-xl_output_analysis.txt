@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a mountain. The mountain is large and has a large pile of hay on top of it. There is a building to the left of the mountain.
+
+Output:
+Summary:
+"the image is a pencil drawing of a mountain . the mountain is large and has a large pile of hay on top of it."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+building, detailed description, image, large pile, left, mountain, pencil drawing
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

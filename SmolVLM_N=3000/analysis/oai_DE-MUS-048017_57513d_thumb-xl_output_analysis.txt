@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black-and-white drawing of a medieval tapestry. The tapestry depicts a scene from the Norman Conquest of England in 1066. The central figures are William the Conqueror, Duke of Normandy, and his army, which is led by a group of mounted knights. The Duke is depicted as a muscular, bearded man in a surcoat with the fleur-de-lis symbol, and he is holding a sword in his right hand. His army is shown as a group of armored knights on horseback, with the knights holding lances and shields. The background of the tapestry shows a castle, possibly the Tower of London, and a group of people, possibly civilians, fleeing or being captured. The tapestry is bordered by a series of decorative elements, including animals, birds, and mythical creatures. The text at the top of the tapestry reads "MEMINIT.NVNTIVS.AD.W.GELVM.DV.EM.HIC.WIDO.AD.DVXIT.HARCAD(V)T.ADWILGELM.V.ANORAN."
+
+Output:
+Summary:
+"tapestry depicts scene from the Norman conquest of england in 1066 . central figures are William the conqueror, Duke of Norma."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+armored knights, background, blackandwhite drawing, castle, central figures, conqueror, decorative elements, detailed description, duke, fleurdelis symbol, group, his army, his right hand, image, knights, medieval tapestry, mounted knights, mythical creatures, norman conquest, possibly civilians, possibly the tower, scene, series, surcoat, sword, tapestry, text, top
+
+**Keywords for Motive:**
+lis, medieval, muscular, mythical
+
+**Keywords for Association:**
+None
+
+----------------------------------------

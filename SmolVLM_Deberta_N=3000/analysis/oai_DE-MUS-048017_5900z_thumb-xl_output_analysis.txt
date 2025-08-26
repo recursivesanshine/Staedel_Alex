@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a sketch of the nativity scene. The central figure is Mary, who is depicted as kneeling and holding the infant Jesus in her arms. Jesus is shown as a small child, with his head resting on Mary's shoulder. The infant Jesus is dressed in a simple gown, and Mary is wearing a long dress. The background of the image is a simple, unadorned wall. The figures are drawn in a realistic style, with attention to detail in the facial expressions and clothing. The overall composition of the image is simple and uncluttered, allowing the viewer to focus on the central figures.
+
+Output:
+Summary:
+"the image is a sketch of the nativity scene . the central figure is Mary, who is depicted as kneeling and holding the infant."
+
+**Keywords for Atmosphere:**
+unadorned, uncluttered
+
+**Keywords for Emotion:**
+facial, overall
+
+**Elements of the Picture:**
+background, central figure, central figures, detailed description, facial expressions, figures, her arms, his head, image, infant, long dress, marys shoulder, nativity scene, overall composition, realistic style, simple gown, sketch, small child, viewer
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+central, detailed, realistic, simple, small
+
+----------------------------------------

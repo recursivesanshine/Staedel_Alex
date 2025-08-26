@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a man in a military uniform from 1830. The man is depicted from the chest up, and he is wearing a military jacket with many buttons. He has a mustache and a small beard, and his hair is short and combed to the side. The drawing is done in a realistic style, and the artist has used shading to create depth and texture. The background is plain, and there are no other objects or people in the image. The drawing is signed by the artist, D. Meinraeger, in the lower right corner.
+
+Output:
+Summary:
+"the image is a pencil drawing of a man in a military uniform from 1830 . the man is depicted from the chest up, and he has a."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, chest, d meinraeger, detailed description, drawing, his hair, image, man, many buttons, military jacket, military uniform, mustache, no other objects, pencil drawing, realistic style, side, small beard
+
+**Keywords for Motive:**
+military
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a piece of paper with a drawing of trees on it. The drawing is done in a minimalist style, with simple lines and no shading. The trees are depicted as tall, slender, and with a few branches. The trees are arranged in a cluster, with some trees appearing to be taller than others. The background is plain, with no additional details or elements. The drawing is done in a light, sketchy style, with the lines being slightly sketchy and not very detailed. The trees are drawn with a few lines, and the leaves are not clearly defined. The drawing is simple and straightforward, with no additional elements or decorations.
+
+Output:
+Summary:
+"the drawing is done in a minimalist style, with simple lines and no shading . the trees are depicted as tall, slender, and wi."
+
+**Keywords for Atmosphere:**
+light, plain, sketchy, straightforward
+
+**Keywords for Emotion:**
+additional
+
+**Elements of the Picture:**
+background, cluster, detailed description, drawing, few branches, few lines, image, leaves, lines, minimalist style, no additional details, no additional elements, no shading, piece, simple lines, some trees, trees
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, minimalist, simple, slender, straightforward, tall
+
+----------------------------------------

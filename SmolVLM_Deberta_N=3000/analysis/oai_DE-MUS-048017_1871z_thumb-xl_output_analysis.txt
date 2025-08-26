@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of cows and horses. The drawing is done in a realistic style, with fine detail and shading. The cows and horses are depicted in various poses, with the horses standing and the cows lying down. The background is a simple landscape with a few trees and clouds in the sky. The drawing is signed by the artist, "C. van der Meer."
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine detail and shading . cows and horses are depicted in various poses, with."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+fine
+
+**Elements of the Picture:**
+artist, background, cows, detailed description, drawing, few trees, fine detail, horses, image, pencil drawing, realistic style, simple landscape, sky, various poses
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, simple
+
+----------------------------------------

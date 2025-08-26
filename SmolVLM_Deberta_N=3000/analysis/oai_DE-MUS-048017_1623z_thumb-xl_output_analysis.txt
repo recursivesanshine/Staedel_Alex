@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of two goats, one standing and the other lying down. The standing goat is facing the left side of the image, while the lying down goat is facing the right side of the image. Both goats have long, curly hair. The standing goat has a more defined and detailed appearance, while the lying down goat is more sketchy and less detailed. The background of the image is a light brown color, with some darker brown spots. The image is drawn in a realistic style, with attention to detail in the fur and facial features of the goats.
+
+Output:
+Summary:
+"the image is a drawing of two goats, one standing and the other lying down . both goats have long, curly hair . the standing."
+
+**Keywords for Atmosphere:**
+brown, curly, dark, light, sketchy
+
+**Keywords for Emotion:**
+defined, facial, right
+
+**Elements of the Picture:**
+background, both goats, detailed description, drawing, goats, image, left side, long curly hair, realistic style, right side, standing goat, two goats
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+brown, detailed, left, realistic
+
+----------------------------------------

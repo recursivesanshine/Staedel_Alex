@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white photograph of a historical building. The building is large and imposing, with a grand staircase leading up to it. The staircase is flanked by statues and other architectural details. The building has a classical architectural style, with columns and arches. The photograph is taken from a low angle, making the building appear even more imposing. The sky is clear, with a few clouds visible. The photograph is framed by a white border.
+
+Output:
+Summary:
+"the photograph is a black and white photograph of a historical building . the building is large and imposing, with a grand st."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+building, detailed description, even more imposing, few clouds, grand staircase, historical building, image, low angle, other architectural details, photograph, sky, staircase, white border
+
+**Keywords for Motive:**
+grand
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a group of rocks. The rocks are in various shapes and sizes and are arranged in a somewhat chaotic manner. The rocks are drawn in a realistic style, with shading to indicate their contours and textures. The background is a light gray, which helps to make the rocks stand out. The drawing is done in a single layer of pencil, with no shading or crosshatching to indicate depth or texture. The rocks are drawn in a realistic style, with shading to indicate their contours and textures. The background is a light gray, which helps to make the rocks stand out. The drawing is done in a single layer of pencil, with no shading or crosshatching to indicate depth or texture.
+
+Output:
+Summary:
+"the rocks are drawn in a realistic style, with shading to indicate their contours and textures . the drawing is done in singl."
+
+**Keywords for Atmosphere:**
+light
+
+**Keywords for Emotion:**
+chaotic, single
+
+**Elements of the Picture:**
+background, detailed description, drawing, group, image, light gray, no shading, pencil drawing, realistic style, rocks, single layer, their contours, various shapes
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic
+
+----------------------------------------

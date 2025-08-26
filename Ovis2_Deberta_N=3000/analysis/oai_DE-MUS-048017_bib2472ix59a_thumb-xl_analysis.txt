@@ -1,0 +1,23 @@
+Input:
+The image is a pencil sketch depicting a religious scene, likely of the Virgin Mary with the Christ Child, surrounded by angels. The central figure, presumably Mary, is seated and holding the Christ Child on her lap. She is wearing a robe with a star on her chest, a common symbol of the Virgin Mary. The Christ Child is depicted with a halo, and both figures have serene expressions. Flanking Mary are two angels, each with wings, one on each side, with their hands raised in a gesture of adoration or prayer. The background is minimal, with a faint outline of a tree and a semi-circular arch framing the scene. The sketch is on a piece of paper with a slightly worn edge, suggesting age. At the bottom of the image, there is text in Latin: "SANCTA MARIA, SVCCUSSERIS IVA PVSLALLNTS TREFOVE FLEBILES ORA PRO POPULO CVNCTO TREBANO," which translates to "Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Pray for the people of Trebano." The number "956" is written in the bottom right corner, possibly indicating a catalog or inventory number.
+
+Output:
+Summary:
+"a pencil sketch depicts a religious scene, likely of the Virgin Mary with the Christ Child . the sketch is on a piece of pape."
+
+**Keywords for Atmosphere:**
+faint, serene
+
+**Keywords for Emotion:**
+faint, likely, right, serene
+
+**Elements of the Picture:**
+background, both figures, bottom, central figure, christ child, common symbol, each side, faint outline, flanking mary, gesture, halo, her chest, her lap, holy mary, hour, image, number, our death, pencil sketch, people, piece, presumably mary, religious scene, robe, scene, semicircular arch, serene expressions, sketch, star, their hands, tree, trefove flebiles, two angels, us sinners, virgin mary
+
+**Keywords for Motive:**
+religious
+
+**Keywords for Association:**
+central, circular, common, sancta, semi, worn
+
+----------------------------------------

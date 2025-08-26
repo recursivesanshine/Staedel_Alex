@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a group of people. The drawing is made with a few lines and has a rough texture. The people are depicted in a close-up view, with their heads and shoulders visible. The people are all looking down, with their eyes closed. The drawing is framed by a white border. The drawing is signed by the artist, "M.C. Escher". The signature is located in the lower right corner of the drawing. The drawing is dated 1956. The drawing is a lithograph, which is a type of print made from a stone or metal plate. The lithograph is a popular medium for creating prints, as it is relatively inexpensive and can be produced in large quantities. The drawing is a unique and interesting work of art, and it is a valuable addition to any collection.
+
+Output:
+Summary:
+"drawing of a group of people is a black and white lithograph . drawing is signed by the artist, "m.c. escher" drawing is date."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+any collection, artist, closeup view, detailed description, drawing, few lines, group, image, large quantities, lithograph, people, popular medium, rough texture, signature, their eyes, their heads, type, valuable addition, white border
+
+**Keywords for Motive:**
+interesting, unique, valuable
+
+**Keywords for Association:**
+None
+
+----------------------------------------

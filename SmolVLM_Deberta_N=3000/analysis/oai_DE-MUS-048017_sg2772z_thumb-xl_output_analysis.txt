@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a king. He is wearing a cape and a crown. He is holding a scepter in his right hand and a sword in his left hand.
+
+Output:
+Summary:
+"image is a pencil drawing of a king wearing a cape and a crown . give a detailed description of the image ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+right
+
+**Elements of the Picture:**
+cape, crown, detailed description, his left hand, his right hand, image, king, pencil drawing, scepter, sword
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, left
+
+----------------------------------------

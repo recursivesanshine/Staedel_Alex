@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a framed drawing of a woman holding a baby. The woman is depicted with a serene expression, her head slightly tilted downward, and her eyes focused on the baby. She is wearing a simple dress with a high collar, and her hair is styled in a loose, natural way. The baby is nestled in her arms, and its head is turned slightly to the right. The baby's face is serene, with a gentle expression. The background of the drawing is a light gray, with some faint lines and sketches of other figures, possibly other people or animals. The drawing is done in a realistic style, with fine detail and shading.
+
+Output:
+Summary:
+"framed drawing of a woman holding a baby . woman is depicted with a serene expression . drawing is done in a realistic style,."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+gentle, serene
+
+**Elements of the Picture:**
+baby, babys face, background, detailed description, drawing, fine detail, framed drawing, gentle expression, her arms, her eyes, her hair, her head, high collar, image, its head, other figures, possibly other people, realistic style, right, serene expression, simple dress, some faint lines, woman
+
+**Keywords for Motive:**
+framed
+
+**Keywords for Association:**
+None
+
+----------------------------------------

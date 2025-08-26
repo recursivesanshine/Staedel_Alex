@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of two armored knights on horseback. The horses are depicted with elaborate, decorative saddles and bridles, and the knights are wearing elaborate helmets and armor. The horses are rearing up on their hind legs, and the knights are engaged in a jousting competition. The drawing is done in a highly stylized manner, with exaggerated details and flourishes. The image is framed by a border of decorative elements, including leaves, flowers, and vines. The drawing is signed by the artist, "M.A." in the lower right corner.
+
+Output:
+Summary:
+"the image is a black and white drawing of two armored knights on horseback . the horses are depicted with elaborate, decorati."
+
+**Keywords for Atmosphere:**
+low, white
+
+**Keywords for Emotion:**
+elaborate, exaggerated, right
+
+**Elements of the Picture:**
+artist, border, decorative elements, detailed description, drawing, elaborate decorative saddles, elaborate helmets, exaggerated details, horses, image, jousting competition, knights, their hind legs, two armored knights
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+armored, black, decorative, detailed, white
+
+----------------------------------------

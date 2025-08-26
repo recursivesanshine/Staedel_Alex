@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a simple, minimalistic drawing of a tree. The drawing is done in a light, sketchy style, with a few notable features. The tree is positioned in the center of the image, and it is drawn with a few simple lines. The tree has a large, thick trunk, and its branches are spread out in a wide, arching shape. The leaves are drawn with a few simple lines, and they are scattered around the branches. The tree is drawn in a light, sketchy style, with a few simple lines. The background of the image is a light, neutral color, which helps to make the tree stand out. The image is drawn on a light, neutral-colored paper, which is slightly textured. The paper is not textured in a way that would make it difficult to write on, but it is not smooth either. The image is not overly detailed, but it is clear and easy to understand. The drawing is simple and straightforward, and it captures the essence of a tree in a minimalistic way.
+
+Output:
+Summary:
+"the image depicts a simple, minimalistic drawing of a tree . the tree is positioned in the center of the image . it is drawn."
+
+**Keywords for Atmosphere:**
+clear, light, neutral, sketchy, smooth, straightforward
+
+**Keywords for Emotion:**
+difficult, large, neutral
+
+**Elements of the Picture:**
+background, branches, center, detailed description, drawing, essence, image, its branches, leaves, minimalistic way, paper, tree, way
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+colored, detailed, easy, minimalistic, simple, straightforward, thick
+
+----------------------------------------

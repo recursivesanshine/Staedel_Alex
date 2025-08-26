@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a man holding a bucket. The man is standing and holding a bucket in his left hand. The man is wearing a hat and a long-sleeved shirt. The man is standing in front of a wall.
+
+Output:
+Summary:
+"drawing of a man holding a bucket . the man is wearing a hat and a long-sleeve shirt ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+bucket, detailed description, drawing, hat, his left hand, image, longsleeved shirt, man, wall
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

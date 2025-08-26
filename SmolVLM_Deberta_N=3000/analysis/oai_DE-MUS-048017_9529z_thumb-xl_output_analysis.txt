@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a group of trees. The drawing is on a beige background and is labeled with the number 2 in the lower left corner. The trees are drawn in a simple, sketchy style, with a few leaves and branches visible. The trees are positioned in the center of the drawing, and the drawing is bordered by a thin, white line.
+
+Output:
+Summary:
+"pencil drawing of a group of trees on a beige background . trees are drawn in a simple, sketchy style . the trees are positio."
+
+**Keywords for Atmosphere:**
+beige, low, sketchy, white
+
+**Keywords for Emotion:**
+visible
+
+**Elements of the Picture:**
+beige background, center, detailed description, drawing, few leaves, group, image, number, pencil drawing, trees
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, left, simple, thin, white
+
+----------------------------------------

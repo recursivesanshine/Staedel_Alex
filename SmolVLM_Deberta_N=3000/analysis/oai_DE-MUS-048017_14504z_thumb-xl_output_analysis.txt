@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a girl. The girl is standing and facing the left side of the image. She is wearing a long dress. The girl has a hair bun.
+
+Output:
+Summary:
+"pencil drawing of a girl . the girl is standing and facing the left side of the image. she is wearing a long dress. she has a."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+detailed description, girl, hair, image, left side, long dress, pencil drawing
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, left
+
+----------------------------------------

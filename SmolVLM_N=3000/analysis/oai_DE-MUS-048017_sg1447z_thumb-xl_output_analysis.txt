@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a nude woman. The woman is depicted in a reclining position, with her head turned to the left and her body facing upwards. Her left arm is raised, and her right arm is bent at the elbow, with her hand resting on her left shoulder. Her legs are bent at the knees, with her left leg crossed over her right leg. The woman's hair is long and flowing, and she is wearing a necklace. The background of the drawing is a light gray color, with a grid pattern that helps to guide the artist in the drawing process. The drawing is done in a realistic style, with attention to detail and shading.
+
+Output:
+Summary:
+"the image is a pencil drawing of a nude woman . the woman is depicted in a reclining position . her hair is long and flowing,."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, detailed description, drawing, drawing process, elbow, grid pattern, her body, her hand, her head, her left arm, her left leg, her left shoulder, her legs, her right arm, her right leg, image, knees, necklace, nude woman, pencil drawing, realistic style, reclining position, woman, womans hair
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

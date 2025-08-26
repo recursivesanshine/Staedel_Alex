@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman's face in profile. The woman is facing to the right of the viewer. She has long hair tied in a bun. Her nose is prominent and her lips are slightly parted. The background is plain and light-colored.
+
+Output:
+Summary:
+"pencil drawing of a woman's face in profile . woman has long hair tied in a bun . background is plain and light-colored ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, bun, detailed description, her lips, her nose, image, long hair, pencil drawing, right, viewer, woman, womans face
+
+**Keywords for Motive:**
+prominent
+
+**Keywords for Association:**
+None
+
+----------------------------------------

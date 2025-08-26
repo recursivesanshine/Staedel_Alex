@@ -1,0 +1,67 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Porträt,portrait
+motiv,Motiv,Johann von Fichard,Johann von Fichard
+motiv,Motiv,Mann,man
+motiv,Motiv,Innenraum,interior space
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Physiognomie,physiognomy
+bildelement,Bildelement,Hüftbild,half-length portrait
+bildelement,Bildelement,Dreiviertelprofil,three-quarter profile
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Blickkontakt,eye contact
+bildelement,Bildelement,Dialog,dialogue
+bildelement,Bildelement,Innenraum,interior space
+bildelement,Bildelement,Vorhang,drapery
+bildelement,Bildelement,Draperie,drapery
+bildelement,Bildelement,Falte,fold
+bildelement,Bildelement,Faltenwurf,drape
+bildelement,Bildelement,Bücherregal,bookshelves
+bildelement,Bildelement,Bücherschrank,bookcase
+bildelement,Bildelement,Regal,shelf
+bildelement,Bildelement,Buch,book
+bildelement,Bildelement,Buchrücken,book spine
+bildelement,Bildelement,Schließe,clasp
+bildelement,Bildelement,Barett,beret
+bildelement,Bildelement,Ohrenklappe,earflap
+bildelement,Bildelement,Hautfalte,skin fold
+bildelement,Bildelement,Schnurrbart,moustache
+bildelement,Bildelement,Vollbart,full beard
+bildelement,Bildelement,Backenbart,mutton chops
+bildelement,Bildelement,Kragen,collar
+bildelement,Bildelement,Rüsche,ruche
+bildelement,Bildelement,Schmuck,jewellery
+bildelement,Bildelement,Goldkette,gold chain
+bildelement,Bildelement,Halskette,necklace
+bildelement,Bildelement,Anhänger (Schmuck),pendant
+bildelement,Bildelement,Medaillon,medallion
+bildelement,Bildelement,Kopfbild,head portrait
+bildelement,Bildelement,Profil,profile
+bildelement,Bildelement,Ring (Schmuck),ring
+bildelement,Bildelement,Edelstein,gem
+bildelement,Bildelement,Schaube,dress coat
+bildelement,Bildelement,Wams,doublet
+bildelement,Bildelement,Pelzkragen,fur collar
+bildelement,Bildelement,Pelzborte,fur trim
+bildelement,Bildelement,Muster,pattern
+bildelement,Bildelement,Ornament,ornament
+bildelement,Bildelement,Tischdecke,tablecloth
+bildelement,Bildelement,Tisch,table
+bildelement,Bildelement,Papier,paper
+bildelement,Bildelement,Brief,letter (document)
+bildelement,Bildelement,Siegel,seal
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Lichtreflex,light reflection
+bildelement,Bildelement,Patrizier,patrician (male)
+assoziation,Assoziation,Gelehrter,scholar (male)
+assoziation,Assoziation,Münze,coin
+assoziation,Assoziation,Goldmünze,gold coin
+assoziation,Assoziation,Bibliothek,library
+assoziation,Assoziation,Studierzimmer,study (room)
+
+Kategorie,Anzahl der Ergebnisse
+motiv,4
+bildelement,50
+assoziation,5
+atmosphäre,0
+emotion,0

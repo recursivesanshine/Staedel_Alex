@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a piece of paper with a pencil drawing of trees and a building. The drawing is done in a simple, sketchy style, with a few details and shading. The trees are depicted in a simple, linear fashion, with a few branches and leaves. The building is also depicted in a simple, linear fashion, with a few lines to indicate its shape and structure. The drawing is done in a light, sketchy style, with a few details and shading. The paper is off-white in color, with a textured surface. The drawing is signed by the artist, "30 Sept. 1854," indicating the date it was created.
+
+Output:
+Summary:
+"the drawing depicts a piece of paper with a pencil drawing of trees and a building . the trees are depicted in a simple, line."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, building, date, detailed description, drawing, few branches, few details, few lines, image, its shape, paper, pencil drawing, piece, textured surface, trees
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

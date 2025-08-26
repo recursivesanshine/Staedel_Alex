@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a room. The room has a vaulted ceiling with ribbed arches. The walls are plain and unadorned. There is a doorway in the center of the room. The doorway is flanked by two columns. There is a small window in the upper left corner of the room. The window is arched and has a pointed top. There is a small table in the lower right corner of the room. The table is made of wood and has a simple design. There is a chair in the lower left corner of the room. The chair is made of wood and has a simple design. There is a rug on the floor. The rug is simple and has a geometric pattern. There is a painting on the wall. The painting is of a landscape. The painting is done in a realistic style. There is a book on the table. The book is open and there is a bookmark in it. The bookmark is made of paper and is red. There is a pen on the table. The pen is black and has a simple design. There is a pencil on the table. The pencil is black and has a simple design. There is a ruler on the table. The ruler is made of metal and has a simple design. There is a pair of scissors on the table. The scissors are made of metal and have a simple design. There is a stapler on the table. The stapler is made of metal and has a simple design. There is a paper clip on the table. The paper clip is made of metal and has a simple design. There is a glue stick on the table. The glue stick is made of plastic and has a simple design. There is a bottle of glue on the table. The bottle of glue is made of plastic and has a simple design. There is a bottle of paint on the table. The bottle of paint is made of plastic and has a simple design. There is a paintbrush on the table. The paintbrush is made of wood and has a simple design. There is a palette of paint on the table. The palette of paint is made of plastic and has a simple design. There is a cup of water on the table. The cup of water is made of ceramic and has a simple design. There is a plate of food on the table. The plate of food is made of ceramic and has a simple design. There is a fork on the plate of food. The fork
+
+Output:
+Summary:
+"room has a vaulted ceiling with ribbed arches. the walls are plain and unadorned . there is a small window in the upper left."
+
+**Keywords for Atmosphere:**
+low, plain, red, unadorned
+
+**Keywords for Emotion:**
+open, right
+
+**Elements of the Picture:**
+book, bookmark, bottle, center, chair, cup, detailed description, doorway, floor, fork, geometric pattern, glue stick, image, landscape, paintbrush, painting, pair, palette, paper clip, pen, pencil, pencil drawing, plate, pointed top, realistic style, ribbed arches, room, rug, ruler, scissors, simple design, small table, small window, stapler, table, two columns, vaulted ceiling, wall, walls, window
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, geometric, glue, left, pointed, realistic, red, ribbed, simple, small
+
+----------------------------------------

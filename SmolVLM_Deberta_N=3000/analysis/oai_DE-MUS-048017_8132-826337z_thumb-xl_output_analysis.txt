@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a collage of two drawings. The top drawing shows a tree with a large trunk and branches extending towards the top of the image. The tree is depicted with a few leaves and appears to be in a forest or a wooded area. The bottom drawing shows a landscape with a few trees and a distant horizon. The trees are depicted with a few leaves and branches, and the horizon is depicted with a few lines to indicate the sky and the ground. The drawings are done in a simple, sketchy style with minimal shading and line details. The overall composition of the image is balanced and harmonious, with the two drawings complementing each other.
+
+Output:
+Summary:
+"the image is a collage of two drawings. the top drawing shows a tree with a large trunk and branches extending towards the to."
+
+**Keywords for Atmosphere:**
+balanced, harmonious, sketchy, wooded
+
+**Keywords for Emotion:**
+distant, large, overall
+
+**Elements of the Picture:**
+bottom drawing, collage, detailed description, distant horizon, drawings, few leaves, few lines, few trees, forest, ground, horizon, image, landscape, large trunk, line details, minimal shading, overall composition, sky, top, top drawing, tree, trees, two drawings, wooded area
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, simple
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of three angels. The angels are depicted in a traditional style, with long, flowing robes and wings. The angel in the center is holding a candle. The angel on the left is holding a book, and the angel on the right is holding a cross. The angels are all looking down at the viewer. The drawing is done in a realistic style, with fine lines and shading. The background is a simple, neutral color.
+
+Output:
+Summary:
+"the angels are depicted in a traditional style, with long, flowing robes and wings . the angel in the center is holding a can."
+
+**Keywords for Atmosphere:**
+neutral
+
+**Keywords for Emotion:**
+fine, neutral
+
+**Elements of the Picture:**
+angel, angels, background, book, candle, center, cross, detailed description, drawing, fine lines, image, left, realistic style, right, three angels, traditional style, viewer
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, simple, traditional
+
+----------------------------------------

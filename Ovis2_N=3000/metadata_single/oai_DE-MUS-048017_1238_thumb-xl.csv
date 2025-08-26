@@ -1,0 +1,69 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Landschaft,landscape
+motiv,Motiv,Flusslandschaft,riverscape
+motiv,Motiv,Ufer,shore
+motiv,Motiv,Baum,tree
+motiv,Motiv,Gebäude,building
+motiv,Motiv,Mann,man
+motiv,Motiv,Tier,animal
+bildelement,Bildelement,Tier,animal
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Flusslandschaft,riverscape
+bildelement,Bildelement,Fluss,river
+bildelement,Bildelement,Ufer,shore
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Weidenbaum,willow tree
+bildelement,Bildelement,Vordergrund,foreground
+bildelement,Bildelement,Hintergrund,background
+bildelement,Bildelement,Mittelgrund,middle ground
+bildelement,Bildelement,Kuh,cow
+bildelement,Bildelement,Schaf,sheep
+bildelement,Bildelement,Weg,route
+bildelement,Bildelement,Segelmast,sailing mast
+bildelement,Bildelement,Segelboot,sailboat
+bildelement,Bildelement,Segel,sail
+bildelement,Bildelement,Baumgruppe,copse
+bildelement,Bildelement,Baumrinde,tree bark
+bildelement,Bildelement,Baumkrone,treetop
+bildelement,Bildelement,Baumstamm,tree trunk
+bildelement,Bildelement,Baumruine,dead tree
+bildelement,Bildelement,Blatt,leaf
+bildelement,Bildelement,Ast,bough
+bildelement,Bildelement,Zweig,branch
+bildelement,Bildelement,Bauernhaus,farmhouse
+bildelement,Bildelement,Giebel,gable
+bildelement,Bildelement,Sonnenschein,sunshine
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Lichtreflex,light reflection
+bildelement,Bildelement,Fenster,window
+bildelement,Bildelement,Fensterglas,window glass
+bildelement,Bildelement,Dachfirst,roof ridge
+bildelement,Bildelement,Schornstein,chimney
+bildelement,Bildelement,Rauch,smoke
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Hut,hat
+bildelement,Bildelement,Mantel,"coat, cloak"
+bildelement,Bildelement,Hose,trousers
+bildelement,Bildelement,Zaun,fence
+bildelement,Bildelement,Holzzaun,wood fence
+bildelement,Bildelement,Geländer,banister
+bildelement,Bildelement,Buschwerk,shrubbery
+bildelement,Bildelement,Horn (Tier),horn
+bildelement,Bildelement,Ferne,far distance
+bildelement,Bildelement,Weite,breadth
+bildelement,Bildelement,Gras,grass
+bildelement,Bildelement,Böschung,embankment
+bildelement,Bildelement,Stein,stone
+bildelement,Bildelement,Sandboden,sandy ground
+bildelement,Bildelement,Sand,sand
+
+Kategorie,Anzahl der Ergebnisse
+motiv,7
+bildelement,54
+assoziation,0
+atmosphäre,0
+emotion,0

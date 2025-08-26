@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a rocky landscape. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The rocks are depicted in various sizes and shapes, with some appearing to be stacked on top of each other. The background is a light gray, which helps to make the rocks stand out. The drawing is signed by the artist, "G.H. Wright," in the lower left corner. The signature is written in cursive, and the letters are small and delicate. The drawing is also dated, with the year "1876" written in the lower right corner. The year is written in a similar cursive style to the signature.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading . the rocks are depicted in various sizes and shapes ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, detailed description, drawing, fine lines, gh wright, image, letters, light gray, pencil drawing, realistic style, rocks, rocky landscape, signature, various sizes, year
+
+**Keywords for Motive:**
+rocky
+
+**Keywords for Association:**
+None
+
+----------------------------------------

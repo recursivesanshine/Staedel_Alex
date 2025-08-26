@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a landscape. The drawing is done in a realistic style, with fine lines and shading to create depth and detail. The image depicts a scene of a river flowing through a valley. The river is depicted as a winding, narrow waterway, with a small bridge crossing it. The valley is filled with rolling hills and trees, with a few buildings nestled among them. The sky is depicted as cloudy, with a few birds flying in the distance. The drawing is done in a realistic style, with fine lines and shading to create depth and detail. The image is a detailed and realistic depiction of a landscape, with a focus on the natural beauty of the scene.
+
+Output:
+Summary:
+"the image depicts a scene of a river flowing through a valley . the river is depicted as a winding, narrow waterway . valley."
+
+**Keywords for Atmosphere:**
+cloudy, natural, white
+
+**Keywords for Emotion:**
+fine
+
+**Elements of the Picture:**
+detailed description, distance, drawing, few birds, few buildings, fine lines, focus, image, landscape, natural beauty, realistic style, river, rolling hills, scene, sky, small bridge, valley
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, narrow, realistic, small, white
+
+----------------------------------------

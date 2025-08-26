@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a pencil drawing of a castle on a hill. The drawing is done in a simple, sketchy style, with a few details and shading. The castle is situated on a hill, with a few trees and other buildings nearby. The castle has a large tower and several smaller towers, suggesting it is a medieval structure. The drawing is oriented with the castle towards the right side of the image, and the hill extends towards the left side. The drawing is signed by the artist, "Schröhnhorn T. J. 1887," indicating the year it was created. The drawing is mounted on a piece of paper, which is slightly larger than the drawing itself. The paper has a textured surface, and the drawing is done in a medium that appears to be graphite or charcoal. The drawing is not overly detailed, but it captures the essence of the castle and its surroundings. The artist has used shading to indicate the shadows and highlights of the castle and the surrounding landscape. The drawing is a good example of a simple yet effective pencil drawing, capturing the essence of a medieval castle.
+
+Output:
+Summary:
+"image depicts a pencil drawing of a castle on a hill . the drawing is done in a simple, sketchy style, with a few details and."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, castle, detailed description, drawing, essence, few details, few trees, good example, hill, image, its surroundings, large tower, left side, medieval castle, medieval structure, medium, other buildings, paper, pencil drawing, piece, right side, several smaller towers, shadows, surrounding landscape, textured surface
+
+**Keywords for Motive:**
+effective, medieval
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,186 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Stadtansicht,city view
+motiv,Motivgattung,Hafenbild,harbour picture
+motiv,Motiv,Italien,Italy
+motiv,Motiv,Neapel,Naples
+motiv,Motiv,Golf von Neapel,Gulf of Naples
+motiv,Motiv,Castel Nuovo (Neapel),Castel Nuovo (Naples)
+motiv,Motiv,Palazzo Municipale (Neapel),Palazzo Municipale (Neapel)
+motiv,Motiv,San Giorgio dei Genovesi (Neapel),San Giorgio dei Genovesi (Neapel)
+motiv,Motiv,Chiesa della Pietà dei Turchini (Neapel),Chiesa della Pietà dei Turchini (Neapel)
+motiv,Motiv,Concezione a Monte Calvario (Neapel),Concezione a Monte Calvario (Neapel)
+motiv,Motiv,Castel Sant'Elmo (Neapel),Castel Sant'Elmo (Neapel)
+motiv,Motiv,Certosa di San Martino (Neapel),Certosa di San Martino (Neapel)
+motiv,Motiv,Porto di Napoli (Neapel),Porto di Napoli (Neapel)
+motiv,Motiv,Klosteranlage des Klosters Santissima Trinità delle Monache Neapel (Neapel),Klosteranlage des Klosters Santissima Trinità delle Monache Neapel (Neapel)
+motiv,Motiv,Neapel-Vomero,Neapel-Vomero
+motiv,Motiv,Tyrrhenisches Meer,Tyrrhenian Sea
+motiv,Motiv,Gebäude,building
+motiv,Motiv,Boot,boat
+motiv,Motiv,Berg,mountain
+motiv,Motiv,Hafen,harbour
+bildelement,Bildelement,Italien,Italy
+bildelement,Bildelement,Neapel,Naples
+bildelement,Bildelement,Golf von Neapel,Gulf of Naples
+bildelement,Bildelement,Castel Nuovo (Neapel),Castel Nuovo (Naples)
+bildelement,Bildelement,Palazzo Municipale (Neapel),Palazzo Municipale (Neapel)
+bildelement,Bildelement,San Giorgio dei Genovesi (Neapel),San Giorgio dei Genovesi (Neapel)
+bildelement,Bildelement,Chiesa della Pietà dei Turchini (Neapel),Chiesa della Pietà dei Turchini (Neapel)
+bildelement,Bildelement,Concezione a Monte Calvario (Neapel),Concezione a Monte Calvario (Neapel)
+bildelement,Bildelement,Castel Sant'Elmo (Neapel),Castel Sant'Elmo (Neapel)
+bildelement,Bildelement,Certosa di San Martino (Neapel),Certosa di San Martino (Neapel)
+bildelement,Bildelement,Porto di Napoli (Neapel),Porto di Napoli (Neapel)
+bildelement,Bildelement,Klosteranlage des Klosters Santissima Trinità delle Monache Neapel (Neapel),Klosteranlage des Klosters Santissima Trinità delle Monache Neapel (Neapel)
+bildelement,Bildelement,Neapel-Vomero,Neapel-Vomero
+bildelement,Bildelement,Tyrrhenisches Meer,Tyrrhenian Sea
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Boot,boat
+bildelement,Bildelement,Berg,mountain
+bildelement,Bildelement,Tier,animal
+bildelement,Bildelement,Hafen,harbour
+bildelement,Bildelement,Pferd,horse
+bildelement,Bildelement,Ochse,ox
+bildelement,Bildelement,Wagen,carriage
+bildelement,Bildelement,Pferdewagen,horse-drawn carriage
+bildelement,Bildelement,Karren,cart
+bildelement,Bildelement,Rad,wheel
+bildelement,Bildelement,Straße,street
+bildelement,Bildelement,Bauschaden,structural damage
+bildelement,Bildelement,Straßenlaterne,street lamp
+bildelement,Bildelement,Laterne,lantern
+bildelement,Bildelement,Gehweg,pavement
+bildelement,Bildelement,Poller,bollard
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Kleidung,clothing
+bildelement,Bildelement,Kopfbedeckung,head covering
+bildelement,Bildelement,Kette (Zugmittel),chain (mechanical device)
+bildelement,Bildelement,Ruderboot,rowboat
+bildelement,Bildelement,Anlegeplatz,wharf
+bildelement,Bildelement,Takelage,rigging
+bildelement,Bildelement,Segel,sail
+bildelement,Bildelement,Falte,fold
+bildelement,Bildelement,Seil,"rope, cable"
+bildelement,Bildelement,Segelmast,sailing mast
+bildelement,Bildelement,Segelboot,sailboat
+bildelement,Bildelement,Segelschiff,sailing ship
+bildelement,Bildelement,Dampfboot,steamboat
+bildelement,Bildelement,Gewässer,body of water
+bildelement,Bildelement,Hafenbecken,inner harbour
+bildelement,Bildelement,Kai,quay
+bildelement,Bildelement,Kaimauer,quay wall
+bildelement,Bildelement,Schirm,screen
+bildelement,Bildelement,Sonnenschirm,parasol
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Schiff,ship
+bildelement,Bildelement,Plane,tarp
+bildelement,Bildelement,Schiffsmast,ship's mast
+bildelement,Bildelement,Kran,crane
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Baumkrone,treetop
+bildelement,Bildelement,Fenster,window
+bildelement,Bildelement,Fenstergesims,windowsill
+bildelement,Bildelement,Ziergiebel,ornamental gable
+bildelement,Bildelement,Dreiecksgiebel,triangular gable
+bildelement,Bildelement,Segmentbogen,segmented arch
+bildelement,Bildelement,Fries,frieze
+bildelement,Bildelement,Dach,roof
+bildelement,Bildelement,Dachziegel,roof tile
+bildelement,Bildelement,Apsis,apse
+bildelement,Bildelement,Kirche (Gebäude),church
+bildelement,Bildelement,Sakralbau,sacred building
+bildelement,Bildelement,Kastell,fort
+bildelement,Bildelement,Festung,fortress
+bildelement,Bildelement,Turm,tower
+bildelement,Bildelement,Rundturm,round tower
+bildelement,Bildelement,Schießscharte,arrow slit
+bildelement,Bildelement,Rundbogen,round arch
+bildelement,Bildelement,Kuppel,cupola
+bildelement,Bildelement,Stadt,city
+bildelement,Bildelement,Stadtbild,townscape
+bildelement,Bildelement,Stadtsilhouette,city silhouette
+bildelement,Bildelement,Profanarchitektur,secular architecture
+bildelement,Bildelement,Palast,palace
+bildelement,Bildelement,Torbogen,archway
+bildelement,Bildelement,Tor,gate
+bildelement,Bildelement,Fensteröffnung,window opening
+bildelement,Bildelement,Öffnung,opening
+bildelement,Bildelement,Walmdach,hip roof
+bildelement,Bildelement,Markise,awning
+bildelement,Bildelement,Hauswand,house wall
+bildelement,Bildelement,Fallrohr,Waterspout
+bildelement,Bildelement,Balkon,balcony
+bildelement,Bildelement,Geländer,banister
+bildelement,Bildelement,Flachbau,low-rise structure
+bildelement,Bildelement,Schornstein,chimney
+bildelement,Bildelement,Fensterladen,shutter
+bildelement,Bildelement,Mauerstein,building brick
+bildelement,Bildelement,Gasse,alley
+bildelement,Bildelement,Jalousie,shutter
+bildelement,Bildelement,Wäsche,linen
+bildelement,Bildelement,Schild,shield
+bildelement,Bildelement,Schrift,script
+bildelement,Bildelement,Buchstabe,letter (typography)
+bildelement,Bildelement,Majuskel,majuscule
+bildelement,Bildelement,Tambour,tambour
+bildelement,Bildelement,Laterne (Architektur),Roof lantern (architecture)
+bildelement,Bildelement,Pultdach,shed roof
+bildelement,Bildelement,Satteldach,"pitched roof, saddle roof"
+bildelement,Bildelement,Anhöhe,rise
+bildelement,Bildelement,Baumgruppe,copse
+bildelement,Bildelement,Landschaft,landscape
+bildelement,Bildelement,Baumstamm,tree trunk
+bildelement,Bildelement,Verteidigungsanlage,defensive fortification
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Fass,barrel
+bildelement,Bildelement,Bewegung (Körperbewegung),movement (of the body)
+bildelement,Bildelement,Ganzfigur,full figure
+bildelement,Bildelement,Korb,basket
+bildelement,Bildelement,Junge,boy
+bildelement,Bildelement,Treppe,stair
+bildelement,Bildelement,Stufe,stair
+bildelement,Bildelement,Bogen (Architektur),arch
+bildelement,Bildelement,Pfeiler,pillar
+bildelement,Bildelement,Dachgaube,dormer
+bildelement,Bildelement,Kloster,monastery
+bildelement,Bildelement,Pflanze,plant
+bildelement,Bildelement,Tau,rope
+bildelement,Bildelement,Mauerwerk,masonry
+bildelement,Bildelement,Mauer,mural
+bildelement,Bildelement,Meer,ocean
+bildelement,Bildelement,Hafenarbeiter,"dock worker, longshoreman"
+bildelement,Bildelement,Arbeiter,worker (male)
+assoziation,Assoziation,Reise,travel
+assoziation,Assoziation,Italienreise,Italian journey
+assoziation,Assoziation,Dokumentation,documentation
+assoziation,Assoziation,Unordnung,disarray
+assoziation,Assoziation,Chaos,chaos
+assoziation,Assoziation,Alltag,everyday life
+assoziation,Assoziation,Schifffahrt,shipping
+assoziation,Assoziation,Meer,ocean
+assoziation,Assoziation,Urbanität,urbanity
+assoziation,Assoziation,Stadtleben,city life
+assoziation,Assoziation,Hafenstadt,seaport
+assoziation,Assoziation,Handel,trade
+assoziation,Assoziation,Perspektive,perspective
+assoziation,Assoziation,Aussicht,view
+assoziation,Assoziation,Ferne,far distance
+assoziation,Assoziation,Fernblick,distant view
+assoziation,Assoziation,Blickführung,guiding of one's gaze
+assoziation,Assoziation,Wahrzeichen,emblem
+assoziation,Assoziation,Häuserblock,block of buildings
+assoziation,Assoziation,Hügellandschaft,hilly landscape
+atmosphäre,Atmosphäre,Fülle,abundance
+atmosphäre,Atmosphäre,Frische,freshness
+atmosphäre,Atmosphäre,Melancholie,melancholy
+emotion,Emotion,ausgeglichen,even-tempered
+emotion,Emotion,sehnsüchtig,longing
+emotion,Emotion,melancholisch,melancholic 
+
+Kategorie,Anzahl der Ergebnisse
+motiv,20
+bildelement,132
+assoziation,20
+atmosphäre,3
+emotion,3

@@ -1,0 +1,88 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Porträt,portrait
+motiv,Motivgattung,Hafenbild,harbour picture
+motiv,Motiv,Flusslandschaft,riverscape
+motiv,Motiv,Emden,Emden
+motiv,Motiv,Ems (Fluss),Ems (river)
+motiv,Motiv,Hafen,harbour
+motiv,Motiv,Rathaus (Emden),town hall (Emden)
+motiv,Motiv,Gebäude,building
+motiv,Motiv,Mann,man
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Brustbild,bust (portrait)
+bildelement,Bildelement,Dreiviertelprofil,three-quarter profile
+bildelement,Bildelement,Physiognomie,physiognomy
+bildelement,Bildelement,Inkarnat,flesh colour
+bildelement,Bildelement,Locke,lock
+bildelement,Bildelement,Victor-Emanuel-Bart,Victor Emanuel beard
+bildelement,Bildelement,Schnurrbart,moustache
+bildelement,Bildelement,Kinnbart,goatee
+bildelement,Bildelement,Hut,hat
+bildelement,Bildelement,Kragen,collar
+bildelement,Bildelement,Bef,bands
+bildelement,Bildelement,Wams,doublet
+bildelement,Bildelement,Mantel,"coat, cloak"
+bildelement,Bildelement,Quaste,tassel
+bildelement,Bildelement,Knopf,button
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Bewölkung,cloud cover
+bildelement,Bildelement,Ufer,shore
+bildelement,Bildelement,Kaimauer,quay wall
+bildelement,Bildelement,Stadtsilhouette,city silhouette
+bildelement,Bildelement,Hafen,harbour
+bildelement,Bildelement,Kirchturm,church tower
+bildelement,Bildelement,Haus,house
+bildelement,Bildelement,Giebel,gable
+bildelement,Bildelement,Schornstein,chimney
+bildelement,Bildelement,Schiff,ship
+bildelement,Bildelement,Boot,boat
+bildelement,Bildelement,Segelmast,sailing mast
+bildelement,Bildelement,Segel,sail
+bildelement,Bildelement,Takelage,rigging
+bildelement,Bildelement,Fahne,standard
+bildelement,Bildelement,Rückenfigur,figure seen from the back
+bildelement,Bildelement,Männergruppe,men's group
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Sonnenflecken,sunspots
+bildelement,Bildelement,Blickkontakt,eye contact
+bildelement,Bildelement,Dialog,dialogue
+bildelement,Bildelement,Sonnenuntergang,sunset
+bildelement,Bildelement,Zeichnender,person drawing
+bildelement,Bildelement,Fluss,river
+bildelement,Bildelement,Rathaus (Emden),town hall (Emden)
+bildelement,Bildelement,Ems (Fluss),Ems (river)
+bildelement,Bildelement,Holzzaun,wood fence
+assoziation,Assoziation,Niederlande,Netherlands
+assoziation,Assoziation,Deutschland,Germany
+assoziation,Assoziation,Neue Kirche (Emden),Neue Kirche (Emden)
+assoziation,Assoziation,Ostfriesland,East Frisia
+assoziation,Assoziation,Reise,travel
+assoziation,Assoziation,Stifter,donor or founder
+assoziation,Assoziation,Selbstporträt,self-portrait
+assoziation,Assoziation,Marine,navy
+assoziation,Assoziation,Schifffahrt,shipping
+assoziation,Assoziation,Kulisse,backdrop
+assoziation,Assoziation,Vedute,veduta
+assoziation,Assoziation,Bürgertum,bourgeoisie
+assoziation,Assoziation,Goldenes Zeitalter (Niederlande),Golden Age (Netherlands)
+assoziation,Assoziation,Abend,evening
+assoziation,Assoziation,Dämmerung,twilight
+atmosphäre,Atmosphäre,Geheimnis,secret
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Starre,rigidity
+atmosphäre,Atmosphäre,Erhabenheit,grandeur
+atmosphäre,Atmosphäre,Schwere,heaviness
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+emotion,Emotion,melancholisch,melancholic 
+emotion,Emotion,kühl,cool
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,bedrückend,depressing
+
+Kategorie,Anzahl der Ergebnisse
+motiv,9
+bildelement,46
+assoziation,15
+atmosphäre,6
+emotion,4

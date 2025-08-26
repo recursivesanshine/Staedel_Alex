@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a scene, likely depicting a biblical or religious event. The drawing is done in a classical style, with fine lines and shading to create depth and detail. The central figures are three women, likely representing the Virgin Mary, Mary Magdalene, and another woman, possibly Mary of Bethany. They are depicted in a reclining position, with the Virgin Mary in the center, wearing a long, flowing gown. She is holding a baby in her arms, which is likely Jesus. The other two women are seated on either side of the Virgin Mary, with one of them holding a small child. The background of the drawing is a simple, neutral backdrop, with no other details or objects present. The drawing is done in a realistic style, with attention to detail and shading to create a sense of depth and realism. The figures are depicted in a naturalistic way, with their poses and expressions conveying a sense of intimacy and emotion. The overall composition of the drawing is simple yet effective, with the central figures being the focal point.
+
+Output:
+Summary:
+"the image is a black and white drawing of a scene, likely depicting a biblical or religious event . the central figures are t."
+
+**Keywords for Atmosphere:**
+naturalistic, neutral, present, white
+
+**Keywords for Emotion:**
+fine, likely, neutral, overall
+
+**Elements of the Picture:**
+another woman, baby, background, center, central figures, classical style, detailed description, drawing, either side, figures, fine lines, focal point, her arms, image, likely jesus, mary magdalene, naturalistic way, no other details, overall composition, possibly mary, realistic style, reclining position, scene, sense, small child, their poses, three women, virgin mary
+
+**Keywords for Motive:**
+religious
+
+**Keywords for Association:**
+biblical, black, central, classical, detailed, effective, realistic, simple, small, white
+
+----------------------------------------

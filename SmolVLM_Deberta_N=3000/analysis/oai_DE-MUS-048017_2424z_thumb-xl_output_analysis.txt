@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of two cows lying down. The cows are both facing the left side of the image. The cow on the left is lying down with its head facing the viewer, while the cow on the right is lying down with its head facing away from the viewer. The cows are both brown in color. The background of the image is a light brown color.
+
+Output:
+Summary:
+"image is a pencil drawing of two cows lying down . the cows are both facing the left side of the image . cow on the left is l."
+
+**Keywords for Atmosphere:**
+brown, light
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, cow, cows, detailed description, image, its head, left, left side, pencil drawing, right, two cows, viewer
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+brown, detailed, left
+
+----------------------------------------

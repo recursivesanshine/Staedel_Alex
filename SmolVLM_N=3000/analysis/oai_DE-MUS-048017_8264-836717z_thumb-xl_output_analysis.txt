@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a watercolor painting of a mountain landscape. The painting depicts a wide, expansive view of a mountainous region. The mountains are depicted in shades of gray and brown, with some areas of green vegetation. The mountains are rugged and rocky, with steep cliffs and deep valleys. The sky is depicted in a light gray, with some areas of white clouds. The foreground of the painting features a river flowing through the valley, with some rocks and boulders in the water. The river is depicted in shades of blue and green, with some areas of white foam. The riverbanks are depicted in shades of green and brown, with some areas of vegetation. The painting is done in a realistic style, with fine detail and shading. The overall composition of the painting is balanced and harmonious, with the mountains, river, and sky all contributing to a sense of depth and perspective.
+
+Output:
+Summary:
+"the painting depicts a wide, expansive view of a mountainous region . the mountains are rugged and rocky, with steep cliffs a."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+deep valleys, detailed description, fine detail, foreground, green vegetation, image, light gray, mountain landscape, mountainous region, mountains, overall composition, painting, realistic style, river, riverbanks, sense, sky, some areas, some rocks, steep cliffs, valley, water, watercolor painting, white clouds, white foam
+
+**Keywords for Motive:**
+expansive, rocky, rugged, steep
+
+**Keywords for Association:**
+None
+
+----------------------------------------

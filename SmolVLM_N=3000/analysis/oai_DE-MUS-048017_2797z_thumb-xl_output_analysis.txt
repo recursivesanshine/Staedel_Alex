@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a waterfall scene. The drawing is done in a realistic style, with fine detail and shading. The scene depicts a waterfall in a natural setting, with lush greenery and a clear blue sky. The waterfall is the main focus of the drawing, and it is depicted in a dynamic and powerful way. The water appears to be rushing down from a higher elevation, and it is surrounded by rocks and trees. The water is depicted in shades of blue and white, and it is clear and transparent. The rocks and trees are depicted in shades of green and brown, and they are detailed and realistic. The sky is depicted in shades of blue and white, and it is clear and transparent. The drawing is done in a realistic style, and it captures the beauty and power of the waterfall in a dramatic and eye-catching way.
+
+Output:
+Summary:
+"scene depicts a waterfall in a natural setting, with lush greenery and a clear blue sky . water appears to be rushing down fr."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+beauty, detailed description, drawing, fine detail, higher elevation, image, lush greenery, main focus, natural setting, realistic style, rocks, scene, sky, water, waterfall, waterfall scene
+
+**Keywords for Motive:**
+dynamic, main, powerful
+
+**Keywords for Association:**
+None
+
+----------------------------------------

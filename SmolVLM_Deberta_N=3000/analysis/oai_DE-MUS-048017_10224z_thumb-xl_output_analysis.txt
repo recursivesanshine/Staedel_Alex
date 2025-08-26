@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a landscape. The drawing depicts a wide, open field with a few trees and shrubs. The sky is clear, and there are no visible clouds. The ground is flat, and the horizon is visible in the distance. The trees are scattered throughout the field, and they are depicted with simple lines and shapes. The shrubs are also depicted with simple lines and shapes, and they are positioned in the foreground of the drawing. The drawing is done in a minimalist style, with a focus on the overall composition and the use of simple lines and shapes. The drawing is not overly detailed, and it does not include any text or additional elements.
+
+Output:
+Summary:
+"drawing depicts a wide, open field with a few trees and shrubs . sky is clear, and there are no visible clouds . the drawing."
+
+**Keywords for Atmosphere:**
+clear, flat
+
+**Keywords for Emotion:**
+additional, open, overall, visible
+
+**Elements of the Picture:**
+additional elements, any text, detailed description, distance, drawing, few trees, field, focus, foreground, ground, horizon, image, landscape, minimalist style, no visible clouds, overall composition, pencil drawing, shrubs, simple lines, sky, trees, use
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, minimalist, simple
+
+----------------------------------------

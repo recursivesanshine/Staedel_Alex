@@ -1,0 +1,34 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a small, off-white rectangular paper with a simple drawing on it. The drawing is a minimalist representation of a house or a building, featuring a simple outline of a roof and a rectangular base. The roof is depicted with a few lines, and the base is also outlined with lines. The lines are thin and delicate, suggesting a simple, perhaps hand-drawn or sketched representation.
+
+The paper itself is off-white, with a slightly rough texture, and it appears to be placed on a flat, neutral-colored surface, possibly a table or a piece of paper. The paper is not perfectly aligned, as it is slightly tilted, giving it a casual and informal look.
+
+The overall composition of the image is simple and straightforward, with the focus on the drawing on the paper. The drawing is the main element of the image, and it is clear that the artist intended to create a simple, recognizable representation of a building.
+
+Given the description, here are some possible questions and answers:
+
+**Question:** What is the drawing on the paper?
+
+**Answer:** The drawing on the paper is a simple representation of a house or a building.
+
+Output:
+Summary:
+"the image depicts a small, off-white rectangular paper with a simple drawing on it . the drawing is a minimalist representati."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, base, building, description, detailed description, drawing, few lines, focus, house, image, lines, main element, minimalist representation, overall composition, paper, piece, possibly a table, rectangular base, roof, simple drawing, simple outline, simple representation, some possible questions
+
+**Keywords for Motive:**
+main, possible
+
+**Keywords for Association:**
+None
+
+----------------------------------------

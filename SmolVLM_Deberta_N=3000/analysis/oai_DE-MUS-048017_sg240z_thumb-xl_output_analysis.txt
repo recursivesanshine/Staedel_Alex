@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman's face. The drawing is done in a realistic style, with attention to detail and shading. The woman's face is depicted with a serene expression, and her eyes are looking down. Her hair is long and flowing, and she is wearing a simple dress. The background is plain, with no other details or objects present. The drawing is done in a medium that is not specified, but it appears to be pencil or charcoal.
+
+Output:
+Summary:
+"pencil drawing of a woman's face . drawing done in a realistic style, with attention to detail and shading . background is pl."
+
+**Keywords for Atmosphere:**
+plain, present
+
+**Keywords for Emotion:**
+serene
+
+**Elements of the Picture:**
+background, detailed description, drawing, her eyes, her hair, image, medium, no other details, pencil drawing, realistic style, serene expression, simple dress, womans face
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, simple
+
+----------------------------------------

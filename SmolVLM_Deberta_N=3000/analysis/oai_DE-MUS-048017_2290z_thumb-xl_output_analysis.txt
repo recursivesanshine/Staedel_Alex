@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a house with a roof and windows. The house is surrounded by trees and there are some people standing in front of the house.
+
+Output:
+Summary:
+"image is a drawing of a house with a roof and windows . some people are standing in front of the house . give a detailed desc."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+detailed description, drawing, house, image, roof, some people
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

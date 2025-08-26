@@ -1,0 +1,107 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Mythologische Darstellung,mythological representation
+motiv,Motivgattung,Historie,historical narration
+motiv,Motiv,Silenos,Silenus
+motiv,Motiv,Frau,woman
+motiv,Motiv,Kind,child
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Tier,animal
+bildelement,Bildelement,Landschaft,landscape
+bildelement,Bildelement,Fels,rock
+bildelement,Bildelement,Felslandschaft,rocky landscape
+bildelement,Bildelement,Stein,stone
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Strauch,shrub
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Bewölkung,cloud cover
+bildelement,Bildelement,Dämmerung,twilight
+bildelement,Bildelement,Leopard,leopard
+bildelement,Bildelement,Gepard,cheetah
+bildelement,Bildelement,Esel,donkey
+bildelement,Bildelement,Raubkatze,big cat
+bildelement,Bildelement,Weg,route
+bildelement,Bildelement,Bottich,keg
+bildelement,Bildelement,Gefäß,vessel
+bildelement,Bildelement,Stoff,fabric
+bildelement,Bildelement,Tuch,cloth
+bildelement,Bildelement,Musikinstrument,musical instrument
+bildelement,Bildelement,Tambourin,tambourine
+bildelement,Bildelement,Flöte,flute
+bildelement,Bildelement,Becken (Musikinstrument),cymbal
+bildelement,Bildelement,Musik,music
+bildelement,Bildelement,Musizierende,musician(s)
+bildelement,Bildelement,Musizierender,music-maker
+bildelement,Bildelement,Sitzende,seated woman
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Schlafender,sleeping man
+bildelement,Bildelement,Reiter,horseman
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Kind,child
+bildelement,Bildelement,Satyr,satyr
+bildelement,Bildelement,Rückenfigur,figure seen from the back
+bildelement,Bildelement,Nacktheit,nudity
+bildelement,Bildelement,Barfüßigkeit,barefootedness
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Kopfbedeckung,head covering
+bildelement,Bildelement,Seil,"rope, cable"
+bildelement,Bildelement,Strick,cord
+bildelement,Bildelement,Teller,plate
+bildelement,Bildelement,Schale (Gefäß),dish
+bildelement,Bildelement,Kleid,dress
+bildelement,Bildelement,Faltenwurf,drape
+bildelement,Bildelement,Amphore,amphora
+bildelement,Bildelement,Relief,relief
+bildelement,Bildelement,Stufe,stair
+bildelement,Bildelement,Altar,altar
+bildelement,Bildelement,Krater (Gefäß),krater
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Turm,tower
+bildelement,Bildelement,Haarband,hairband
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Sonnenstrahl,ray of sunlight
+bildelement,Bildelement,Lichtquelle,light source
+bildelement,Bildelement,Lichtreflex,light reflection
+bildelement,Bildelement,Vordergrund,foreground
+bildelement,Bildelement,Mittelgrund,middle ground
+bildelement,Bildelement,Hintergrund,background
+bildelement,Bildelement,Mythologie,mythology
+bildelement,Bildelement,Trunkenheit,drunkenness
+bildelement,Bildelement,Schlaf,sleep
+bildelement,Bildelement,Blattkranz,carved wreath
+bildelement,Bildelement,Mänade,maenad
+bildelement,Bildelement,Nymphe,nymph
+bildelement,Bildelement,Betrunkener,drunkard
+bildelement,Bildelement,Krug,pitcher
+bildelement,Bildelement,Vase,vase
+bildelement,Bildelement,Topf,pot
+bildelement,Bildelement,Thiasos,Thiasos
+bildelement,Bildelement,Gefolgschaft,following
+bildelement,Bildelement,Mischwesen,hybrid
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Mimik,facial expression
+bildelement,Bildelement,Huf,hoof
+bildelement,Bildelement,Vollbart,full beard
+bildelement,Bildelement,Horn (Tier),horn
+bildelement,Bildelement,Amorette,amoretto
+bildelement,Bildelement,Bewegung (Gestaltungselement),movement (design element)
+bildelement,Bildelement,Hügellandschaft,hilly landscape
+bildelement,Bildelement,Baumstamm,tree trunk
+bildelement,Bildelement,Ast,bough
+bildelement,Bildelement,Zweig,branch
+bildelement,Bildelement,Blatt,leaf
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Fest,"feast, celebration"
+bildelement,Bildelement,Trinkgelage,drinking session
+bildelement,Bildelement,Ritual,ritual
+bildelement,Bildelement,Bacchant,Bacchante
+
+Kategorie,Anzahl der Ergebnisse
+motiv,8
+bildelement,91
+assoziation,0
+atmosphäre,0
+emotion,0

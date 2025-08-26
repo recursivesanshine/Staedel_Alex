@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a person playing the violin. The person is depicted from the waist up, with their left hand holding the neck of the violin and their right hand fingering the strings. The person's fingers are positioned in a way that suggests they are in the middle of playing the violin. The background of the drawing is plain, with no other objects or details.
+
+Output:
+Summary:
+"the image is a pencil drawing of a person playing the violin . the person is depicted from the waist up, with their left hand."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, detailed description, drawing, image, middle, neck, no other objects, pencil drawing, person, persons fingers, strings, their left hand, their right hand, violin, waist, way
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a nude man. The man is depicted in a kneeling position, with his arms raised above his head. His head is tilted back, and his mouth is open. The man's body is muscular, with broad shoulders and a narrow waist. His legs are straight, and his feet are flat on the ground. The background of the drawing is a light gray, with no other objects or details.
+
+Output:
+Summary:
+"the man is depicted in a kneeling position, with his arms raised above his head . the background of the drawing is a light gr."
+
+**Keywords for Atmosphere:**
+flat, gray, light, straight
+
+**Keywords for Emotion:**
+open
+
+**Elements of the Picture:**
+background, broad shoulders, detailed description, drawing, ground, his arms, his feet, his head, his legs, his mouth, image, kneeling position, man, mans body, narrow waist, no other objects, nude man, pencil drawing
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+broad, detailed, muscular, narrow, nude
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a church. The church is in the center of the image. The church has a steeple and a large tree in front of it. The church is surrounded by trees and there are some houses in the background. The drawing is done in a realistic style and the artist has used shading to create depth and texture. The image is signed by the artist and dated 18th August 1823.
+
+Output:
+Summary:
+"the image is a pencil drawing of a church. the church is in the center of the image. the artist has used shading to create de."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, center, church, detailed description, drawing, image, large tree, pencil drawing, realistic style, some houses, steeple
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

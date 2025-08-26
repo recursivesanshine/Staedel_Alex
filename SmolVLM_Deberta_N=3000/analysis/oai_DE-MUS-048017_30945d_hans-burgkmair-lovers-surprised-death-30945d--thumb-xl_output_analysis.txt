@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a scene with a person in a long dress with wings. The person is standing on the left side of the image and is reaching out with their left hand. The person is wearing a long dress and has long hair. The person is standing on a stone floor. There is a person lying on the ground on the right side of the image. The person lying on the ground is wearing a helmet and is lying on their back. There is a column on the left side of the image. There is a building in the background of the image. The building is made of stone and has a lot of windows. There is a tree in the background of the image. The tree is tall and has a lot of branches.
+
+Output:
+Summary:
+"the image is a black and white drawing of a scene with a person in a long dress with wings . the person is standing on the le."
+
+**Keywords for Atmosphere:**
+white
+
+**Keywords for Emotion:**
+right
+
+**Elements of the Picture:**
+background, building, column, detailed description, ground, helmet, image, left side, long dress, long hair, lot, person, right side, scene, stone floor, their back, their left hand, tree
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, left, tall, white
+
+----------------------------------------

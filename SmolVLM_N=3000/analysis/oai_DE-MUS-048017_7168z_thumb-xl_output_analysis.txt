@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a ruined building. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The building is depicted in a state of disrepair, with its walls crumbling and its roof partially collapsed. The building is surrounded by a few trees and shrubs, and there is a small door visible on the right side of the image. The drawing is signed by the artist, "Capri Marine," and dated "17 July 1955."
+
+Output:
+Summary:
+"pencil drawing of a ruined building . the building is depicted in a state of disrepair . drawing is signed by the artist, "ca."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, building, detailed description, drawing, few trees, fine lines, image, its roof, its walls, pencil drawing, realistic style, right side, ruined building, small door, state
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

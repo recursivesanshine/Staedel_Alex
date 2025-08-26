@@ -1,0 +1,28 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a painting of the Virgin Mary and the infant Jesus. The painting is done in a classical style, characterized by realistic depiction and attention to detail. The figures are depicted in a realistic manner, with Mary wearing a red dress and Jesus standing next to her. Mary is depicted with a serene expression, while Jesus is looking at Mary with a curious expression.
+
+The background of the painting is dark, which helps to focus the viewer's attention on the figures. The painting is framed by a dark background, which helps to make the figures stand out. The figures are painted in a realistic manner, with attention to detail in the facial expressions, clothing, and body language.
+
+The painting is done in a classical style, which is characterized by realistic depiction and attention to detail. The figures are depicted in a realistic manner, with Mary wearing a red dress and Jesus standing next to her. Mary is depicted with a serene expression, while Jesus is looking at Mary with a curious expression. The background of the painting is dark, which helps to focus the viewer's attention on the figures. The painting is framed by a dark background, which helps to make the figures stand out.
+
+Output:
+Summary:
+"painting depicts the Virgin Mary and the infant Jesus . background of the painting is dark, which helps to focus the viewer's."
+
+**Keywords for Atmosphere:**
+dark, red
+
+**Keywords for Emotion:**
+curious, facial, serene
+
+**Elements of the Picture:**
+background, body language, classical style, curious expression, dark background, detailed description, facial expressions, figures, image, infant jesus, painting, realistic depiction, realistic manner, red dress, serene expression, viewers attention, virgin mary
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+classical, detailed, realistic, red
+
+----------------------------------------

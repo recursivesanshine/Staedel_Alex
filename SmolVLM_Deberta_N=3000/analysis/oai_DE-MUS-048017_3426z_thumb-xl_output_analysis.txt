@@ -1,0 +1,34 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a sketch of a person standing in front of a sink. The person is depicted in a traditional Dutch style, with a headdress and a long skirt. The sketch is done in a light, sketchy style, with simple lines and shading to indicate the contours of the person's body. The person is standing with their back to the viewer, and their head is turned slightly to the left. The person's hair is short and dark, and they are wearing a headdress that is characteristic of traditional Dutch attire. The person's clothing consists of a long skirt and a top with a white apron. The person's feet are visible, and they are wearing traditional Dutch shoes.
+
+The background of the image is a simple washroom scene, with a sink and a faucet. The faucet is located on the right side of the image, and it is partially obscured by the person's body. The sink is a rectangular basin with a single faucet, and it is positioned in the middle of the image. The washroom appears to be a simple, utilitarian space, with no additional decorations or fixtures.
+
+The image is drawn in a light, sketchy style, with simple lines and shading to indicate the contours of the person's body. The person's head is turned slightly to the left, and their hair is short and dark. The person's clothing consists of a long skirt and a top with a white apron. The person's feet are visible, and they are wearing traditional Dutch shoes.
+
+The image is a simple, yet detailed depiction of a traditional Dutch person standing in a washroom. The sketch is done in a light, sketchy style, with simple lines and shading to indicate the contours of the person's body. The person's head is turned slightly to the left, and their hair is short and dark. The person's clothing consists of a long skirt and a top with a white apron. The person's feet are visible, and they are wearing traditional Dutch shoes.
+
+The background of the image is a simple, washroom scene, with a sink and a faucet. The faucet is located on the right side of the image, and it is partially obscured by the person's body. The sink is a rectangular basin with a single faucet, and it is positioned in the middle of the image. The washroom appears to be a simple, utilitarian space, with no additional decorations or fixtures.
+
+The image is a
+
+Output:
+Summary:
+"image depicts a traditional Dutch person standing in front of a sink . the sketch is done in a light, sketchy style, with sim."
+
+**Keywords for Atmosphere:**
+characteristic, dark, light, sketchy, white
+
+**Keywords for Emotion:**
+additional, right, short, single, visible
+
+**Elements of the Picture:**
+background, contours, detailed description, faucet, headdress, image, left, long skirt, middle, no additional decorations, person, persons body, persons clothing, persons feet, persons hair, persons head, rectangular basin, right side, simple lines, single faucet, sink, sketch, their back, their hair, their head, top, traditional dutch attire, traditional dutch shoes, viewer, washroom, white apron
+
+**Keywords for Motive:**
+utilitarian
+
+**Keywords for Association:**
+characteristic, detailed, dutch, rectangular, simple, traditional, white
+
+----------------------------------------

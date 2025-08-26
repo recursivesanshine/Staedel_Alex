@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a bridge over a river. The bridge is made of stone and has a simple design, with a few arches supporting the roadway. The river is wide and calm, with a few small boats floating on it. The banks of the river are lined with buildings, which are mostly made of stone and have a medieval appearance. The buildings are built close together, and some of them have towers or spires. The sky is cloudy, and there is a hint of fog in the distance. The drawing is done in a realistic style, and the artist has used shading to create depth and texture.
+
+Output:
+Summary:
+"black and white drawing of a bridge over a river . the river is wide and calm, with a few small boats floating on it . banks."
+
+**Keywords for Atmosphere:**
+calm, cloudy, white
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, banks, bridge, buildings, detailed description, distance, drawing, few arches, hint, image, medieval appearance, realistic style, river, roadway, simple design, sky
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, medieval, realistic, simple, small, white
+
+----------------------------------------

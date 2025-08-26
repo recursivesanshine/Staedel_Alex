@@ -1,0 +1,73 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Porträt,portrait
+motiv,Motiv,Carl Justinian von Holzhausen,Carl Justinian von Holzhausen
+motiv,Motiv,Kind,child
+bildelement,Bildelement,Junge,boy
+bildelement,Bildelement,Kinderporträt,child's portrait
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Ganzfigur,full figure
+bildelement,Bildelement,Dreiviertelprofil,three-quarter profile
+bildelement,Bildelement,Blickkontakt,eye contact
+bildelement,Bildelement,Dialog,dialogue
+bildelement,Bildelement,Physiognomie,physiognomy
+bildelement,Bildelement,Inkarnat,flesh colour
+bildelement,Bildelement,Perücke,wig
+bildelement,Bildelement,Locke,lock
+bildelement,Bildelement,Uniform,uniform
+bildelement,Bildelement,Stiefel,boot
+bildelement,Bildelement,Umhang,cloak
+bildelement,Bildelement,Halsband,neckband
+bildelement,Bildelement,Schleife,bow
+bildelement,Bildelement,Pelzborte,fur trim
+bildelement,Bildelement,Pelzkragen,fur collar
+bildelement,Bildelement,Manschette,cuff
+bildelement,Bildelement,Knopfleiste,button facing
+bildelement,Bildelement,Ornament,ornament
+bildelement,Bildelement,Stickerei,embroidery
+bildelement,Bildelement,Degen,rapier
+bildelement,Bildelement,Waffe,weapon
+bildelement,Bildelement,Scheide (Waffenkunde),sheath
+bildelement,Bildelement,Spitze,lace
+bildelement,Bildelement,Rüsche,ruche
+bildelement,Bildelement,Goldstickerei,gold embroidery
+bildelement,Bildelement,Pelzmantel,fur coat
+bildelement,Bildelement,Kordel,cord
+bildelement,Bildelement,Gürtel,belt
+bildelement,Bildelement,Bauchbinde,cummerbund
+bildelement,Bildelement,Hut,hat
+bildelement,Bildelement,Hutfeder,hat feather
+bildelement,Bildelement,Rosette,rosette
+bildelement,Bildelement,Quaste,tassel
+bildelement,Bildelement,Baluster (Architektur),baluster (architecture)
+bildelement,Bildelement,Balustrade,balustrade
+bildelement,Bildelement,Podest,platform
+bildelement,Bildelement,Fliesenboden,tile floor
+bildelement,Bildelement,Basis,base
+bildelement,Bildelement,Plinthe,plinth
+bildelement,Bildelement,Säule,column
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Postament,pedestal
+bildelement,Bildelement,Knopf,button
+bildelement,Bildelement,Borte,edging
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Bewölkung,cloud cover
+bildelement,Bildelement,Vordergrund,foreground
+bildelement,Bildelement,Hintergrund,background
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Lichtreflex,light reflection
+bildelement,Bildelement,Architektur,architecture
+bildelement,Bildelement,Patrizier,patrician (male)
+assoziation,Assoziation,Offizier,officer
+assoziation,Assoziation,Militär,military
+assoziation,Assoziation,Kulisse,backdrop
+assoziation,Assoziation,Repräsentation,social image
+assoziation,Assoziation,Repräsentationsbild,representational picture
+
+Kategorie,Anzahl der Ergebnisse
+motiv,3
+bildelement,57
+assoziation,5
+atmosphäre,0
+emotion,0

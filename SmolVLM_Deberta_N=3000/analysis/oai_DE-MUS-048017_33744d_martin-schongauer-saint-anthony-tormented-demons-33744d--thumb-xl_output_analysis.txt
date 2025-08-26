@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a man with a beard and a hat, surrounded by monsters. The man is holding a book in his left hand and is standing on a rock. The monsters are all different shapes and sizes, and they are all attacking the man. The monsters have sharp teeth and claws, and they are all trying to kill the man. The man is standing in a powerful pose, and he is looking at the monsters with a determined expression. The drawing is done in a very detailed style, and the artist has used shading to create a sense of depth and realism. The image is a powerful and dramatic depiction of a man fighting for his life against a group of monsters.
+
+Output:
+Summary:
+"the image is a black and white drawing of a man with a beard and a hat, surrounded by monsters . the monsters are all differe."
+
+**Keywords for Atmosphere:**
+white
+
+**Keywords for Emotion:**
+determined, dramatic
+
+**Elements of the Picture:**
+artist, beard, book, detailed description, determined expression, different shapes, drawing, group, hat, his left hand, his life, image, man, monsters, powerful pose, rock, sense, sharp teeth
+
+**Keywords for Motive:**
+powerful
+
+**Keywords for Association:**
+black, detailed, different, left, sharp, white
+
+----------------------------------------

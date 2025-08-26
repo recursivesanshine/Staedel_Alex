@@ -1,0 +1,37 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Personendarstellung,personal depiction
+motiv,Motiv,Kind,child
+bildelement,Bildelement,Junge,boy
+bildelement,Bildelement,Kind,child
+bildelement,Bildelement,Nacktheit,nudity
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Bank,bench
+bildelement,Bildelement,Rot,red
+bildelement,Bildelement,Farbfläche,colour plane
+bildelement,Bildelement,Dunkelheit,darkness
+bildelement,Bildelement,Barfüßigkeit,barefootedness
+bildelement,Bildelement,Haltung (Mensch),posture
+bildelement,Bildelement,Geste,gesture
+bildelement,Bildelement,Handgeste,hand gesture
+assoziation,Assoziation,Dialog,dialogue
+assoziation,Assoziation,Antike,antiquity
+assoziation,Assoziation,Fresko,fresco
+assoziation,Assoziation,Mythologie,mythology
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Beklemmung,oppression
+atmosphäre,Atmosphäre,Irritation,irritation
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+atmosphäre,Atmosphäre,Traum,dream
+emotion,Emotion,unheimlich,eerie
+emotion,Emotion,aufwühlend,churning
+emotion,Emotion,beängstigend,alarming
+emotion,Emotion,befremdend,disconcerting
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,irritierend,annoying
+
+Kategorie,Anzahl der Ergebnisse
+motiv,2
+bildelement,12
+assoziation,4
+atmosphäre,5
+emotion,6

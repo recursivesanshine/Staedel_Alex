@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of two bulls standing on a field. The bulls are depicted in a realistic style, with detailed fur and musculature. The background is a simple field with a few trees and shrubs. The drawing is done in black and white, with a few red marks on the top left corner. The image is framed in a simple, rectangular border.
+
+Output:
+Summary:
+"the image is a drawing of two bulls standing on a field . the bulls are depicted in a realistic style, with detailed fur and."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, bulls, detailed description, detailed fur, drawing, few trees, field, image, realistic style, simple field, two bulls
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

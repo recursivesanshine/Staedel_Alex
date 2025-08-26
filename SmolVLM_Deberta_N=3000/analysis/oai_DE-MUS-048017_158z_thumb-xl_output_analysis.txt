@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of three angels. The angels are all wearing long robes and have wings. The angel in the middle is holding a flag.
+
+Output:
+Summary:
+"pencil drawing of three angels . the angels are all wearing long robes and have wings . angel in the middle is holding a flag."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+angel, angels, detailed description, flag, image, long robes, middle, pencil drawing, three angels
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

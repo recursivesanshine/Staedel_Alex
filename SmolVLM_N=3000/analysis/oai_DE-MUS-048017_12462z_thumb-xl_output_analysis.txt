@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a townscape. The drawing is done in a minimalist style, with simple lines and shapes. The drawing is on a light-colored background, which makes the lines stand out. The drawing depicts a town with a few houses and a church. The houses are simple and have a few windows. The church is tall and has a steeple. The drawing is done in a realistic style, and the artist has used shading to create depth and dimension. The drawing is signed by the artist, "Wladimir 29 Aug. 84".
+
+Output:
+Summary:
+"the drawing is done in a minimalist style, with simple lines and shapes . it depicts a town with a few houses and a church ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, church, detailed description, drawing, few houses, few windows, houses, image, lightcolored background, lines, minimalist style, realistic style, simple lines, steeple, town, townscape
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

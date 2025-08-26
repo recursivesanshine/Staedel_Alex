@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of trees on a paper. The drawing is made with pencil and the trees are in the middle of the paper.
+
+Output:
+Summary:
+"user:imageGive a detailed description of the image . the image is a drawing of trees on a paper. the trees are in the middle."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+detailed description, drawing, image, middle, paper, trees
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

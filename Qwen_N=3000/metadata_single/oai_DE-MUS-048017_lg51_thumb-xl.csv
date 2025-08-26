@@ -1,0 +1,105 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Landschaft,landscape
+motiv,Motivgattung,Genre,genre
+motiv,Motiv,Flusslandschaft,riverscape
+motiv,Motiv,Baumgruppe,copse
+motiv,Motiv,Berg,mountain
+motiv,Motiv,Frau,woman
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Tier,animal
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Reiter,horseman
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Stehende,standing woman (standing people)
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Hirte,herdsman
+bildelement,Bildelement,Hirtin,shepherdess
+bildelement,Bildelement,Herde,herd
+bildelement,Bildelement,Viehherde,cattle herd
+bildelement,Bildelement,Kuh,cow
+bildelement,Bildelement,Kalb,calf
+bildelement,Bildelement,Ziege,goat
+bildelement,Bildelement,Pferd,horse
+bildelement,Bildelement,Hund,dog
+bildelement,Bildelement,Berglandschaft,mountain landscape
+bildelement,Bildelement,Berg,mountain
+bildelement,Bildelement,Gebirge,mountain range
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Vogel,bird
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Stein,stone
+bildelement,Bildelement,Ferne,far distance
+bildelement,Bildelement,Barfüßigkeit,barefootedness
+bildelement,Bildelement,Hirtenstab,shepherd's crook
+bildelement,Bildelement,Weste,vest
+bildelement,Bildelement,Hemd,shirt
+bildelement,Bildelement,Hut,hat
+bildelement,Bildelement,Kopfbedeckung,head covering
+bildelement,Bildelement,Rock,skirt
+bildelement,Bildelement,Mieder,bodice
+bildelement,Bildelement,Bluse,blouse
+bildelement,Bildelement,Hochsteckfrisur,updo
+bildelement,Bildelement,Frisur,hairstyle
+bildelement,Bildelement,Blume,flower
+bildelement,Bildelement,Pflanze,plant
+bildelement,Bildelement,Hügel,hill
+bildelement,Bildelement,Hügellandschaft,hilly landscape
+bildelement,Bildelement,Vordergrund,foreground
+bildelement,Bildelement,Mittelgrund,middle ground
+bildelement,Bildelement,Hintergrund,background
+bildelement,Bildelement,Fels,rock
+bildelement,Bildelement,Felswand,cliff face
+bildelement,Bildelement,Buschwerk,shrubbery
+bildelement,Bildelement,Rückenfigur,figure seen from the back
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Fingerzeig,pointer
+bildelement,Bildelement,Baumstamm,tree trunk
+bildelement,Bildelement,Ast,bough
+bildelement,Bildelement,Blatt,leaf
+bildelement,Bildelement,Abhang,slope
+bildelement,Bildelement,Tal,valley
+bildelement,Bildelement,Weg,route
+bildelement,Bildelement,Unterhaltung,entertainment
+bildelement,Bildelement,Kommunikation,communication
+bildelement,Bildelement,Fluss,river
+bildelement,Bildelement,Ufer,shore
+bildelement,Bildelement,Italien,Italy
+bildelement,Bildelement,Flusslandschaft,riverscape
+bildelement,Bildelement,Baumgruppe,copse
+bildelement,Bildelement,Horizont,horizon
+bildelement,Bildelement,Flusslauf,watercourse
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Schatten,shadow
+assoziation,Assoziation,Ideallandschaft,idealised landscape
+assoziation,Assoziation,Idylle,idyll
+assoziation,Assoziation,Bauer,"peasant, farmer (male)"
+assoziation,Assoziation,Bäuerin,"peasant, farmer (female)"
+assoziation,Assoziation,Sommer,summer
+assoziation,Assoziation,Spätsommer,late summer
+assoziation,Assoziation,Handel,trade
+assoziation,Assoziation,Arbeit,work
+assoziation,Assoziation,Magd,maid
+assoziation,Assoziation,Rast,rest
+assoziation,Assoziation,Knecht,farmhand
+assoziation,Assoziation,Alltag,everyday life
+assoziation,Assoziation,Wanderung,hike
+assoziation,Assoziation,Landleben,country life
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Fülle,abundance
+atmosphäre,Atmosphäre,Frische,freshness
+atmosphäre,Atmosphäre,Harmonie,harmony
+atmosphäre,Atmosphäre,Schwere,heaviness
+emotion,Emotion,ausgeglichen,even-tempered
+emotion,Emotion,beruhigend,"soothing, calming"
+emotion,Emotion,sehnsüchtig,longing
+emotion,Emotion,begeisternd,exciting
+
+Kategorie,Anzahl der Ergebnisse
+motiv,9
+bildelement,65
+assoziation,14
+atmosphäre,5
+emotion,4

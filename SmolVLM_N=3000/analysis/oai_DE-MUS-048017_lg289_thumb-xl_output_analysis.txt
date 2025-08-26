@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a painting of a nude woman lying on a bed. The woman is depicted in a reclining position, with her head resting on her left arm. Her body is facing away from the viewer, and her legs are bent at the knees. The woman's hair is short and dark, and her skin is pale. The bed is covered with a yellow blanket, and there is a pillow behind her head. The background of the painting is a light brown color, and there are some abstract shapes and lines in the background. The painting is done in a realistic style, and the artist has used muted colors to create a sense of calm and tranquility.
+
+Output:
+Summary:
+"the image is a painting of a nude woman lying on a bed . the woman is depicted in a reclining position . her hair is short an."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, bed, detailed description, her body, her head, her left arm, her legs, her skin, image, knees, muted colors, nude woman, painting, pillow, realistic style, reclining position, sense, some abstract shapes, viewer, woman, womans hair, yellow blanket
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

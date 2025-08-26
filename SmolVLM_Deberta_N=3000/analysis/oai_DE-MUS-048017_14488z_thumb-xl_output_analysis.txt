@@ -1,0 +1,32 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a sketch of a person, likely a man, drawn in a medium that appears to be pencil or charcoal. The drawing is moderately detailed, capturing the essential features of the subject. The man is depicted from the chest up, with his head turned slightly to the right. His facial expression is neutral, with a slight hint of a smile. His hair is short and combed to the side, and his eyes are almond-shaped, with a slight curve to the eyebrows. The nose is prominent and slightly upturned, and the lips are closed. The man's chin is slightly pointed, and his jawline is defined.
+
+The man is dressed in a formal outfit, consisting of a jacket and a shirt. The jacket is tailored, with a high collar and a lapel. The shirt is buttoned up, with a few buttons visible. The jacket is slightly open at the collar, revealing a glimpse of the shirt underneath. The man's attire suggests a formal occasion, possibly a meeting or a formal event.
+
+The background of the sketch is plain, with no additional details or objects. The medium used for the drawing is likely graphite or charcoal, which gives the lines a soft, textured appearance. The overall style of the drawing is realistic, capturing the contours and details of the subject with precision.
+
+The image is likely a study or a draft, as it is not fully refined. The lines are not perfectly smooth, and some areas are not entirely filled in, indicating that the artist is still working on the composition. The sketch is a good example of how to capture the essence of a person's appearance through pencil or charcoal drawing.
+
+In summary, the image is a pencil or charcoal drawing of a man, likely a man in formal attire, with a neutral facial expression. The drawing is moderately detailed, capturing the essential features of the subject. The man is dressed in a formal outfit, consisting of a jacket and a shirt. The background is plain, and the medium used is likely graphite or charcoal. The style of the drawing is realistic, capturing the contours and details of the subject with precision.
+
+Output:
+Summary:
+"image depicts a sketch of a person, likely a man, drawn in pencil or charcoal . drawing is moderately detailed, capturing the."
+
+**Keywords for Atmosphere:**
+high, neutral, plain, slight, smooth
+
+**Keywords for Emotion:**
+additional, closed, facial, good, likely, medium, neutral, open, overall, short, soft, visible
+
+**Elements of the Picture:**
+artist, background, charcoal drawing, chest, collar, composition, contours, detailed description, draft, drawing, essence, essential features, eyebrows, few buttons, formal attire, formal event, formal occasion, formal outfit, glimpse, good example, high collar, his eyes, his facial expression, his hair, his head, his jawline, image, jacket, lapel, likely a man, likely graphite, lines, lips, man, mans attire, mans chin, medium, no additional details, nose, overall style, pencil, person, persons appearance, possibly a meeting, right, shirt, side, sketch, slight curve, slight hint, smile, some areas, study, style, subject
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, essential, formal, prominent, realistic, textured
+
+----------------------------------------

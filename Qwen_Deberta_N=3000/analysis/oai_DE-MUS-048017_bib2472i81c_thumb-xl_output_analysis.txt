@@ -1,0 +1,64 @@
+Input:
+system
+You are a helpful assistant.
+user
+Give a detailed description of the image.
+assistant
+The image is an architectural drawing, likely from historical or archaeological documentation, showcasing a detailed view of a Gothic-style portal or entrance to a building, possibly a church or cathedral. Here is a detailed description:
+
+### **General Layout**
+- The drawing is oriented vertically and appears to be a hand-drawn sketch with annotations in handwritten text on the left and right margins.
+- The central focus is the architectural design of the portal, which includes intricate carvings and decorative elements typical of Gothic architecture.
+
+---
+
+### **Portal Structure**
+1. **Main Arch:**
+   - The portal features a pointed arch, characteristic of Gothic architecture.
+   - The arch is adorned with ornate carvings:
+     - At the apex of the arch, there is a small niche or recess containing a carved figure or scene, possibly depicting religious iconography (e.g., a saint or biblical scene).
+     - Below this, there are additional carvings that appear to depict human figures or symbolic motifs arranged symmetrically on either side of the arch.
+
+2. **Surrounding Details:**
+   - The arch is flanked by two vertical jambs (the sides of the doorway), each decorated with circular medallions or rosettes.
+   - These medallions are evenly spaced along the jambs and seem to contain small sculpted designs or symbols.
+   - Above the arch, there is a horizontal band of ornamentation, possibly a frieze, featuring more intricate carvings or reliefs.
+
+3. **Doorway:**
+   - Below the arch, the actual door frame is visible. It is simple compared to the elaborate decoration above it.
+   - The door itself is not depicted in detail but is implied by the rectangular opening beneath the arch.
+
+4. **Base and Steps:**
+   - The base of the portal shows a few steps leading up to the doorway, indicating that the entrance is elevated slightly above ground level.
+   - The steps are simple and functional, without significant decoration.
+
+---
+
+### **Decorative Elements**
+- **Carved Figures:** 
+  - The carvings at the top of the arch and along the jambs include human figures, possibly saints or angels, as well as symbolic motifs such as foliage or geometric patterns.
+  - The figures are depicted in a style consistent with medieval or Gothic art, with elongated proportions and detailed robes.
+
+- **Circular Medallions:**
+  - The vertical jambs feature circular medallions arranged in
+
+Output:
+Summary:
+"a detailed view of a Gothic-style portal or entrance to a building, possibly a church or cathedral . the central focus is the."
+
+**Keywords for Atmosphere:**
+characteristic, gothic
+
+**Keywords for Emotion:**
+additional, elaborate, helpful, historical, likely, portal, right, visible
+
+**Elements of the Picture:**
+4 base, additional carvings, apex, arch, architectural design, architectural drawing, base, building, carved figure, carved figures, carvings, central focus, circular medallions, decorative elements, detailed description, detailed robes, detailed view, door, doorway, drawing, either side, elaborate decoration, elongated proportions, entrance, few steps, figures, general layout, geometric patterns, gothic architecture, gothicstyle portal, ground level, handdrawn sketch, handwritten text, helpful assistant, horizontal band, human figures, image, intricate carvings, jambs, main arch, more intricate carvings, ornate carvings, pointed arch, portal, portal structure, possibly a church, possibly a frieze, possibly saints, rectangular opening, religious iconography, sides, significant decoration, small niche, small sculpted designs, steps, style, symbolic motifs, these medallions, top, two vertical jambs, vertical jambs
+
+**Keywords for Motive:**
+religious
+
+**Keywords for Association:**
+actual, archaeological, architectural, biblical, central, characteristic, circular, consistent, decorative, detailed, functional, geometric, human, intricate, left, medieval, ornate, pointed, rectangular, significant, simple, small, symbolic, typical
+
+----------------------------------------

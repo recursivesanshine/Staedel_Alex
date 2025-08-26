@@ -1,0 +1,43 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Dokumentarfotografie,documentary photography
+motiv,Motiv,Waffe,weapon
+bildelement,Bildelement,Schwert,sword
+bildelement,Bildelement,Kette (Schmuck),chain (jewellery)
+bildelement,Bildelement,Anhänger (Schmuck),pendant
+bildelement,Bildelement,Schmuck,jewellery
+bildelement,Bildelement,Kreuz,cross
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Haken,crochet
+bildelement,Bildelement,Verschluss,fastening
+bildelement,Bildelement,Wand,wall
+bildelement,Bildelement,Waffe,weapon
+bildelement,Bildelement,Klinge,blade
+bildelement,Bildelement,Scheide (Waffenkunde),sheath
+bildelement,Bildelement,Band (Textilien),ribbon
+bildelement,Bildelement,Nagel,nail
+bildelement,Bildelement,Quaste,tassel
+bildelement,Bildelement,Schnalle,buckle
+bildelement,Bildelement,Loch,hole
+bildelement,Bildelement,Sporn,spur
+bildelement,Bildelement,Reitzeug,riding gear
+bildelement,Bildelement,Rad,wheel
+bildelement,Bildelement,Stern (Form),star (shape)
+assoziation,Assoziation,Archäologie,archaeology
+assoziation,Assoziation,Feldherr,commander
+assoziation,Assoziation,Kreuzzug,Crusade
+assoziation,Assoziation,Kreuzfahrer,crusader
+assoziation,Assoziation,Grabeskirche (Jerusalem),Church of the Holy Sepulchre (Jerusalem)
+assoziation,Assoziation,Jerusalem,Jerusalem
+assoziation,Assoziation,Dokumentation,documentation
+atmosphäre,Atmosphäre,Nüchternheit,sobriety
+atmosphäre,Atmosphäre,Starre,rigidity
+atmosphäre,Atmosphäre,Leere,emptiness
+emotion,Emotion,kühl,cool
+emotion,Emotion,ernsthaft,earnestly
+
+Kategorie,Anzahl der Ergebnisse
+motiv,2
+bildelement,21
+assoziation,7
+atmosphäre,3
+emotion,2

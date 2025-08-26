@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a ruined building. The drawing is done in a simple, sketchy style, with a few lines indicating the basic shapes of the building. The building is depicted as a rectangular structure with a doorway and a window. The doorway is located on the left side of the building, and the window is located on the right side. The building is shown in a state of disrepair, with the walls crumbling and the roof missing. The ground around the building is covered in rubble and debris. The drawing is signed by the artist, "Hattstein," and dated "Alling 1849."
+
+Output:
+Summary:
+"the drawing is done in a simple, sketchy style . the building is depicted as a rectangular structure with a doorway and a win."
+
+**Keywords for Atmosphere:**
+sketchy
+
+**Keywords for Emotion:**
+right
+
+**Elements of the Picture:**
+artist, basic shapes, building, detailed description, doorway, drawing, few lines, ground, image, left side, pencil drawing, rectangular structure, right side, roof, ruined building, state, walls, window
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+basic, detailed, left, rectangular, simple
+
+----------------------------------------

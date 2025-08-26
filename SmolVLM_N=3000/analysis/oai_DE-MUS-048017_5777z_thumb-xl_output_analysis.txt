@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a sheep standing on a grassy field. The sheep is depicted in a simple, cartoonish style with a few details. The sheep is standing on a grassy field, and there are some rocks and plants around it. The sheep is white and fluffy, with a long, curly coat. The sheep is looking to the right of the image, and its ears are perked up. The drawing is done in a simple, cartoonish style, with a few details. The background is a simple, grassy field, with some rocks and plants. The drawing is done in a brown color, with a few details. The drawing is done in a simple, cartoonish style, with a few details. The background is a simple, grassy field, with some rocks and plants.
+
+Output:
+Summary:
+"sheep is depicted in a simple, cartoonish style with a few details . sheep is standing on a grassy field, and there are some."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, brown color, detailed description, drawing, few details, grassy field, image, its ears, right, sheep, some rocks
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

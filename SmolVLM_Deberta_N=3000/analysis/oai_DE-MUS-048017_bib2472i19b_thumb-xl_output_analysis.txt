@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a landscape. The drawing is done in a minimalist style, with simple lines and a few details. The main focus of the drawing is on a set of trees and a house. The trees are depicted with a few branches and leaves, and they are arranged in a way that suggests a forest or wooded area. The house is depicted as a small, simple structure with a few walls and a roof. The roof is sloped, and there is a chimney on the side. The house is surrounded by trees, and there is a path leading up to it. The path is depicted as a simple line, and it is surrounded by trees. The drawing is done in a light, sketchy style, with a few details and a few areas of shading. The overall impression of the drawing is one of simplicity and elegance.
+
+Output:
+Summary:
+"the main focus of the drawing is on a set of trees and a house . the house is depicted as a small, simple structure . there i."
+
+**Keywords for Atmosphere:**
+light, sketchy, wooded
+
+**Keywords for Emotion:**
+main, overall
+
+**Elements of the Picture:**
+chimney, detailed description, drawing, few areas, few branches, few details, few walls, house, image, landscape, main focus, minimalist style, overall impression, path, pencil drawing, roof, set, side, simple line, simple lines, trees, way
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, minimalist, simple, small
+
+----------------------------------------

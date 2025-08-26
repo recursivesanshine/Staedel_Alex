@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a river with boats on it. The drawing is done in black and white. The river is depicted as a wide body of water with a few boats floating on it. The boats are small and appear to be rowed by people. The river is surrounded by trees and buildings. The trees are depicted as tall and leafy, and the buildings are depicted as large and imposing. The drawing is done in a realistic style, and the artist has used shading to create depth and texture. The drawing is signed by the artist, W. W. W., in the lower right corner.
+
+Output:
+Summary:
+"river is depicted as a wide body of water with a few boats floating on it . the river is surrounded by trees and buildings ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, boats, buildings, detailed description, drawing, few boats, image, realistic style, river, trees, w w w, wide body
+
+**Keywords for Motive:**
+leafy
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a mountain landscape. The drawing is done in a realistic style, with fine detail and shading. The mountains are depicted in the background, with snow-capped peaks and rugged cliffs. The foreground features a small cabin nestled among the trees. The trees are depicted in great detail, with their branches and leaves clearly visible. The cabin is simple in design, with a peaked roof and a small porch. The ground is covered with grass and shrubs, and there is a fence running along the edge of the property. The sky is clear, with a few clouds dotting the horizon. The overall composition of the drawing is balanced and harmonious, with the mountains providing a majestic backdrop to the cabin.
+
+Output:
+Summary:
+"the image is a pencil drawing of a mountain landscape . the mountains are depicted in the background, with snow-capped peaks."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+peaked
+
+**Elements of the Picture:**
+background, cabin, detailed description, drawing, edge, fence, few clouds, fine detail, foreground, great detail, ground, horizon, image, majestic backdrop, mountain landscape, mountains, overall composition, peaked roof, pencil drawing, property, realistic style, rugged cliffs, sky, small cabin, small porch, snowcapped peaks, their branches, trees
+
+**Keywords for Motive:**
+majestic, rugged
+
+**Keywords for Association:**
+None
+
+----------------------------------------

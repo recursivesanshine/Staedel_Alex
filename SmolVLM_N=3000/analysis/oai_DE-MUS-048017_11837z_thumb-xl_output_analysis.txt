@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a tree. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The tree is depicted in the center of the image, with its branches spread out and its leaves full. The tree is surrounded by a grassy field, with a few other trees in the background. The drawing is signed by the artist, "Falkensteiner 6.7.1872".
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading . the tree is depicted in the center of the image, with."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, center, detailed description, drawing, fine lines, grassy field, image, its branches, its leaves, realistic style, tree
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

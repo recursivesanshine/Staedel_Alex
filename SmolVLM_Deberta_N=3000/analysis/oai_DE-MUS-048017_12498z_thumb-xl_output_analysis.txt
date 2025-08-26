@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a sketch of trees on a white background. The trees are drawn in a simple, minimalist style, with a few lines to indicate their shape and form. The trees are arranged in a cluster, with the tallest tree in the middle and the other trees getting progressively smaller as they move towards the left and right sides of the image. The trees are drawn in a light gray color, with the background in a darker gray color. The image is not very detailed, but it captures the essence of the trees and their arrangement.
+
+Output:
+Summary:
+"the image is a sketch of trees on a white background . the trees are drawn in a simple, minimalist style, with a few lines to."
+
+**Keywords for Atmosphere:**
+dark, gray, light, white
+
+**Keywords for Emotion:**
+right
+
+**Elements of the Picture:**
+background, cluster, detailed description, essence, few lines, image, middle, other trees, sketch, tallest tree, their arrangement, their shape, trees, white background
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, left, minimalist, simple, small, tall, white
+
+----------------------------------------

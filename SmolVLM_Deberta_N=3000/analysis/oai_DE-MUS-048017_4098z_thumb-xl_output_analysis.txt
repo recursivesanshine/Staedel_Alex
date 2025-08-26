@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a person and an animal. The person is on the left side of the image and is holding the animal. The animal is on the right side of the image and is lying down. The person is wearing a dress and has long hair. The animal is a horse and has a long neck. The background of the image is a plain, light-colored wall. The image is drawn in a realistic style and is not a photograph.
+
+Output:
+Summary:
+"the image is a drawing of a person and an animal . the person is on the left side of the image and is holding the animal. the."
+
+**Keywords for Atmosphere:**
+light, plain
+
+**Keywords for Emotion:**
+right
+
+**Elements of the Picture:**
+animal, background, detailed description, drawing, dress, horse, image, left side, long hair, long neck, person, photograph, realistic style, right side
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, left, realistic
+
+----------------------------------------

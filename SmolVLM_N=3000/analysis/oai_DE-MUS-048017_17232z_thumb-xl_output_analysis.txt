@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a rocky cliff. The cliff is depicted in the foreground of the image, with a large rock formation on the left side and a smaller rock formation on the right side. The cliff is covered in a variety of vegetation, including trees and shrubs. The trees are depicted in detail, with their branches and leaves clearly visible. The shrubs are also depicted in detail, with their leaves and stems clearly visible. The cliff is also depicted in detail, with its texture and shape clearly visible. The background of the image is a light brown color, which contrasts with the darker brown color of the cliff and the vegetation. The image is drawn in a realistic style, with fine detail and shading.
+
+Output:
+Summary:
+"the image is a pencil drawing of a rocky cliff . the cliff is depicted in the foreground ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, cliff, detailed description, fine detail, foreground, image, its texture, left side, pencil drawing, realistic style, right side, rocky cliff, shrubs, their branches, their leaves, trees, variety, vegetation
+
+**Keywords for Motive:**
+rocky
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,84 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Altarbild,altarpiece
+motiv,Motivgattung,Heiligendarstellung,depiction of a saint
+motiv,Motivgattung,Historie,historical narration
+motiv,Motivgattung,Literarische Darstellung,literary representation
+motiv,Motiv,Martyrium,martyrdom
+motiv,Motiv,Gewalt,force
+motiv,Motiv,Philippus (Apostel),Philip (apostle)
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+bildelement,Bildelement,Heiliger,saint
+bildelement,Bildelement,Martyrium,martyrdom
+bildelement,Bildelement,Apostel,apostle
+bildelement,Bildelement,Stein,stone
+bildelement,Bildelement,Goldgrund,gold background
+bildelement,Bildelement,Punzierung,hallmark
+bildelement,Bildelement,Ornamentband,ornamental band
+bildelement,Bildelement,Heiligenschein,halo
+bildelement,Bildelement,T-Kreuz,Tau cross
+bildelement,Bildelement,Korb,basket
+bildelement,Bildelement,Gürtel,belt
+bildelement,Bildelement,Gürtelschnalle,belt buckle
+bildelement,Bildelement,Bauchbinde,cummerbund
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Männergruppe,men's group
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Rückenfigur,figure seen from the back
+bildelement,Bildelement,Spitzhut,pointed hat
+bildelement,Bildelement,Kopftuch,headscarf
+bildelement,Bildelement,Wams,doublet
+bildelement,Bildelement,Gürteltuch,waist scarf
+bildelement,Bildelement,Bart,beard
+bildelement,Bildelement,Seil,"rope, cable"
+bildelement,Bildelement,Krummsäbel,scimitar
+bildelement,Bildelement,Schwert,sword
+bildelement,Bildelement,Kette (Zugmittel),chain (mechanical device)
+bildelement,Bildelement,Kopfband,bandeau
+bildelement,Bildelement,Pressbrokat,stamped brocade
+bildelement,Bildelement,Goldbrokat,gold brocade
+bildelement,Bildelement,Grimasse,grimace
+bildelement,Bildelement,Beinling,legging
+bildelement,Bildelement,Kopfbedeckung,head covering
+bildelement,Bildelement,Stiefel,boot
+bildelement,Bildelement,Herrenschuh,man's shoe
+bildelement,Bildelement,Etui,etui
+bildelement,Bildelement,Tintenfass,inkwell
+bildelement,Bildelement,Turban,turban
+bildelement,Bildelement,Holzkeil,wedge
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Mantel,"coat, cloak"
+bildelement,Bildelement,Hügel,hill
+bildelement,Bildelement,Mütze,close-fitting cap
+assoziation,Assoziation,Phrygien,Phrygien
+assoziation,Assoziation,Priester,priest
+assoziation,Assoziation,Hinrichtung,execution
+assoziation,Assoziation,Spiegelung,mirroring
+assoziation,Assoziation,Spott,scorn
+assoziation,Assoziation,Steinigung,stoning
+assoziation,Assoziation,Strafe,punishment
+assoziation,Assoziation,Karikatur,caricature
+atmosphäre,Atmosphäre,Beklemmung,oppression
+atmosphäre,Atmosphäre,Erhabenheit,grandeur
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+atmosphäre,Atmosphäre,Hoffnungslosigkeit,hopelessness
+atmosphäre,Atmosphäre,Leid,suffering
+atmosphäre,Atmosphäre,Schmerz,pain
+atmosphäre,Atmosphäre,Schwere,heaviness
+atmosphäre,Atmosphäre,Spannung,tension
+atmosphäre,Atmosphäre,Verzweiflung,despair
+atmosphäre,Atmosphäre,Aggressivität,aggressiveness
+atmosphäre,Atmosphäre,Pracht,magnificence
+emotion,Emotion,andächtig,devout
+emotion,Emotion,bedrückend,depressing
+emotion,Emotion,befremdend,disconcerting
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,nachdenklich,thoughtful
+emotion,Emotion,traurig,sad
+
+Kategorie,Anzahl der Ergebnisse
+motiv,9
+bildelement,42
+assoziation,8
+atmosphäre,11
+emotion,6

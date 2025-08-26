@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a cow. The cow is sitting on the ground. The cow is brown in color. The cow has horns.
+
+Output:
+Summary:
+"the image is a drawing of a cow . the cow is sitting on the ground. the horns on the cow are pointing up ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+cow, detailed description, drawing, ground, image
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

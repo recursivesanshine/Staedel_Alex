@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a group of women sitting in a room. The women are engaged in various activities, such as sewing, reading, and talking. The room is furnished with a few simple pieces of furniture, including a table, a chair, and a bench. The window in the background of the room is open, and there is a glimpse of the outside world. The overall style of the drawing is simple and realistic, with a focus on capturing the everyday life of the women.
+
+Output:
+Summary:
+"the image is a pencil drawing of a group of women sitting in a room . the women are engaged in various activities, such as se."
+
+**Keywords for Atmosphere:**
+outside
+
+**Keywords for Emotion:**
+open, overall
+
+**Elements of the Picture:**
+background, bench, chair, detailed description, drawing, everyday life, focus, glimpse, group, image, outside world, overall style, pencil drawing, room, table, various activities, window, women
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, everyday, realistic, simple
+
+----------------------------------------

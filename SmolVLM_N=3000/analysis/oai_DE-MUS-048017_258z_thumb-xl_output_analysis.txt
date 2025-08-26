@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of three people, two of whom are holding a staff and the third is holding a jug.
+
+Output:
+Summary:
+"image is a drawing of three people, two of whom are holding a staff . user:imageGive a detailed description of the image ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+detailed description, drawing, image, jug, staff, three people
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

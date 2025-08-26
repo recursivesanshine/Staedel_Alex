@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman and a cherub. The woman is sitting on a dolphin, and the cherub is standing on the dolphin's head. The woman is holding a cloth, and the cherub is holding a flower. The woman is looking down at the cherub. The cherub is looking up at the woman. The drawing is done in a realistic style, and the artist has used shading to create depth and texture. The background is plain, and there is no other scenery.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, and the artist has used shading to create depth and texture . the background is pla."
+
+**Keywords for Atmosphere:**
+plain
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, cherub, cloth, detailed description, dolphin, dolphins head, drawing, flower, image, no other scenery, pencil drawing, realistic style, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic
+
+----------------------------------------

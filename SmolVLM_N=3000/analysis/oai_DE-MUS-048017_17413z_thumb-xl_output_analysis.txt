@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pen drawing of a landscape. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The foreground of the image features a body of water, which appears to be a river or a lake. The water is depicted with a variety of shades, from light to dark, which gives it a sense of depth and movement. The water is surrounded by a rocky shoreline, with a few small plants growing along the edge. The shoreline is uneven, with some rocks protruding from the water and others submerged. The background of the image shows a mountainous landscape, with a few trees and buildings. The mountains are depicted with a variety of shades, from light to dark, which gives them a sense of depth and height. The sky is depicted with a few clouds, which are scattered across the sky. The clouds are done in a loose, sketchy style, which adds to the overall impression of the landscape. The image is framed by a white border, which helps to draw the viewer's attention to the drawing itself.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading to create depth and texture . the foreground of the ima."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, body, clouds, detailed description, drawing, edge, few clouds, few trees, fine lines, foreground, image, lake, landscape, mountainous landscape, mountains, overall impression, pen drawing, realistic style, river, rocky shoreline, sense, shoreline, sky, some rocks, variety, viewers attention, water, white border
+
+**Keywords for Motive:**
+rocky
+
+**Keywords for Association:**
+None
+
+----------------------------------------

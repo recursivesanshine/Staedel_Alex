@@ -1,0 +1,36 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a piece of paper with a drawing on it. The drawing is done in a sketchy style, with visible brush strokes and a somewhat abstract representation of a scene. The drawing is primarily composed of two main elements: a large, central rock formation and a smaller, adjacent figure.
+
+The central rock formation is depicted in a light gray color, with some darker shading to suggest depth and texture. The rock appears to be a large, irregularly shaped mass, with a rough, uneven surface. It is oriented vertically, with the top of the rock pointing towards the upper left corner of the image. The rock is also depicted with some smaller, darker rocks or stones scattered around it, adding to the sense of depth and texture.
+
+The smaller figure is located to the right of the central rock. It is also drawn in a sketchy style, with visible brush strokes. The figure appears to be a person or an animal, though it is not entirely clear due to the sketchy nature of the drawing. The figure is positioned in a way that suggests it is standing or sitting on the ground, though the ground is not clearly defined. The figure is also depicted with some darker shading, which helps to suggest its form and shape.
+
+In the lower left corner of the image, there is a handwritten signature. The signature is written in a cursive script, and it reads "J.N. Rameau 1845". This signature is likely the artist's name and the year they created the drawing.
+
+The background of the image is a light beige color, which provides a neutral backdrop for the drawing. The overall composition of the drawing is simple and uncluttered, with the focus on the central rock formation and the smaller figure.
+
+The image is likely a piece of art created by an artist, possibly for a personal or artistic purpose. The sketchy style and the abstract nature of the drawing suggest that the artist was more interested in capturing the essence of the scene rather than creating a highly detailed or realistic depiction.
+
+In summary, the image features a central rock formation and a smaller figure, both drawn in a sketchy style. The central rock is oriented vertically and is depicted with some darker shading, while the smaller figure is positioned to the right of the central rock. The background is a light beige color, and the image is signed by the artist in cursive script.
+
+Output:
+Summary:
+"the image depicts a piece of paper with a drawing on it . the drawing is done in a sketchy style, with visible brush strokes."
+
+**Keywords for Atmosphere:**
+abstract, clear, dark, gray, light, low, neutral, sketchy, uncluttered
+
+**Keywords for Emotion:**
+artistic, interested, large, likely, main, neutral, overall, personal, rough, visible
+
+**Elements of the Picture:**
+abstract nature, animal, artist, artists name, background, central rock, cursive script, detailed description, drawing, essence, figure, focus, ground, handwritten signature, image, its form, jn rameau, neutral backdrop, overall composition, person, piece, right, rock, rock pointing, scene, sense, signature, sketchy nature, sketchy style, smaller figure, some darker, some darker shading, this signature, top, two main elements, visible brush strokes, way, year
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+adjacent, central, cursive, detailed, left, realistic, simple, small, uneven
+
+----------------------------------------

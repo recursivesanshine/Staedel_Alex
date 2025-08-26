@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a man and a woman. The man is dressed in a suit and the woman is wearing a long dress. The man is holding the woman's hand. The background is black and the drawing is framed in a white border. The drawing is signed "FY" in the lower left corner and "Larcen" in the lower right corner.
+
+Output:
+Summary:
+"the image is a black and white drawing of a man and a woman . the man is holding the woman's hand and the drawing is signed "."
+
+**Keywords for Atmosphere:**
+low, white
+
+**Keywords for Emotion:**
+right
+
+**Elements of the Picture:**
+background, detailed description, drawing, image, long dress, man, suit, white border, woman, womans hand
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, left, white
+
+----------------------------------------

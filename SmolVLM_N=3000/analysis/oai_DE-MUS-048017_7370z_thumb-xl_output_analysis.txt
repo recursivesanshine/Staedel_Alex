@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a painting of a rural scene. The painting is done in a realistic style, with attention to detail in the depiction of the landscape and the figures. The foreground of the painting shows a dirt road with a large tree on the right side. The tree has a large, thick trunk and a full canopy of leaves. The dirt road is winding and has a few small rocks and patches of grass. There is a small stream running through the middle of the road. On the left side of the road, there is a man riding a horse. The man is wearing a hat and is holding the reins of the horse. The horse is brown and has a long, flowing mane and tail. The man is looking down at the road. In the background of the painting, there is a hill. The hill is covered in grass and has a few trees on it. The sky is cloudy and there is a hint of sunlight peeking through the clouds. The painting is done in muted colors, with the greens and browns of the landscape being the most prominent. The painting is signed by the artist, "A Burgoyne Bs."
+
+Output:
+Summary:
+"the painting is done in a realistic style, with attention to detail in the depiction of the landscape and the figures . on th."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, burgoyne bs, clouds, depiction, detailed description, dirt road, few trees, figures, foreground, full canopy, greens, hat, hill, hint, horse, image, landscape, large tree, left side, man, middle, muted colors, painting, realistic style, reins, right side, road, rural scene, sky, small stream, tree
+
+**Keywords for Motive:**
+prominent, rural
+
+**Keywords for Association:**
+None
+
+----------------------------------------

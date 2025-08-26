@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a painting of a cathedral. The painting is done in a realistic style, and the artist has used a variety of techniques to create a sense of depth and perspective. The painting is divided into three main sections. The first section shows the nave of the cathedral, which is the central aisle of the church. The nave is flanked by two rows of columns, which are decorated with intricate carvings. The columns are painted in a light blue and gold color scheme, and they are arranged in a symmetrical pattern. The nave is also decorated with stained glass windows, which are painted in a variety of colors. The windows are arranged in a grid pattern, and they depict various religious scenes. The second section of the painting shows the apse of the cathedral, which is the semi-circular area at the end of the nave. The apse is decorated with a large mosaic, which depicts a religious scene. The mosaic is painted in a variety of colors, and it is surrounded by a frame of gold. The third section of the painting shows the choir of the cathedral, which is the area in front of the nave. The choir is decorated with a variety of carvings, and it is also painted in a light blue and gold color scheme. The painting is done in a realistic style, and the artist has used a variety of techniques to create a sense of depth and perspective. The painting is also very detailed, and the artist has used a variety of colors to create a sense of realism.
+
+Output:
+Summary:
+"the image is a realistic painting of a cathedral . artist has used a variety of techniques to create a sense of depth . the p."
+
+**Keywords for Atmosphere:**
+blue, light
+
+**Keywords for Emotion:**
+large, main
+
+**Elements of the Picture:**
+apse, area, artist, cathedral, central aisle, choir, church, columns, detailed description, end, first section, frame, grid pattern, image, intricate carvings, large mosaic, nave, painting, realistic style, religious scene, second section, semicircular area, sense, stained glass windows, symmetrical pattern, third section, three main sections, two rows, variety, various religious scenes, windows
+
+**Keywords for Motive:**
+mosaic, religious
+
+**Keywords for Association:**
+central, circular, detailed, intricate, realistic, second, semi, symmetrical
+
+----------------------------------------

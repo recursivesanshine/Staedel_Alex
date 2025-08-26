@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a man riding a horse. The man is wearing a military-style outfit with a tall hat and boots. He is holding a whip in his right hand and is sitting on a white horse. The horse is standing on its hind legs and is facing the viewer. The background is a light gray color. The drawing is done in a realistic style and captures the motion of the horse and the man.
+
+Output:
+Summary:
+"image is a black and white drawing of a man riding a horse . man is wearing a military-style outfit with a tall hat and boots."
+
+**Keywords for Atmosphere:**
+gray, light, white
+
+**Keywords for Emotion:**
+right
+
+**Elements of the Picture:**
+background, detailed description, drawing, his right hand, horse, image, its hind legs, man, militarystyle outfit, motion, realistic style, tall hat, viewer, whip, white horse
+
+**Keywords for Motive:**
+military
+
+**Keywords for Association:**
+black, detailed, military, realistic, tall, white
+
+----------------------------------------

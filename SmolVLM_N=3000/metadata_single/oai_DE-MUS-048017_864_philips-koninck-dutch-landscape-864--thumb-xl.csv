@@ -1,0 +1,77 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Landschaft,landscape
+motiv,Motiv,Flusslandschaft,riverscape
+motiv,Motiv,Baumgruppe,copse
+motiv,Motiv,Gebäude,building
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Tier,animal
+bildelement,Bildelement,Wald,forest
+bildelement,Bildelement,Ebene (Geografie),plain
+bildelement,Bildelement,Dorf,village
+bildelement,Bildelement,Kirche (Gebäude),church
+bildelement,Bildelement,Turm,tower
+bildelement,Bildelement,Architektur,architecture
+bildelement,Bildelement,Reiter,horseman
+bildelement,Bildelement,Kind,child
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Wasser,water
+bildelement,Bildelement,Gewässer,body of water
+bildelement,Bildelement,Laubbaum,deciduous tree
+bildelement,Bildelement,Stein,stone
+bildelement,Bildelement,Schilf,reeds
+bildelement,Bildelement,Hut,hat
+bildelement,Bildelement,Angler,angler
+bildelement,Bildelement,Angel,fishing rod
+bildelement,Bildelement,Fuchs,fox
+bildelement,Bildelement,Boot,boat
+bildelement,Bildelement,Ruderboot,rowboat
+bildelement,Bildelement,Kuh,cow
+bildelement,Bildelement,Herde,herd
+bildelement,Bildelement,Vogel,bird
+bildelement,Bildelement,Schaf,sheep
+bildelement,Bildelement,Schwan,swan
+bildelement,Bildelement,Hirte,herdsman
+bildelement,Bildelement,Ausflugsziel,destination
+bildelement,Bildelement,Fahne,standard
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Buschwerk,shrubbery
+bildelement,Bildelement,Wiese,meadow
+bildelement,Bildelement,Feld,field
+bildelement,Bildelement,Fähre,ferry
+bildelement,Bildelement,Baldachin,baldachin
+bildelement,Bildelement,Ruder,rudder
+bildelement,Bildelement,Haus,house
+bildelement,Bildelement,Spiegelung,mirroring
+bildelement,Bildelement,Aussicht,view
+assoziation,Assoziation,Bauernhof,farmyard
+assoziation,Assoziation,Schloss,chateau
+assoziation,Assoziation,Burg,castle
+assoziation,Assoziation,Bürgertum,bourgeoisie
+assoziation,Assoziation,Weite,breadth
+assoziation,Assoziation,Holland,Holland
+assoziation,Assoziation,Fernweh,wanderlust
+assoziation,Assoziation,Potsdam,Potsdam
+assoziation,Assoziation,Ländlichkeit,ruralness
+assoziation,Assoziation,Friedlichkeit,peacefulness
+assoziation,Assoziation,Reise,travel
+assoziation,Assoziation,Vogelperspektive,bird's-eye view
+assoziation,Assoziation,Ideallandschaft,idealised landscape
+atmosphäre,Atmosphäre,Harmonie,harmony
+atmosphäre,Atmosphäre,Frische,freshness
+atmosphäre,Atmosphäre,Hoffnung,hope
+atmosphäre,Atmosphäre,Vertrauen,trust
+atmosphäre,Atmosphäre,Ruhe,calm
+emotion,Emotion,andächtig,devout
+emotion,Emotion,beruhigend,"soothing, calming"
+emotion,Emotion,nachdenklich,thoughtful
+emotion,Emotion,sehnsüchtig,longing
+emotion,Emotion,ausgeglichen,even-tempered
+
+Kategorie,Anzahl der Ergebnisse
+motiv,7
+bildelement,39
+assoziation,13
+atmosphäre,5
+emotion,5

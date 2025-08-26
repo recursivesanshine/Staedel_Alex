@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image displays two drawings of a castle on a white background. The top drawing is larger and more detailed, while the bottom drawing is smaller and less detailed. The top drawing shows a castle with a large tower and a smaller tower on the right side. The castle has a crenellated roof and a large door on the left side. The bottom drawing shows a castle with a smaller tower and a large door on the left side. The castle has a crenellated roof and a large door on the left side. The drawings are both done in a realistic style, with fine detail and shading. The top drawing is more detailed, with more shading and more visible details, while the bottom drawing is less detailed, with less shading and less visible details.
+
+Output:
+Summary:
+"the image displays two drawings of a castle on a white background . the top drawing is larger and more detailed, while the bo."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+bottom drawing, castle, crenellated roof, detailed description, drawings, fine detail, image, large door, large tower, left side, realistic style, right side, smaller tower, top drawing, two drawings, white background
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

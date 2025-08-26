@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a rural scene. The drawing depicts a large, old-fashioned house with a large tree in front of it. The house is surrounded by a fence and there are two people walking on a dirt road in front of the house. The drawing is done in a realistic style and the artist has used shading to create depth and texture. The image is framed by a white border.
+
+Output:
+Summary:
+"the image is a black and white drawing of a rural scene . it depicts a large, old-fashioned house with a tree in front of it."
+
+**Keywords for Atmosphere:**
+white
+
+**Keywords for Emotion:**
+large
+
+**Elements of the Picture:**
+artist, detailed description, dirt road, drawing, fence, house, image, large tree, realistic style, rural scene, two people, white border
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, fashioned, realistic, rural, white
+
+----------------------------------------

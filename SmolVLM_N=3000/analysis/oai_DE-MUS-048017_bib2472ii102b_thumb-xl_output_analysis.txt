@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a crucifixion scene. The central figure is a man who is depicted with his arms outstretched and nailed to a cross. He is surrounded by two figures, one on either side. These figures are likely meant to represent the Virgin Mary and John the Evangelist. The drawing is done in a simple, sketchy style, with a few details such as the man's hair and clothing being indicated. The background is plain, with no other details. The drawing is labeled with the numbers 12219 in the lower right corner.
+
+Output:
+Summary:
+"image is a drawing of a crucifixion scene . man is depicted with his arms outstretched and nailed to a cross . two figures ar."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, central figure, cross, crucifixion scene, detailed description, drawing, either side, evangelist, few details, his arms, image, man, mans hair, no other details, numbers, these figures, two figures, virgin mary
+
+**Keywords for Motive:**
+likely
+
+**Keywords for Association:**
+None
+
+----------------------------------------

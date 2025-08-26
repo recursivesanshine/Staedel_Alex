@@ -1,0 +1,73 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Andachtsbild,devotional image
+motiv,Motivgattung,Skizze,sketch
+motiv,Motiv,Passion,the Passion
+motiv,Motiv,Jesus Christus,Jesus Christ
+motiv,Motiv,Mann,man
+motiv,Motiv,Engel,angel
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Körperkontakt,physical contact
+bildelement,Bildelement,Muskulosität,muscularity
+bildelement,Bildelement,Heiligenschein,halo
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Hell-Dunkel-Kontrast,light-dark contrast
+bildelement,Bildelement,Leichnam,corpse
+bildelement,Bildelement,Aureole (Kunst),"halo, aureole"
+bildelement,Bildelement,Engel,angel
+bildelement,Bildelement,Flügel (Engel),wing (angel)
+bildelement,Bildelement,Fackel,torch (fire)
+bildelement,Bildelement,Dreiviertelprofil,three-quarter profile
+bildelement,Bildelement,Nacktheit,nudity
+bildelement,Bildelement,Lendentuch,waistcloth
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Kontur,contour
+bildelement,Bildelement,Halbfigur,half-figure
+bildelement,Bildelement,Engelpietà,angel pieta
+bildelement,Bildelement,Trauernder,mourner (male)
+assoziation,Assoziation,Auferstehung Christi,resurrection of Christ
+assoziation,Assoziation,Opfer (Religion),offering
+assoziation,Assoziation,Frömmigkeit,piety
+assoziation,Assoziation,Erbsünde,Original Sin
+assoziation,Assoziation,Kreuzabnahme,Descent from the Cross
+assoziation,Assoziation,Himmel (Religion),heaven
+assoziation,Assoziation,Kreuzigung,crucifixion
+assoziation,Assoziation,Sarkophag,sarcophagus
+assoziation,Assoziation,Sterblichkeit,mortality
+assoziation,Assoziation,Trauer,mourning
+assoziation,Assoziation,Grab,"grave, tomb"
+assoziation,Assoziation,Auferstehung,resurrection
+assoziation,Assoziation,Schmerzensmann,Man of Sorrows
+assoziation,Assoziation,Gekreuzigter,crucified man
+assoziation,Assoziation,Mitleid,pity
+assoziation,Assoziation,Studie,study
+assoziation,Assoziation,Tod,death
+assoziation,Assoziation,Kreuzigung Christi,crucifixion of Christ
+assoziation,Assoziation,Beweinung Christi,Lamentation of Christ
+assoziation,Assoziation,Grabtuch,shroud
+assoziation,Assoziation,Klage (Religion),lament
+assoziation,Assoziation,Erlösung,salvation
+assoziation,Assoziation,Plastizität,plasticity
+atmosphäre,Atmosphäre,Leid,suffering
+atmosphäre,Atmosphäre,Liebe,love
+atmosphäre,Atmosphäre,Vertrauen,trust
+atmosphäre,Atmosphäre,Trauer,mourning
+atmosphäre,Atmosphäre,Melancholie,melancholy
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Kontemplation,contemplation
+atmosphäre,Atmosphäre,Schmerz,pain
+emotion,Emotion,liebevoll,loving
+emotion,Emotion,andächtig,devout
+emotion,Emotion,melancholisch,melancholic 
+emotion,Emotion,geborgen,safe and sound
+emotion,Emotion,traurig,sad
+emotion,Emotion,nachdenklich,thoughtful
+
+Kategorie,Anzahl der Ergebnisse
+motiv,6
+bildelement,21
+assoziation,23
+atmosphäre,9
+emotion,6

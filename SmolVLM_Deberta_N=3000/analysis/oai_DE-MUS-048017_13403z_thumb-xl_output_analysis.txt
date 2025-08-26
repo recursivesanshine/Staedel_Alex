@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a mountain landscape. The drawing is done in a minimalist style, with simple lines and shapes. The mountain is depicted as a large, imposing structure, with a peak that rises high into the sky. The mountain is surrounded by a number of smaller hills and valleys, and there are a few trees and shrubs scattered around the landscape. The drawing is done in a light, airy style, with a few shades of grey and white used to create depth and texture. The drawing is not overly detailed, but it captures the essence of the mountain landscape.
+
+Output:
+Summary:
+"the drawing is done in a minimalist style, with simple lines and shapes . the mountain is depicted as a large, imposing struc."
+
+**Keywords for Atmosphere:**
+airy, high, light, white
+
+**Keywords for Emotion:**
+large
+
+**Elements of the Picture:**
+detailed description, drawing, essence, few shades, few trees, image, landscape, minimalist style, mountain, mountain landscape, number, peak, simple lines, sky, smaller hills
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, minimalist, simple, small, white
+
+----------------------------------------

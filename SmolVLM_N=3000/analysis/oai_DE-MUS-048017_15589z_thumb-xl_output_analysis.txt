@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of three people, likely men, dressed in medieval clothing. The man on the right is taller than the other two and is wearing a long, flowing robe with a cape. He has a long beard and is looking down at the man in the middle. The man in the middle is shorter and is wearing a similar robe. He is looking up at the man on the right. The man on the left is shorter and is wearing a long robe with a cape. He is looking down at the man in the middle. The background is a simple, unadorned wall. The drawing is done in a realistic style, with fine detail and shading.
+
+Output:
+Summary:
+"pencil drawing of three people, likely men, dressed in medieval clothing . background is a simple, unadorned wall . drawing d."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, cape, detailed description, drawing, fine detail, image, left, likely men, long beard, long robe, man, medieval clothing, middle, pencil drawing, realistic style, right, similar robe, three people
+
+**Keywords for Motive:**
+likely, medieval
+
+**Keywords for Association:**
+None
+
+----------------------------------------

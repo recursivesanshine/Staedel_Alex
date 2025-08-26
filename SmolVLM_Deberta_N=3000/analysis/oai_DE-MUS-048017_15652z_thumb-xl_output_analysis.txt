@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a man sitting on a couch. The man is wearing a red shirt and is holding a shoe in his hand. The couch is covered with a blanket. There is a chair next to the couch. The drawing is done in a sketchy style, with loose lines and shading. The background is a light color, and the drawing is done in black and white.
+
+Output:
+Summary:
+"the image is a drawing of a man sitting on a couch . the man is wearing a red shirt and is holding a shoe in his hand ."
+
+**Keywords for Atmosphere:**
+light, red, sketchy, white
+
+**Keywords for Emotion:**
+loose
+
+**Elements of the Picture:**
+background, blanket, chair, couch, detailed description, drawing, his hand, image, light color, loose lines, man, red shirt, shoe, sketchy style
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, red, white
+
+----------------------------------------

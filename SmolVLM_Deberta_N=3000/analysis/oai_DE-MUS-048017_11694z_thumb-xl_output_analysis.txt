@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a tree with a number 2 at the bottom right corner.
+
+Output:
+Summary:
+"image is a drawing of a tree with a number 2 at the bottom right corner . give a detailed description of the image ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+right
+
+**Elements of the Picture:**
+detailed description, drawing, image, number, tree
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a landscape, specifically a mountain scene. The drawing is done in a minimalist style, with simple lines and a limited palette of colors. The mountain is depicted as a large, imposing structure, with a steep, rocky face and a flat top. The mountain is situated in the center of the drawing, and it is surrounded by a flat plain. The plain is dotted with trees and shrubs, and there is a small house nestled in the foreground. The sky is depicted as a simple, flat expanse of color, with no clouds or other details. The drawing is done in a light, airy style, with a focus on the overall composition and the use of negative space. The drawing is signed by the artist, "V. Stetlengrund," and dated "36. May 1862."
+
+Output:
+Summary:
+"the drawing is done in a minimalist style, with simple lines and colors . the mountain is depicted as a large, imposing struc."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+rocky, steep
+
+**Elements of the Picture:**
+artist, center, detailed description, drawing, flat plain, flat top, focus, foreground, image, landscape, limited palette, minimalist style, mountain, negative space, no clouds, other details, overall composition, plain, simple lines, sky, small house, use
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

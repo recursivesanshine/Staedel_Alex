@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of an old man wearing a cap and cape. The man is facing the right side of the image. He has a long beard and a mustache. He is wearing a cap and a cape. The cap is black and the cape is gray. The background is a light gray color. The drawing is done in a realistic style.
+
+Output:
+Summary:
+"image is a pencil drawing of an old man wearing a cap and cape . man is facing the right side of the image. he has a long bea."
+
+**Keywords for Atmosphere:**
+gray, light
+
+**Keywords for Emotion:**
+right
+
+**Elements of the Picture:**
+background, cap, cape, detailed description, drawing, image, long beard, man, mustache, old man, pencil drawing, realistic style, right side
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, realistic
+
+----------------------------------------

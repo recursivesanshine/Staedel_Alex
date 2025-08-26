@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a landscape. The drawing is done in a minimalist style, with simple lines and a limited palette of colors. The drawing depicts a wide, flat expanse of land, with a building in the middle distance. The building is a simple structure, with a rectangular base and a peaked roof. The building is surrounded by a few trees and shrubs. The ground is covered in grass and there is a small body of water in the foreground. The sky is clear and there are no clouds. The drawing is done in a light, airy style, with a few shades of color used to create depth and texture. The drawing is signed by the artist, "J.M.W. Turner".
+
+Output:
+Summary:
+"drawing depicts a wide, flat expanse of land, with a building in the middle distance . the sky is clear and there are no clou."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+peaked
+
+**Elements of the Picture:**
+artist, building, detailed description, drawing, few shades, few trees, foreground, ground, image, jmw turner, landscape, limited palette, middle distance, minimalist style, no clouds, peaked roof, rectangular base, simple lines, simple structure, sky, small body
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

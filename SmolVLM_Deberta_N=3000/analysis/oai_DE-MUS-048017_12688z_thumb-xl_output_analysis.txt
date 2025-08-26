@@ -1,0 +1,32 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a piece of paper with a drawing of a stone structure. The drawing is simple and minimalistic, focusing on the outline of the structure rather than intricate details. The stone structure appears to be a part of a larger structure, possibly a building or a monument, given its rectangular shape and the presence of a doorway. The doorway is depicted with a small rectangular opening, which could be a window or a door. The structure is surrounded by a wall, which is also rectangular and extends beyond the doorway. The wall appears to be made of stone or a similar material, consistent with the overall style of the drawing.
+
+The drawing is done in a light, sketchy style, with a few details that suggest the structure is part of a larger architectural design. The lines are simple and fluid, capturing the essence of the structure without excessive detail. The background is plain, with no additional elements or distractions, allowing the viewer to focus solely on the drawing.
+
+The paper itself is plain and unadorned, with no visible texture or pattern. The edges of the paper are slightly curled, indicating that it has been folded or creased, suggesting it might have been used multiple times or stored in a cluttered environment.
+
+The drawing is accompanied by a handwritten note in the bottom right corner, which reads "2" in a small, handwritten font. This could indicate that the drawing is part of a series or a numbered sequence, possibly indicating the order or importance of the drawing.
+
+In summary, the image features a simple, minimalistic drawing of a stone structure, likely part of a larger architectural design. The drawing is done in a light, sketchy style, with a focus on the outline of the structure. The paper is plain and unadorned, with a small handwritten note indicating the drawing is part of a numbered sequence. The drawing is surrounded by a plain background, and the overall style is consistent with a minimalist approach to architectural representation.
+
+Output:
+Summary:
+"image depicts a piece of paper with a drawing of a stone structure . the drawing is simple and minimalistic . structure appea."
+
+**Keywords for Atmosphere:**
+light, plain, sketchy, unadorned
+
+**Keywords for Emotion:**
+additional, cluttered, excessive, large, likely, multiple, overall, right, visible
+
+**Elements of the Picture:**
+architectural representation, background, cluttered environment, detailed description, door, doorway, drawing, edges, essence, excessive detail, few details, focus, handwritten note, image, intricate details, its rectangular shape, larger structure, likely part, lines, minimalist approach, monument, no additional elements, no visible texture, numbered sequence, order, outline, overall style, paper, part, piece, plain background, possibly a building, presence, series, similar material, stone structure, structure, viewer, wall, window
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+architectural, consistent, detailed, excessive, fluid, intricate, minimalist, minimalistic, rectangular, similar, simple, small
+
+----------------------------------------

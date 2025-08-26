@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of two cows. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The cows are depicted standing next to each other, with the cow on the left facing the viewer and the cow on the right facing away from the viewer. The cows are both drawn in a simple, stylized manner, with no facial features or details. The background is plain, with no other objects or scenery. The drawing is done in black and white, with no color.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading to create depth and texture . the cows are depicted sta."
+
+**Keywords for Atmosphere:**
+plain, white
+
+**Keywords for Emotion:**
+facial, fine
+
+**Elements of the Picture:**
+background, cow, cows, detailed description, drawing, fine lines, image, no color, no facial features, no other objects, pencil drawing, realistic style, right, two cows, viewer
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, left, realistic, simple, white
+
+----------------------------------------

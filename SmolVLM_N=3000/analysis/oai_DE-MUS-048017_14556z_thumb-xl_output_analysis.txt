@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a man's face. The man's face is looking up and his eyes are closed. The man has long hair and a beard. The drawing is on a beige background.
+
+Output:
+Summary:
+"the image is a pencil drawing of a man's face . the man has long hair and a beard . he has closed his eyes and is looking up."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+beard, beige background, detailed description, drawing, his eyes, image, long hair, man, mans face, pencil drawing
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

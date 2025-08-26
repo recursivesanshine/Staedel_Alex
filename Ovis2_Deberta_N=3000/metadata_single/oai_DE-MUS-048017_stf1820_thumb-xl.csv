@@ -1,0 +1,105 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Architektur,architecture
+motiv,Motivgattung,Stadtansicht,city view
+motiv,Motiv,Pompeji,Pompeii
+motiv,Motiv,Casa del Fauno (Pompeji),Casa del Fauno (Pompeii)
+motiv,Motiv,Ruine,ruin
+motiv,Motiv,Gebäude,building
+motiv,Motiv,Säule,column
+motiv,Motiv,Region 6 (Pompeji),Region 6 (Pompeii)
+motiv,Motiv,Vesuv,Mount Vesuvius
+motiv,Motiv,Berg,mountain
+bildelement,Bildelement,Casa del Fauno (Pompeji),Casa del Fauno (Pompeii)
+bildelement,Bildelement,Atrium,atrium
+bildelement,Bildelement,Peristyl,peristyle
+bildelement,Bildelement,Vulkan,volcano
+bildelement,Bildelement,Berg,mountain
+bildelement,Bildelement,Ruine,ruin
+bildelement,Bildelement,Haus,house
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Rauch,smoke
+bildelement,Bildelement,Region 6 (Pompeji),Region 6 (Pompeii)
+bildelement,Bildelement,Italien,Italy
+bildelement,Bildelement,Pompeji,Pompeii
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Horizont,horizon
+bildelement,Bildelement,Gras,grass
+bildelement,Bildelement,Anhöhe,rise
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Baumgruppe,copse
+bildelement,Bildelement,Baumstamm,tree trunk
+bildelement,Bildelement,Mauerwerk,masonry
+bildelement,Bildelement,Mauer,mural
+bildelement,Bildelement,Wand,wall
+bildelement,Bildelement,Putz,render
+bildelement,Bildelement,Riss,crack
+bildelement,Bildelement,Mauerstein,building brick
+bildelement,Bildelement,Fragment,fragment
+bildelement,Bildelement,Naturstein,natural stone
+bildelement,Bildelement,Säulenreihe,row of columns
+bildelement,Bildelement,Säulenfragment,fragment of a column
+bildelement,Bildelement,Säule,column
+bildelement,Bildelement,Säulentrommel,column drum
+bildelement,Bildelement,Säulenstumpf,truncated column
+bildelement,Bildelement,Architrav,architrave
+bildelement,Bildelement,Triglyphenfries,triglyphic frieze
+bildelement,Bildelement,Triglyphe,triglyph
+bildelement,Bildelement,Metope,metope
+bildelement,Bildelement,Kannelur,fluting
+bildelement,Bildelement,Akanthusblatt,acanthus leaf
+bildelement,Bildelement,Ionische Ordnung,Ionic order
+bildelement,Bildelement,Dorische Ordnung,Doric order
+bildelement,Bildelement,Postament,pedestal
+bildelement,Bildelement,Sockel,base
+bildelement,Bildelement,Basis,base
+bildelement,Bildelement,Kapitell,capital (architecture)
+bildelement,Bildelement,Volute,volute
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Segmentbogen,segmented arch
+bildelement,Bildelement,Giebel,gable
+bildelement,Bildelement,Dreiecksgiebel,triangular gable
+bildelement,Bildelement,Gitter,grille
+bildelement,Bildelement,Tür,door
+bildelement,Bildelement,Grashalm,blade of grass
+bildelement,Bildelement,Stein,stone
+bildelement,Bildelement,Steinquader,ashlar
+bildelement,Bildelement,Dach,roof
+bildelement,Bildelement,Dachziegel,roof tile
+bildelement,Bildelement,Menschenleere,void of human beings
+bildelement,Bildelement,Ausgrabungsstätte,excavation site
+bildelement,Bildelement,Stuck,stucco
+bildelement,Bildelement,Wandmalerei,mural painting
+bildelement,Bildelement,Fresko,fresco
+assoziation,Assoziation,Archäologie,archaeology
+assoziation,Assoziation,Weltkulturerbe,world cultural heritage
+assoziation,Assoziation,Welterbe,world heritage
+assoziation,Assoziation,Vulkanausbruch,volcanic eruption
+assoziation,Assoziation,Zerstörung,demolition
+assoziation,Assoziation,Antike,antiquity
+assoziation,Assoziation,Naturkatastrophe,natural disaster
+assoziation,Assoziation,Ausgrabung,excavation
+assoziation,Assoziation,Gesellschaft,society
+assoziation,Assoziation,Kultur,culture
+assoziation,Assoziation,Geschichte,history
+assoziation,Assoziation,Vergänglichkeit,transience
+assoziation,Assoziation,Repräsentation,social image
+assoziation,Assoziation,Reichtum,wealth
+assoziation,Assoziation,Wohlstand,affluence
+assoziation,Assoziation,Dokumentation,documentation
+assoziation,Assoziation,Rekonstruktion,reconstruction
+assoziation,Assoziation,Satyr,satyr
+assoziation,Assoziation,Garten,garden
+atmosphäre,Atmosphäre,Fülle,abundance
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+atmosphäre,Atmosphäre,Ruhe,calm
+emotion,Emotion,neugierig,curious
+emotion,Emotion,nachdenklich,thoughtful
+emotion,Emotion,melancholisch,melancholic 
+
+Kategorie,Anzahl der Ergebnisse
+motiv,10
+bildelement,62
+assoziation,19
+atmosphäre,3
+emotion,3

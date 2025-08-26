@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a few people. The drawing is done in a sketchy style, with loose lines and shading. The people are depicted in various poses, some of them are sitting and some are standing. The background is a simple, neutral color, which helps to focus the viewer's attention on the figures. The people are drawn in a realistic style, with attention to detail and anatomy. The drawing is not overly detailed, but it captures the essence of the figures and their interactions. The people are depicted in a variety of poses, some of them are interacting with each other, while others are standing alone. The people are drawn in a realistic style, with attention to detail and anatomy. The drawing is not overly detailed, but it captures the essence of the figures and their interactions.
+
+Output:
+Summary:
+"the drawing is done in a sketchy style, with loose lines and shading . people are depicted in various poses, some of them are."
+
+**Keywords for Atmosphere:**
+neutral, sketchy
+
+**Keywords for Emotion:**
+loose, neutral
+
+**Elements of the Picture:**
+background, detailed description, drawing, essence, few people, figures, image, loose lines, people, realistic style, sketchy style, their interactions, variety, various poses, viewers attention
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, simple
+
+----------------------------------------

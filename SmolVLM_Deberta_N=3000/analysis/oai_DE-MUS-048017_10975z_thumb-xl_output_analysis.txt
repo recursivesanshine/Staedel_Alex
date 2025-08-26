@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a large room. The room is very large and has a high ceiling. The room is decorated with columns and arches. There is a large fireplace in the center of the room. There is a chair in front of the fireplace. There is a table in the corner of the room. There is a door in the background of the room.
+
+Output:
+Summary:
+"pencil drawing of a large room. the room is very large and has a high ceiling . room is decorated with columns and arches . t."
+
+**Keywords for Atmosphere:**
+high
+
+**Keywords for Emotion:**
+large
+
+**Elements of the Picture:**
+background, center, chair, corner, detailed description, door, fireplace, high ceiling, image, large fireplace, large room, pencil drawing, room, table
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

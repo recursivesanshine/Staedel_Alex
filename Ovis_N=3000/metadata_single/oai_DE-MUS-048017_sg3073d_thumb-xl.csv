@@ -1,0 +1,126 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Genre,genre
+motiv,Motivgattung,Personendarstellung,personal depiction
+motiv,Motivgattung,Selbstporträt,self-portrait
+motiv,Motiv,Familie,family
+motiv,Motiv,Familienporträt,family portrait
+motiv,Motiv,Fenster,window
+motiv,Motiv,Mann,man
+motiv,Motiv,Kind,child
+motiv,Motiv,Frau,woman
+motiv,Motiv,Künstlerporträt,artist portrait
+motiv,Motiv,Innenraum,interior space
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Max Beckmann,Max Beckmann
+motiv,Motiv,Peter Beckmann,Peter Beckmann
+motiv,Motiv,Ida Concordia Minna Tube,Ida Concordia Minna Tube
+bildelement,Bildelement,Kind,child
+bildelement,Bildelement,Künstlerporträt,artist portrait
+bildelement,Bildelement,Innenraum,interior space
+bildelement,Bildelement,Familie,family
+bildelement,Bildelement,Familienangehöriger,family member
+bildelement,Bildelement,Schwiegermutter,mother-in-law
+bildelement,Bildelement,Vater,father
+bildelement,Bildelement,Enkel,grandson
+bildelement,Bildelement,Gruppenporträt,group portrait
+bildelement,Bildelement,Zimmer,room
+bildelement,Bildelement,Sitzgelegenheit,place to sit
+bildelement,Bildelement,Tisch,table
+bildelement,Bildelement,Tischbein,table leg
+bildelement,Bildelement,Fensterrahmen,window frame
+bildelement,Bildelement,Faltenwurf,drape
+bildelement,Bildelement,Schattierung,shading
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Fingerzeig,pointer
+bildelement,Bildelement,Blick (Mensch),"look, gaze"
+bildelement,Bildelement,Greisin,old woman
+bildelement,Bildelement,Auge (Mensch),eye (human)
+bildelement,Bildelement,Helm,helmet
+bildelement,Bildelement,Kleidung,clothing
+bildelement,Bildelement,Hemd,shirt
+bildelement,Bildelement,Kragen,collar
+bildelement,Bildelement,Punkt,point
+bildelement,Bildelement,Kurzhaarfrisur,short hairstyle
+bildelement,Bildelement,Haltung (Mensch),posture
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Künstler,artist
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Familienporträt,family portrait
+bildelement,Bildelement,Waffe,weapon
+bildelement,Bildelement,Großmutter,grandmother
+bildelement,Bildelement,Sohn,son
+bildelement,Bildelement,Schwiegersohn,son-in-law
+bildelement,Bildelement,Enge,constriction
+bildelement,Bildelement,Inneneinrichtung,interior furnishing
+bildelement,Bildelement,Stuhllehne,back of a chair
+bildelement,Bildelement,Tischplatte,tabletop
+bildelement,Bildelement,Fenster,window
+bildelement,Bildelement,Vorhang,drapery
+bildelement,Bildelement,Dunkelheit,darkness
+bildelement,Bildelement,Geste,gesture
+bildelement,Bildelement,Handgeste,hand gesture
+bildelement,Bildelement,Mimik,facial expression
+bildelement,Bildelement,Hautfalte,skin fold
+bildelement,Bildelement,Lächeln,smile
+bildelement,Bildelement,Tränensack,tear sac
+bildelement,Bildelement,Kopfbedeckung,head covering
+bildelement,Bildelement,Oberteil,top (clothing)
+bildelement,Bildelement,Jacke,coat
+bildelement,Bildelement,Muster,pattern
+bildelement,Bildelement,Haar (Mensch),hair
+bildelement,Bildelement,Welle (Haar),wave (hair)
+bildelement,Bildelement,Jackett,jacket
+assoziation,Assoziation,Erinnerung,remembrance
+assoziation,Assoziation,Spiel,game
+assoziation,Assoziation,Bürgertum,bourgeoisie
+assoziation,Assoziation,Hölle,hell
+assoziation,Assoziation,Spielzeug,toy
+assoziation,Assoziation,Nachtstück,nocturne
+assoziation,Assoziation,Nachthimmel,night sky
+assoziation,Assoziation,Streit,quarrel
+assoziation,Assoziation,Bewegung (Körperbewegung),movement (of the body)
+assoziation,Assoziation,Weimarer Republik,Weimar Republic
+assoziation,Assoziation,Weltkrieg (1914-1918),World War I
+assoziation,Assoziation,Destabilisierung,destabilization
+assoziation,Assoziation,Nachkriegszeit,post-war period
+assoziation,Assoziation,Politik,politics
+assoziation,Assoziation,Entsetzen,horror
+assoziation,Assoziation,Gefühlswelt,emotional world
+assoziation,Assoziation,Konflikt,conflict
+assoziation,Assoziation,Verwirrung,confusion
+assoziation,Assoziation,Kindheit,childhood
+assoziation,Assoziation,Gewalt,force
+assoziation,Assoziation,Zukunft,future
+assoziation,Assoziation,Wirklichkeit,reality
+assoziation,Assoziation,Nacht,night
+assoziation,Assoziation,Abend,evening
+assoziation,Assoziation,Strenge,austerity
+assoziation,Assoziation,Wohnung,flat
+assoziation,Assoziation,Familienleben,family life
+assoziation,Assoziation,Bildzyklus,series of paintings
+assoziation,Assoziation,Berlin,Berlin
+assoziation,Assoziation,Deutschland,Germany
+assoziation,Assoziation,Gesellschaft,society
+assoziation,Assoziation,Geschichte,history
+assoziation,Assoziation,Gefahr,danger
+assoziation,Assoziation,Härte,hardness
+assoziation,Assoziation,Perspektive,perspective
+atmosphäre,Atmosphäre,Beklemmung,oppression
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+atmosphäre,Atmosphäre,Irritation,irritation
+atmosphäre,Atmosphäre,Spannung,tension
+atmosphäre,Atmosphäre,Starre,rigidity
+emotion,Emotion,beängstigend,alarming
+emotion,Emotion,nachdenklich,thoughtful
+emotion,Emotion,schockierend,shocking
+emotion,Emotion,aufwühlend,churning
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,irritierend,annoying
+
+Kategorie,Anzahl der Ergebnisse
+motiv,15
+bildelement,57
+assoziation,35
+atmosphäre,5
+emotion,6

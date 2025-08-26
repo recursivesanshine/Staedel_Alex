@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of two men, one of whom is wearing a hat and the other is wearing a robe. The man in the robe is holding a book.
+
+Output:
+Summary:
+"image shows two men, one of whom is wearing a hat and the other is wearing an robe . the man in the robe is holding a book ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+book, detailed description, drawing, hat, image, man, robe, two men
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

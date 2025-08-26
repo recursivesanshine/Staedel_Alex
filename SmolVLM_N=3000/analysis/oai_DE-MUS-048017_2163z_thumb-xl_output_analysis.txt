@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a man and a woman. The man is standing and the woman is sitting on a chair. The man is holding the woman's hand. The drawing is on a piece of paper. The drawing is signed by the artist. The drawing is dated 11/24/9.
+
+Output:
+Summary:
+"pencil drawing of a man and a woman . the man is standing and the woman is sitting on a chair . drawing is signed by the arti."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, chair, detailed description, drawing, image, man, pencil drawing, piece, woman, womans hand
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

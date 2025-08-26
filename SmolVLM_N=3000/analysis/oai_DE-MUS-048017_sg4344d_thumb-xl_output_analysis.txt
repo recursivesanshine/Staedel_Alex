@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a person holding a knife. The person is wearing a dark-colored dress and has a white scarf around their neck. The person is holding the knife in their right hand and has their left hand on the person's shoulder. The background is dark and there is no other information in the image.
+
+Output:
+Summary:
+"the image is a black and white drawing of a person holding a knife . the person is wearing a dark-colored dress and has a whi."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, darkcolored dress, detailed description, image, knife, no other information, person, persons shoulder, their left hand, their neck, their right hand, white scarf
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

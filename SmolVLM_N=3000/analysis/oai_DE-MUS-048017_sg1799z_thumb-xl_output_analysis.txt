@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a person sitting with their head in their hands. The person is sitting on a flat surface, with their legs bent at the knees and their arms wrapped around their head. The person's head is tilted down, and their eyes are closed. The person's body is muscular, and their skin is smooth. The person is wearing a short-sleeved shirt and shorts. The drawing is done in a realistic style, and the artist has used shading to create depth and texture. The background of the drawing is a light gray color, and there is no other information in the image.
+
+Output:
+Summary:
+"pencil drawing of a person sitting with their head in their hands . background of the drawing is a light gray color, and ther."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, detailed description, drawing, flat surface, image, knees, no other information, pencil drawing, person, persons body, persons head, realistic style, shortsleeved shirt, their arms, their eyes, their hands, their head, their legs, their skin
+
+**Keywords for Motive:**
+muscular
+
+**Keywords for Association:**
+None
+
+----------------------------------------

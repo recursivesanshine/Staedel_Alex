@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of two buildings. The buildings are drawn in a simple, sketchy style, with a few details. The buildings are both made of brick and have a similar design. The buildings are drawn in a light color, with the sky in a darker color. The drawing is done in a realistic style, with shading to indicate the shadows and highlights. The drawing is not very detailed, but it is clear enough to see the basic shapes of the buildings.
+
+Output:
+Summary:
+"two buildings are drawn in a simple, sketchy style, with a few details . buildings are both made of brick and have a similar."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+basic shapes, buildings, darker color, detailed description, drawing, few details, image, light color, pencil drawing, realistic style, shadows, similar design, sky, two buildings
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

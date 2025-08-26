@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a man's head and shoulders. The man is facing to the left of the viewer. He has curly hair and a wrinkled forehead. His eyes are slightly downcast and he has a thoughtful expression on his face. He is wearing a toga. The background is plain and unadorned.
+
+Output:
+Summary:
+"the image is a pencil drawing of a man's head and shoulders . the man is facing to the left. he has curly hair and a wrinkled."
+
+**Keywords for Atmosphere:**
+curly, plain, unadorned
+
+**Keywords for Emotion:**
+downcast, thoughtful
+
+**Elements of the Picture:**
+background, curly hair, detailed description, his eyes, his face, image, left, man, mans head, pencil drawing, thoughtful expression, toga, viewer, wrinkled forehead
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

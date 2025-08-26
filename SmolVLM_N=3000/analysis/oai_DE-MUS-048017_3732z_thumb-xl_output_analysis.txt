@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a circular frame with a painting inside it. The painting depicts a rural scene with a house, trees, and animals. The house is a small, one-story building with a brown roof. The trees are tall and green, and they are positioned behind the house. The animals are cows, and they are grazing in the field in front of the house. There is a person standing next to the cows. The person is wearing a hat and is holding a stick. The background of the painting is a sky with clouds. The painting is done in a realistic style, and the colors are muted and natural.
+
+Output:
+Summary:
+"the painting depicts a rural scene with a house, trees, and animals . there is a person standing next to the cows . the color."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+animals, background, brown roof, circular frame, colors, cows, detailed description, field, hat, house, image, painting, person, realistic style, rural scene, sky, stick, trees
+
+**Keywords for Motive:**
+rural
+
+**Keywords for Association:**
+None
+
+----------------------------------------

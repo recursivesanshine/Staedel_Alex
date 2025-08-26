@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of two chests. The top chest has a cross on the top and a bell on the side. The bottom chest has a cross on the top and two animals on the front.
+
+Output:
+Summary:
+"pencil drawing of two chests . the top chest has a cross on the top and a bell on the side. the bottom chest has two animals."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+bell, bottom chest, cross, detailed description, front, image, pencil drawing, side, top, top chest, two animals, two chests
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

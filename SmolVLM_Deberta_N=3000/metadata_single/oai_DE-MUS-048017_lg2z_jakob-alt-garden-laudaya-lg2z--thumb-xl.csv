@@ -1,0 +1,72 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Landschaft,landscape
+motiv,Motivgattung,Genre,genre
+motiv,Motiv,Park,park
+motiv,Motiv,Baumgruppe,copse
+motiv,Motiv,Gebäude,building
+motiv,Motiv,Mann,man
+motiv,Motiv,Tier,animal
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Rasen,lawn
+bildelement,Bildelement,Frucht,progeny
+bildelement,Bildelement,Blüte,blossom
+bildelement,Bildelement,Geste,gesture
+bildelement,Bildelement,Frisur,hairstyle
+bildelement,Bildelement,Umhang,cloak
+bildelement,Bildelement,Jackett,jacket
+bildelement,Bildelement,Pfeife,pipe
+bildelement,Bildelement,Hund,dog
+bildelement,Bildelement,Sonne,sun
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Rundbogenfenster,round-arched window
+bildelement,Bildelement,Dach,roof
+bildelement,Bildelement,Terrasse,terrace
+bildelement,Bildelement,Zaun,fence
+bildelement,Bildelement,Lichtführung,lighting design
+bildelement,Bildelement,Garten,garden
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Strauch,shrub
+bildelement,Bildelement,Obstbaum,fruit tree
+bildelement,Bildelement,Blume,flower
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Fingerzeig,pointer
+bildelement,Bildelement,Zopf,plait
+bildelement,Bildelement,Hose,trousers
+bildelement,Bildelement,Weste,vest
+bildelement,Bildelement,Hut,hat
+bildelement,Bildelement,Sommer,summer
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Haus,house
+bildelement,Bildelement,Fensterladen,shutter
+bildelement,Bildelement,Säule,column
+bildelement,Bildelement,Geländer,banister
+bildelement,Bildelement,Gras,grass
+assoziation,Assoziation,Park,park
+assoziation,Assoziation,Apfelbaum,apple tree
+assoziation,Assoziation,Botaniker,botanist
+assoziation,Assoziation,Exotismus,exoticism
+assoziation,Assoziation,Gartenkunst,horticulture
+assoziation,Assoziation,Architektur,architecture
+assoziation,Assoziation,Indigenes Volk,indigenous people
+assoziation,Assoziation,Tulpe,tulip
+assoziation,Assoziation,Reise,travel
+assoziation,Assoziation,Österreich,Austria
+assoziation,Assoziation,Kolonisation,colonisation
+assoziation,Assoziation,Landschaftsgarten,landscaped garden
+assoziation,Assoziation,Idylle,idyll
+atmosphäre,Atmosphäre,Frische,freshness
+atmosphäre,Atmosphäre,Harmonie,harmony
+atmosphäre,Atmosphäre,Leichtigkeit,ease
+atmosphäre,Atmosphäre,Ruhe,calm
+emotion,Emotion,ausgeglichen,even-tempered
+emotion,Emotion,sehnsüchtig,longing
+emotion,Emotion,freudig,joyful
+emotion,Emotion,beruhigend,"soothing, calming"
+
+Kategorie,Anzahl der Ergebnisse
+motiv,7
+bildelement,36
+assoziation,13
+atmosphäre,4
+emotion,4

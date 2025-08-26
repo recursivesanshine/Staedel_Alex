@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a ruined building. The drawing is done in a realistic style, and the artist has used shading to create depth and texture. The building is made up of large, rough-cut stones, and the walls are crumbling. There are several large arches, and the roof is missing. The building is surrounded by trees and shrubs, and there is a large tree in the foreground. The drawing is done in a realistic style, and the artist has used shading to create depth and texture.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, and the artist has used shading to create depth and texture . the building is made."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, building, detailed description, drawing, foreground, image, large roughcut stones, large tree, realistic style, roof, ruined building, several large arches, walls
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

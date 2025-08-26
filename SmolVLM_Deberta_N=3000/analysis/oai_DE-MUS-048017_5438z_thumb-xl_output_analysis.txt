@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a cloth.
+
+Output:
+Summary:
+"user:imageGive a detailed description of the image . assistant: the image is a drawing of a cloth . image: give a description."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+cloth, detailed description, drawing, image
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

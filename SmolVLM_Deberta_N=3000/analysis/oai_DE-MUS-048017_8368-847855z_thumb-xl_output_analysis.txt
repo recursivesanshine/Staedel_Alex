@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image displays two framed paintings, one above the other. The top frame features a landscape painting with a mountain range in the background. The mountains are depicted in a muted, grayish-white color palette, with a few trees and a body of water visible in the foreground. The sky above the mountains is cloudy, with shades of gray and light blue. The bottom frame contains a detailed painting of a narrow canyon or gorge, with a person standing in the foreground. The canyon walls are rugged and rocky, with a river or stream running through the middle. The person in the foreground is wearing a long dress or cloak, and is standing on a small bridge or path. The painting is done in a muted color palette, with shades of brown, gray, and white. The top frame is slightly larger than the bottom frame, and both frames are bordered by a thin white line.
+
+Output:
+Summary:
+"image displays two framed paintings, one above the other . top frame features a landscape painting with a mountain range in t."
+
+**Keywords for Atmosphere:**
+brown, cloudy, gray, grayish, light, rocky, white
+
+**Keywords for Emotion:**
+large, muted, visible
+
+**Elements of the Picture:**
+background, body, both frames, bottom frame, canyon walls, detailed description, detailed painting, few trees, foreground, image, landscape painting, long dress, middle, mountain range, mountains, narrow canyon, painting, person, river, sky, small bridge, top frame, two framed paintings
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+brown, detailed, framed, narrow, rugged, small, thin, white
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a large group of people on horses. The people are all wearing hats and are holding rifles. The horses are all standing still. In the background, there is a large white cloud.
+
+Output:
+Summary:
+"the image is a black and white drawing of a large group of people on horses . the people are all wearing hats and are holding."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, detailed description, horses, image, large group, people
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

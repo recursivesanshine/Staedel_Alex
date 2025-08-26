@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of two figures, one of which is nude. The drawing is on a white background. The figures are drawn in a sketchy style, with loose lines and no shading. The figure on the left is sitting on the ground, with their head in their hands. The figure on the right is standing, leaning against a tree. The drawing is simple and uncluttered, with no background details.
+
+Output:
+Summary:
+"pencil drawing of two figures, one of which is nude . the figures are drawn in a sketchy style, with loose lines and no shadi."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+detailed description, drawing, figure, figures, ground, image, left, loose lines, no background details, no shading, pencil drawing, right, sketchy style, their hands, their head, tree, two figures, white background
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

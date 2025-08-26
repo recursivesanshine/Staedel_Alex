@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a man's face in profile. The man has a bald head and a beard. His face is wrinkled and he has a prominent nose. The drawing is done in a realistic style and the artist has used shading to create depth and texture. The background is plain and unadorned.
+
+Output:
+Summary:
+"pencil drawing of a man's face in profile . the man has a bald head and a beard . background is plain and unadorned ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, bald head, beard, detailed description, drawing, his face, image, man, mans face, pencil drawing, prominent nose, realistic style
+
+**Keywords for Motive:**
+prominent
+
+**Keywords for Association:**
+None
+
+----------------------------------------

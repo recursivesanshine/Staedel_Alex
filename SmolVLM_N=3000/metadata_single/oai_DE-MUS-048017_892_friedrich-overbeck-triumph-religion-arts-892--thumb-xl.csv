@@ -1,0 +1,373 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Allegorie,allegory
+motiv,Motivgattung,Selbstporträt,self-portrait
+motiv,Motivgattung,Porträt,portrait
+motiv,Motivgattung,Heiligendarstellung,depiction of a saint
+motiv,Motiv,Brunnen,well
+motiv,Motiv,Künste,arts
+motiv,Motiv,Künstlerporträt,artist portrait
+motiv,Motiv,Aaron,Aaron
+motiv,Motiv,Abraham,Abraham
+motiv,Motiv,Adam,Adam
+motiv,Motiv,Agnes (Heilige),Agnes (saint)
+motiv,Motiv,Aurelius Augustinus,Aurelius Augustinus
+motiv,Motiv,Cäcilia (Heilige),Saint Cecilia
+motiv,Motiv,Fabianus,Fabian
+motiv,Motiv,Sophronius Eusebius Hieronymus,Sophronius Eusebius Hieronymus
+motiv,Motiv,Jesuskind,Christ Child
+motiv,Motiv,Johannes der Evangelist,Saint John the Evangelist
+motiv,Motiv,David (König von Israel),David (King of Israel)
+motiv,Motiv,Eva,Eve
+motiv,Motiv,Helena (Römische Kaiserin),Helen (Roman empress)
+motiv,Motiv,Isaak,Isaac
+motiv,Motiv,Josef (Patriarch),Joseph (patriarch)
+motiv,Motiv,Josua,Joshua
+motiv,Motiv,Lukas (Evangelist),Saint Luke (evangelist)
+motiv,Motiv,Maria,Mary
+motiv,Motiv,Melchisedek,Melchizedek
+motiv,Motiv,Mose,Moses
+motiv,Motiv,Noah,Noah
+motiv,Motiv,Paulus (Apostel),Paul (apostle)
+motiv,Motiv,Petrus (Apostel),Peter (apostle)
+motiv,Motiv,Salomo (König von Israel),Solomon (King of Israel)
+motiv,Motiv,Sara,Sarah
+motiv,Motiv,Sebastian (Heiliger),Saint Sebastian
+motiv,Motiv,Stephanus (Heiliger),Saint Stephen
+motiv,Motiv,Thomas von Aquin (Heiliger),Saint Thomas Aquinas
+motiv,Motiv,Dante Alighieri,Dante Alighieri
+motiv,Motiv,Fra Angelico,Fra Angelico
+motiv,Motiv,Fra Bartolommeo,Fra Bartolommeo
+motiv,Motiv,Giovanni Bellini,Giovanni Bellini
+motiv,Motiv,Giotto di Bondone,Giotto di Bondone
+motiv,Motiv,Donato Bramante,Donato Bramante
+motiv,Motiv,Filippo Brunelleschi,Filippo Brunelleschi
+motiv,Motiv,Michelangelo Buonarroti,Michelangelo Buonarroti
+motiv,Motiv,Vittore Carpaccio,Vittore Carpaccio
+motiv,Motiv,Andrea di Cione,Andrea di Cione
+motiv,Motiv,Peter von Cornelius,Peter von Cornelius
+motiv,Motiv,Correggio,Correggio
+motiv,Motiv,Albrecht Dürer,Albrecht Dürer
+motiv,Motiv,Jan van Eyck,Jan van Eyck
+motiv,Motiv,Hubert van Eyck,Hubert van Eyck
+motiv,Motiv,Margaret van Eyck,Margaret van Eyck
+motiv,Motiv,Francesco Francia,Francesco Francia
+motiv,Motiv,Lorenzo Ghiberti,Lorenzo Ghiberti
+motiv,Motiv,Domenico Ghirlandajo,Domenico Ghirlandaio
+motiv,Motiv,Benozzo Gozzoli,Benozzo Gozzoli
+motiv,Motiv,Hans Holbein d. J.,Hans Holbein the Younger
+motiv,Motiv,Lucas van Leyden,Lucas van Leyden
+motiv,Motiv,Stephan Lochner,Stephan Lochner
+motiv,Motiv,Andrea Mantegna,Andrea Mantegna
+motiv,Motiv,Simone Martini,Simone Martini
+motiv,Motiv,Masaccio,Masaccio
+motiv,Motiv,Hans Memling,Hans Memling
+motiv,Motiv,Friedrich Overbeck,Friedrich Overbeck
+motiv,Motiv,Pietro Perugino,Pietro Perugino
+motiv,Motiv,Anton Pilgram,Anton Pilgram
+motiv,Motiv,Nicola Pisano,Nicola Pisano
+motiv,Motiv,Giovanni Antonio da Pordenone,Giovanni Antonio da Pordenone
+motiv,Motiv,Raffael,Raphael
+motiv,Motiv,Marcantonio Raimondi,Marcantonio Raimondi
+motiv,Motiv,Luca della Robbia,Luca della Robbia
+motiv,Motiv,Martin Schongauer,Martin Schongauer
+motiv,Motiv,Jan van Scorel,Jan van Scorel
+motiv,Motiv,Luca Signorelli,Luca Signorelli
+motiv,Motiv,Erwin von Steinbach,Erwin von Steinbach
+motiv,Motiv,Tizian,Titian
+motiv,Motiv,Philipp Veit,Philipp Veit
+motiv,Motiv,Leonardo da Vinci,Leonardo da Vinci
+motiv,Motiv,Peter Vischer d. J.,Peter Vischer the Younger
+motiv,Motiv,Frau,woman
+motiv,Motiv,Kind,child
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+bildelement,Bildelement,Hügellandschaft,hilly landscape
+bildelement,Bildelement,Gebirge,mountain range
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Horizont,horizon
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Landschaft,landscape
+bildelement,Bildelement,Wiese,meadow
+bildelement,Bildelement,Hügel,hill
+bildelement,Bildelement,Berg,mountain
+bildelement,Bildelement,Schnee,snow
+bildelement,Bildelement,Fels,rock
+bildelement,Bildelement,Ferne,far distance
+bildelement,Bildelement,Gewässer,body of water
+bildelement,Bildelement,Küstenlandschaft,coastal landscape
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Turm,tower
+bildelement,Bildelement,Burg,castle
+bildelement,Bildelement,Ruine,ruin
+bildelement,Bildelement,Vordergrund,foreground
+bildelement,Bildelement,Mittelgrund,middle ground
+bildelement,Bildelement,Hintergrund,background
+bildelement,Bildelement,Kirche (Gebäude),church
+bildelement,Bildelement,Dom,duomo
+bildelement,Bildelement,Treppe,stair
+bildelement,Bildelement,Stufe,stair
+bildelement,Bildelement,Spitzbogen,pointed arch
+bildelement,Bildelement,Strebewerk,buttress
+bildelement,Bildelement,Kreuzblume (Architektur),finial
+bildelement,Bildelement,Portal,portal
+bildelement,Bildelement,Maßwerk,tracery
+bildelement,Bildelement,Terrasse,terrace
+bildelement,Bildelement,Brunnen,well
+bildelement,Bildelement,Wasserbecken,water basin
+bildelement,Bildelement,Springbrunnen,fountain
+bildelement,Bildelement,Fries,frieze
+bildelement,Bildelement,Wappen,coat of arms
+bildelement,Bildelement,Putto,putto
+bildelement,Bildelement,Wasserstrahl,water jet
+bildelement,Bildelement,Kreuz,cross
+bildelement,Bildelement,Ornament,ornament
+bildelement,Bildelement,Wasser,water
+bildelement,Bildelement,Spiegelung,mirroring
+bildelement,Bildelement,Magnificat,Magnificat
+bildelement,Bildelement,Mönch,monk
+bildelement,Bildelement,Gespräch,conversation
+bildelement,Bildelement,Umarmung,embrace
+bildelement,Bildelement,Körperkontakt,physical contact
+bildelement,Bildelement,Kommunikation,communication
+bildelement,Bildelement,Heilige,saint
+bildelement,Bildelement,Heiliger,saint
+bildelement,Bildelement,Apostel,apostle
+bildelement,Bildelement,Geste,gesture
+bildelement,Bildelement,Fingerzeig,pointer
+bildelement,Bildelement,Handgeste,hand gesture
+bildelement,Bildelement,Segensgestus,sign of blessing
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Mandorla,mandorla
+bildelement,Bildelement,Mimik,facial expression
+bildelement,Bildelement,Blickkontakt,eye contact
+bildelement,Bildelement,Blickführung,guiding of one's gaze
+bildelement,Bildelement,Dialog,dialogue
+bildelement,Bildelement,Rückenfigur,figure seen from the back
+bildelement,Bildelement,Nacktheit,nudity
+bildelement,Bildelement,Barfüßigkeit,barefootedness
+bildelement,Bildelement,Cherubim,cherubim
+bildelement,Bildelement,Architekturmodell,architect's model
+bildelement,Bildelement,König,king
+bildelement,Bildelement,Locke,lock
+bildelement,Bildelement,Lichtstrahl,ray of light
+bildelement,Bildelement,Händedruck,handshake
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Kniender,kneeling man
+bildelement,Bildelement,Stehende,standing woman (standing people)
+bildelement,Bildelement,Sitzende,seated woman
+bildelement,Bildelement,Säulentrommel,column drum
+bildelement,Bildelement,Kannelur,fluting
+bildelement,Bildelement,Korinthisches Kapitell,Corinthian capital
+bildelement,Bildelement,Statue,statue
+bildelement,Bildelement,Skulptur,sculpture
+bildelement,Bildelement,Torso,torso
+bildelement,Bildelement,Relief,relief
+bildelement,Bildelement,Sarkophag,sarcophagus
+bildelement,Bildelement,Notenblatt,sheet of music
+bildelement,Bildelement,Zeichnung,drawing
+bildelement,Bildelement,Architekturzeichnung,architectural drawing
+bildelement,Bildelement,Bauzeichnung,construction drawing
+bildelement,Bildelement,Entwurf (Plan),draft (plan)
+bildelement,Bildelement,Grundriss,ground plan
+bildelement,Bildelement,Aufriss,elevation
+bildelement,Bildelement,Schriftrolle,scroll
+bildelement,Bildelement,Schriftband,ribbon
+bildelement,Bildelement,Gemälde,painting (artwork)
+bildelement,Bildelement,Pinsel,brush
+bildelement,Bildelement,Künstlerporträt,artist portrait
+bildelement,Bildelement,Bild-im-Bild,picture-in-picture
+bildelement,Bildelement,Schlüssel,key
+bildelement,Bildelement,Palmzweig,palm frond
+bildelement,Bildelement,Stab,staff
+bildelement,Bildelement,Hammer,hammer
+bildelement,Bildelement,Buch,book
+bildelement,Bildelement,Blumenkranz,floral wreath
+bildelement,Bildelement,Schwert,sword
+bildelement,Bildelement,Pfeil (Waffe),arrow
+bildelement,Bildelement,Holzkreuz,wooden cross
+bildelement,Bildelement,Schreibfeder,pen
+bildelement,Bildelement,Papier,paper
+bildelement,Bildelement,Buchstabe,letter (typography)
+bildelement,Bildelement,Schriftzeichen,"letter, character"
+bildelement,Bildelement,Musikinstrument,musical instrument
+bildelement,Bildelement,Psalterium,psaltery
+bildelement,Bildelement,Zepter,sceptre
+bildelement,Bildelement,Modell (Technik),model (technique)
+bildelement,Bildelement,Ehernes Meer,Brazen Sea
+bildelement,Bildelement,Bronzeguss,bonze casting
+bildelement,Bildelement,Bundeslade,Ark of the Covenant
+bildelement,Bildelement,Getreide,grain
+bildelement,Bildelement,Garbe,sheaf
+bildelement,Bildelement,Kelch (Gefäß),goblet (vessel)
+bildelement,Bildelement,Messer,knife
+bildelement,Bildelement,Krone,crown
+bildelement,Bildelement,Helm,helmet
+bildelement,Bildelement,Tiara,tiara
+bildelement,Bildelement,Rüstung,suit of armour
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Mantel,"coat, cloak"
+bildelement,Bildelement,Umhang,cloak
+bildelement,Bildelement,Tunika,tunic
+bildelement,Bildelement,Schleier,veil
+bildelement,Bildelement,Brosche,brooch
+bildelement,Bildelement,Gürtel,belt
+bildelement,Bildelement,Gürteltuch,waist scarf
+bildelement,Bildelement,Brokat,brocade
+bildelement,Bildelement,Goldbrokat,gold brocade
+bildelement,Bildelement,Plissee,plissé
+bildelement,Bildelement,Handschuh,glove
+bildelement,Bildelement,Kopfbedeckung,head covering
+bildelement,Bildelement,Goldkette,gold chain
+bildelement,Bildelement,Borte,edging
+bildelement,Bildelement,Goldstickerei,gold embroidery
+bildelement,Bildelement,Edelstein,gem
+bildelement,Bildelement,Kleid,dress
+bildelement,Bildelement,Faltenwurf,drape
+bildelement,Bildelement,Dalmatika,dalmatic
+bildelement,Bildelement,Mitra,mitre
+bildelement,Bildelement,Judenhut,Jewish hat
+bildelement,Bildelement,Lendentuch,waistcloth
+bildelement,Bildelement,Ornat,regalia
+bildelement,Bildelement,Wams,doublet
+bildelement,Bildelement,Pelzkragen,fur collar
+bildelement,Bildelement,Kutte,frock
+bildelement,Bildelement,Kopftuch,headscarf
+bildelement,Bildelement,Hut,hat
+bildelement,Bildelement,Barett,beret
+bildelement,Bildelement,Turban,turban
+bildelement,Bildelement,Pelzmütze,fur cap
+bildelement,Bildelement,Lorbeerkranz,laurel wreath
+bildelement,Bildelement,Vollbart,full beard
+bildelement,Bildelement,Stirnglatze,receding hairline
+bildelement,Bildelement,Tonsur,tonsure
+bildelement,Bildelement,Horn (Tier),horn
+bildelement,Bildelement,Strahl,ray
+bildelement,Bildelement,Stier,bull
+bildelement,Bildelement,Adler,eagle
+bildelement,Bildelement,Taube,dove
+bildelement,Bildelement,Lamm,lamb
+bildelement,Bildelement,Engel,angel
+bildelement,Bildelement,Dominikaner,Dominican (male)
+bildelement,Bildelement,Kartäuser,Carthusian
+bildelement,Bildelement,Zisterzienser,Cistercian
+bildelement,Bildelement,Franziskaner,Franciscan
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Kleinkind,toddler
+bildelement,Bildelement,Papst,pope
+bildelement,Bildelement,Kaiser,emperor
+bildelement,Bildelement,Bischof,bishop
+bildelement,Bildelement,Künstler,artist
+bildelement,Bildelement,Maler,painter
+bildelement,Bildelement,Architekt,architect (male)
+bildelement,Bildelement,Bildhauer,sculptor (male)
+bildelement,Bildelement,Kupferstecher,copperplate engraver
+bildelement,Bildelement,Baumeister,master builder
+bildelement,Bildelement,Märtyrer,martyr (male)
+assoziation,Assoziation,Straßburger Münster,Strasbourg Cathedral
+assoziation,Assoziation,Gotik,Gothic style
+assoziation,Assoziation,Mythologie,mythology
+assoziation,Assoziation,Auferstehung Christi,resurrection of Christ
+assoziation,Assoziation,Menschwerdung Gottes,incarnation of God
+assoziation,Assoziation,Macht,power
+assoziation,Assoziation,Staat,state
+assoziation,Assoziation,Christliche Kirche,Christian church
+assoziation,Assoziation,Reformation,Reformation
+assoziation,Assoziation,Frömmigkeit,piety
+assoziation,Assoziation,Versammlung,assembly
+assoziation,Assoziation,Kunstunterricht,art instruction
+assoziation,Assoziation,Kunstvermittlung,art agency
+assoziation,Assoziation,Schule,school
+assoziation,Assoziation,Lehrer,teacher (male)
+assoziation,Assoziation,Schüler,pupil (male)
+assoziation,Assoziation,Schülerin,pupil (female)
+assoziation,Assoziation,Akademie,academy
+assoziation,Assoziation,Unterricht,lesson
+assoziation,Assoziation,Expressivität (Kunst),expressiveness
+assoziation,Assoziation,Handwerk,craft
+assoziation,Assoziation,Ausbildung,"training, education"
+assoziation,Assoziation,Nazarener,Nazarene
+assoziation,Assoziation,Himmel (Religion),heaven
+assoziation,Assoziation,Sphäre,sphere
+assoziation,Assoziation,Vision,vision
+assoziation,Assoziation,Idee,idea
+assoziation,Assoziation,Muttergottes,"Mother of God, Virgin Mother"
+assoziation,Assoziation,Mandorla,mandorla
+assoziation,Assoziation,Personifikation,personification
+assoziation,Assoziation,Christentum,Christianity
+assoziation,Assoziation,Judentum,Jewry
+assoziation,Assoziation,Altes Testament,Old Testament
+assoziation,Assoziation,Neues Testament,New Testament
+assoziation,Assoziation,Patriarch,patriarch
+assoziation,Assoziation,Kirchenvater,Church Father
+assoziation,Assoziation,Wurzel Jesse,Tree of Jesse
+assoziation,Assoziation,Geneologische Tafel,genealogical chart
+assoziation,Assoziation,Religionsstifter,founder of a religion
+assoziation,Assoziation,Evangelist,evangelist
+assoziation,Assoziation,Evangelistensymbol,evangelist's symbol
+assoziation,Assoziation,Symmetrie,symmetry
+assoziation,Assoziation,Komposition,composition
+assoziation,Assoziation,Kunstgeschichte,art history
+assoziation,Assoziation,Kunstgattung,art form
+assoziation,Assoziation,Musik,music
+assoziation,Assoziation,Geometrie,geometry
+assoziation,Assoziation,Plastik,plastic art
+assoziation,Assoziation,Malerei,art of painting
+assoziation,Assoziation,Architektur,architecture
+assoziation,Assoziation,Kupferstich,copperplate engraving
+assoziation,Assoziation,Druckgrafik,art print
+assoziation,Assoziation,Zeichnung,drawing
+assoziation,Assoziation,Buchmalerei,book illumination
+assoziation,Assoziation,Poesie,poetry
+assoziation,Assoziation,Literatur,literature
+assoziation,Assoziation,Philosophie,philosophy
+assoziation,Assoziation,Christliche Kunst,Christian art
+assoziation,Assoziation,Symbol,symbol
+assoziation,Assoziation,Symbolik,imagery
+assoziation,Assoziation,Meister,master
+assoziation,Assoziation,Religiösität,religiosity
+assoziation,Assoziation,Gottesdienst,worship service
+assoziation,Assoziation,Auftragsarbeit,commissioned work
+assoziation,Assoziation,Hauptwerk,major work
+assoziation,Assoziation,Frankfurt am Main,Frankfurt am Main
+assoziation,Assoziation,Monumentalität,monumentality
+assoziation,Assoziation,Hierarchie,hierarchy
+assoziation,Assoziation,Jerusalem,Jerusalem
+assoziation,Assoziation,Himmlisches Jerusalem,Heavenly Jerusalem
+assoziation,Assoziation,Italien,Italy
+assoziation,Assoziation,Deutschland,Germany
+assoziation,Assoziation,Niederlande,Netherlands
+assoziation,Assoziation,Mittelmeer,Mediterranean Sea
+assoziation,Assoziation,Toskana,Tuscany
+assoziation,Assoziation,Antike,antiquity
+assoziation,Assoziation,Mittelalter,medieval
+assoziation,Assoziation,Romantik,romanticism
+assoziation,Assoziation,Renaissance,Renaissance
+assoziation,Assoziation,Antikenrezeption,appreciation of antiquity
+assoziation,Assoziation,Zitat,quotation
+assoziation,Assoziation,Verfallsprozess,process of decay
+assoziation,Assoziation,Ehre,honour
+assoziation,Assoziation,Erscheinung,apparition
+assoziation,Assoziation,Ideal,ideal
+atmosphäre,Atmosphäre,Erhabenheit,grandeur
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+atmosphäre,Atmosphäre,Harmonie,harmony
+atmosphäre,Atmosphäre,Kontemplation,contemplation
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Traum,dream
+atmosphäre,Atmosphäre,Pracht,magnificence
+emotion,Emotion,neugierig,curious
+emotion,Emotion,begeisternd,exciting
+emotion,Emotion,freudig,joyful
+emotion,Emotion,irritierend,annoying
+emotion,Emotion,andächtig,devout
+
+Kategorie,Anzahl der Ergebnisse
+motiv,82
+bildelement,186
+assoziation,85
+atmosphäre,7
+emotion,5

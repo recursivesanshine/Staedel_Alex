@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a cow, which is a large mammal with a distinctive udders and a long tail. The cow is standing on a grassy field, and it is facing the viewer. The drawing is done in a realistic style, and the artist has used shading to create depth and texture. The cow's body is mostly brown, with some white patches on its face and legs. The cow's head is turned slightly to the right, and it has a large, curved horn on its forehead. The cow's ears are long and pointed, and its tail is curved upwards. The grass on the field is depicted with short, green blades. The background is a light brown color, and it is not clear what is beyond the field. The drawing is done in a medium that resembles watercolor or ink, and it is not signed or dated.
+
+Output:
+Summary:
+"the cow is standing on a grassy field, and it is facing the viewer . the drawing is done in a medium that resembles watercolo."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, cow, cows body, cows ears, cows head, detailed description, distinctive udders, drawing, field, grass, grassy field, image, its face, its forehead, its tail, long tail, medium, realistic style, right, short green blades, some white patches, viewer
+
+**Keywords for Motive:**
+mammal
+
+**Keywords for Association:**
+None
+
+----------------------------------------

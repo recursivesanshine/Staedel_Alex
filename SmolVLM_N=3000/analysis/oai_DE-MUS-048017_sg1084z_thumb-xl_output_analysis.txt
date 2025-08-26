@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a room. The room is large and has a high ceiling. There are several people in the room. The people are all wearing clothes that are typical of the 19th century. There are several machines in the room. The machines are all used for weaving. There is a large window in the room. The window is open and there is a view of the outside.
+
+Output:
+Summary:
+"pencil drawing of a room . the room is large and has a high ceiling . several people are wearing clothes that are typical of."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+19th century, detailed description, high ceiling, image, large window, machines, outside, pencil drawing, people, room, several machines, several people, view, window
+
+**Keywords for Motive:**
+typical
+
+**Keywords for Association:**
+None
+
+----------------------------------------

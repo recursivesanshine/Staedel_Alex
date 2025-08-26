@@ -1,0 +1,73 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Mythologische Darstellung,mythological representation
+motiv,Motivgattung,Historie,historical narration
+motiv,Motiv,Pompeji,Pompeii
+motiv,Motiv,Domus Vettiorum (Pompeji),Domus Vettiorum (Pompeii)
+motiv,Motiv,Jupiter,Jupiter
+motiv,Motiv,Mann,man
+motiv,Motiv,Region 6 (Pompeji),Region 6 (Pompeii)
+bildelement,Bildelement,Fresko,fresco
+bildelement,Bildelement,Wand,wall
+bildelement,Bildelement,Wandmalerei,mural painting
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Pompeji,Pompeii
+bildelement,Bildelement,Region 6 (Pompeji),Region 6 (Pompeii)
+bildelement,Bildelement,Italien,Italy
+bildelement,Bildelement,Thron,throne
+bildelement,Bildelement,Fußbank,footstool
+bildelement,Bildelement,Zepter,sceptre
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Physiognomie,physiognomy
+bildelement,Bildelement,Pose,pose
+bildelement,Bildelement,Muskulosität,muscularity
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Ornament,ornament
+bildelement,Bildelement,Pflanzenornament,floral ornament
+bildelement,Bildelement,Volute,volute
+bildelement,Bildelement,Akanthusblatt,acanthus leaf
+bildelement,Bildelement,Sandale,sandal
+bildelement,Bildelement,Faltenwurf,drape
+bildelement,Bildelement,Locke,lock
+bildelement,Bildelement,Flügel (Mythologie),wing (mythology)
+bildelement,Bildelement,Mischwesen,hybrid
+bildelement,Bildelement,Fries,frieze
+bildelement,Bildelement,Dreiviertelprofil,three-quarter profile
+bildelement,Bildelement,Ganzfigur,full figure
+bildelement,Bildelement,Blick (Mensch),"look, gaze"
+bildelement,Bildelement,Geste,gesture
+bildelement,Bildelement,Gott,god
+bildelement,Bildelement,Mythologie,mythology
+assoziation,Assoziation,Dokumentation,documentation
+assoziation,Assoziation,Gebäude,building
+assoziation,Assoziation,Repräsentation,social image
+assoziation,Assoziation,Macht,power
+assoziation,Assoziation,Haus,house
+assoziation,Assoziation,Antike,antiquity
+assoziation,Assoziation,Naturkatastrophe,natural disaster
+assoziation,Assoziation,Vesuv,Mount Vesuvius
+assoziation,Assoziation,Vulkanausbruch,volcanic eruption
+assoziation,Assoziation,Weltkulturerbe,world cultural heritage
+assoziation,Assoziation,Welterbe,world heritage
+assoziation,Assoziation,Ausgrabung,excavation
+assoziation,Assoziation,Archäologie,archaeology
+assoziation,Assoziation,Rekonstruktion,reconstruction
+assoziation,Assoziation,Ausgrabungsstätte,excavation site
+assoziation,Assoziation,Villa,villa
+assoziation,Assoziation,Gesellschaft,society
+assoziation,Assoziation,Zerstörung,demolition
+assoziation,Assoziation,Vergänglichkeit,transience
+assoziation,Assoziation,Geschichte,history
+assoziation,Assoziation,Kultur,culture
+atmosphäre,Atmosphäre,Ehrfurcht,reverence
+atmosphäre,Atmosphäre,Erhabenheit,grandeur
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+emotion,Emotion,ausgeglichen,even-tempered
+emotion,Emotion,nachdenklich,thoughtful
+emotion,Emotion,ernsthaft,earnestly
+
+Kategorie,Anzahl der Ergebnisse
+motiv,7
+bildelement,31
+assoziation,21
+atmosphäre,3
+emotion,3

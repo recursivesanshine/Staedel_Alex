@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a house. The house is located in the center of the image. The house has a peaked roof and a chimney. The house is surrounded by trees. The trees are located on the left side of the image. The trees are tall and have a lot of leaves. The ground is covered with grass. The grass is green. The sky is cloudy. The clouds are white.
+
+Output:
+Summary:
+"the image is a pencil drawing of a house. The house has a peaked roof and a chimney. the house is surrounded by trees. the tr."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+peaked
+
+**Elements of the Picture:**
+center, chimney, clouds, detailed description, grass, ground, house, image, left side, lot, peaked roof, pencil drawing, sky, trees
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

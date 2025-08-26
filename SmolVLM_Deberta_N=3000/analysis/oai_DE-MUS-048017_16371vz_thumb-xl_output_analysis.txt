@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a person and cows in a field. The drawing is done in pencil and is on a piece of paper. The person is standing in the field and is looking at the cows. The cows are grazing in the field. The drawing is done in a realistic style and the artist has used shading to create depth and texture. The drawing is not signed or dated.
+
+Output:
+Summary:
+"the image is a drawing of a person and cows in a field . the drawing is done in pencil and is on a piece of paper ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, cows, detailed description, drawing, field, image, person, piece, realistic style
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic
+
+----------------------------------------

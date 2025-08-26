@@ -1,0 +1,76 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Altarbild,altarpiece
+motiv,Motivgattung,Heiligendarstellung,depiction of a saint
+motiv,Motivgattung,Biblische Darstellung,Biblical portrayal
+motiv,Motivgattung,Historie,historical narration
+motiv,Motiv,Verkündigung,annunciation
+motiv,Motiv,Antonius Abbas,Anthony the Great
+motiv,Motiv,Lucia von Syrakus,Saint Lucy
+motiv,Motiv,Gabriel (Erzengel),Gabriel
+motiv,Motiv,Engel,angel
+motiv,Motiv,Frau,woman
+motiv,Motiv,Mann,man
+bildelement,Bildelement,Goldgrund,gold background
+bildelement,Bildelement,Rahmung,framing
+bildelement,Bildelement,Punzierung,hallmark
+bildelement,Bildelement,Giebel,gable
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Kniender,kneeling man
+bildelement,Bildelement,Engel,angel
+bildelement,Bildelement,Flügel (Engel),wing (angel)
+bildelement,Bildelement,Heiligenschein,halo
+bildelement,Bildelement,Greis,old man
+bildelement,Bildelement,Mantel,"coat, cloak"
+bildelement,Bildelement,Umhang,cloak
+bildelement,Bildelement,Buch,book
+bildelement,Bildelement,Stab,staff
+bildelement,Bildelement,Vollbart,full beard
+bildelement,Bildelement,Kahlköpfigkeit,baldness
+bildelement,Bildelement,Heiliger,saint
+bildelement,Bildelement,Heilige,saint
+bildelement,Bildelement,Flamme,flame
+bildelement,Bildelement,Fackel,torch (fire)
+bildelement,Bildelement,Gehstock,cane
+bildelement,Bildelement,Antoniuskreuz,St Anthony's cross
+bildelement,Bildelement,T-Kreuz,Tau cross
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Stehende,standing woman (standing people)
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Locke,lock
+bildelement,Bildelement,Blickführung,guiding of one's gaze
+bildelement,Bildelement,Mimik,facial expression
+bildelement,Bildelement,Faltenwurf,drape
+bildelement,Bildelement,Neues Testament,New Testament
+assoziation,Assoziation,Märtyrer,martyr (male)
+assoziation,Assoziation,Märtyrerin,martyr (female)
+assoziation,Assoziation,Privatandacht,private devotions
+assoziation,Assoziation,Frömmigkeit,piety
+assoziation,Assoziation,Schutzpatronin,patron saint (female)
+assoziation,Assoziation,Jungfrau,virgin
+assoziation,Assoziation,Mönch,monk
+assoziation,Assoziation,Gelehrter,scholar (male)
+assoziation,Assoziation,Verkündigung,annunciation
+assoziation,Assoziation,Verkündigung Mariens,Annunciation to the Virgin Mary
+assoziation,Assoziation,Maria Annunziata,Maria Annunziata
+assoziation,Assoziation,Siena,Siena
+assoziation,Assoziation,Öllampe,oil lamp
+assoziation,Assoziation,Triptychon,triptych
+atmosphäre,Atmosphäre,Schwere,heaviness
+atmosphäre,Atmosphäre,Kontemplation,contemplation
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+atmosphäre,Atmosphäre,Erhabenheit,grandeur
+atmosphäre,Atmosphäre,Nachdenklichkeit,thoughtfulness
+atmosphäre,Atmosphäre,Hoffnung,hope
+emotion,Emotion,andächtig,devout
+emotion,Emotion,nachdenklich,thoughtful
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,sehnsüchtig,longing
+emotion,Emotion,beruhigend,"soothing, calming"
+
+Kategorie,Anzahl der Ergebnisse
+motiv,11
+bildelement,32
+assoziation,14
+atmosphäre,6
+emotion,5

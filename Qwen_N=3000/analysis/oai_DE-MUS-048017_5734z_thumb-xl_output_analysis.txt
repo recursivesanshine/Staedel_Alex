@@ -1,0 +1,50 @@
+Input:
+system
+You are a helpful assistant.
+user
+Give a detailed description of the image.
+assistant
+The image depicts an interior view of a historic church or cathedral, showcasing ornate funerary monuments and architectural details characteristic of Gothic or Renaissance styles. Here is a detailed description:
+
+### **Foreground:**
+- **Central Monument:** The most prominent feature in the foreground is a large, intricately carved tomb or memorial structure. It appears to be made of stone and features multiple levels.
+  - **Base:** The base is rectangular and adorned with decorative carvings, possibly depicting scenes or heraldic symbols.
+  - **Middle Level:** This section includes columns supporting an upper platform. The columns are fluted and decorated with ornamental motifs. Between the columns, there are draped fabric-like carvings, adding a sense of depth and texture.
+  - **Upper Level:** Atop the columns sits a smaller structure with statues or figures. These figures appear to be seated or standing, possibly representing saints, nobles, or religious leaders. The uppermost part of this structure has additional sculptural elements, including what looks like a cross or other symbolic imagery.
+  - **Surrounding Figures:** Small sculpted figures are positioned on the sides of the monument, likely representing angels, saints, or other religious or historical figures.
+
+### **Left Side:**
+- **Monument:** To the left of the central monument is another elaborate tomb or memorial.
+  - **Design:** This structure is also made of stone and features a combination of relief carvings and sculpted figures.
+  - **Details:** 
+    - The top portion includes a shield or coat of arms, suggesting it commemorates a noble or important individual.
+    - Below the shield, there are sculpted figures, including a bust or effigy that may represent the deceased person.
+    - Additional carvings depict scenes or symbolic elements, such as religious narratives or allegorical figures.
+  - **Architectural Elements:** The monument is framed by decorative moldings and Gothic-style pinnacles at the corners, enhancing its verticality and grandeur.
+
+### **Right Side:**
+- **Additional Monument:** On the right side, partially visible, is another tomb or memorial structure.
+  - **Style:** Similar to the others, it features intricate carvings and statues.
+  - **Figures:** There are sculpted figures, including one that appears to be a standing figure, possibly a saint or a religious leader.
+  - **Background:** The background includes more architectural details, such as stained glass windows and
+
+Output:
+Summary:
+"image depicts an interior view of a historic church or cathedral, showcasing ornate funerary monuments and architectural deta."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+additional carvings, additional monument, additional sculptural elements, allegorical figures, another elaborate tomb, architectural details, background, base, bust, central monument, columns, combination, corners, cross, deceased person, decorative carvings, decorative moldings, detailed description, draped fabriclike carvings, foreground, gothicstyle pinnacles, helpful assistant, heraldic symbols, historic church, image, interior view, intricate carvings, its verticality, left, left side, middle level, monument, more architectural details, multiple levels, ornamental motifs, other symbolic imagery, others, possibly a saint, relief carvings, religious leader, religious leaders, religious narratives, right side, sculpted figures, sense, shield, sides, small sculpted figures, smaller structure, stained glass windows, standing figure, surrounding figures, symbolic elements, these figures, this section, this structure, top portion, upper level, upper platform, uppermost part
+
+**Keywords for Motive:**
+funerary, heraldic, historic, important, intricate, noble, prominent, religious, symbolic
+
+**Keywords for Association:**
+None
+
+----------------------------------------

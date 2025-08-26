@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a person riding a horse. The person is wearing a helmet and is holding a spear. The horse is standing on a grassy field. In the background, there are trees and a fence.
+
+Output:
+Summary:
+"the image is a pencil drawing of a person riding a horse . the person is wearing a helmet and is holding a spear ."
+
+**Keywords for Atmosphere:**
+grassy
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, detailed description, fence, grassy field, helmet, horse, image, pencil drawing, person, spear
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

@@ -1,0 +1,36 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a scene from a play. The drawing is in a classical style, with a focus on the characters and their interactions. The drawing is set in a grand hall, with a large chandelier hanging from the ceiling. The chandelier is ornate, with several candles and a decorative design. The walls of the hall are paneled, with a large window in the background. The floor is covered with a patterned carpet.
+
+In the foreground of the drawing, there are several people. On the left side, there is a man sitting on a bench, playing a violin. He is wearing a long coat and a hat. In front of him, there is a woman in a long dress, holding a book. She is looking at the man playing the violin. Behind her, there is a man in a long coat, holding a glass of wine. He is looking at the woman.
+
+In the middle of the drawing, there is a man in a long coat, holding a cane. He is looking at the woman in the dress. Behind him, there is a man in a long coat, holding a book. He is looking at the man in the cane.
+
+On the right side of the drawing, there is a man in a long coat, holding a glass of wine. He is looking at the man in the cane. Behind him, there is a man in a long coat, holding a book. He is looking at the man in the glass of wine.
+
+In the background of the drawing, there is a woman in a long dress, standing in front of a large window. She is looking at the man in the cane. Behind her, there is a man in a long coat, holding a book. He is looking at the woman.
+
+In the foreground of the drawing, there is a dog running towards the viewer. The dog is small and has a long tail. It is running with its tongue out.
+
+The drawing is very detailed, with a focus on the expressions and interactions of the characters. The people are all wearing formal clothing, and the setting is a grand hall. The drawing is done in a classical style, with a focus on the details of the characters and their interactions.
+
+Output:
+Summary:
+"the drawing is in a classical style, with a focus on the characters and their interactions . in the foreground of the drawing."
+
+**Keywords for Atmosphere:**
+grand, white
+
+**Keywords for Emotion:**
+large, right
+
+**Elements of the Picture:**
+background, bench, book, cane, ceiling, chandelier, characters, classical style, decorative design, detailed description, details, dog, drawing, dress, expressions, floor, focus, foreground, formal clothing, glass, grand hall, hall, hat, image, its tongue, large chandelier, large window, left side, long coat, long dress, long tail, man, middle, patterned carpet, people, play, right side, scene, setting, several candles, several people, their interactions, viewer, violin, walls, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, classical, decorative, detailed, formal, left, ornate, small, white
+
+----------------------------------------

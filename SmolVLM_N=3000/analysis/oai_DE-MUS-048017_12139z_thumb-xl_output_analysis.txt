@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a framed painting of a plant with white flowers. The painting is signed by Berti and dated 14 July 1882. The frame is made of wood and is painted in a light brown color. The painting is mounted on a white background. The plant is depicted in a naturalistic style, with its roots exposed and its leaves spread out. The flowers are small and delicate, and they are painted in a light green color. The painting is done in a realistic style, and the artist has used a variety of techniques to create a sense of depth and texture. The painting is a beautiful and serene work of art, and it is a valuable addition to any collection.
+
+Output:
+Summary:
+"the painting is signed by Berti and dated 14 July 1882 . the plant is depicted in a naturalistic style, with its roots expose."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+any collection, artist, detailed description, flowers, frame, framed painting, image, its leaves, its roots, naturalistic style, painting, plant, realistic style, sense, valuable addition, variety, white background, white flowers
+
+**Keywords for Motive:**
+framed, valuable
+
+**Keywords for Association:**
+None
+
+----------------------------------------

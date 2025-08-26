@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman in various poses. The woman is depicted in different positions, including lying down, sitting, and standing. She is wearing a headscarf and a long dress. The drawing is done in a realistic style, with attention to detail in the woman's facial expression and body language. The background is plain, with no other objects or scenery. The drawing is signed by the artist, "M.S."
+
+Output:
+Summary:
+"the image is a pencil drawing of a woman in various poses . she is depicted in different positions, including lying down, sit."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+facial
+
+**Elements of the Picture:**
+artist, background, body language, detailed description, different positions, drawing, headscarf, image, long dress, no other objects, pencil drawing, realistic style, various poses, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

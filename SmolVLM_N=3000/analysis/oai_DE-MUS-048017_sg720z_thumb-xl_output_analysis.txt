@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a scene from a comic book or graphic novel. The image is drawn in a sketchy style, with a focus on the characters and their interactions. The central figure is a man wearing a hat, who is holding hands with another man. The man in the hat is wearing a long coat and has a serious expression on his face. The man he is holding hands with is wearing a shorter coat and has a more relaxed expression. They are walking through a forest, with trees and bushes in the background. The man in the hat is holding the other man's hand with his left hand, while his right hand is holding a cane. The man in the shorter coat is holding the man in the hat's arm with his left hand, while his right hand is holding a cane. The man in the shorter coat has a more relaxed expression on his face, while the man in the hat has a serious expression. The background is a forest, with trees and bushes. The image is drawn in a sketchy style, with a focus on the characters and their interactions.
+
+Output:
+Summary:
+"the image depicts a scene from a comic book or graphic novel . the central figure is a man wearing a hat, who is holding hand."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+relaxed
+
+**Elements of the Picture:**
+another man, background, cane, central figure, characters, comic book, detailed description, focus, forest, graphic novel, hat, hats arm, his face, his left hand, his right hand, image, long coat, man, scene, serious expression, shorter coat, sketchy style, their interactions
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

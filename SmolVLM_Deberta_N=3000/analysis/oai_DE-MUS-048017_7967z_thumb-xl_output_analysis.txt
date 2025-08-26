@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a forest scene. The drawing is done in a realistic style, with fine, detailed lines that capture the texture and depth of the scene. The drawing is centered on a group of trees, with their trunks and branches depicted in great detail. The trees are depicted in a variety of shapes and sizes, with some of them taller and more slender, while others are shorter and more rounded. The trees are depicted in a variety of shades of green, with some of them appearing to be in full foliage while others appear to be in the early stages of growth. The ground is depicted in a variety of shades of green, with some of it appearing to be covered in grass or moss. There is a small stream running through the middle of the scene, with the water depicted in a light blue color. The stream appears to be flowing from left to right, and there are some small rocks and pebbles visible in the water. The sky is depicted in a light blue color, with some of the clouds appearing to be fluffy and white. The drawing is done in a realistic style, with fine, detailed lines that capture the texture and depth of the scene. The drawing is centered on a group of trees, with their trunks and branches depicted in great detail. The trees are depicted in a variety of shapes and sizes, with some of them taller and more slender, while others are shorter and more rounded. The trees are depicted in a variety of shades of green, with some of them appearing to be in full foliage while others appear to be in the early stages of growth. The ground is depicted in a variety of shades of green, with some of it appearing to be covered in grass or moss. There is a small stream running through the middle of the scene, with the water depicted in a light blue color. The stream appears to be flowing from left to right, and there are some small rocks and pebbles visible in the water. The sky is depicted in a light blue color, with some of the clouds appearing to be fluffy and white.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine, detailed lines that capture the texture and depth of the scene . it is c."
+
+**Keywords for Atmosphere:**
+blue, fluffy, light, rounded, white
+
+**Keywords for Emotion:**
+early, fine, great, short, visible
+
+**Elements of the Picture:**
+clouds, detailed description, drawing, early stages, fine detailed lines, forest scene, full foliage, great detail, ground, group, image, middle, pencil drawing, realistic style, scene, sky, small stream, some small rocks, stream, texture, their trunks, trees, variety, water
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, slender, small, tall, white
+
+----------------------------------------

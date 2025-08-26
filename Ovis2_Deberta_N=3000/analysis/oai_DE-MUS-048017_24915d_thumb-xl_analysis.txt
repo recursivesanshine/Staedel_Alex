@@ -1,0 +1,23 @@
+Input:
+The image is a detailed watercolor painting depicting a pastoral scene. In the foreground, a woman in a blue dress and white headscarf is seated on a grassy outcrop, accompanied by a man in a brown coat and hat. They are surrounded by various animals, including a cow, sheep, goats, and a donkey, some of which are resting while others are standing. The background features a rocky landscape with a large rock formation on the right and a ruined castle with a tower on the left. A bridge with an arched opening spans a river, and the sky is painted in soft pastel colors, suggesting either dawn or dusk. The overall composition is serene and idyllic, with a focus on the interaction between humans and nature.
+
+Output:
+Summary:
+"the image is a detailed watercolor painting depicting a pastoral scene . in the foreground, a woman in a blue dress and white."
+
+**Keywords for Atmosphere:**
+arched, blue, brown, pastel, pastoral, rocky, serene, white
+
+**Keywords for Emotion:**
+idyllic, large, overall, serene, soft
+
+**Elements of the Picture:**
+background, bridge, brown coat, cow, donkey, either dawn, focus, foreground, grassy outcrop, image, interaction, left, man, overall composition, pastoral scene, right, rocky landscape, ruined castle, sky, soft pastel colors, tower, various animals, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+brown, detailed, white
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a landscape. The foreground shows a rocky cliff with a large tree on the left side. The cliff extends to the right side of the image, with a large tree on the right side. In the middle ground, there is a large open area with a few rocks and a small building. The background shows a large mountain with a few trees. The image is drawn in a realistic style, with fine lines and shading to create depth and texture.
+
+Output:
+Summary:
+"the image is a black and white drawing of a landscape . the foreground shows a rocky cliff with a large tree on the left side."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, cliff, detailed description, few rocks, few trees, fine lines, foreground, image, landscape, large mountain, large tree, left side, middle ground, realistic style, right side, rocky cliff, small building
+
+**Keywords for Motive:**
+rocky
+
+**Keywords for Association:**
+None
+
+----------------------------------------

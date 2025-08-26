@@ -1,0 +1,36 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a landscape, featuring a series of mountains in the background. The mountains are depicted in a simple, sketchy style, with lines indicating their contours and peaks. The mountains are arranged in a horizontal line, stretching across the image from left to right.
+
+In the foreground, there is a body of water, which appears to be a lake or a river. The water is depicted with a few horizontal lines, suggesting its surface. The water is calm and still, with no visible waves or ripples.
+
+In the middle ground, there is a flat, grassy area. This area is depicted with a few horizontal lines, representing grass or vegetation. The grass is depicted in a simple, sketchy style, with lines indicating its texture and shape.
+
+At the bottom of the image, there is a strip of land, which is also depicted in a simple, sketchy style. This strip of land is flat and appears to be a plain or a field.
+
+The image is drawn on a light-colored background, which could be paper or canvas. The background is not detailed, allowing the focus to remain on the landscape.
+
+There is no text in the image, except for the handwritten notes in the upper left corner. The handwritten notes are in a cursive script and appear to be notes or annotations related to the landscape.
+
+The image is a simple, yet detailed depiction of a landscape. The use of lines and simple shapes to represent the mountains, water, and land creates a clear and recognizable scene. The image captures the essence of a serene and peaceful landscape, with the mountains providing a sense of depth and the water and land adding a sense of tranquility.
+
+Output:
+Summary:
+"the image features a series of mountains in the background . in the foreground, there is a body of water, which appears to be."
+
+**Keywords for Atmosphere:**
+calm, clear, flat, grassy, light, peaceful, serene, sketchy
+
+**Keywords for Emotion:**
+peaceful, serene, visible
+
+**Elements of the Picture:**
+background, body, bottom, cursive script, detailed description, drawing, essence, field, focus, foreground, grass, handwritten notes, horizontal line, image, its surface, its texture, lake, landscape, lightcolored background, middle ground, mountains, no text, no visible waves, plain, river, sense, series, simple shapes, strip, their contours, this area, this strip, use, water
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+colored, cursive, detailed, left, recognizable, simple
+
+----------------------------------------

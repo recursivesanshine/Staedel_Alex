@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a sketch of a person standing near a tree. The person is wearing a hat and is looking at the tree. The tree is tall and has a large trunk. The person is standing on the ground and is surrounded by some other people. The people are sitting on the ground and are looking at the person. The image is drawn in a simple style and is not very detailed.
+
+Output:
+Summary:
+"the image is a sketch of a person standing near a tree . the person is wearing a hat and is looking at the tree. the tree has."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+large
+
+**Elements of the Picture:**
+detailed description, ground, hat, image, large trunk, people, person, simple style, sketch, some other people, tree
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, simple, tall
+
+----------------------------------------

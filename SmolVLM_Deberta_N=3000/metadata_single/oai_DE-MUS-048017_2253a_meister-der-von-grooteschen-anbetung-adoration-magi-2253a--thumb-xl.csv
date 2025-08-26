@@ -1,0 +1,144 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Altarbild,altarpiece
+motiv,Motivgattung,Biblische Darstellung,Biblical portrayal
+motiv,Motivgattung,Historie,historical narration
+motiv,Motivgattung,Heiligendarstellung,depiction of a saint
+motiv,Motiv,Anbetung,worship
+motiv,Motiv,Marienleben,Life of the Virgin
+motiv,Motiv,Heilige Familie,Holy Family
+motiv,Motiv,Familie,family
+motiv,Motiv,Maria,Mary
+motiv,Motiv,Jesuskind,Christ Child
+motiv,Motiv,Joseph von Nazareth,Joseph of Nazareth
+motiv,Motiv,Heilige Drei Könige,the Three Magi
+motiv,Motiv,Melchior,Melchior
+motiv,Motiv,Caspar,Caspar
+motiv,Motiv,Balthasar,Balthasar
+motiv,Motiv,Engel,angel
+motiv,Motiv,Bethlehem,Bethlehem
+motiv,Motiv,Frau,woman
+motiv,Motiv,Kind,child
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Tier,animal
+bildelement,Bildelement,Heilige,saint
+bildelement,Bildelement,Heiliger,saint
+bildelement,Bildelement,Ruine,ruin
+bildelement,Bildelement,Geste,gesture
+bildelement,Bildelement,Mimik,facial expression
+bildelement,Bildelement,Blickkontakt,eye contact
+bildelement,Bildelement,Blickführung,guiding of one's gaze
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Säugling,infant
+bildelement,Bildelement,Nacktheit,nudity
+bildelement,Bildelement,Sitzende,seated woman
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Kniender,kneeling man
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Körperkontakt,physical contact
+bildelement,Bildelement,Engel,angel
+bildelement,Bildelement,Hügellandschaft,hilly landscape
+bildelement,Bildelement,Hügel,hill
+bildelement,Bildelement,Berg,mountain
+bildelement,Bildelement,Fels,rock
+bildelement,Bildelement,Felswand,cliff face
+bildelement,Bildelement,Wald,forest
+bildelement,Bildelement,Wiese,meadow
+bildelement,Bildelement,Haus,house
+bildelement,Bildelement,Schornstein,chimney
+bildelement,Bildelement,Dach,roof
+bildelement,Bildelement,Fenster,window
+bildelement,Bildelement,Turm,tower
+bildelement,Bildelement,Verteidigungsanlage,defensive fortification
+bildelement,Bildelement,Rundbogen,round arch
+bildelement,Bildelement,Torbogen,archway
+bildelement,Bildelement,Weg,route
+bildelement,Bildelement,Festung,fortress
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Ast,bough
+bildelement,Bildelement,Zweig,branch
+bildelement,Bildelement,Zwillingsfenster,gemel window
+bildelement,Bildelement,Apsis,apse
+bildelement,Bildelement,Pflanze,plant
+bildelement,Bildelement,Pfeiler,pillar
+bildelement,Bildelement,Balustrade,balustrade
+bildelement,Bildelement,Fries,frieze
+bildelement,Bildelement,Ziegel,brick
+bildelement,Bildelement,Arkade,arcade
+bildelement,Bildelement,Spolie,reused building material
+bildelement,Bildelement,Stufe,stair
+bildelement,Bildelement,Spitzbogen,pointed arch
+bildelement,Bildelement,Säulenstumpf,truncated column
+bildelement,Bildelement,Stein,stone
+bildelement,Bildelement,Pferd,horse
+bildelement,Bildelement,Reiter,horseman
+bildelement,Bildelement,Soldat,soldier
+bildelement,Bildelement,Lanze,lance
+bildelement,Bildelement,Fahne,standard
+bildelement,Bildelement,Rüstung,suit of armour
+bildelement,Bildelement,Turban,turban
+bildelement,Bildelement,Barett,beret
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Vogel,bird
+bildelement,Bildelement,Ornament,ornament
+bildelement,Bildelement,Rundfenster,oculus
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Schleier,veil
+bildelement,Bildelement,Krummdolch,curved dagger
+bildelement,Bildelement,Zepter,sceptre
+bildelement,Bildelement,Edelstein,gem
+bildelement,Bildelement,Weihrauchgefäß,censer
+bildelement,Bildelement,Gold,gold
+bildelement,Bildelement,Pressbrokat,stamped brocade
+bildelement,Bildelement,Ochse,ox
+bildelement,Bildelement,Esel,donkey
+bildelement,Bildelement,Festtagsgewand,holiday dress
+bildelement,Bildelement,Vollbart,full beard
+bildelement,Bildelement,Band (Textilien),ribbon
+bildelement,Bildelement,Neues Testament,New Testament
+bildelement,Bildelement,Pilaster,pilaster
+bildelement,Bildelement,Faltenwurf,drape
+bildelement,Bildelement,Bethlehem,Bethlehem
+assoziation,Assoziation,Manierismus,Mannerism
+assoziation,Assoziation,Kunstmarkt,art market
+assoziation,Assoziation,Kirche (Gebäude),church
+assoziation,Assoziation,Krypta,crypt
+assoziation,Assoziation,Reichtum,wealth
+assoziation,Assoziation,Geschenk,gift
+assoziation,Assoziation,Ornament,ornament
+assoziation,Assoziation,Vorsehung,providence
+assoziation,Assoziation,Kniefall,genuflection
+assoziation,Assoziation,Stolz,pride
+assoziation,Assoziation,Königspalast,royal palace
+assoziation,Assoziation,Landschaftsmalerei,landscape painting
+assoziation,Assoziation,Europa,Europe
+assoziation,Assoziation,Asien,Asia
+assoziation,Assoziation,Afrika,Africa
+assoziation,Assoziation,Gebet,prayer
+assoziation,Assoziation,Fürbitte,intercession
+assoziation,Assoziation,Schicksal,fate
+assoziation,Assoziation,Herbst,autumn
+assoziation,Assoziation,Frühling,spring
+assoziation,Assoziation,Triptychon,triptych
+assoziation,Assoziation,Sieben Freuden Mariä,Seven Joys of the Virgin
+atmosphäre,Atmosphäre,Erhabenheit,grandeur
+atmosphäre,Atmosphäre,Kontemplation,contemplation
+atmosphäre,Atmosphäre,Hoffnung,hope
+atmosphäre,Atmosphäre,Fülle,abundance
+atmosphäre,Atmosphäre,Frische,freshness
+atmosphäre,Atmosphäre,Geheimnis,secret
+atmosphäre,Atmosphäre,Harmonie,harmony
+atmosphäre,Atmosphäre,Pracht,magnificence
+atmosphäre,Atmosphäre,Spannung,tension
+emotion,Emotion,andächtig,devout
+emotion,Emotion,nachdenklich,thoughtful
+emotion,Emotion,beruhigend,"soothing, calming"
+
+Kategorie,Anzahl der Ergebnisse
+motiv,22
+bildelement,80
+assoziation,22
+atmosphäre,9
+emotion,3

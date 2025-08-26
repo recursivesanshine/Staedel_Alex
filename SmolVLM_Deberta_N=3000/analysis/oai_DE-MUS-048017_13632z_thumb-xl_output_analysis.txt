@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a man and a woman. The man is on the left side of the image and the woman is on the right side. The man is wearing a hat and the woman is wearing a dress. The background is a light brown color.
+
+Output:
+Summary:
+"image is a pencil drawing of a man and a woman . the man is on the left side of the image and the woman on the right side ."
+
+**Keywords for Atmosphere:**
+brown, light
+
+**Keywords for Emotion:**
+right
+
+**Elements of the Picture:**
+background, detailed description, dress, hat, image, left side, man, pencil drawing, right side, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+brown, detailed, left
+
+----------------------------------------

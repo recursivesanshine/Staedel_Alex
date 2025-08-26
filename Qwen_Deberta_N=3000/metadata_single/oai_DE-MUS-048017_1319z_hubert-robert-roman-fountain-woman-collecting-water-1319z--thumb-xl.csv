@@ -1,0 +1,88 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Genre,genre
+motiv,Motivgattung,Architektur,architecture
+motiv,Motiv,Brunnen,well
+motiv,Motiv,Frau,woman
+motiv,Motiv,Ruine,ruin
+motiv,Motiv,Mauer,mural
+motiv,Motiv,Rom,Rome
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Mauer,mural
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Steinquader,ashlar
+bildelement,Bildelement,Pflanze,plant
+bildelement,Bildelement,Wasser,water
+bildelement,Bildelement,Treppe,stair
+bildelement,Bildelement,Strauch,shrub
+bildelement,Bildelement,Schultertuch,shawl
+bildelement,Bildelement,Bluse,blouse
+bildelement,Bildelement,Sandale,sandal
+bildelement,Bildelement,Wasserspeier,gargoyle
+bildelement,Bildelement,Grabstein,tombstone
+bildelement,Bildelement,Wasserstrahl,water jet
+bildelement,Bildelement,Fries,frieze
+bildelement,Bildelement,Fragment,fragment
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Stufe,stair
+bildelement,Bildelement,Amphore,amphora
+bildelement,Bildelement,Brunnen,well
+bildelement,Bildelement,Stehende,standing woman (standing people)
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Stein,stone
+bildelement,Bildelement,Krug,pitcher
+bildelement,Bildelement,Löwenkopf,lion's head
+bildelement,Bildelement,Quelle,source
+bildelement,Bildelement,Geländer,banister
+bildelement,Bildelement,Kleid,dress
+bildelement,Bildelement,Ruine,ruin
+bildelement,Bildelement,Schürze,apron
+bildelement,Bildelement,Damenschuh,woman's shoe
+bildelement,Bildelement,Grabplatte,grave slab
+bildelement,Bildelement,Pfütze,puddle
+bildelement,Bildelement,Wasserbecken,water basin
+bildelement,Bildelement,Brunnenbecken,fountain basin
+bildelement,Bildelement,Rom,Rome
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Schriftzeichen,"letter, character"
+assoziation,Assoziation,Relief,relief
+assoziation,Assoziation,Alltag,everyday life
+assoziation,Assoziation,Sommer,summer
+assoziation,Assoziation,Ideallandschaft,idealised landscape
+assoziation,Assoziation,Maske,mask
+assoziation,Assoziation,Garten,garden
+assoziation,Assoziation,Bäuerin,"peasant, farmer (female)"
+assoziation,Assoziation,Durst,thirst
+assoziation,Assoziation,Porphyr,porphyry
+assoziation,Assoziation,Staffage,staffage
+assoziation,Assoziation,Übermalung,overpainting
+assoziation,Assoziation,Säule,column
+assoziation,Assoziation,Sarkophag,sarcophagus
+assoziation,Assoziation,Antike,antiquity
+assoziation,Assoziation,Muschel,shell
+assoziation,Assoziation,Sonnenschein,sunshine
+assoziation,Assoziation,Italien,Italy
+assoziation,Assoziation,Vergänglichkeit,transience
+assoziation,Assoziation,Metope,metope
+assoziation,Assoziation,Italienreise,Italian journey
+assoziation,Assoziation,Italienerin,Italian woman
+assoziation,Assoziation,Moos,moss
+assoziation,Assoziation,Studienreise,study trip
+assoziation,Assoziation,Landleben,country life
+assoziation,Assoziation,Studie,study
+assoziation,Assoziation,Tempel,temple
+atmosphäre,Atmosphäre,Frische,freshness
+atmosphäre,Atmosphäre,Harmonie,harmony
+atmosphäre,Atmosphäre,Leichtigkeit,ease
+atmosphäre,Atmosphäre,Ruhe,calm
+emotion,Emotion,beruhigend,"soothing, calming"
+emotion,Emotion,neugierig,curious
+emotion,Emotion,ausgeglichen,even-tempered
+emotion,Emotion,einsam,lonely
+emotion,Emotion,sehnsüchtig,longing
+
+Kategorie,Anzahl der Ergebnisse
+motiv,7
+bildelement,38
+assoziation,26
+atmosphäre,4
+emotion,5

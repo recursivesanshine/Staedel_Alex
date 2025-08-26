@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a plant. The drawing is done in a light grey color, and the plant is depicted in a simple, abstract manner. The plant is positioned in the center of the drawing, and it is surrounded by a few lines that suggest the texture of the leaves. The drawing is done in a minimalist style, and the artist has used a few simple lines to create a sense of depth and texture. The drawing is signed by the artist, and the signature is located in the bottom left corner of the drawing. The drawing is dated, and the date is written in the bottom right corner of the drawing. The date is written in a simple, handwritten font, and it is dated "17 Aug. 1885".
+
+Output:
+Summary:
+"the drawing is done in a light grey color, and the plant is depicted in an abstract manner . the artist has used a few simple."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+17 aug, artist, center, date, detailed description, drawing, few lines, image, leaves, minimalist style, plant, sense, signature, texture
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

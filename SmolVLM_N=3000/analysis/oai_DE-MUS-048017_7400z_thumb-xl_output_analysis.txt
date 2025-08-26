@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of two men. The man on the right is standing and leaning on his right leg, while the man on the left is sitting on the ground. The man on the right is wearing a hat and a long coat, while the man on the left is wearing a hat and a long coat. The man on the right is holding a walking stick in his left hand, while the man on the left is holding a violin in his left hand. The background is a light brown color.
+
+Output:
+Summary:
+"the image is a drawing of two men . the man on the right is standing and leaning on his right leg . on the left is sitting on."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, detailed description, drawing, ground, hat, his left hand, his right leg, image, left, long coat, man, right, two men, violin, walking stick
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

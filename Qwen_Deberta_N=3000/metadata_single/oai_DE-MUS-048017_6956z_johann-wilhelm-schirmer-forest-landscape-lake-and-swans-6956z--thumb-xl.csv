@@ -1,0 +1,69 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Landschaft,landscape
+motiv,Motiv,Seelandschaft,lake landscape
+motiv,Motiv,Wald,forest
+motiv,Motiv,Tier,animal
+bildelement,Bildelement,Schilf,reeds
+bildelement,Bildelement,See,lake
+bildelement,Bildelement,Wald,forest
+bildelement,Bildelement,Seelandschaft,lake landscape
+bildelement,Bildelement,Ufer,shore
+bildelement,Bildelement,Baumkrone,treetop
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Vordergrund,foreground
+bildelement,Bildelement,Mittelgrund,middle ground
+bildelement,Bildelement,Baumwurzel,tree root
+bildelement,Bildelement,Abhang,slope
+bildelement,Bildelement,Blatt,leaf
+bildelement,Bildelement,Zweig,branch
+bildelement,Bildelement,Mischwald,mixed woodland
+bildelement,Bildelement,Anhöhe,rise
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Schwan,swan
+bildelement,Bildelement,Tier,animal
+bildelement,Bildelement,Baumstamm,tree trunk
+bildelement,Bildelement,Spiegelung,mirroring
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Hintergrund,background
+bildelement,Bildelement,Gras,grass
+bildelement,Bildelement,Gebüsch,shrubs
+bildelement,Bildelement,Ast,bough
+bildelement,Bildelement,Dickicht,thicket
+bildelement,Bildelement,Böschung,embankment
+bildelement,Bildelement,Reflexion (Physik),reflection (light)
+bildelement,Bildelement,Erde,soil
+assoziation,Assoziation,Idylle,idyll
+assoziation,Assoziation,Sommer,summer
+assoziation,Assoziation,Naturerfahrung,nature experience
+assoziation,Assoziation,Frühwerk,early work
+assoziation,Assoziation,Deutschland,Germany
+assoziation,Assoziation,Romantik (Liebe),romance
+assoziation,Assoziation,Repoussoir,repoussoir
+assoziation,Assoziation,Sonnenschein,sunshine
+assoziation,Assoziation,Ideallandschaft,idealised landscape
+assoziation,Assoziation,Menschenleere,void of human beings
+assoziation,Assoziation,Spätsommer,late summer
+assoziation,Assoziation,Wildnis,wilderness
+assoziation,Assoziation,Studienreise,study trip
+assoziation,Assoziation,Einsamkeit,"solitude, loneliness"
+assoziation,Assoziation,Stille,stillness
+assoziation,Assoziation,Dämmerung,twilight
+atmosphäre,Atmosphäre,Frische,freshness
+atmosphäre,Atmosphäre,Fülle,abundance
+atmosphäre,Atmosphäre,Harmonie,harmony
+atmosphäre,Atmosphäre,Kontemplation,contemplation
+atmosphäre,Atmosphäre,Leichtigkeit,ease
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Vertrauen,trust
+emotion,Emotion,beruhigend,"soothing, calming"
+emotion,Emotion,ausgeglichen,even-tempered
+emotion,Emotion,sehnsüchtig,longing
+
+Kategorie,Anzahl der Ergebnisse
+motiv,4
+bildelement,31
+assoziation,16
+atmosphäre,7
+emotion,3

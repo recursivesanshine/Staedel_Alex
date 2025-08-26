@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a person's face and shoulders. The person is depicted in a profile view, with their head turned slightly to the left. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The person's hair is short and curly, and their face is slightly elongated with a prominent chin and nose. The person's eyes are downcast, and their expression is calm and introspective. The drawing is done in black and white, with no color. The background is a light gray, with some darker shading around the edges of the drawing.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading . the person's hair is short and curly, and their face."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, detailed description, drawing, edges, fine lines, image, left, no color, person, persons eyes, persons face, persons hair, profile view, prominent chin, realistic style, their expression, their face, their head
+
+**Keywords for Motive:**
+prominent
+
+**Keywords for Association:**
+None
+
+----------------------------------------

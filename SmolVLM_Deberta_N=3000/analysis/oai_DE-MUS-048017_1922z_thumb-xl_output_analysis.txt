@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a man carrying a child on his shoulders. The man is depicted with a beard and long hair, and he is wearing a loose-fitting garment. The child is small and is being carried on the man's shoulders. The man is holding a staff in his left hand, and the child is holding onto the man's right arm. The man is standing in front of a building, and there are trees and hills in the background. The drawing is done in a realistic style, and the artist has used shading to create depth and texture. The image is signed by the artist in the lower left corner.
+
+Output:
+Summary:
+"the image is a black and white drawing of a man carrying a child on his shoulders . the man is depicted with a beard and long."
+
+**Keywords for Atmosphere:**
+low, white
+
+**Keywords for Emotion:**
+loose, right
+
+**Elements of the Picture:**
+artist, background, building, child, detailed description, drawing, his left hand, his shoulders, image, loosefitting garment, man, mans shoulders, realistic style, staff
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+beard, black, detailed, fitting, left, realistic, small, white
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman lying on a bed. The woman is lying on her side, with her head resting on her left arm. Her right arm is bent at the elbow, with her hand resting on her chest. She is wearing a light-colored dress. The bed is covered with a light-colored blanket. The background is a light-colored wall. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The woman's expression is calm and serene.
+
+Output:
+Summary:
+"pencil drawing of a woman lying on a bed . background is a light-colored wall . drawing done in a realistic style, with fine."
+
+**Keywords for Atmosphere:**
+calm, light, serene
+
+**Keywords for Emotion:**
+fine, right, serene
+
+**Elements of the Picture:**
+background, bed, detailed description, drawing, elbow, fine lines, her chest, her hand, her head, her left arm, her right arm, her side, image, lightcolored blanket, lightcolored dress, lightcolored wall, pencil drawing, realistic style, woman, womans expression
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+bent, colored, detailed, left, realistic
+
+----------------------------------------

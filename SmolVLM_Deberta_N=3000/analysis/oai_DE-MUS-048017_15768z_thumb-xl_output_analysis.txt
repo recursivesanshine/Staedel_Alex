@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman sitting on a chair in front of an easel. The woman is wearing a long dress and has her hair tied up. She is looking at the easel, which is a frame that is used to hold a painting or other artwork. The easel is made of wood and has a metal stand that is used to support the artwork. The woman is sitting on a chair that is made of wood and has a high back and a long seat. The chair is placed on a floor that is made of wood and has a light brown color. The background of the image is a wall that is made of plaster and has a light gray color.
+
+Output:
+Summary:
+"pencil drawing of a woman sitting on a chair in front of an easel . the woman is wearing a long dress and has her hair tied u."
+
+**Keywords for Atmosphere:**
+brown, gray, high, light
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artwork, background, chair, detailed description, easel, floor, frame, her hair, high back, image, long dress, long seat, metal stand, other artwork, painting, pencil drawing, wall, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+brown, detailed
+
+----------------------------------------

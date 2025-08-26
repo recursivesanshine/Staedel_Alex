@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a tree. The tree is drawn in a realistic style, with detailed branches and leaves. The tree is positioned in the center of the image, and it is surrounded by a white background. The tree has a large, thick trunk, with branches extending out in all directions. The branches are covered with leaves, which are drawn in a realistic manner. The leaves are small and delicate, and they are arranged in a way that suggests that the tree is in full bloom. The tree is also drawn in a realistic manner, with detailed branches and leaves. The tree is positioned in the center of the image, and it is surrounded by a white background.
+
+Output:
+Summary:
+"the tree is drawn in a realistic style, with detailed branches and leaves . the tree has a large, thick trunk, with branches."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+all directions, branches, center, detailed branches, detailed description, full bloom, image, leaves, pencil drawing, realistic manner, realistic style, tree, way, white background
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

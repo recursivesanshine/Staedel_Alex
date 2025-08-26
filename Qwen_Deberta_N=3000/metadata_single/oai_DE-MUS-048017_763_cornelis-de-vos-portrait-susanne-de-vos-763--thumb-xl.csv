@@ -1,0 +1,57 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Porträt,portrait
+motiv,Motiv,Susanna de Vos,Susanna de Vos
+motiv,Motiv,Kind,child
+motiv,Motiv,Innenraum,interior space
+bildelement,Bildelement,Kleinkind,toddler
+bildelement,Bildelement,Mädchen,girl
+bildelement,Bildelement,Kinderporträt,child's portrait
+bildelement,Bildelement,Lächeln,smile
+bildelement,Bildelement,Zahn (Mensch),tooth (human)
+bildelement,Bildelement,Hautrötung,reddened skin
+bildelement,Bildelement,Kinderstuhl,high chair
+bildelement,Bildelement,Schürze,apron
+bildelement,Bildelement,Spitze,lace
+bildelement,Bildelement,Kleid,dress
+bildelement,Bildelement,Unterkleid,petticoat
+bildelement,Bildelement,Armband,bracelet
+bildelement,Bildelement,Perle,pearl
+bildelement,Bildelement,Perlenkette,pearl necklace
+bildelement,Bildelement,Koralle,coral
+bildelement,Bildelement,Korallenarmband,coral bracelet
+bildelement,Bildelement,Kreuzanhänger,cross pendant
+bildelement,Bildelement,Gebäck,pastry
+bildelement,Bildelement,Halskette,necklace
+bildelement,Bildelement,Haube (Kopfbedeckung),bonnet
+bildelement,Bildelement,Netzhaube,net cover
+bildelement,Bildelement,Schuh,shoe
+bildelement,Bildelement,Kinderschuh,child's shoe
+bildelement,Bildelement,Schleife,bow
+bildelement,Bildelement,Tablett,tray
+bildelement,Bildelement,Dreiviertelprofil,three-quarter profile
+bildelement,Bildelement,Lichtreflex,light reflection
+bildelement,Bildelement,Schrift,script
+assoziation,Assoziation,Taufe,baptism
+assoziation,Assoziation,Schutz,protection
+assoziation,Assoziation,Heilstein,healing stone
+assoziation,Assoziation,Aberglaube,superstition
+assoziation,Assoziation,Apotropaion,apotropaion
+assoziation,Assoziation,Bürgerlichkeit,middle-class mentality
+assoziation,Assoziation,Kupferstich,copperplate engraving
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Liebe,love
+atmosphäre,Atmosphäre,Pracht,magnificence
+atmosphäre,Atmosphäre,Harmonie,harmony
+atmosphäre,Atmosphäre,Geheimnis,secret
+atmosphäre,Atmosphäre,Frische,freshness
+emotion,Emotion,lustig,amusing
+emotion,Emotion,freudig,joyful
+emotion,Emotion,liebevoll,loving
+emotion,Emotion,unbeschwert,carefree
+
+Kategorie,Anzahl der Ergebnisse
+motiv,4
+bildelement,28
+assoziation,7
+atmosphäre,6
+emotion,4

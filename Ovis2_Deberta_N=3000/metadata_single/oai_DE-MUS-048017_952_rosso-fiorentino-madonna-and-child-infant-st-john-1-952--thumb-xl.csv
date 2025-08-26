@@ -1,0 +1,89 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Andachtsbild,devotional image
+motiv,Motivgattung,Heiligendarstellung,depiction of a saint
+motiv,Motiv,Maria,Mary
+motiv,Motiv,Jesuskind,Christ Child
+motiv,Motiv,Johannesknabe,young John the Baptist
+motiv,Motiv,Frau,woman
+motiv,Motiv,Kind,child
+motiv,Motiv,Personengruppe,group of people
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Kind,child
+bildelement,Bildelement,Kleinkind,toddler
+bildelement,Bildelement,Junge,boy
+bildelement,Bildelement,Nacktheit,nudity
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Physiognomie,physiognomy
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Kommunikation,communication
+bildelement,Bildelement,Stehende,standing woman (standing people)
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Locke,lock
+bildelement,Bildelement,Wangenrot,rouge
+bildelement,Bildelement,Heiligenschein,halo
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Rot,red
+bildelement,Bildelement,Faltenwurf,drape
+bildelement,Bildelement,Umhang,cloak
+bildelement,Bildelement,Schleier,veil
+bildelement,Bildelement,Inkarnat,flesh colour
+bildelement,Bildelement,Lichtführung,lighting design
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Dunkelheit,darkness
+bildelement,Bildelement,Blickkontakt,eye contact
+bildelement,Bildelement,Blickführung,guiding of one's gaze
+bildelement,Bildelement,Körperkontakt,physical contact
+bildelement,Bildelement,Kissen,"pillow, cushion"
+bildelement,Bildelement,Draperie,drapery
+bildelement,Bildelement,Vorhang,drapery
+bildelement,Bildelement,Grün,green
+bildelement,Bildelement,Brüstung,"parapet, balustrade"
+bildelement,Bildelement,Innenraum,interior space
+bildelement,Bildelement,Kreuzstab,cross staff
+bildelement,Bildelement,Schriftband,ribbon
+bildelement,Bildelement,Blume,flower
+bildelement,Bildelement,Blüte,blossom
+bildelement,Bildelement,Kornblume,cornflower
+bildelement,Bildelement,Madonnenlilie,Madonna lily
+bildelement,Bildelement,Levkoje,stock
+bildelement,Bildelement,Band (Textilien),ribbon
+bildelement,Bildelement,Fell,pelt
+bildelement,Bildelement,Quaste,tassel
+assoziation,Assoziation,Jungfrau,virgin
+assoziation,Assoziation,Beschützerin,protectress
+assoziation,Assoziation,Mutter,mother
+assoziation,Assoziation,Muttergottes,"Mother of God, Virgin Mother"
+assoziation,Assoziation,Mutter-Kind-Beziehung,mother-child relationship
+assoziation,Assoziation,Gottessohn,Son of God
+assoziation,Assoziation,Christentum,Christianity
+assoziation,Assoziation,Heilsgeschichte,story of salvation
+assoziation,Assoziation,Frömmigkeit,piety
+assoziation,Assoziation,Gebet,prayer
+assoziation,Assoziation,Plastizität,plasticity
+assoziation,Assoziation,Stofflichkeit,consistency
+assoziation,Assoziation,Körperlichkeit,physicality
+assoziation,Assoziation,Interaktion,interaction
+assoziation,Assoziation,Karikatur,caricature
+assoziation,Assoziation,Manierismus,Mannerism
+assoziation,Assoziation,Fenster,window
+assoziation,Assoziation,Bühne,stage
+atmosphäre,Atmosphäre,Anzüglichkeit,lewdness
+atmosphäre,Atmosphäre,Erhabenheit,grandeur
+atmosphäre,Atmosphäre,Harmonie,harmony
+atmosphäre,Atmosphäre,Intimität,intimacy
+atmosphäre,Atmosphäre,Kontemplation,contemplation
+atmosphäre,Atmosphäre,Vertrauen,trust
+emotion,Emotion,andächtig,devout
+emotion,Emotion,beruhigend,"soothing, calming"
+emotion,Emotion,geborgen,safe and sound
+emotion,Emotion,liebevoll,loving
+emotion,Emotion,optimistisch,optimistic
+emotion,Emotion,unbeschwert,carefree
+
+Kategorie,Anzahl der Ergebnisse
+motiv,8
+bildelement,43
+assoziation,18
+atmosphäre,6
+emotion,6

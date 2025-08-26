@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of trees. The drawing is done in a sepia tone. The trees are depicted in a simple, almost abstract manner, with a few leaves and branches visible. The trees are arranged in a somewhat haphazard manner, with no clear sense of perspective. The drawing is done in a loose, sketchy style, with a few areas of shading and highlights. The overall effect is one of simplicity and tranquility.
+
+Output:
+Summary:
+"the drawing is done in a sepia tone . the trees are depicted in an abstract manner . overall effect is one of simplicity and."
+
+**Keywords for Atmosphere:**
+abstract, clear, haphazard, sketchy
+
+**Keywords for Emotion:**
+loose, overall, visible
+
+**Elements of the Picture:**
+detailed description, drawing, few areas, few leaves, image, no clear sense, overall effect, sepia tone, simple, trees
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a watercolor painting of a landscape. The painting depicts a river flowing through a rocky landscape. The river is depicted in the foreground, with a few rocks and small waves visible. The river is surrounded by a rocky terrain, with large rocks and boulders scattered throughout the landscape. The rocks are various shades of gray and brown, with some appearing to be wet or shadowed. The background of the painting is a mix of light gray and white, suggesting a foggy or misty atmosphere. The painting is done in a realistic style, with fine detail and shading to depict the textures of the rocks and the water. The overall composition of the painting is simple yet effective, with the river and rocks being the main focal points.
+
+Output:
+Summary:
+"the painting depicts a river flowing through a rocky landscape . the river is depicted in the foreground, with a few rocks an."
+
+**Keywords for Atmosphere:**
+brown, foggy, gray, light, misty, rocky, wet, white
+
+**Keywords for Emotion:**
+fine, large, main, overall, visible
+
+**Elements of the Picture:**
+background, detailed description, few rocks, fine detail, foreground, image, landscape, large rocks, mix, overall composition, painting, realistic style, river, rocks, rocky landscape, rocky terrain, small waves, textures, various shades, water, watercolor painting
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+brown, detailed, effective, realistic, simple, small, wet, white
+
+----------------------------------------

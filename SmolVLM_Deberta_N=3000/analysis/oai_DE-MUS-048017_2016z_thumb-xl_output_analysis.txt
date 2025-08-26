@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a family scene. The drawing is done in a classical style, with a focus on the figures and their interactions. The family is depicted as a group of three people, with two adults and a child. The adults are standing, while the child is sitting on the floor. The adults are dressed in classical clothing, with the woman wearing a long dress and the man wearing a tunic. The child is wearing a simple tunic. The background of the drawing is a simple, neutral color, which helps to focus attention on the figures. The drawing is done in a realistic style, with attention to detail and shading. The figures are depicted in a naturalistic way, with realistic proportions and expressions. The drawing is also done in a perspective style, with the figures arranged in a way that suggests depth and space. The overall composition of the drawing is simple and effective, with the figures arranged in a way that creates a sense of balance and harmony.
+
+Output:
+Summary:
+"drawing of a family scene is done in a classical style, with a focus on the figures . the family is depicted as a group of th."
+
+**Keywords for Atmosphere:**
+naturalistic, neutral
+
+**Keywords for Emotion:**
+neutral, overall
+
+**Elements of the Picture:**
+adults, background, child, classical clothing, classical style, detailed description, drawing, family, family scene, figures, floor, focus, group, image, long dress, man, naturalistic way, overall composition, perspective style, realistic proportions, realistic style, sense, simple tunic, their interactions, three people, tunic, two adults, way, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+classical, detailed, effective, realistic, simple
+
+----------------------------------------

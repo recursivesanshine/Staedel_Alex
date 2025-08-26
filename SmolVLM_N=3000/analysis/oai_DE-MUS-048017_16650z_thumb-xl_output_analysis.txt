@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman. The woman is facing the left side of the image. She has short hair and is wearing a dress. The drawing is done in a realistic style, and the artist has used shading to create depth and texture. The background is plain, and there are no other objects in the image. The drawing is signed by the artist in the lower right corner. The signature is written in a cursive script, and the letters are small and delicate. The date of the drawing is written in the lower right corner, and it is written in a sans-serif font. The date is "29 Oct. 89".
+
+Output:
+Summary:
+"the drawing is done in a realistic style, and the artist has used shading to create depth and texture . the woman is facing t."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+29 oct, artist, background, cursive script, date, detailed description, drawing, dress, image, left side, letters, no other objects, pencil drawing, realistic style, sansserif font, short hair, signature, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a forest scene. The drawing is done in a realistic style, with fine detail and shading. The artist has used a range of tones and textures to create depth and atmosphere. The trees are depicted in a naturalistic way, with their branches and leaves rendered in detail. The ground is covered with grass and other vegetation, and there is a sense of depth and perspective in the drawing. The sky is depicted as a gradient from light to dark, with a few clouds. The drawing is signed by the artist, "P.M. 17 Sep 1856".
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine detail and shading . the sky is depicted as a gradient from light to dark."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, detailed description, drawing, few clouds, fine detail, forest scene, gradient, ground, image, naturalistic way, other vegetation, pencil drawing, range, realistic style, sense, sky, their branches, trees
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

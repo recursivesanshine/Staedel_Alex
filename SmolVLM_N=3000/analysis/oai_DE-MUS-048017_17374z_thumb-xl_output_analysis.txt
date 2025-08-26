@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a waterfall. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The waterfall is depicted as a large, cascading stream of water, with a rocky outcropping at the base. The water appears to be falling from a higher elevation, with a small waterfall to the left and a larger waterfall to the right. The outcropping is covered in trees and shrubs, with a few small rocks visible. The sky is clear, with a few clouds visible in the background. The drawing is done in a realistic style, with fine lines and shading to create depth and texture.
+
+Output:
+Summary:
+"the waterfall is depicted as a large, cascading stream of water . the drawing is done in a realistic style, with fine lines a."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, base, detailed description, drawing, few clouds, fine lines, higher elevation, image, larger waterfall, outcropping, pencil drawing, realistic style, right, rocky outcropping, sky, small waterfall, water, waterfall
+
+**Keywords for Motive:**
+rocky
+
+**Keywords for Association:**
+None
+
+----------------------------------------

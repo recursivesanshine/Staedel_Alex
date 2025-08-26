@@ -1,0 +1,118 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Altarbild,altarpiece
+motiv,Motivgattung,Heiligendarstellung,depiction of a saint
+motiv,Motivgattung,Biblische Darstellung,Biblical portrayal
+motiv,Motivgattung,Historie,historical narration
+motiv,Motiv,Verkündigung,annunciation
+motiv,Motiv,Marienleben,Life of the Virgin
+motiv,Motiv,Maria,Mary
+motiv,Motiv,Gabriel (Erzengel),Gabriel
+motiv,Motiv,Jesuskind,Christ Child
+motiv,Motiv,Joseph von Nazareth,Joseph of Nazareth
+motiv,Motiv,Heilige Familie,Holy Family
+motiv,Motiv,Bethlehem,Bethlehem
+motiv,Motiv,Engel,angel
+motiv,Motiv,Frau,woman
+motiv,Motiv,Kind,child
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Tier,animal
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Vollbart,full beard
+bildelement,Bildelement,Verkündigung Mariens,Annunciation to the Virgin Mary
+bildelement,Bildelement,Neugeborenes,newborn
+bildelement,Bildelement,Säugling,infant
+bildelement,Bildelement,Junge,boy
+bildelement,Bildelement,Taube,dove
+bildelement,Bildelement,Ochse,ox
+bildelement,Bildelement,Esel,donkey
+bildelement,Bildelement,Wolkenband,band of cloud
+bildelement,Bildelement,Pflanze,plant
+bildelement,Bildelement,Kirsche,cherry
+bildelement,Bildelement,Blume,flower
+bildelement,Bildelement,Lilie,lily
+bildelement,Bildelement,Vase,vase
+bildelement,Bildelement,Gefäß,vessel
+bildelement,Bildelement,Trog,manger
+bildelement,Bildelement,Krippe,crèche
+bildelement,Bildelement,Stab,staff
+bildelement,Bildelement,Stock,storey
+bildelement,Bildelement,Kopfbedeckung,head covering
+bildelement,Bildelement,Judenhut,Jewish hat
+bildelement,Bildelement,Schleier,veil
+bildelement,Bildelement,Nacktheit,nudity
+bildelement,Bildelement,Musikinstrument,musical instrument
+bildelement,Bildelement,Rebec,rebec
+bildelement,Bildelement,Psalterium,psaltery
+bildelement,Bildelement,Bett,bed
+bildelement,Bildelement,Kissen,"pillow, cushion"
+bildelement,Bildelement,Punzierung,hallmark
+bildelement,Bildelement,Amphore,amphora
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Flügel (Engel),wing (angel)
+bildelement,Bildelement,Mantel,"coat, cloak"
+bildelement,Bildelement,Heiligenschein,halo
+bildelement,Bildelement,Kreuznimbus,cross-shaped nimbus
+bildelement,Bildelement,Buch,book
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Agraffe,fibula
+bildelement,Bildelement,Brosche,brooch
+bildelement,Bildelement,Spruchband,banderole
+bildelement,Bildelement,Buchstabe,letter (typography)
+bildelement,Bildelement,Goldfarbe,gold colour
+bildelement,Bildelement,Goldgrund,gold background
+bildelement,Bildelement,Rot,red
+bildelement,Bildelement,Grün,green
+bildelement,Bildelement,Diadem,diadem
+bildelement,Bildelement,Engel,angel
+bildelement,Bildelement,Rahmung,framing
+bildelement,Bildelement,Tier,animal
+bildelement,Bildelement,Gras,grass
+bildelement,Bildelement,Faltenwurf,drape
+bildelement,Bildelement,Bethlehem,Bethlehem
+bildelement,Bildelement,Geburt Jesu,Nativity
+bildelement,Bildelement,Maria Annunziata,Maria Annunziata
+bildelement,Bildelement,Neues Testament,New Testament
+assoziation,Assoziation,Botschaft,message
+assoziation,Assoziation,Prophezeiung,prophecy
+assoziation,Assoziation,Empfängnis,conception
+assoziation,Assoziation,Reinheit,purity
+assoziation,Assoziation,Jungfrau,virgin
+assoziation,Assoziation,Geburt,birth
+assoziation,Assoziation,Stall,stall
+assoziation,Assoziation,Weihnachtsgeschichte,Christmas story
+assoziation,Assoziation,Eltern,parents
+assoziation,Assoziation,Mutter,mother
+assoziation,Assoziation,Vater,father
+assoziation,Assoziation,Familie,family
+assoziation,Assoziation,Zyklus,series
+assoziation,Assoziation,Symbol,symbol
+assoziation,Assoziation,Fruchtbarkeit,fertility
+assoziation,Assoziation,Perspektive,perspective
+assoziation,Assoziation,Wolke,cloud
+assoziation,Assoziation,Himmel (Religion),heaven
+assoziation,Assoziation,Erlösung,salvation
+assoziation,Assoziation,Musik,music
+assoziation,Assoziation,Muttergottes,"Mother of God, Virgin Mother"
+assoziation,Assoziation,Marienleben,Life of the Virgin
+assoziation,Assoziation,Sieben Freuden Mariä,Seven Joys of the Virgin
+atmosphäre,Atmosphäre,Kontemplation,contemplation
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+atmosphäre,Atmosphäre,Ehrfurcht,reverence
+atmosphäre,Atmosphäre,Hoffnung,hope
+atmosphäre,Atmosphäre,Harmonie,harmony
+atmosphäre,Atmosphäre,Intimität,intimacy
+atmosphäre,Atmosphäre,Nachdenklichkeit,thoughtfulness
+emotion,Emotion,andächtig,devout
+emotion,Emotion,beruhigend,"soothing, calming"
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,optimistisch,optimistic
+
+Kategorie,Anzahl der Ergebnisse
+motiv,18
+bildelement,57
+assoziation,23
+atmosphäre,8
+emotion,4

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a house. The house is drawn in a triangular shape, with a steeply pitched roof. The front of the house has two windows and a door. The door is located in the center of the house, and the windows are located on either side of the door. The house is surrounded by trees. The trees are drawn in a simple, line-art style. The drawing is done in a realistic style, and the artist has used shading to create depth and texture. The drawing is signed by the artist, "Sergei Ivanov", and dated "1872".
+
+Output:
+Summary:
+"the drawing is a pencil drawing of a house, surrounded by trees . the house is drawn in a triangular shape, with a steeply pi."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, center, detailed description, door, drawing, either side, front, house, image, pencil drawing, realistic style, trees, triangular shape, two windows, windows
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, simple
+
+----------------------------------------

@@ -1,0 +1,66 @@
+Input:
+system
+You are a helpful assistant.
+user
+Give a detailed description of the image.
+assistant
+The image appears to be an architectural drawing or sketch, likely depicting a section of a medieval or Gothic-style structure, such as a church or cathedral. The design features intricate carvings and symbolic elements typical of religious art from that period. Below is a detailed description:
+
+### **Overall Layout**
+- The image shows a vertical and horizontal arrangement of carved panels.
+- There are three main sections:
+  1. A central rectangular panel at the top.
+  2. A larger horizontal panel below it, divided into three segments.
+
+### **Top Panel (Central Rectangular Section)**
+- This section depicts a standing figure dressed in elaborate robes, possibly a king or a saint, given the regal attire and crown-like headpiece.
+- The figure holds what appears to be a book or scroll, suggesting wisdom, authority, or divine knowledge.
+- The background includes decorative motifs, such as floral or vine patterns, which frame the figure symmetrically.
+
+### **Bottom Horizontal Panel**
+- This section is divided into three parts:
+  1. **Left Segment**: 
+     - Features an angelic figure with wings spread wide.
+     - The angel is holding a book or scroll, similar to the figure in the top panel.
+     - Below the angel, there is a depiction of a lion, a common symbol in Christian iconography representing strength, courage, or Christ himself.
+  2. **Center Segment**:
+     - Contains a circular medallion with another standing figure, also dressed in ornate robes.
+     - This figure has a halo around their head, indicating divinity or sainthood.
+     - The figure is gesturing with one hand raised, possibly in blessing or teaching.
+     - The circular design emphasizes the importance of this central figure.
+  3. **Right Segment**:
+     - Similar to the left segment, it features another angelic figure with outstretched wings.
+     - This angel also holds a book or scroll.
+     - Below the angel, there is another lion, mirroring the symbolism on the left side.
+
+### **Decorative Elements**
+- The entire composition is richly decorated with intricate carvings, including:
+  - Floral and vine patterns.
+  - Detailed drapery on the figures' garments.
+  - Symmetrical designs that balance the overall aesthetic.
+
+### **Text**
+- At the bottom of the image, there is Latin text inscribed, which reads:
+  ```
+  + OPUS QUOD VIDET
+
+Output:
+Summary:
+"image appears to depict a section of a medieval or Gothic-style structure . design features intricate carvings and symbolic e."
+
+**Keywords for Atmosphere:**
+aesthetic, angelic, gothic, regal
+
+**Keywords for Emotion:**
+elaborate, entire, helpful, large, like, main, overall
+
+**Elements of the Picture:**
+angel, angelic figure, another angelic figure, another lion, another standing figure, architectural drawing, background, book, bottom, carved panels, central rectangular section, christian iconography, church, circular design, circular medallion, common symbol, crownlike headpiece, decorative elements, decorative motifs, depiction, design, detailed description, detailed drapery, divine knowledge, elaborate robes, entire composition, figure, figures garments, halo, helpful assistant, image, importance, intricate carvings, latin text, left segment, left side, lion, one hand, ornate robes, outstretched wings, overall layout, possibly a king, quod videt, regal attire, religious art, right segment, saint, section, standing figure, symbolic elements, symbolism, that period, their head, this angel, this central figure, this figure, this section, three main sections, three parts, three segments, top, top panel
+
+**Keywords for Motive:**
+religious
+
+**Keywords for Association:**
+architectural, central, christian, circular, common, decorative, detailed, floral, intricate, latin, left, medieval, ornate, rectangular, similar, symbolic, symmetrical, typical
+
+----------------------------------------

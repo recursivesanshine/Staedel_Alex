@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a mountain scene. The mountain is large and imposing, with a large rock formation at the top. The mountain is surrounded by trees and shrubs, and there is a small group of people standing in front of it. The people are all wearing traditional clothing, and they are looking up at the mountain. The drawing is done in a realistic style, and the artist has used shading to create depth and texture. The image is signed by the artist, and the date is written in the lower right corner.
+
+Output:
+Summary:
+"the image is a pencil drawing of a mountain scene . the mountain is large and imposing, with a large rock formation at the to."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, date, detailed description, drawing, image, mountain, mountain scene, pencil drawing, people, realistic style, small group, top, traditional clothing
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

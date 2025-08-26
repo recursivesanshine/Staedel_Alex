@@ -1,0 +1,25 @@
+Input:
+The image is a detailed religious painting divided into two sections, framed by a red border. The top section depicts an angel in a green robe with black wings, holding a scroll that reads "AVE MARIA GRATIA PLENA," which translates to "Hail Mary, full of grace." The angel is presenting the scroll to a woman in a red robe with a blue undergarment, who is holding a book. A white dove, symbolizing the Holy Spirit, hovers above them, and a vase with a plant is visible in the background.
+
+The bottom section shows a woman in a red robe with a green undergarment, seated on a throne-like chair, holding a baby, likely representing the Virgin Mary and the infant Jesus. Surrounding them are several angels, one playing a stringed instrument, and a man in a red robe with a green cloak, holding a staff, possibly representing Joseph. The background is gold, and the scene includes a manger with a donkey and a cow, emphasizing the nativity setting. The painting is rich in symbolism and color, typical of medieval religious art.
+
+Output:
+Summary:
+"the painting is divided into two sections, framed by a red border . the top section depicts an angel holding a scroll that re."
+
+**Keywords for Atmosphere:**
+blue, green, red, white
+
+**Keywords for Emotion:**
+like, visible
+
+**Elements of the Picture:**
+angel, baby, background, black wings, blue undergarment, book, bottom section, cow, donkey, green cloak, green robe, green undergarment, hail mary, holy spirit, image, infant jesus, man, manger, medieval religious art, nativity setting, painting, plant, red border, red robe, scene, scroll, several angels, staff, stringed instrument, thronelike chair, top section, two sections, vase, virgin mary, white dove, woman
+
+**Keywords for Motive:**
+religious
+
+**Keywords for Association:**
+black, detailed, medieval, red, rich, stringed, typical, white
+
+----------------------------------------

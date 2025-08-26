@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a mountain landscape. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The main focus of the drawing is a mountain, which is depicted in a three-dimensional perspective. The mountain is large and imposing, with a steep slope and a rocky surface. The mountain is surrounded by trees, which are depicted in a simple, stylized manner. The trees are arranged in a cluster around the mountain, and they are depicted in a variety of colors, including green, brown, and yellow. The sky is depicted in a simple, stylized manner, with a few clouds. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The overall composition of the drawing is simple and effective, with the mountain and trees being the main focus.
+
+Output:
+Summary:
+"the main focus of the drawing is a mountain, which is depicted in a three-dimensional perspective . the mountain is large and."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+cluster, detailed description, drawing, few clouds, fine lines, image, main focus, mountain, mountain landscape, overall composition, pencil drawing, realistic style, rocky surface, sky, steep slope, threedimensional perspective, trees, variety
+
+**Keywords for Motive:**
+effective, main, rocky, steep
+
+**Keywords for Association:**
+None
+
+----------------------------------------

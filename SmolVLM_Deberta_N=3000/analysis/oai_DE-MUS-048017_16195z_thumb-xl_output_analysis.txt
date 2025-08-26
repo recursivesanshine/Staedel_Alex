@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing or painting of a landscape scene. The foreground shows a sandy area with a few rocks and a small child standing near a flag. The child is wearing a blue shirt and is looking at the flag. The background shows a grassy hill with a few trees and a blue sky with clouds. There are also some people standing in the background. The drawing is done in a realistic style, with muted colors and soft shading.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with muted colors and soft shading . the background shows a grassy hill with a few."
+
+**Keywords for Atmosphere:**
+blue, sandy
+
+**Keywords for Emotion:**
+muted, soft
+
+**Elements of the Picture:**
+background, blue shirt, blue sky, child, detailed description, drawing, few rocks, few trees, flag, foreground, grassy hill, image, landscape scene, muted colors, realistic style, sandy area, small child, soft shading, some people
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, small
+
+----------------------------------------

@@ -1,0 +1,36 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Genre,genre
+motiv,Motivgattung,Abstraktion,abstraction
+motiv,Motiv,Körper (Mensch),body (human)
+motiv,Motiv,Fläche,area
+bildelement,Bildelement,Fläche,area
+bildelement,Bildelement,Figurengruppe,group of figures
+bildelement,Bildelement,Hell-Dunkel-Kontrast,light-dark contrast
+bildelement,Bildelement,Schwarz,black
+bildelement,Bildelement,Rechteck,rectangle
+assoziation,Assoziation,Kinderzeichnung,child's drawing
+assoziation,Assoziation,Schattenriss,silhouette shape
+assoziation,Assoziation,Gewicht,weight
+assoziation,Assoziation,Höhlenmalerei,cave painting
+assoziation,Assoziation,Fragilität,fragility
+assoziation,Assoziation,Chaos,chaos
+assoziation,Assoziation,Schatten,shadow
+assoziation,Assoziation,Afrika,Africa
+assoziation,Assoziation,Mensch,human
+assoziation,Assoziation,Last,burden
+assoziation,Assoziation,Steinzeit,Stone Age
+assoziation,Assoziation,Enge,constriction
+atmosphäre,Atmosphäre,Schwere,heaviness
+atmosphäre,Atmosphäre,Beklemmung,oppression
+atmosphäre,Atmosphäre,Unruhe,unrest
+atmosphäre,Atmosphäre,Vertrauen,trust
+emotion,Emotion,nachdenklich,thoughtful
+emotion,Emotion,irritierend,annoying
+emotion,Emotion,befremdend,disconcerting
+
+Kategorie,Anzahl der Ergebnisse
+motiv,4
+bildelement,5
+assoziation,12
+atmosphäre,4
+emotion,3

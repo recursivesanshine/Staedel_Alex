@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman and a man. The woman is standing in the center of the image, and she is wearing a long dress. She has a necklace around her neck and a headdress on her head. She is holding a small object in her right hand. The man is standing behind the woman, and he is wearing a long robe. He has a beard and a long beard. He is holding a small object in his right hand. The background of the image is a wall.
+
+Output:
+Summary:
+"the image is a pencil drawing of a woman and a man . the woman is standing in the center of the image, and she is wearing a l."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+right
+
+**Elements of the Picture:**
+background, beard, center, detailed description, headdress, her head, her neck, her right hand, his right hand, image, long beard, long dress, long robe, man, necklace, pencil drawing, small object, wall, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, small
+
+----------------------------------------

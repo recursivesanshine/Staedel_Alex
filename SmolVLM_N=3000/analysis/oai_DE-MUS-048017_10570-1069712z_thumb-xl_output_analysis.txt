@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image displays two drawings, one above the other, on a beige background. The top drawing is larger and depicts a forest scene with trees and a path. The trees are drawn with a few lines, and the path is depicted with a few curved lines. The bottom drawing is smaller and depicts a different scene, possibly a landscape or a building. The drawing is done in a sketchy style, with loose lines and shading. The top drawing is more detailed and detailed, while the bottom drawing is more simple and sketchy.
+
+Output:
+Summary:
+"the image displays two drawings, one above the other, on a beige background . the top drawing is more detailed and detailed,."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+beige background, bottom drawing, building, detailed description, different scene, drawing, few lines, forest scene, image, loose lines, path, possibly a landscape, sketchy style, top drawing, trees, two drawings
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

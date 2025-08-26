@@ -1,0 +1,38 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Tierdarstellung,animal depiction
+motiv,Motiv,Krabbe (Tier),crab (animal)
+motiv,Motiv,Tier,animal
+bildelement,Bildelement,Krabbe (Tier),crab (animal)
+bildelement,Bildelement,Schuppe,scale
+bildelement,Bildelement,Gliederfuß,arthropod
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Tier,animal
+bildelement,Bildelement,Panzer (Tier),carapace
+bildelement,Bildelement,Stachel,spine
+bildelement,Bildelement,Scherenbein,pincer
+assoziation,Assoziation,Strand,beach
+assoziation,Assoziation,Nahrung,sustenance
+assoziation,Assoziation,Anatomie (Tier),anatomy (animal)
+assoziation,Assoziation,Realismus,realism
+assoziation,Assoziation,Meer,ocean
+assoziation,Assoziation,Urlaub,holiday
+assoziation,Assoziation,Studie,study
+assoziation,Assoziation,Disegno,disegno
+assoziation,Assoziation,Geruch,smell
+atmosphäre,Atmosphäre,Starre,rigidity
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Nüchternheit,sobriety
+atmosphäre,Atmosphäre,Harmonie,harmony
+atmosphäre,Atmosphäre,Beklemmung,oppression
+emotion,Emotion,unheimlich,eerie
+emotion,Emotion,anekelnd,disgusting
+emotion,Emotion,aufwühlend,churning
+emotion,Emotion,lustig,amusing
+emotion,Emotion,neugierig,curious
+
+Kategorie,Anzahl der Ergebnisse
+motiv,3
+bildelement,8
+assoziation,9
+atmosphäre,5
+emotion,5

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a castle on a hill. The castle is drawn in a simple, sketchy style, with a few details such as windows and a door. The castle is situated on a hill, with a large mountain in the background. The mountain is drawn in a more detailed style, with some shading and texture. The foreground of the image is a grassy hill, with some trees and bushes. The drawing is done in a realistic style, with a focus on the details of the castle and the surrounding landscape. The image is signed by the artist, "Waldberg", and dated 1861.
+
+Output:
+Summary:
+"the image is a pencil drawing of a castle on a hill . the castle is drawn in a simple, sketchy style, with a few details . it."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, castle, detailed description, details, door, drawing, few details, focus, foreground, grassy hill, hill, image, large mountain, mountain, pencil drawing, realistic style, some shading, some trees, surrounding landscape
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

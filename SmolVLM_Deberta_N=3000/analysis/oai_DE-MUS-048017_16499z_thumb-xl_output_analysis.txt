@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman holding a basket. The woman is standing and facing the viewer. She is wearing a long dress and a headscarf. The basket is in her left hand. The background is plain. The drawing is done in a realistic style.
+
+Output:
+Summary:
+"the image is a pencil drawing of a woman holding a basket . the woman is wearing a long dress and a headscarf ."
+
+**Keywords for Atmosphere:**
+plain
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, basket, detailed description, drawing, headscarf, her left hand, image, long dress, pencil drawing, realistic style, viewer, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, left, realistic
+
+----------------------------------------

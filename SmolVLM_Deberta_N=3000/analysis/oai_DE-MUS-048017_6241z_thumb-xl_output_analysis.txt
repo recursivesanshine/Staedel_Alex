@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white photograph of a naked man. The man is standing with his left arm raised and his right arm hanging down. His head is tilted slightly to the left. The man's body is muscular and well-defined, with visible muscles in his arms, shoulders, chest, and abdomen. His legs are slightly bent, with his left leg slightly forward and his right leg slightly back. The man's facial expression is neutral, with his eyes looking down slightly. The background of the photograph is a light gray color, with some darker spots on the left side of the photograph. The photograph is framed in a light gray border.
+
+Output:
+Summary:
+"image is a black and white photograph of a naked man . the man is standing with his left arm raised and his right arm hanging."
+
+**Keywords for Atmosphere:**
+dark, gray, light, neutral, white
+
+**Keywords for Emotion:**
+facial, neutral, right, visible
+
+**Elements of the Picture:**
+background, detailed description, his arms, his eyes, his head, his left arm, his left leg, his legs, his right arm, his right leg, image, left, left side, man, mans body, naked man, photograph, some darker spots, visible muscles
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+bent, black, detailed, left, muscular, naked, white
+
+----------------------------------------

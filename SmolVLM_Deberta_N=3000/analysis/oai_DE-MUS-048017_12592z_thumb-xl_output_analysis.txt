@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a house with a tree in front of it. The drawing is dated 13th of August, 1928.
+
+Output:
+Summary:
+"the image is a pencil drawing of a house with a tree in front of it . the drawing is dated 13th of august, 1928 ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+detailed description, drawing, house, image, pencil drawing, tree
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

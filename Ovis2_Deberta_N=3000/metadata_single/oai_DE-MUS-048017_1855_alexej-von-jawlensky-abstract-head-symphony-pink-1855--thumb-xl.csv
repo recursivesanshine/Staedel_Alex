@@ -1,0 +1,55 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Abstraktion,abstraction
+motiv,Motiv,Kopf,head
+bildelement,Bildelement,Fläche,area
+bildelement,Bildelement,Viereck,square
+bildelement,Bildelement,Kreis,circle
+bildelement,Bildelement,Farbverlauf,colour gradient
+bildelement,Bildelement,Kopf,head
+bildelement,Bildelement,Bogen (Mathematik),arc
+bildelement,Bildelement,Winkel (Mathematik),angle
+bildelement,Bildelement,Linie,line
+bildelement,Bildelement,Halbkreis,semicircle
+assoziation,Assoziation,Gesicht,face
+assoziation,Assoziation,Hals,"neck, throat"
+assoziation,Assoziation,Clown,clown
+assoziation,Assoziation,Haarsträhne,strand of hair
+assoziation,Assoziation,Augenbraue,eyebrow
+assoziation,Assoziation,Maske,mask
+assoziation,Assoziation,Schminke,cosmetics
+assoziation,Assoziation,Karneval,Carnival
+assoziation,Assoziation,Zirkus,circus
+assoziation,Assoziation,Nussknacker,nutcracker
+assoziation,Assoziation,Konstruktion,construction
+assoziation,Assoziation,Reduktion,reduction
+assoziation,Assoziation,Geometrie,geometry
+assoziation,Assoziation,Kinderzeichnung,child's drawing
+assoziation,Assoziation,Bauklotz,building block
+assoziation,Assoziation,Baukasten,building blocks
+assoziation,Assoziation,Puzzle,puzzle
+assoziation,Assoziation,Archetyp,archetype
+assoziation,Assoziation,Lächeln,smile
+assoziation,Assoziation,Musik,music
+assoziation,Assoziation,Synästhesie,synaesthesia
+assoziation,Assoziation,Ikonenmalerei,icon painting
+assoziation,Assoziation,Ordnung,"order, arrangement"
+assoziation,Assoziation,Serialität,serialism
+atmosphäre,Atmosphäre,Melancholie,melancholy
+atmosphäre,Atmosphäre,Leere,emptiness
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Frische,freshness
+atmosphäre,Atmosphäre,Heiterkeit,gaiety
+emotion,Emotion,melancholisch,melancholic 
+emotion,Emotion,nachdenklich,thoughtful
+emotion,Emotion,unbeschwert,carefree
+emotion,Emotion,neugierig,curious
+emotion,Emotion,kühl,cool
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,optimistisch,optimistic
+
+Kategorie,Anzahl der Ergebnisse
+motiv,2
+bildelement,9
+assoziation,24
+atmosphäre,5
+emotion,7

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of two angels, one on the left and one on the right. The angels are both depicted with long hair and wings. The angel on the left is holding a cross in its hands, while the angel on the right is holding a book in its hands. The angels are both looking at each other. The drawing is done in a realistic style, and the angels are depicted in a traditional manner. The background of the drawing is a light yellow color.
+
+Output:
+Summary:
+"angels are depicted with long hair and wings . angel on left is holding a cross, while the angel on the right holds a book ."
+
+**Keywords for Atmosphere:**
+light, yellow
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+angel, angels, background, book, cross, detailed description, drawing, image, its hands, left, long hair, realistic style, right, traditional manner, two angels
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, traditional
+
+----------------------------------------

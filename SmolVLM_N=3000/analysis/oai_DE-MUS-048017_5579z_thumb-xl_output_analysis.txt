@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of an old woman. The drawing is done in a realistic style, with attention to detail. The woman's face is the main focus of the drawing, and she is depicted with a serene expression. Her eyes are closed, and her face is slightly wrinkled, indicating that she is old. Her hair is gray and pulled back into a bun. She is wearing a white headscarf that covers her hair and ears. The background of the drawing is a light gray color, which helps to make the woman's face stand out. The drawing is done in a muted color palette, with the woman's face being the main focus.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with attention to detail . the woman's eyes are closed, and her face is slightly wr."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+serene
+
+**Elements of the Picture:**
+background, bun, detailed description, drawing, her eyes, her face, her hair, image, main focus, old woman, realistic style, serene expression, white headscarf, womans face
+
+**Keywords for Motive:**
+main
+
+**Keywords for Association:**
+None
+
+----------------------------------------

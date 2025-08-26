@@ -1,0 +1,51 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Porträt,portrait
+motiv,Motiv,Mann,man
+motiv,Motiv,Innenraum,interior space
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Halbfigur,half-figure
+bildelement,Bildelement,Dreiviertelprofil,three-quarter profile
+bildelement,Bildelement,Blickkontakt,eye contact
+bildelement,Bildelement,Dialog,dialogue
+bildelement,Bildelement,Kragen,collar
+bildelement,Bildelement,Bef,bands
+bildelement,Bildelement,Spitze,lace
+bildelement,Bildelement,Manschette,cuff
+bildelement,Bildelement,Filzhut,felt hat
+bildelement,Bildelement,Quaste,tassel
+bildelement,Bildelement,Mantel,"coat, cloak"
+bildelement,Bildelement,Brüstung,"parapet, balustrade"
+bildelement,Bildelement,Balustrade,balustrade
+bildelement,Bildelement,Locke,lock
+bildelement,Bildelement,Wams,doublet
+bildelement,Bildelement,Handschuh,glove
+bildelement,Bildelement,Physiognomie,physiognomy
+bildelement,Bildelement,Inkarnat,flesh colour
+assoziation,Assoziation,Jugend,youth
+assoziation,Assoziation,Melancholiker,melancholiac
+assoziation,Assoziation,Niederlande,Netherlands
+assoziation,Assoziation,Sozialstatus,social standing
+assoziation,Assoziation,Adel,nobility
+assoziation,Assoziation,Reichtum,wealth
+assoziation,Assoziation,Repräsentation,social image
+assoziation,Assoziation,Bürgertum,bourgeoisie
+assoziation,Assoziation,Mode,fashion
+assoziation,Assoziation,Gesellschaft,society
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Schwere,heaviness
+atmosphäre,Atmosphäre,Melancholie,melancholy
+atmosphäre,Atmosphäre,Nüchternheit,sobriety
+atmosphäre,Atmosphäre,Nachdenklichkeit,thoughtfulness
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+emotion,Emotion,nachdenklich,thoughtful
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,melancholisch,melancholic 
+emotion,Emotion,kühl,cool
+emotion,Emotion,bedrückend,depressing
+
+Kategorie,Anzahl der Ergebnisse
+motiv,3
+bildelement,19
+assoziation,10
+atmosphäre,6
+emotion,5

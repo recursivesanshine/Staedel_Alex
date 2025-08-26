@@ -1,0 +1,52 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Porträt,portrait
+motiv,Motivgattung,Landschaft,landscape
+motiv,Motiv,Kind,child
+motiv,Motiv,Feld,field
+motiv,Motiv,Baumgruppe,copse
+bildelement,Bildelement,Kind,child
+bildelement,Bildelement,Doppelporträt,double portrait
+bildelement,Bildelement,Umarmung,embrace
+bildelement,Bildelement,Physiognomie,physiognomy
+bildelement,Bildelement,Brustbild,bust (portrait)
+bildelement,Bildelement,en face,en face
+bildelement,Bildelement,Feld,field
+bildelement,Bildelement,Baumgruppe,copse
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Horizont,horizon
+bildelement,Bildelement,Unschärfe,blurring
+bildelement,Bildelement,Rüschenärmel,ruched sleeves
+bildelement,Bildelement,Band (Textilien),ribbon
+bildelement,Bildelement,Blickkontakt,eye contact
+bildelement,Bildelement,Dialog,dialogue
+bildelement,Bildelement,Stehende,standing woman (standing people)
+bildelement,Bildelement,Mädchen,girl
+bildelement,Bildelement,Körperkontakt,physical contact
+bildelement,Bildelement,Baumstamm,tree trunk
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Bluse,blouse
+assoziation,Assoziation,Freundschaft,friendship
+assoziation,Assoziation,Familie,family
+assoziation,Assoziation,Schwester,sister
+assoziation,Assoziation,Individualität,individuality
+assoziation,Assoziation,Geschwister,siblings
+assoziation,Assoziation,Hosenträger,braces
+assoziation,Assoziation,Überbelichtung,overexposure
+assoziation,Assoziation,Getreide,grain
+assoziation,Assoziation,Adoleszenz,adolescence
+assoziation,Assoziation,Freundin,friend (female)
+atmosphäre,Atmosphäre,Harmonie,harmony
+atmosphäre,Atmosphäre,Vertrauen,trust
+atmosphäre,Atmosphäre,Liebe,love
+atmosphäre,Atmosphäre,Frische,freshness
+atmosphäre,Atmosphäre,Ruhe,calm
+emotion,Emotion,ausgeglichen,even-tempered
+emotion,Emotion,liebevoll,loving
+emotion,Emotion,geborgen,safe and sound
+
+Kategorie,Anzahl der Ergebnisse
+motiv,5
+bildelement,21
+assoziation,10
+atmosphäre,5
+emotion,3

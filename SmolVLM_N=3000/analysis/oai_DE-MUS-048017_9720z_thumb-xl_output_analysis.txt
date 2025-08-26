@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a pencil drawing of a two-story building. The drawing is done in a simple, sketchy style, with a focus on the structure of the building rather than its details. The building is depicted with a peaked roof and a large door at the bottom, which is flanked by two windows. The windows are evenly spaced across the front of the building, with a few small details, such as a window sill and a window frame, visible. The building is situated on a slightly elevated ground, with a staircase leading up to the front door. The staircase is flanked by two small windows, and the building has a small balcony or terrace on the second floor, with a few more windows visible. The drawing is signed and dated in the lower left corner, with the signature reading "1857" and the date "301114". The drawing is done in a light, sketchy style, with a focus on the overall structure of the building rather than its details. The artist has used a variety of line weights and shading techniques to create depth and dimension in the drawing. The overall composition of the drawing is simple and straightforward, with the focus on the building itself.
+
+Output:
+Summary:
+"image depicts a pencil drawing of a two-story building . the drawing is done in a simple, sketchy style . focus is on the str."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+peaked
+
+**Elements of the Picture:**
+artist, bottom, building, date, detailed description, drawing, focus, front, front door, image, its details, large door, line weights, overall composition, overall structure, peaked roof, pencil drawing, second floor, signature, small balcony, staircase, structure, two small windows, two windows, twostory building, variety, window frame, window sill, windows
+
+**Keywords for Motive:**
+elevated
+
+**Keywords for Association:**
+None
+
+----------------------------------------

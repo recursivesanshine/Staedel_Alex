@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a woman sitting at a table and working on a piece of art. The woman is wearing a white dress and a white cap. She is holding a piece of paper in her hands and is working on it. The table is covered with a piece of cloth. There are some tools and other objects on the table. The background of the image is a wall with a window. The drawing is done in a realistic style and the colors are muted.
+
+Output:
+Summary:
+"drawing of a woman sitting at a table and working on a piece of art . the woman is wearing a white dress and white cap . back."
+
+**Keywords for Atmosphere:**
+white
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, colors, detailed description, drawing, her hands, image, other objects, piece, realistic style, some tools, table, wall, white cap, white dress, window, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, white
+
+----------------------------------------

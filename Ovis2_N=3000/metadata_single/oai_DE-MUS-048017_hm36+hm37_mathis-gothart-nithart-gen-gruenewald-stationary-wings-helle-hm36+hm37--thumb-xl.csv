@@ -1,0 +1,55 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Altarbild,altarpiece
+motiv,Motivgattung,Heiligendarstellung,depiction of a saint
+motiv,Motiv,Laurentius (Heiliger),Saint Laurence
+motiv,Motiv,Cyriacus (Heiliger),Saint Cyriacus
+motiv,Motiv,Mann,man
+bildelement,Bildelement,Heiliger,saint
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Grisaille,grisaille
+bildelement,Bildelement,Blatt,leaf
+bildelement,Bildelement,Fruchtstand,fruit bunch
+bildelement,Bildelement,Schriftzug,lettering
+bildelement,Bildelement,Sockel,pedestal (sculpture)
+bildelement,Bildelement,Schriftstück,written document
+bildelement,Bildelement,Rost (Feuerung),grill
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Mieder,bodice
+bildelement,Bildelement,Krone,crown
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Kniende,kneeling woman
+bildelement,Bildelement,Krampf,cramp
+bildelement,Bildelement,Buch,book
+bildelement,Bildelement,Stola (Liturgisches Gewand),tippet
+assoziation,Assoziation,Heiligenlegende,saint's legend
+assoziation,Assoziation,Christentum,Christianity
+assoziation,Assoziation,Exorzismus,exorcism
+assoziation,Assoziation,Heilung,healing
+assoziation,Assoziation,Heiler,helper
+assoziation,Assoziation,Dämon,demon
+assoziation,Assoziation,Dominikanerkloster (Frankfurt am Main),Dominican Monastery (Frankfurt am Main)
+assoziation,Assoziation,Steinstatue,stone statue
+assoziation,Assoziation,Plastizität,plasticity
+assoziation,Assoziation,Märtyrer,martyr (male)
+assoziation,Assoziation,Stifteraltar,donor altar
+assoziation,Assoziation,Römer,Romans
+assoziation,Assoziation,Christenverfolgung,persecution of Christians
+assoziation,Assoziation,Hinrichtung,execution
+assoziation,Assoziation,Standflügel,fixed leaf
+assoziation,Assoziation,Physiognomie,physiognomy
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+atmosphäre,Atmosphäre,Hoffnung,hope
+atmosphäre,Atmosphäre,Leid,suffering
+atmosphäre,Atmosphäre,Beklemmung,oppression
+emotion,Emotion,aufwühlend,churning
+emotion,Emotion,bedrückend,depressing
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,nachdenklich,thoughtful
+
+Kategorie,Anzahl der Ergebnisse
+motiv,5
+bildelement,18
+assoziation,16
+atmosphäre,4
+emotion,4

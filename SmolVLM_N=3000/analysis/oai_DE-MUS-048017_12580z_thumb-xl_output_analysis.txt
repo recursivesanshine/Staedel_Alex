@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a castle on a hill. The castle is drawn in a simple, sketchy style, with a few lines indicating the basic shape and structure. The castle is situated on a hill, with a flat top and a few buildings or towers visible. The hill is depicted with a few lines to indicate its shape and elevation. The drawing is done in a light, sketchy style, with a few lines indicating the basic shape and structure of the castle and the hill. The drawing is signed by the artist, "Markburg, 8. May 1885."
+
+Output:
+Summary:
+"castle is drawn in a simple, sketchy style, with a few lines indicating the basic shape and structure of the castle and the h."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, basic shape, castle, detailed description, drawing, few buildings, few lines, flat top, hill, image, its shape
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a painting of three people in medieval clothing. The man in the center is wearing a blue tunic and a white cape, and he is holding a sword in his right hand. He is standing on a green and blue plant, and he is looking at the two people on the right. The woman on the right is wearing a blue dress and a white apron, and she is holding a book in her left hand. She is standing on the green and blue plant, and she is looking at the man in the center. The man on the left is wearing a blue tunic and a white cape, and he is holding a bow and arrow in his left hand. He is standing on the green and blue plant, and he is looking at the man in the center. The painting is done in a realistic style, and the colors are muted and earthy. The background is a light yellow color, and there are some green and blue plants in the background.
+
+Output:
+Summary:
+"the painting is done in a realistic style, and the colors are muted and earthy . the background is a light yellow color, and."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, blue dress, blue tunic, book, bow, center, colors, detailed description, her left hand, his left hand, his right hand, image, left, man, medieval clothing, painting, realistic style, right, sword, three people, two people, white apron, white cape, woman
+
+**Keywords for Motive:**
+medieval
+
+**Keywords for Association:**
+None
+
+----------------------------------------

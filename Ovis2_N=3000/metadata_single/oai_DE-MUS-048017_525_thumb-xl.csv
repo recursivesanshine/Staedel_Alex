@@ -1,0 +1,111 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Genre,genre
+motiv,Motivgattung,Jagdstück,hunting scene
+motiv,Motiv,Jagd,hunt
+motiv,Motiv,Flusslandschaft,riverscape
+motiv,Motiv,Reiter,horseman
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Gebirge,mountain range
+motiv,Motiv,Tier,animal
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Vogel,bird
+bildelement,Bildelement,Gebirge,mountain range
+bildelement,Bildelement,Berg,mountain
+bildelement,Bildelement,Fels,rock
+bildelement,Bildelement,Felslandschaft,rocky landscape
+bildelement,Bildelement,Felswand,cliff face
+bildelement,Bildelement,Höhleneingang,cave entrance
+bildelement,Bildelement,Felsblock,boulder
+bildelement,Bildelement,Wald,forest
+bildelement,Bildelement,Gestein,stone
+bildelement,Bildelement,Stein,stone
+bildelement,Bildelement,Pflanze,plant
+bildelement,Bildelement,Höhle,cave
+bildelement,Bildelement,Wasser,water
+bildelement,Bildelement,Fluss,river
+bildelement,Bildelement,Flusslandschaft,riverscape
+bildelement,Bildelement,Gewässer,body of water
+bildelement,Bildelement,Spiegelung,mirroring
+bildelement,Bildelement,Reflexion (Physik),reflection (light)
+bildelement,Bildelement,Lichtreflex,light reflection
+bildelement,Bildelement,Reiter,horseman
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Männergruppe,men's group
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Jäger,hunter
+bildelement,Bildelement,Jagd,hunt
+bildelement,Bildelement,Pferd,horse
+bildelement,Bildelement,Schimmel,white horse
+bildelement,Bildelement,Steigbügel,stirrup
+bildelement,Bildelement,Jagdhund,hunting dog
+bildelement,Bildelement,Hund,dog
+bildelement,Bildelement,Hundehalsband,dog collar
+bildelement,Bildelement,Reitsattel,riding saddle
+bildelement,Bildelement,Zaumzeug,bridle
+bildelement,Bildelement,Zügel,rein
+bildelement,Bildelement,Pferdedecke,horse blanket
+bildelement,Bildelement,Satteldecke,saddlecloth
+bildelement,Bildelement,Hut,hat
+bildelement,Bildelement,Hutfeder,hat feather
+bildelement,Bildelement,Manschette,cuff
+bildelement,Bildelement,Schnauzbart,large moustache
+bildelement,Bildelement,Schnurrbart,moustache
+bildelement,Bildelement,Vollbart,full beard
+bildelement,Bildelement,Halstuch,bandanna
+bildelement,Bildelement,Schleife,bow
+bildelement,Bildelement,Jacke,coat
+bildelement,Bildelement,Umhängetasche,shoulder bag
+bildelement,Bildelement,Gürtel,belt
+bildelement,Bildelement,Gürtelschnalle,belt buckle
+bildelement,Bildelement,Handschuh,glove
+bildelement,Bildelement,Hemd,shirt
+bildelement,Bildelement,Fransensaum,fringed hem
+bildelement,Bildelement,Herrenschuh,man's shoe
+bildelement,Bildelement,Stiefel,boot
+bildelement,Bildelement,Sporn,spur
+bildelement,Bildelement,Hundeleine,dog leash
+bildelement,Bildelement,Rückenfigur,figure seen from the back
+bildelement,Bildelement,Hirsch,deer
+bildelement,Bildelement,Beutefang,preying
+bildelement,Bildelement,Schnur,lace
+bildelement,Bildelement,Blut (Tier),blood (animal)
+bildelement,Bildelement,Dolch,dagger
+bildelement,Bildelement,Waffe,weapon
+bildelement,Bildelement,Karren,cart
+bildelement,Bildelement,Gerte,riding crop
+bildelement,Bildelement,Pferdewagen,horse-drawn carriage
+bildelement,Bildelement,Pferdegeschirr,harness
+bildelement,Bildelement,Barfüßigkeit,barefootedness
+bildelement,Bildelement,Kniestrumpf,knee sock
+bildelement,Bildelement,Pelzmütze,fur cap
+bildelement,Bildelement,Speer,spear
+bildelement,Bildelement,Blickkontakt,eye contact
+bildelement,Bildelement,Blickführung,guiding of one's gaze
+bildelement,Bildelement,Geste,gesture
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Lichteinfall,incident light
+bildelement,Bildelement,Ufer,shore
+bildelement,Bildelement,Schlucht,ravine
+bildelement,Bildelement,Gras,grass
+bildelement,Bildelement,Kniebundhose,"knickerbockers, knee breeches"
+bildelement,Bildelement,Handgeste,hand gesture
+bildelement,Bildelement,Jagdhorn,hunting horn
+bildelement,Bildelement,Vordergrund,foreground
+bildelement,Bildelement,Mittelgrund,middle ground
+bildelement,Bildelement,Hintergrund,background
+assoziation,Assoziation,Sport,sport
+assoziation,Assoziation,Freizeit,leisure time
+assoziation,Assoziation,Vergnügen,pleasure
+assoziation,Assoziation,Zeitvertreib,pastime
+
+Kategorie,Anzahl der Ergebnisse
+motiv,9
+bildelement,90
+assoziation,4
+atmosphäre,0
+emotion,0

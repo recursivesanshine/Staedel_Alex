@@ -1,0 +1,84 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Architektur,architecture
+motiv,Motivgattung,Stadtansicht,city view
+motiv,Motiv,Pompeji,Pompeii
+motiv,Motiv,Casa delle Nozze d'Argento (Pompeji),Casa delle Nozze d'Argento (Pompeii)
+motiv,Motiv,Region 5 (Pompeji),Region 5 (Pompeii)
+motiv,Motiv,Gebäude,building
+motiv,Motiv,Ruine,ruin
+motiv,Motiv,Säule,column
+motiv,Motiv,Vesuv,Mount Vesuvius
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Casa delle Nozze d'Argento (Pompeji),Casa delle Nozze d'Argento (Pompeii)
+bildelement,Bildelement,Pompeji,Pompeii
+bildelement,Bildelement,Italien,Italy
+bildelement,Bildelement,Ruine,ruin
+bildelement,Bildelement,Säule,column
+bildelement,Bildelement,Säulenreihe,row of columns
+bildelement,Bildelement,Säulentrommel,column drum
+bildelement,Bildelement,Mauerwerk,masonry
+bildelement,Bildelement,Mauerstein,building brick
+bildelement,Bildelement,Stein,stone
+bildelement,Bildelement,Mauer,mural
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Vulkan,volcano
+bildelement,Bildelement,Berg,mountain
+bildelement,Bildelement,Rauch,smoke
+bildelement,Bildelement,Wand,wall
+bildelement,Bildelement,Wandmalerei,mural painting
+bildelement,Bildelement,Fresko,fresco
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Kannelur,fluting
+bildelement,Bildelement,Kapitell,capital (architecture)
+bildelement,Bildelement,Korinthisches Kapitell,Corinthian capital
+bildelement,Bildelement,Ornament,ornament
+bildelement,Bildelement,Atrium,atrium
+bildelement,Bildelement,Peristyl,peristyle
+bildelement,Bildelement,Pflanze,plant
+bildelement,Bildelement,Bild-im-Bild,picture-in-picture
+bildelement,Bildelement,Volute,volute
+bildelement,Bildelement,Steinblock,block of stone
+bildelement,Bildelement,Fries,frieze
+bildelement,Bildelement,Zahnfries,dentils
+bildelement,Bildelement,Dach,roof
+bildelement,Bildelement,Dachziegel,roof tile
+bildelement,Bildelement,Gang (Architektur),corridor (architecture)
+bildelement,Bildelement,Architrav,architrave
+bildelement,Bildelement,Regenrinne,Rain gutter
+bildelement,Bildelement,Innenhof,inner courtyard
+bildelement,Bildelement,Putz,render
+bildelement,Bildelement,Menschenleere,void of human beings
+bildelement,Bildelement,Ausgrabungsstätte,excavation site
+bildelement,Bildelement,Haus,house
+assoziation,Assoziation,Dokumentation,documentation
+assoziation,Assoziation,Hochzeit,wedding
+assoziation,Assoziation,Antike,antiquity
+assoziation,Assoziation,Geschichte,history
+assoziation,Assoziation,Kultur,culture
+assoziation,Assoziation,Vulkanausbruch,volcanic eruption
+assoziation,Assoziation,Gesellschaft,society
+assoziation,Assoziation,Archäologie,archaeology
+assoziation,Assoziation,Ausgrabung,excavation
+assoziation,Assoziation,Rekonstruktion,reconstruction
+assoziation,Assoziation,Zerstörung,demolition
+assoziation,Assoziation,Weltkulturerbe,world cultural heritage
+assoziation,Assoziation,Welterbe,world heritage
+assoziation,Assoziation,Garten,garden
+assoziation,Assoziation,Repräsentation,social image
+assoziation,Assoziation,Naturkatastrophe,natural disaster
+assoziation,Assoziation,Vergänglichkeit,transience
+assoziation,Assoziation,Villa,villa
+atmosphäre,Atmosphäre,Harmonie,harmony
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Erhabenheit,grandeur
+emotion,Emotion,ausgeglichen,even-tempered
+emotion,Emotion,andächtig,devout
+emotion,Emotion,beruhigend,"soothing, calming"
+
+Kategorie,Anzahl der Ergebnisse
+motiv,9
+bildelement,43
+assoziation,18
+atmosphäre,3
+emotion,3

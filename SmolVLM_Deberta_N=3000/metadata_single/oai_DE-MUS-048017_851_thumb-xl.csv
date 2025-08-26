@@ -1,0 +1,180 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Hafenbild,harbour picture
+motiv,Motivgattung,Stadtansicht,city view
+motiv,Motiv,Venedig,Venice
+motiv,Motiv,Lagune von Venedig,Venetian Lagoon
+motiv,Motiv,Bacino di San Marco,Bacino di San Marco
+motiv,Motiv,Canal Grande (Venedig),Grand Canal (Venice)
+motiv,Motiv,Santa Maria della Salute (Venedig),Santa Maria della Salute (Venice)
+motiv,Motiv,Punta della Dogana (Venedig),Punta della Dogana (Venice)
+motiv,Motiv,Dogana da Mar (Venedig),Dogana da Mar (Venice)
+motiv,Motiv,Venedig-Dorsoduro,Venice-Dorsoduro
+motiv,Motiv,Dogenpalast (Venedig),Doge's Palace (Venice)
+motiv,Motiv,Biblioteca Nazionale Marciana (Venedig),National Library of St Mark's (Venice)
+motiv,Motiv,Markusturm (Venedig),St Mark's Campanile (Venice)
+motiv,Motiv,San-Todaro-Statue (Venedig),San Todaro statue (Venice)
+motiv,Motiv,Markuslöwe (Venedig),Lion of St Mark (Venice)
+motiv,Motiv,Riva degli Schiavoni (Venedig),Riva degli Schiavoni (Venice)
+motiv,Motiv,Mittelmeer,Mediterranean Sea
+motiv,Motiv,Hafen,harbour
+motiv,Motiv,Gebäude,building
+motiv,Motiv,Schiff,ship
+motiv,Motiv,Frau,woman
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+bildelement,Bildelement,Venedig,Venice
+bildelement,Bildelement,Lagune von Venedig,Venetian Lagoon
+bildelement,Bildelement,Mittelmeer,Mediterranean Sea
+bildelement,Bildelement,Venedig-Dorsoduro,Venice-Dorsoduro
+bildelement,Bildelement,Canal Grande (Venedig),Grand Canal (Venice)
+bildelement,Bildelement,San Marco (Venedig),San Marco (Venice)
+bildelement,Bildelement,Bacino di San Marco (Venedig),Bacino di San Marco (Venice)
+bildelement,Bildelement,Santa Maria della Salute (Venedig),Santa Maria della Salute (Venice)
+bildelement,Bildelement,Punta della Dogana (Venedig),Punta della Dogana (Venice)
+bildelement,Bildelement,Biblioteca Nazionale Marciana (Venedig),National Library of St Mark's (Venice)
+bildelement,Bildelement,Dogenpalast (Venedig),Doge's Palace (Venice)
+bildelement,Bildelement,Markusturm (Venedig),St Mark's Campanile (Venice)
+bildelement,Bildelement,San-Todaro-Statue (Venedig),San Todaro statue (Venice)
+bildelement,Bildelement,Markuslöwe (Venedig),Lion of St Mark (Venice)
+bildelement,Bildelement,Dogana da Mar (Venedig),Dogana da Mar (Venice)
+bildelement,Bildelement,Riva degli Schiavoni (Venedig),Riva degli Schiavoni (Venice)
+bildelement,Bildelement,Campanile,campanile
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Säule,column
+bildelement,Bildelement,Stadt,city
+bildelement,Bildelement,Turm,tower
+bildelement,Bildelement,Kirche (Gebäude),church
+bildelement,Bildelement,Kirchturm,church tower
+bildelement,Bildelement,Kuppel,cupola
+bildelement,Bildelement,Giebel,gable
+bildelement,Bildelement,Laterne,lantern
+bildelement,Bildelement,Tambour,tambour
+bildelement,Bildelement,Kreuz,cross
+bildelement,Bildelement,Rundfenster,oculus
+bildelement,Bildelement,Rundbogen,round arch
+bildelement,Bildelement,Palast,palace
+bildelement,Bildelement,Rundgiebel,curved gable
+bildelement,Bildelement,Dach,roof
+bildelement,Bildelement,Rundbogenfenster,round-arched window
+bildelement,Bildelement,Volute,volute
+bildelement,Bildelement,Skulptur,sculpture
+bildelement,Bildelement,Pilaster,pilaster
+bildelement,Bildelement,Balustrade,balustrade
+bildelement,Bildelement,Merlatur,battlement
+bildelement,Bildelement,Promenade,promenade
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Zahnfries,dentils
+bildelement,Bildelement,Gewässer,body of water
+bildelement,Bildelement,Hafen,harbour
+bildelement,Bildelement,Schiff,ship
+bildelement,Bildelement,Boot,boat
+bildelement,Bildelement,Segelschiff,sailing ship
+bildelement,Bildelement,Segelboot,sailboat
+bildelement,Bildelement,Kahn,rowing boat
+bildelement,Bildelement,Gondel,gondola
+bildelement,Bildelement,Gondoliere,gondolier
+bildelement,Bildelement,Pfahl,post
+bildelement,Bildelement,Schornstein,chimney
+bildelement,Bildelement,Galeere,galley
+bildelement,Bildelement,Ruder,rudder
+bildelement,Bildelement,Ruderer,rower
+bildelement,Bildelement,Segel,sail
+bildelement,Bildelement,Segelmast,sailing mast
+bildelement,Bildelement,Treppe,stair
+bildelement,Bildelement,Fahne,standard
+bildelement,Bildelement,Seil,"rope, cable"
+bildelement,Bildelement,Tau,rope
+bildelement,Bildelement,Takelage,rigging
+bildelement,Bildelement,Plane,tarp
+bildelement,Bildelement,Fass,barrel
+bildelement,Bildelement,Korb,basket
+bildelement,Bildelement,Leiter,"ladder, leader"
+bildelement,Bildelement,Oval,oval
+bildelement,Bildelement,Edelmann,nobleman
+bildelement,Bildelement,Ware,goods
+bildelement,Bildelement,Balkon,balcony
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Kind,child
+bildelement,Bildelement,Gotik,Gothic style
+bildelement,Bildelement,Dame,gentlewoman
+bildelement,Bildelement,Kavalier,gentleman
+bildelement,Bildelement,Paar,couple
+bildelement,Bildelement,Stadtsilhouette,city silhouette
+bildelement,Bildelement,Blickachse,viewing axis
+bildelement,Bildelement,Perspektive,perspective
+bildelement,Bildelement,Profanarchitektur,secular architecture
+bildelement,Bildelement,Sakralbau,sacred building
+bildelement,Bildelement,Lagune,lagoon
+bildelement,Bildelement,Kai,quay
+bildelement,Bildelement,Basilika,basilica
+bildelement,Bildelement,Zollhaus,toll house
+bildelement,Bildelement,Fassade,facade
+bildelement,Bildelement,Pflasterstein,paving stone
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Umhang,cloak
+bildelement,Bildelement,Schleier,veil
+bildelement,Bildelement,Kopftuch,headscarf
+bildelement,Bildelement,Mantel,"coat, cloak"
+bildelement,Bildelement,Rock,skirt
+bildelement,Bildelement,Kleid,dress
+bildelement,Bildelement,Schößchen,peplum
+bildelement,Bildelement,Turnüre,bustle (clothing)
+bildelement,Bildelement,Mütze,close-fitting cap
+bildelement,Bildelement,Stola,stole
+bildelement,Bildelement,Hut,hat
+bildelement,Bildelement,Dreispitz,tricorne
+bildelement,Bildelement,Jacke,coat
+bildelement,Bildelement,Wams,doublet
+bildelement,Bildelement,Tuch,cloth
+bildelement,Bildelement,Weste,vest
+bildelement,Bildelement,Schuh,shoe
+bildelement,Bildelement,Herrenschuh,man's shoe
+bildelement,Bildelement,Damenschuh,woman's shoe
+bildelement,Bildelement,Knickerbocker,plus-fours
+assoziation,Assoziation,Markusplatz (Venedig),Piazza San Marco (Venice)
+assoziation,Assoziation,Spaziergang,walk
+assoziation,Assoziation,Sonne,sun
+assoziation,Assoziation,Winter,winter
+assoziation,Assoziation,Spiegelung,mirroring
+assoziation,Assoziation,Lichtreflex,light reflection
+assoziation,Assoziation,Vogelperspektive,bird's-eye view
+assoziation,Assoziation,Panorama,panorama
+assoziation,Assoziation,Perspektive,perspective
+assoziation,Assoziation,Handel,trade
+assoziation,Assoziation,Händler,"dealer, merchant (male)"
+assoziation,Assoziation,Haushälterin,housekeeper
+assoziation,Assoziation,Arbeiter,worker (male)
+assoziation,Assoziation,Kaufmann,merchant
+assoziation,Assoziation,Adel,nobility
+assoziation,Assoziation,Luxus,luxury
+assoziation,Assoziation,Reichtum,wealth
+assoziation,Assoziation,Karneval,Carnival
+assoziation,Assoziation,Maskenball,masked ball
+assoziation,Assoziation,Maske,mask
+assoziation,Assoziation,Obelisk,obelisk
+assoziation,Assoziation,Heiliger,saint
+assoziation,Assoziation,Bürgertum,bourgeoisie
+assoziation,Assoziation,Gesellschaft,society
+assoziation,Assoziation,Kulisse,backdrop
+assoziation,Assoziation,Marmor,marble
+assoziation,Assoziation,Sklave,Slave
+assoziation,Assoziation,Lichtführung,lighting design
+assoziation,Assoziation,Bewegung (Körperbewegung),movement (of the body)
+atmosphäre,Atmosphäre,Unruhe,unrest
+atmosphäre,Atmosphäre,Pracht,magnificence
+atmosphäre,Atmosphäre,Fülle,abundance
+atmosphäre,Atmosphäre,Harmonie,harmony
+emotion,Emotion,neugierig,curious
+emotion,Emotion,unbeschwert,carefree
+emotion,Emotion,begeisternd,exciting
+emotion,Emotion,sehnsüchtig,longing
+
+Kategorie,Anzahl der Ergebnisse
+motiv,23
+bildelement,112
+assoziation,29
+atmosphäre,4
+emotion,4

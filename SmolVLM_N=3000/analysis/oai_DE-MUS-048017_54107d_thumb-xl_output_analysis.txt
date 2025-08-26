@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of two people standing in front of a Gothic archway. The man on the right is holding a large saw. The man on the left is holding a book.
+
+Output:
+Summary:
+"the image is a black and white drawing of two people standing in front of a Gothic archway . the man on the right is holding."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+book, detailed description, gothic archway, image, large saw, left, man, right, two people
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

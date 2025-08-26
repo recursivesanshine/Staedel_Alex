@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a sketch of a woman and a man. The woman is lying on the man's lap. The man is holding the woman's head in his hand. The woman is wearing a dress. The man is wearing a shirt and pants. The background is white.
+
+Output:
+Summary:
+"sketch of a woman and a man . the woman is lying on the man's lap. the man is holding the woman's head ."
+
+**Keywords for Atmosphere:**
+white
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, detailed description, dress, his hand, image, man, mans lap, shirt, sketch, woman, womans head
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, white
+
+----------------------------------------

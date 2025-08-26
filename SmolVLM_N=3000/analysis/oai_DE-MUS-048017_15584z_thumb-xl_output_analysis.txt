@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a house with a tree and a bench. The drawing is done in a simple, sketchy style, with a few lines indicating the basic shapes of the house and the tree. The house is depicted as a small, one-story structure with a rectangular shape. The front of the house has a door and a window, and there is a small fence or railing around the front porch. The tree is positioned to the right of the house, and it appears to be a deciduous tree with a few branches and leaves. The bench is positioned in front of the house, and it is a simple, rectangular structure with a back and a seat. The drawing is done in a light, sketchy style, with a few lines indicating the basic shapes of the house and the tree. The drawing is signed by the artist, "Thomas Muir," in the lower right corner.
+
+Output:
+Summary:
+"the drawing is done in a simple, sketchy style, with a few lines indicating the basic shapes of the house and the tree . the."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, back, basic shapes, bench, deciduous tree, detailed description, door, drawing, few branches, few lines, front, front porch, house, image, pencil drawing, rectangular shape, right, seat, small fence, thomas muir, tree, window
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

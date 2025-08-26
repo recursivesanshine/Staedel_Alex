@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a forest scene. The drawing is done in a realistic style, with fine, detailed lines. The artist has used shading to create depth and texture in the drawing. The drawing is not overly detailed, but it captures the essence of the scene. The drawing is signed by the artist, "L. 4 Sept. 1856".
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine, detailed lines . artist has used shading to create depth and texture in."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+fine
+
+**Elements of the Picture:**
+artist, detailed description, drawing, essence, fine detailed lines, forest scene, image, pencil drawing, realistic style, scene
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic
+
+----------------------------------------

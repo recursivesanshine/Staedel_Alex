@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a castle. The castle is situated on a hill and is surrounded by trees. The castle has a large tower and several smaller buildings. The castle is made of stone and has a large gatehouse. The image is drawn in a realistic style and the artist has used shading to create depth and texture.
+
+Output:
+Summary:
+"the image is a pencil drawing of a castle. the castle is situated on a hill and is surrounded by trees . the artist has used."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, castle, detailed description, hill, image, large gatehouse, large tower, pencil drawing, realistic style, several smaller buildings
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

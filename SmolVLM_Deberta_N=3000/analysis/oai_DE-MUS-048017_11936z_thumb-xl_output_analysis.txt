@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a tree. The tree is drawn in a realistic style, with fine lines and shading to create depth and texture. The tree is depicted in a simple, unadorned manner, with no additional elements or background details. The tree is positioned in the center of the image, and its branches are spread out in a natural, organic way. The tree is depicted in a realistic style, with fine lines and shading to create depth and texture. The tree is depicted in a simple, unadorned manner, with no additional elements or background details. The tree is positioned in the center of the image, and its branches are spread out in a natural, organic way.
+
+Output:
+Summary:
+"tree is depicted in a realistic style, with fine lines and shading to create depth and texture . tree is positioned in the ce."
+
+**Keywords for Atmosphere:**
+natural, unadorned
+
+**Keywords for Emotion:**
+additional, fine
+
+**Elements of the Picture:**
+background details, center, detailed description, fine lines, image, its branches, no additional elements, pencil drawing, realistic style, tree
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, organic, realistic, simple
+
+----------------------------------------

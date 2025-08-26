@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a person walking in a field. The person is wearing a hat and is carrying a stick. The background of the image is a field with trees and a hill. The drawing is done in a realistic style and the artist has used shading to create depth and texture. The image is simple and uncluttered, with the focus on the person and the field.
+
+Output:
+Summary:
+"the image is a pencil drawing of a person walking in a field . the person is wearing a hat and is carrying a stick . artist h."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, detailed description, drawing, field, focus, hat, hill, image, pencil drawing, person, realistic style, stick
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

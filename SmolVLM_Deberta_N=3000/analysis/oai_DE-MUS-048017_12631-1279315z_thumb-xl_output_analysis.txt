@@ -1,0 +1,38 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a triptych, consisting of three individual drawings arranged vertically. Each drawing is a pencil sketch on a light-colored background, likely paper or parchment. The drawings are all in a similar style, characterized by simple linework and minimal shading.
+
+The top drawing is the largest and features a detailed architectural structure. The building appears to be a large, multi-story structure with a central chimney and a peaked roof. The structure is divided into multiple sections, with each section having a distinct architectural style. The windows are evenly spaced, and the overall design is symmetrical.
+
+The middle drawing is slightly smaller and depicts a different architectural structure. This building has a more modern design, with a flat roof and a rectangular structure. The windows are also more evenly spaced, and the overall design is more modern and less symmetrical.
+
+The bottom drawing is the smallest and features a different architectural structure. This building has a more modern design, with a flat roof and a rectangular structure. The windows are evenly spaced, and the overall design is more modern and less symmetrical.
+
+The drawings are all labeled with a number, presumably indicating their order or sequence. The top drawing is labeled "15," the middle drawing is labeled "2," and the bottom drawing is labeled "3."
+
+The drawings are all drawn in a minimalist style, with a focus on the architectural details rather than the overall composition. The lines are clean and precise, and the shading is minimal. The overall effect is one of simplicity and elegance.
+
+Given the drawings' style and the labels, it is likely that these drawings are part of a series or a collection of architectural sketches. The drawings could be used for architectural planning, design, or documentation purposes.
+
+In summary, the image is a triptych of architectural sketches, each labeled with a number indicating their order or sequence. The drawings are all in a minimalist style, with a focus on architectural details. The drawings are labeled with a number, presumably indicating their order or sequence.
+
+Output:
+Summary:
+"each drawing is a pencil sketch on a light-colored background, likely paper or parchment . the drawings are all in a similar."
+
+**Keywords for Atmosphere:**
+clean, flat, light
+
+**Keywords for Emotion:**
+individual, large, likely, multiple, overall, peaked, story
+
+**Elements of the Picture:**
+architectural details, architectural planning, architectural sketches, bottom drawing, building, central chimney, collection, detailed description, documentation purposes, drawings, drawings style, each drawing, each section, flat roof, focus, image, labels, lightcolored background, likely paper, lines, middle drawing, minimal shading, minimalist style, multiple sections, number, overall composition, overall design, overall effect, peaked roof, pencil sketch, rectangular structure, series, shading, similar style, simple linework, structure, their order, these drawings, this building, three individual drawings, top drawing, triptych, windows
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+architectural, central, colored, detailed, different, distinct, minimalist, modern, precise, rectangular, similar, simple, small, symmetrical
+
+----------------------------------------

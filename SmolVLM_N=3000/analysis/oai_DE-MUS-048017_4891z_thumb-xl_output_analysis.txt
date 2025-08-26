@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a building. The building has a large archway in the center and two smaller archways on either side. The building is made of stone and has a rough texture. The drawing is done in a realistic style and the artist has used shading to create depth and texture. The image is not overly detailed, but it captures the essence of the building.
+
+Output:
+Summary:
+"the drawing is done in a realistic style and the artist has used shading to create depth and texture. the image is not overly."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, building, center, detailed description, drawing, either side, essence, image, large archway, pencil drawing, realistic style, rough texture, two smaller archways
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

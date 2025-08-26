@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a person wearing a cap and a shirt. The person is standing and holding a tray. The drawing is done in a simple, sketchy style with a few details. The person's face is visible, and they have a neutral expression. The drawing is on a light-colored background, and there is a small drawing of the person's head at the top of the image.
+
+Output:
+Summary:
+"the image is a drawing of a person wearing a cap and a shirt . the person is standing and holding a tray . give a detailed de."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+neutral
+
+**Elements of the Picture:**
+cap, detailed description, drawing, few details, image, lightcolored background, neutral expression, person, persons face, persons head, shirt, small drawing, top, tray
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

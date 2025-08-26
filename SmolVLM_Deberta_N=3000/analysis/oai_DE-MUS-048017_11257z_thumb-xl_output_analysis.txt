@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a tower with a clock on top. The tower is tall and has a steeple with a cross on top. The tower is surrounded by a wall with a gate in the middle. There is a tree to the left of the tower. The drawing is signed by Seckins and dated 1876.
+
+Output:
+Summary:
+"the image is a pencil drawing of a tower with a clock on top . the drawing is signed by seckins and dated 1876 ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+clock, cross, detailed description, drawing, gate, image, left, middle, pencil drawing, steeple, tower, tree, wall
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, tall
+
+----------------------------------------

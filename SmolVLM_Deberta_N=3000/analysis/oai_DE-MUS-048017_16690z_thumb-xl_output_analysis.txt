@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman. The woman is facing the left side of the image. She has long hair tied in a bun. She is wearing a white shirt.
+
+Output:
+Summary:
+"pencil drawing of a woman . the woman has long hair tied in a bun . she is wearing a white shirt ."
+
+**Keywords for Atmosphere:**
+white
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+bun, detailed description, image, left side, long hair, pencil drawing, white shirt, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, left, white
+
+----------------------------------------

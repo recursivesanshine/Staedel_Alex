@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a framed drawing of a man and woman dancing. The man is wearing a hat and the woman is wearing a dress. The drawing is done in a sketchy style with a lot of shading. The background is a simple white color. The drawing is signed by the artist, "Benoît."
+
+Output:
+Summary:
+"framed drawing of a man and woman dancing . the man is wearing a hat and the woman is in a dress . drawing is signed by the a."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, detailed description, drawing, dress, framed drawing, hat, image, lot, man, sketchy style, woman
+
+**Keywords for Motive:**
+framed
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a stone carving. The carving is divided into three sections. The top section features a large figure of a person with a long beard and a crown. The person is holding a book in their left hand and is standing on a pedestal. The middle section features a central figure of a person with a halo around their head. The person is standing on a pedestal and is surrounded by several smaller figures, including two angels and a lamb. The bottom section features a large figure of a person with a long beard and a crown. The person is standing on a pedestal and is surrounded by several smaller figures, including two angels and a lamb. The carving is surrounded by a border of decorative elements, including flowers and leaves. The image is drawn in a classical style, with a focus on the details of the figures and the carving.
+
+Output:
+Summary:
+"the image is a black and white drawing of a stone carving . the carving is divided into three sections . it is drawn in a cla."
+
+**Keywords for Atmosphere:**
+white
+
+**Keywords for Emotion:**
+large
+
+**Elements of the Picture:**
+book, border, bottom section, carving, central figure, classical style, crown, decorative elements, detailed description, details, figures, focus, halo, image, lamb, large figure, long beard, middle section, pedestal, person, several smaller figures, stone carving, their head, their left hand, three sections, top section, two angels
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, central, classical, decorative, detailed, left, small, white
+
+----------------------------------------

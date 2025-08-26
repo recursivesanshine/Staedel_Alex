@@ -1,0 +1,34 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a drawing of several figures, likely representing people, on a light-colored surface. The figures are drawn in a sketchy style, with simple lines and minimal shading. The figures are arranged in a somewhat linear fashion, suggesting a sequence or progression.
+
+Starting from the left, there are five figures. The first figure is positioned slightly to the left, with a head and torso. The figure has a long, flowing robe or cloak, which is draped over the shoulders and reaches the floor. The figure's arms are slightly bent, with the left arm bent at the elbow and the right arm hanging straight down. The figure's legs are also bent, with the left leg bent at the knee and the right leg straight. The figure's head is facing slightly to the right, and the eyes are not clearly defined.
+
+The second figure is positioned slightly to the right of the first figure. This figure is also drawn in a similar style, with a long robe or cloak, but the figure's body is slightly more upright. The figure's arms are bent at the elbows, with the left arm bent at the elbow and the right arm hanging straight down. The figure's legs are bent, with the left leg bent at the knee and the right leg straight. The figure's head is facing slightly to the left, and the eyes are not clearly defined.
+
+The third figure is positioned slightly to the right of the second figure. This figure is drawn in a similar style, with a long robe or cloak, but the figure's body is more upright. The figure's arms are bent at the elbows, with the left arm bent at the elbow and the right arm hanging straight down. The figure's legs are bent, with the left leg bent at the knee and the right leg straight. The figure's head is facing slightly to the right, and the eyes are not clearly defined.
+
+The fourth figure is positioned slightly to the right of the third figure. This figure is drawn in a similar style, with a long robe or cloak, but the figure's body is more upright. The figure's arms are bent at the elbows, with the left arm bent at the elbow and the right arm hanging straight down. The figure's legs are bent, with the left leg bent at the knee and the right leg straight. The figure's head is facing slightly to the right, and the eyes are not clearly defined.
+
+The fifth figure is positioned
+
+Output:
+Summary:
+"the image depicts a drawing of several figures, likely representing people . the figures are drawn in a sketchy style, with s."
+
+**Keywords for Atmosphere:**
+light, sketchy
+
+**Keywords for Emotion:**
+right
+
+**Elements of the Picture:**
+detailed description, drawing, elbow, elbows, eyes, fifth figure, figure, figures, figures arms, figures body, figures head, figures legs, first figure, five figures, floor, fourth figure, head, image, knee, left, left arm, left leg, lightcolored surface, long robe, minimal shading, right, right arm, right leg, second figure, sequence, several figures, shoulders, similar style, simple lines, sketchy style, third figure, this figure
+
+**Keywords for Motive:**
+upright
+
+**Keywords for Association:**
+bent, colored, detailed, left, linear, second, similar, simple
+
+----------------------------------------

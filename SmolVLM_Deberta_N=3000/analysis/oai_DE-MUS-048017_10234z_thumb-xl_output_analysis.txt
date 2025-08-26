@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a landscape. The drawing is done in a minimalist style, with simple lines and shapes. The image depicts a wide, flat expanse of land, with a few trees and a person standing in the foreground. The person is standing on the right side of the image, and is holding a fishing rod. The person is wearing a hat and a long coat, and is looking out at the horizon. The horizon is in the middle of the image, and is depicted as a line of trees. The trees are depicted as simple, vertical lines, and are scattered across the horizon. The sky is depicted as a simple, flat expanse, with no clouds or other details. The image is drawn in a light, neutral color palette, with the lines and shapes being the main focus. The drawing is done in a realistic style, with the artist using shading to create depth and dimension. The image is signed by the artist, and the signature is located in the bottom left corner of the image. The signature is written in a cursive script, and is difficult to read.
+
+Output:
+Summary:
+"the image depicts a wide, flat expanse of land, with a few trees and a person standing in the foreground . the horizon is in."
+
+**Keywords for Atmosphere:**
+flat, light, neutral
+
+**Keywords for Emotion:**
+difficult, main, neutral, right
+
+**Elements of the Picture:**
+artist, bottom, cursive script, detailed description, drawing, few trees, fishing rod, foreground, hat, horizon, image, landscape, left corner, line, lines, long coat, main focus, middle, minimalist style, no clouds, other details, person, realistic style, right side, signature, simple lines, simple vertical lines, sky, trees
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+cursive, detailed, minimalist, realistic, simple
+
+----------------------------------------

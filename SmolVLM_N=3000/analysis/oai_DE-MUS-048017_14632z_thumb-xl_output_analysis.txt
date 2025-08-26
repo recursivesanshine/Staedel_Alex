@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a man standing with his left hand on his hip and his right hand holding a stick. He is wearing a jacket and a belt. In the background, there is a drawing of a woman's face.
+
+Output:
+Summary:
+"the image is a pencil drawing of a man standing with his left hand on his hip and his right hand holding a stick . in the bac."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, belt, detailed description, drawing, his hip, his left hand, his right hand, image, jacket, man, pencil drawing, stick, womans face
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

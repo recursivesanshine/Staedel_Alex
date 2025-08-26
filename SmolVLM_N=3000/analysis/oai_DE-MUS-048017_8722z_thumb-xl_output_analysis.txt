@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a church with a steeple and a cross on top. The drawing is done in a simple, sketchy style, with a few lines indicating the basic shapes of the church and the steeple. The church is situated on a hill, with a few trees and a body of water in the background. The drawing is signed by the artist, "Ida Schaumann," and dated 1897.
+
+Output:
+Summary:
+"the drawing is done in a simple, sketchy style, with a few lines indicating the basic shapes of the church and the steeple ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, basic shapes, body, church, cross, detailed description, drawing, few lines, few trees, hill, image, steeple
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

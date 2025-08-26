@@ -1,0 +1,39 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image displays a framed drawing of a tower, likely a historical or architectural structure. The drawing is done in a minimalist style, with simple lines and a focus on the essential details of the tower. The tower is depicted as a tall, narrow structure with a conical roof and a small window near the top. The tower is surrounded by a few trees and appears to be situated in a rural or natural setting.
+
+The drawing is signed and dated at the bottom: "Maurisier in Montemar 1968". This indicates that the drawing was created by Maurisier in 1968. The signature and date are written in a cursive script, which adds a personal touch to the artwork.
+
+The drawing is mounted on a textured paper, which gives it a rustic and aged appearance. The paper is off-white, and the drawing is placed in the center of the frame. The overall aesthetic of the image is simple and elegant, with a focus on the historical and architectural significance of the tower.
+
+Given the detailed description, a text-based model can answer questions related to the image, such as:
+
+**What is the main subject of the drawing?**
+The main subject of the drawing is a tower.
+
+**What is the date of the drawing?**
+The drawing was created in 1968.
+
+**Who is the artist of the drawing?**
+The artist of the drawing is Maurisier.
+
+Output:
+Summary:
+"the image displays a framed drawing of a tower, likely a historical or architectural structure . the drawing is signed and da."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, artwork, bottom, center, conical roof, cursive script, date, detailed description, drawing, essential details, few trees, focus, frame, framed drawing, image, main subject, minimalist style, overall aesthetic, paper, personal touch, signature, simple lines, small window, textbased model, textured paper, top, tower
+
+**Keywords for Motive:**
+essential, framed, main, rural
+
+**Keywords for Association:**
+None
+
+----------------------------------------

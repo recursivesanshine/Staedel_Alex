@@ -1,0 +1,60 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Landschaft,landscape
+motiv,Motivgattung,Inszenierte Fotografie,staged photography
+motiv,Motiv,Park,park
+motiv,Motiv,Großer Tiergarten (Berlin),Grosser Tiergarten (Berlin)
+motiv,Motiv,Berlin-Tiergarten,Berlin-Tiergarten
+motiv,Motiv,Berlin,Berlin
+motiv,Motiv,Brücke,bridge
+motiv,Motiv,Frau,woman
+bildelement,Bildelement,Berlin,Berlin
+bildelement,Bildelement,Berlin-Tiergarten,Berlin-Tiergarten
+bildelement,Bildelement,Großer Tiergarten (Berlin),Grosser Tiergarten (Berlin)
+bildelement,Bildelement,Park,park
+bildelement,Bildelement,Parklandschaft,park landscape
+bildelement,Bildelement,Brücke,bridge
+bildelement,Bildelement,Steinbrücke,stone bridge
+bildelement,Bildelement,Mauerwerk,masonry
+bildelement,Bildelement,Geländer,banister
+bildelement,Bildelement,Gewässer,body of water
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Hut,hat
+bildelement,Bildelement,Kleid,dress
+bildelement,Bildelement,Spiegelung,mirroring
+bildelement,Bildelement,Spiegelbild,mirror image
+bildelement,Bildelement,Reflexion (Physik),reflection (light)
+bildelement,Bildelement,Unschärfe,blurring
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Sonnenschein,sunshine
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Relief,relief
+bildelement,Bildelement,Schriftzeichen,"letter, character"
+bildelement,Bildelement,Stehende,standing woman (standing people)
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Baumstamm,tree trunk
+bildelement,Bildelement,Ast,bough
+bildelement,Bildelement,Zweig,branch
+assoziation,Assoziation,Idylle,idyll
+assoziation,Assoziation,Traum,dream
+assoziation,Assoziation,Erinnerung,remembrance
+assoziation,Assoziation,Garten,garden
+assoziation,Assoziation,Erholung,recovery
+assoziation,Assoziation,Impressionismus,Impressionism
+assoziation,Assoziation,Naturerfahrung,nature experience
+assoziation,Assoziation,Einsamkeit,"solitude, loneliness"
+assoziation,Assoziation,Geschlossenheit,consistency
+atmosphäre,Atmosphäre,Frische,freshness
+atmosphäre,Atmosphäre,Isolation,isolation
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Intimität,intimacy
+emotion,Emotion,bedrückend,depressing
+emotion,Emotion,einsam,lonely
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,nachdenklich,thoughtful
+
+Kategorie,Anzahl der Ergebnisse
+motiv,8
+bildelement,27
+assoziation,9
+atmosphäre,4
+emotion,4

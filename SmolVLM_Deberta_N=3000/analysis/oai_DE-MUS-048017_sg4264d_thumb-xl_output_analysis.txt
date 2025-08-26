@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a man lying on a bed with two children standing in front of him. The man is lying on his back with his head facing the viewer's right. He has a beard and is wearing a shirt and pants. The children are standing on either side of the man. The boy is standing on the man's left side and the girl is standing on the man's right side. The boy has short hair and is wearing a shirt and pants. The girl has long hair and is wearing a dress. The children are both looking at the man. The man has his left hand extended towards the boy and his right hand extended towards the girl. The man is holding a piece of paper in his left hand. The paper is blank. The background of the image is a light color.
+
+Output:
+Summary:
+"the image is a pencil drawing of a man lying on a bed with two children standing in front of him . the man has a beard and is."
+
+**Keywords for Atmosphere:**
+light
+
+**Keywords for Emotion:**
+blank, right, short
+
+**Elements of the Picture:**
+background, beard, bed, boy, children, detailed description, dress, either side, girl, his back, his head, his left hand, his right hand, image, light color, long hair, man, paper, pencil drawing, piece, shirt, short hair, two children, viewers right
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, left
+
+----------------------------------------

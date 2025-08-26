@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of two figures, likely depicting a man and a woman. The man is on the left side of the image, with his head turned to the right, and his body facing the woman. He has short hair and is wearing a shirt or tunic. The woman is on the right side of the image, with her head turned to the left, and her body facing the man. She has long hair and is wearing a dress or gown. The figures are drawn in a classical style, with simple lines and shading to indicate the contours of their bodies. The background is plain, with no other details or objects present. The image is likely a study or a sketch, as it is not fully developed or detailed.
+
+Output:
+Summary:
+"pencil drawing of two figures, likely depicting a man and a woman . the figures are drawn in a classical style, with simple l."
+
+**Keywords for Atmosphere:**
+plain, present
+
+**Keywords for Emotion:**
+likely, right, short
+
+**Elements of the Picture:**
+background, classical style, contours, detailed description, dress, figures, her head, his body, his head, image, left, left side, long hair, man, no other details, pencil drawing, right, right side, shirt, short hair, simple lines, sketch, study, their bodies, two figures, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+classical, detailed, left, simple
+
+----------------------------------------

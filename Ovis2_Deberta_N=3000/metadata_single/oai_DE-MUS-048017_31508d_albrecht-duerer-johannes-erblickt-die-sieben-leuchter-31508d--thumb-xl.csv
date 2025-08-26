@@ -1,0 +1,112 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Biblische Darstellung,Biblical portrayal
+motiv,Motivgattung,Historie,historical narration
+motiv,Motivgattung,Heiligendarstellung,depiction of a saint
+motiv,Motiv,Jesus Christus,Jesus Christ
+motiv,Motiv,Johannes der Evangelist,Saint John the Evangelist
+motiv,Motiv,Mann,man
+motiv,Motiv,Stern (Himmelskörper),star (heavenly body)
+bildelement,Bildelement,Stern (Himmelskörper),star (heavenly body)
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Kandelaber,candelabrum
+bildelement,Bildelement,Flamme,flame
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Betender,orans (male)
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Gürtelschnalle,belt buckle
+bildelement,Bildelement,Draperie,drapery
+bildelement,Bildelement,Schwert,sword
+bildelement,Bildelement,Kreuznimbus,cross-shaped nimbus
+bildelement,Bildelement,Regenbogen,rainbow
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Schattierung,shading
+bildelement,Bildelement,Locke,lock
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Dialog,dialogue
+bildelement,Bildelement,Hautfalte,skin fold
+bildelement,Bildelement,Mantel,"coat, cloak"
+bildelement,Bildelement,Volute,volute
+bildelement,Bildelement,Blatt,leaf
+bildelement,Bildelement,Pflanzenornament,floral ornament
+bildelement,Bildelement,Schlangensäule,serpent column
+bildelement,Bildelement,Mischwesen,hybrid
+bildelement,Bildelement,Heiliger,saint
+bildelement,Bildelement,Evangelist,evangelist
+bildelement,Bildelement,Profil,profile
+bildelement,Bildelement,Weltuntergang,end of the world
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Kerzenleuchter,candlestick
+bildelement,Bildelement,Kerze,candle
+bildelement,Bildelement,Tropfen,drop
+bildelement,Bildelement,Kniender,kneeling man
+bildelement,Bildelement,Gebetsgestus,gesture of prayer
+bildelement,Bildelement,Gürtel,belt
+bildelement,Bildelement,Faltenwurf,drape
+bildelement,Bildelement,Barfüßigkeit,barefootedness
+bildelement,Bildelement,Aureole (Kunst),"halo, aureole"
+bildelement,Bildelement,Buch,book
+bildelement,Bildelement,Perspektive,perspective
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Vollbart,full beard
+bildelement,Bildelement,Handgeste,hand gesture
+bildelement,Bildelement,Blickkontakt,eye contact
+bildelement,Bildelement,Heiligenschein,halo
+bildelement,Bildelement,Mimik,facial expression
+bildelement,Bildelement,Ärmel,sleeve
+bildelement,Bildelement,Ornament,ornament
+bildelement,Bildelement,Blattwerk,foliage
+bildelement,Bildelement,Neues Testament,New Testament
+bildelement,Bildelement,Frucht,progeny
+bildelement,Bildelement,Apostel,apostle
+bildelement,Bildelement,Jünger,disciple (male)
+bildelement,Bildelement,Ganzfigur,full figure
+bildelement,Bildelement,en face,en face
+assoziation,Assoziation,Erscheinung,apparition
+assoziation,Assoziation,Vision,vision
+assoziation,Assoziation,Glaubenslehre,dogma
+assoziation,Assoziation,Ephesus,Ephesus
+assoziation,Assoziation,Pergamon,Pergamon
+assoziation,Assoziation,Thyatira,Thyatira
+assoziation,Assoziation,Laodizea,Laodicea on the Lycus
+assoziation,Assoziation,Symmetrie,symmetry
+assoziation,Assoziation,Gebet,prayer
+assoziation,Assoziation,Judentum,Jewry
+assoziation,Assoziation,Glaube,belief
+assoziation,Assoziation,Demut,humility
+assoziation,Assoziation,Thron,throne
+assoziation,Assoziation,Himmel (Religion),heaven
+assoziation,Assoziation,Prophezeiung,prophecy
+assoziation,Assoziation,Wunder,miracle
+assoziation,Assoziation,Symbol,symbol
+assoziation,Assoziation,Symbolik,imagery
+assoziation,Assoziation,Smyrna,Smyrna
+assoziation,Assoziation,Sardes,Sardis
+assoziation,Assoziation,Philadelphia (Kleinasien),Philadelphia (Asia Minor)
+assoziation,Assoziation,Anatolien,Anatolia
+assoziation,Assoziation,Botschaft,message
+assoziation,Assoziation,Christentum,Christianity
+assoziation,Assoziation,Menora,menorah
+assoziation,Assoziation,Sphäre,sphere
+assoziation,Assoziation,Siegel,seal
+assoziation,Assoziation,Flamme,flame
+atmosphäre,Atmosphäre,Dramatik,drama
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+atmosphäre,Atmosphäre,Geheimnis,secret
+atmosphäre,Atmosphäre,Intimität,intimacy
+atmosphäre,Atmosphäre,Kontemplation,contemplation
+atmosphäre,Atmosphäre,Vertrauen,trust
+emotion,Emotion,ausgeglichen,even-tempered
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,nachdenklich,thoughtful
+emotion,Emotion,aufwühlend,churning
+emotion,Emotion,beruhigend,"soothing, calming"
+emotion,Emotion,geborgen,safe and sound
+
+Kategorie,Anzahl der Ergebnisse
+motiv,7
+bildelement,56
+assoziation,28
+atmosphäre,7
+emotion,6

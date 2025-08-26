@@ -1,0 +1,127 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Architektur,architecture
+motiv,Motivgattung,Stadtansicht,city view
+motiv,Motiv,Rom,Rome
+motiv,Motiv,Italien,Italy
+motiv,Motiv,Kapitol (Rom),Capitoline Hill (Rome)
+motiv,Motiv,Senatorenpalast (Rom),Palace of the Senators (Rome)
+motiv,Motiv,Konservatorenpalast (Rom),Palazzo dei Conservatori (Rome)
+motiv,Motiv,Palazzo Nuovo (Rom),Palazzo Nuovo (Rome)
+motiv,Motiv,Cordonata (Rom),Cordonata (Rome)
+motiv,Motiv,Santa Maria in Aracoeli (Rom),Santa Maria in Aracoeli (Rome)
+motiv,Motiv,Dioskuren (Rom),Castor and Pollux (Rome)
+motiv,Motiv,Piazza del Campidoglio (Rom),Piazza del Campidoglio (Rome)
+motiv,Motiv,Reiterstandbild Mark Aurels (Rom),equestrian statue of Marcus Aurelius (Rome)
+motiv,Motiv,Dioskuren,Dioscuri
+bildelement,Bildelement,Italien,Italy
+bildelement,Bildelement,Rom,Rome
+bildelement,Bildelement,Senatorenpalast (Rom),Palace of the Senators (Rome)
+bildelement,Bildelement,Konservatorenpalast (Rom),Palazzo dei Conservatori (Rome)
+bildelement,Bildelement,Palazzo Nuovo (Rom),Palazzo Nuovo (Rome)
+bildelement,Bildelement,Santa Maria in Aracoeli (Rom),Santa Maria in Aracoeli (Rome)
+bildelement,Bildelement,Kapitol (Rom),Capitoline Hill (Rome)
+bildelement,Bildelement,Cordonata (Rom),Cordonata (Rome)
+bildelement,Bildelement,Piazza del Campidoglio (Rom),Piazza del Campidoglio (Rome)
+bildelement,Bildelement,Dioskuren (Rom),Castor and Pollux (Rome)
+bildelement,Bildelement,Reiterstandbild Mark Aurels (Rom),equestrian statue of Marcus Aurelius (Rome)
+bildelement,Bildelement,Palast,palace
+bildelement,Bildelement,Fassade,facade
+bildelement,Bildelement,Treppe,stair
+bildelement,Bildelement,Stufe,stair
+bildelement,Bildelement,Freitreppe,open stairway
+bildelement,Bildelement,Platz,square (architecture)
+bildelement,Bildelement,Geländer,banister
+bildelement,Bildelement,Balustrade,balustrade
+bildelement,Bildelement,Baluster (Architektur),baluster (architecture)
+bildelement,Bildelement,Vase,vase
+bildelement,Bildelement,Dekoration,decoration
+bildelement,Bildelement,Löwe,lion
+bildelement,Bildelement,Skulptur,sculpture
+bildelement,Bildelement,Sockel,pedestal (sculpture)
+bildelement,Bildelement,Postament,pedestal
+bildelement,Bildelement,Kugel,orb
+bildelement,Bildelement,Laterne,lantern
+bildelement,Bildelement,Pflasterstein,paving stone
+bildelement,Bildelement,Mauer,mural
+bildelement,Bildelement,Mauerwerk,masonry
+bildelement,Bildelement,Rundbogen,round arch
+bildelement,Bildelement,Blendbogen,blind arch
+bildelement,Bildelement,Garten,garden
+bildelement,Bildelement,Pflanze,plant
+bildelement,Bildelement,Statue,statue
+bildelement,Bildelement,Pferd,horse
+bildelement,Bildelement,Reiter,horseman
+bildelement,Bildelement,Umhang,cloak
+bildelement,Bildelement,Rüstung,suit of armour
+bildelement,Bildelement,Pilaster,pilaster
+bildelement,Bildelement,Risalit,projection (architecture)
+bildelement,Bildelement,Säule,column
+bildelement,Bildelement,Kapitell,capital (architecture)
+bildelement,Bildelement,Korinthisches Kapitell,Corinthian capital
+bildelement,Bildelement,Sprenggiebel,broken pediment
+bildelement,Bildelement,Ziergiebel,ornamental gable
+bildelement,Bildelement,Reiterstandbild,equestrian sculpture
+bildelement,Bildelement,Brunnen,well
+bildelement,Bildelement,Wasserspeier,gargoyle
+bildelement,Bildelement,Amphore,amphora
+bildelement,Bildelement,Fries,frieze
+bildelement,Bildelement,Zahnfries,dentils
+bildelement,Bildelement,Ornament,ornament
+bildelement,Bildelement,Girlande,garland
+bildelement,Bildelement,Turm,tower
+bildelement,Bildelement,Glockenturm,bell tower
+bildelement,Bildelement,Uhr,clock
+bildelement,Bildelement,Ziffer,digit
+bildelement,Bildelement,Turmuhr,Tower clock
+bildelement,Bildelement,Bogen (Architektur),arch
+bildelement,Bildelement,Schild,shield
+bildelement,Bildelement,Wappen,coat of arms
+bildelement,Bildelement,Muschel,shell
+bildelement,Bildelement,Sonne,sun
+bildelement,Bildelement,Gitter,grille
+bildelement,Bildelement,Segmentgiebel,Segment gable
+bildelement,Bildelement,Mensch,human
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Kopfbedeckung,head covering
+bildelement,Bildelement,Hut,hat
+bildelement,Bildelement,Akanthusblatt,acanthus leaf
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Schatten,shadow
+assoziation,Assoziation,Antike,antiquity
+assoziation,Assoziation,Antikenrezeption,appreciation of antiquity
+assoziation,Assoziation,Römisches Reich,Roman Empire
+assoziation,Assoziation,Macht,power
+assoziation,Assoziation,Konflikt,conflict
+assoziation,Assoziation,Zentrum,centre
+assoziation,Assoziation,Geschichte,history
+assoziation,Assoziation,Dokumentarfotografie,documentary photography
+assoziation,Assoziation,Architekturfotografie,architectural photography
+assoziation,Assoziation,Tabularium (Rom),Tabularium (Rome)
+assoziation,Assoziation,Rathaus,town hall
+assoziation,Assoziation,Bürgermeister,mayor
+assoziation,Assoziation,Politik,politics
+assoziation,Assoziation,Kaiser,emperor
+assoziation,Assoziation,Herrschaft,rule
+assoziation,Assoziation,Trophäe,trophy
+assoziation,Assoziation,Dokumentation,documentation
+assoziation,Assoziation,Museum,museum
+assoziation,Assoziation,Sammlung,collection
+assoziation,Assoziation,Religion,religion
+assoziation,Assoziation,Gott,god
+assoziation,Assoziation,Mythologie,mythology
+assoziation,Assoziation,Papst,pope
+atmosphäre,Atmosphäre,Erhabenheit,grandeur
+atmosphäre,Atmosphäre,Fülle,abundance
+atmosphäre,Atmosphäre,Pracht,magnificence
+atmosphäre,Atmosphäre,Harmonie,harmony
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+emotion,Emotion,beruhigend,"soothing, calming"
+emotion,Emotion,ausgeglichen,even-tempered
+emotion,Emotion,neugierig,curious
+
+Kategorie,Anzahl der Ergebnisse
+motiv,14
+bildelement,74
+assoziation,23
+atmosphäre,5
+emotion,3

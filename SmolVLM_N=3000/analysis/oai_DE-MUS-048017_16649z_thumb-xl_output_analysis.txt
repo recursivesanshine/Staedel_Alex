@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman. The woman is wearing a dress and has a bun hairstyle. She is looking down and appears to be reading a book. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The background is plain, with no other objects or details. The drawing is signed "27 Oct: 89" in the lower right corner.
+
+Output:
+Summary:
+"the woman is wearing a dress and has a bun hairstyle . she is looking down and appears to be reading a book . the drawing is."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+27 oct, background, book, bun hairstyle, detailed description, drawing, dress, fine lines, image, no other objects, pencil drawing, realistic style, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

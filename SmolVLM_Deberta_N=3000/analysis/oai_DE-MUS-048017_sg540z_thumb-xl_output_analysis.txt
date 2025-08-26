@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a woman in a black hat.
+
+Output:
+Summary:
+"the image is a drawing of a woman in a black hat . give a detailed description of the image . assistant: a man is standing in."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+black hat, detailed description, drawing, image, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed
+
+----------------------------------------

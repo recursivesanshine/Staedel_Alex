@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a horse standing next to a pile of hay. The horse is white and has a black mane and tail. The horse is wearing a saddle and bridle. The saddle is black and the bridle is brown. The horse is standing next to a pile of hay. The hay is brown and is piled up in a heap. The background of the image is a light brown color.
+
+Output:
+Summary:
+"the image is a drawing of a horse standing next to a pile of hay . the horse is white and has a black mane and tail ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, black mane, bridle, detailed description, drawing, hay, heap, horse, image, pile, saddle
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

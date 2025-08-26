@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pen drawing of a mountain landscape. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The mountains are depicted in great detail, with their peaks, ridges, and crevices clearly visible. The foreground of the drawing features a rocky slope, with a few small plants growing on it. In the background, there is a mountain range, with peaks that are taller and more rugged than those in the foreground. The sky is clear, with a few clouds visible. The overall composition of the drawing is very dynamic, with the mountains creating a sense of depth and perspective.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading . the mountains are depicted in great detail, with thei."
+
+**Keywords for Atmosphere:**
+clear, rocky
+
+**Keywords for Emotion:**
+fine, great, overall, visible
+
+**Elements of the Picture:**
+background, detailed description, drawing, few clouds, fine lines, foreground, great detail, image, mountain landscape, mountain range, mountains, overall composition, pen drawing, realistic style, rocky slope, sense, sky, their peaks
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, dynamic, realistic, rugged, small, tall
+
+----------------------------------------

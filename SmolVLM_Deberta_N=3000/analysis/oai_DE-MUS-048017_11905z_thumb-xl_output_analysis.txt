@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a church. The church is drawn in a simple, sketchy style, with a few details such as the roof and the windows. The church is surrounded by trees and there is a small building to the left of the church. The drawing is signed by the artist, "Cronberg" and dated "Aug 2, 1878".
+
+Output:
+Summary:
+"the drawing is signed by the artist, "cronberg" and dated "aug 2, 1878". the church is drawn in a simple, sketchy style, with."
+
+**Keywords for Atmosphere:**
+sketchy
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, church, detailed description, drawing, few details, image, left, pencil drawing, roof, small building, windows
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, simple, small
+
+----------------------------------------

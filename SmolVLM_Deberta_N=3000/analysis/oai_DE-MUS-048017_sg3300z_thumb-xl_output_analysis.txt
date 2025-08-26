@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a painting of a woman sitting on a white background. The woman is depicted in a colorful and abstract style, with her body composed of various shades of yellow, orange, and pink. Her hair is depicted in a light blue color, and her face is not clearly visible. The woman is sitting in a relaxed pose, with her right leg crossed over her left leg. Her arms are bent at the elbows, with her hands resting on her right leg. The background of the painting is a simple white color, which allows the woman's figure to stand out. The painting is signed by the artist, "H.L. Kent," in the lower right corner.
+
+Output:
+Summary:
+"the woman is depicted in a colorful and abstract style . the painting is signed by the artist, "H.L. Kent" in the lower right."
+
+**Keywords for Atmosphere:**
+abstract, blue, colorful, light, low, orange, pink, relaxed, white, yellow
+
+**Keywords for Emotion:**
+relaxed, right, visible
+
+**Elements of the Picture:**
+artist, background, detailed description, elbows, her arms, her body, her face, her hair, her hands, her left leg, her right leg, hl kent, image, painting, relaxed pose, various shades, white background, woman, womans figure
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+bent, detailed, left, orange, pink, simple, white
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a woman. The woman is standing and holding a pot. The woman is wearing a long dress. The woman is standing on a platform.
+
+Output:
+Summary:
+"the image is a black and white drawing of a woman . the woman is standing and holding a pot . she is wearing a long dress ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+detailed description, image, long dress, platform, pot, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

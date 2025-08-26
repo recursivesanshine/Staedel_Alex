@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a sepia-toned drawing of a person. The person is depicted in a seated position, with their head turned to the right. The person is wearing a hat and is holding a staff in their left hand. The person is surrounded by a number of other figures, some of whom are also holding staffs. The figures are all engaged in some activity, and the overall scene is one of activity and movement. The drawing is done in a loose, sketchy style, with a focus on the overall composition and movement of the figures.
+
+Output:
+Summary:
+"the image is a sepia-toned drawing of a person . the person is depicted in a seated position, with their head turned to the r."
+
+**Keywords for Atmosphere:**
+sketchy
+
+**Keywords for Emotion:**
+loose, overall
+
+**Elements of the Picture:**
+detailed description, drawing, figures, focus, hat, image, number, other figures, overall composition, overall scene, person, right, seated position, sepiatoned drawing, some activity, staff, their head, their left hand
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, left
+
+----------------------------------------

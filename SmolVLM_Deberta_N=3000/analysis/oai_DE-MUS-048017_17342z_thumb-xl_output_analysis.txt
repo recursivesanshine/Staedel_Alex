@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a waterfall. The waterfall is depicted in the center of the image, with a large, rocky cliff on the right side and a smaller cliff on the left side. The waterfall is depicted with a series of cascading lines, suggesting a powerful and dynamic flow of water. The cliffs are depicted with a series of vertical lines, indicating their height and steepness. The water appears to be falling from a higher cliff to a lower cliff, creating a sense of depth and perspective. The image is drawn in a realistic style, with fine, detailed lines that capture the texture and contours of the rocks and water. The background is filled with a series of trees, suggesting a natural setting. The trees are depicted with a series of vertical lines, indicating their height and density. The image is framed by a border, which adds to the overall composition and structure of the drawing.
+
+Output:
+Summary:
+"the image is a pencil drawing of a waterfall . the waterfall is depicted with a series of cascading lines . cliffs and trees."
+
+**Keywords for Atmosphere:**
+high, low, natural, rocky
+
+**Keywords for Emotion:**
+fine, large, overall, right
+
+**Elements of the Picture:**
+background, border, cascading lines, center, cliffs, detailed description, drawing, fine detailed lines, higher cliff, image, left side, lower cliff, natural setting, overall composition, pencil drawing, realistic style, right side, rocks, sense, series, smaller cliff, texture, their height, trees, vertical lines, water, waterfall
+
+**Keywords for Motive:**
+powerful
+
+**Keywords for Association:**
+detailed, dynamic, left, realistic, small
+
+----------------------------------------

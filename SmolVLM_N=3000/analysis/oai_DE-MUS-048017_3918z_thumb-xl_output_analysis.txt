@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a person holding a baby. The person is wearing a long dress and has a cloth draped over their shoulder. The baby is being held in the person's arms. The drawing is done in a sketchy style, with loose lines and shading. The background is plain and unadorned.
+
+Output:
+Summary:
+"drawing of a person holding a baby . the person is wearing a long dress and has a cloth draped over their shoulder . baby is."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+baby, background, cloth, detailed description, drawing, image, long dress, loose lines, person, persons arms, sketchy style, their shoulder
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

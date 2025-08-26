@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a sepia-toned photograph of a large wooden door. The door is carved with intricate designs and has a large metal handle. The door is set in a stone or concrete wall. The photograph is mounted on a piece of cardboard or paper, which is slightly larger than the photograph itself. The cardboard or paper has a light gray background and is slightly textured. There is a handwritten number, "429," in the upper right corner of the cardboard or paper.
+
+Output:
+Summary:
+"photograph is of a large wooden door set in a stone or concrete wall . photograph is mounted on a piece of cardboard or paper."
+
+**Keywords for Atmosphere:**
+gray, light, wooden
+
+**Keywords for Emotion:**
+large, right
+
+**Elements of the Picture:**
+cardboard, concrete wall, detailed description, door, handwritten number, image, intricate designs, photograph, piece, sepiatoned photograph, stone
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+concrete, detailed, intricate, wooden
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a hallway with a vaulted ceiling. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The hallway is long and narrow, with a high, vaulted ceiling that is supported by ribbed arches. The walls are made of stone, and the floor is made of stone tiles. There are two large windows on the left side of the hallway, and a large door on the right side. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The hallway is long and narrow, with a high, vaulted ceiling that is supported by ribbed arches. The walls are made of stone, and the floor is made of stone tiles. There are two large windows on the left side of the hallway, and a large door on the right side.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading to create depth and texture . hallway is long and narro."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+detailed description, drawing, fine lines, floor, hallway, image, large door, left side, realistic style, ribbed arches, right side, stone tiles, two large windows, vaulted ceiling, walls
+
+**Keywords for Motive:**
+ribbed
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a building. The drawing is done in a realistic style, and the artist has used shading to create depth and texture. The building is depicted in a three-dimensional perspective, with the front of the building facing the viewer. The building is made of stone and has a large door and a window. The door is open, and there is a staircase leading up to the building. The building is surrounded by trees and shrubs, and there is a hill in the background. The drawing is done in a realistic style, and the artist has used shading to create depth and texture. The artist has also used perspective to create a sense of depth and distance. The drawing is a good example of the artist's skill and attention to detail.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, and the artist has used shading to create depth and texture . the front of the buil."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+good, large, open
+
+**Elements of the Picture:**
+artist, artists skill, background, building, detailed description, door, drawing, front, good example, hill, image, large door, pencil drawing, realistic style, sense, staircase, threedimensional perspective, viewer, window
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, dimensional, realistic
+
+----------------------------------------

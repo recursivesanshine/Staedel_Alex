@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white photograph of a picture of a bridge over a river. The photograph is framed in a white border. The photograph is labeled "Bilder aus dem Thiergarten" in the bottom left corner.
+
+Output:
+Summary:
+"the image is a black and white photograph of a bridge over a river . the photograph is labeled "Bilder aus dem Thiergarten" i."
+
+**Keywords for Atmosphere:**
+white
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+bottom, bridge, detailed description, image, left corner, photograph, picture, river, white border
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, left, white
+
+----------------------------------------

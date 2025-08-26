@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman. The woman is standing and looking down at a small object. She is wearing a long dress and has long hair. The drawing is done in a realistic style and the artist has used shading to create depth and texture. The background is plain and unadorned. The drawing is signed by the artist and dated 1877.
+
+Output:
+Summary:
+"the woman is standing and looking down at a small object . she is wearing a long dress and has long hair . the drawing is sig."
+
+**Keywords for Atmosphere:**
+plain, unadorned
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, detailed description, drawing, image, long dress, long hair, pencil drawing, realistic style, small object, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, small
+
+----------------------------------------

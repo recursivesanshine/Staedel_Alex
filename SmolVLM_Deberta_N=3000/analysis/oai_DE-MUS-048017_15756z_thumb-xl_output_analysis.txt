@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman sitting at a table. The woman is wearing a long dress and has her hair tied back. She is sitting at a wooden table with a few objects on it, including a book and a cup. The table is located in a room with a window and a door. The room is furnished with a few chairs and a bench. The floor is made of wood, and the walls are painted white. The image is drawn in a realistic style, and the artist has used shading to create depth and texture.
+
+Output:
+Summary:
+"the image is a pencil drawing of a woman sitting at a table . the woman is wearing a long dress and has her hair tied back ."
+
+**Keywords for Atmosphere:**
+white, wooden
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, bench, book, cup, detailed description, door, few chairs, few objects, floor, her hair, image, long dress, pencil drawing, realistic style, room, table, walls, window, woman, wooden table
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, white, wooden
+
+----------------------------------------

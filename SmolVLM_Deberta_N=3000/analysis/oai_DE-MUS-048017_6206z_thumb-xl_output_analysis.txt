@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a cherub. The cherub is depicted as a young child with wings, and is kneeling on a cloud. The cherub is holding a trumpet in its left hand, and is positioned in front of a human head. The human head is positioned in the upper right corner of the cherub's body. The cherub is positioned in the center of the image.
+
+Output:
+Summary:
+"cherub depicted as a young child with wings, kneeling on a cloud . holding a trumpet in its left hand, and is positioned in f."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+right
+
+**Elements of the Picture:**
+center, cherub, cherubs body, cloud, detailed description, human head, image, its left hand, pencil drawing, trumpet, young child
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, human, left, young
+
+----------------------------------------

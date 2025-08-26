@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman wearing a hat. The woman is standing and facing to the left of the viewer. She is wearing a long dress and a hat. She is holding a basket in her left hand. The background is plain and white. The drawing is done in a realistic style and the artist has used shading to create depth and texture. The drawing is signed by the artist in the lower right corner.
+
+Output:
+Summary:
+"the image is a pencil drawing of a woman wearing a hat . the woman is standing and facing to the left and holding a basket in."
+
+**Keywords for Atmosphere:**
+low, plain, white
+
+**Keywords for Emotion:**
+right
+
+**Elements of the Picture:**
+artist, background, basket, detailed description, drawing, hat, her left hand, image, left, long dress, pencil drawing, realistic style, viewer, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, left, realistic, white
+
+----------------------------------------

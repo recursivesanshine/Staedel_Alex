@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a tree. The tree is depicted in a simple, minimalist style, with a few branches and leaves. The tree is positioned in the center of the image, and its trunk is prominent. The tree has a large, thick trunk with a few branches extending from it. The branches are thin and delicate, and they are covered in small, delicate leaves. The leaves are scattered around the branches, and they are depicted in a light, airy style. The tree is set against a plain background, which is a light grey color. The background is not detailed, and it serves to highlight the tree. The drawing is done in a realistic style, and the artist has used shading to create depth and texture. The overall composition of the drawing is simple and elegant, and it captures the beauty of the tree in a minimalistic way.
+
+Output:
+Summary:
+"the tree is depicted in a simple, minimalist style, with a few branches and leaves . the tree has a large, thick trunk, and i."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, beauty, branches, center, detailed description, drawing, few branches, image, its trunk, leaves, minimalistic way, overall composition, pencil drawing, plain background, realistic style, small delicate leaves, tree
+
+**Keywords for Motive:**
+prominent
+
+**Keywords for Association:**
+None
+
+----------------------------------------

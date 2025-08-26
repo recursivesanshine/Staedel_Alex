@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a medieval town. The drawing is done in a realistic style, with fine detail and shading. The town is depicted as a small, walled city, with a large church or cathedral at the center. The church has a tall steeple and a large cross on top. The town is surrounded by a wall, with towers and gates at the corners. The drawing is done in a light, sketchy style, with a few details left to the imagination of the viewer. The drawing is not very detailed, but it captures the essence of a medieval town.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine detail and shading . the town is depicted as a small, walled city, with a."
+
+**Keywords for Atmosphere:**
+light, sketchy
+
+**Keywords for Emotion:**
+fine, large
+
+**Elements of the Picture:**
+center, church, corners, detailed description, drawing, essence, few details, fine detail, image, imagination, large church, large cross, medieval town, pencil drawing, realistic style, tall steeple, town, viewer, wall
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, medieval, realistic, small, tall
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a boy and a dog. The boy is sitting on a stool and the dog is sitting in front of him. The boy is wearing a shirt and pants. The dog is wearing a collar. The boy is holding a book in his left hand and the dog is looking at the book. The background is a wall. The drawing is signed "Sona 80" in the lower right corner.
+
+Output:
+Summary:
+"the image is a pencil drawing of a boy and a dog . the drawing is signed "sona 80" in the lower right corner ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, book, boy, collar, detailed description, dog, drawing, his left hand, image, pencil drawing, shirt, stool, wall
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

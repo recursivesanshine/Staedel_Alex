@@ -1,0 +1,102 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Biblische Darstellung,Biblical portrayal
+motiv,Motivgattung,Historie,historical narration
+motiv,Motiv,Passion,the Passion
+motiv,Motiv,Gewalt,force
+motiv,Motiv,Jesus Christus,Jesus Christ
+motiv,Motiv,Frau,woman
+motiv,Motiv,Kind,child
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Heiligenschein,halo
+bildelement,Bildelement,Vollbart,full beard
+bildelement,Bildelement,Lendentuch,waistcloth
+bildelement,Bildelement,Barfüßigkeit,barefootedness
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Gefesselter,captive
+bildelement,Bildelement,Fesselung,bondage
+bildelement,Bildelement,Geißelsäule,whipping post
+bildelement,Bildelement,Blutstropfen,drop of blood
+bildelement,Bildelement,Blut Christi,blood of Christ
+bildelement,Bildelement,Hose,trousers
+bildelement,Bildelement,Jacke,coat
+bildelement,Bildelement,Hemd,shirt
+bildelement,Bildelement,Stirnband,headband
+bildelement,Bildelement,Peitsche,whip
+bildelement,Bildelement,Rute,rod
+bildelement,Bildelement,Seil,"rope, cable"
+bildelement,Bildelement,Stoff,fabric
+bildelement,Bildelement,Liegender,recumbent (male)
+bildelement,Bildelement,Junge,boy
+bildelement,Bildelement,Turban,turban
+bildelement,Bildelement,Zuschauer,spectator (male)
+bildelement,Bildelement,Menschenmenge,crowd of people
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Frauengruppe,group of women
+bildelement,Bildelement,Liegende,recumbent (female)
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Fels,rock
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Kopfbedeckung,head covering
+bildelement,Bildelement,Bewegung (Gestaltungselement),movement (design element)
+bildelement,Bildelement,Scherge,henchman
+bildelement,Bildelement,Pfeiler,pillar
+bildelement,Bildelement,Ruine,ruin
+bildelement,Bildelement,Männergruppe,men's group
+bildelement,Bildelement,Geißelung,flagellation
+bildelement,Bildelement,Folter,torture
+bildelement,Bildelement,Gewalt,force
+bildelement,Bildelement,Neues Testament,New Testament
+bildelement,Bildelement,Geißelung Christi,Flagellation of Christ
+bildelement,Bildelement,Geißel,scourge
+bildelement,Bildelement,Passion,the Passion
+bildelement,Bildelement,Felswand,cliff face
+bildelement,Bildelement,Vordergrund,foreground
+bildelement,Bildelement,Mittelgrund,middle ground
+bildelement,Bildelement,Hintergrund,background
+assoziation,Assoziation,Menschlichkeit,humanity
+assoziation,Assoziation,Strafe,punishment
+assoziation,Assoziation,Verurteilung,condemnation
+assoziation,Assoziation,Zeuge,witness
+assoziation,Assoziation,Pharisäer,Pharisee
+assoziation,Assoziation,Stärke,inner strength
+assoziation,Assoziation,Glaube,belief
+assoziation,Assoziation,Christentum,Christianity
+assoziation,Assoziation,Soldat,soldier
+assoziation,Assoziation,Gefangener,prisoner (male)
+assoziation,Assoziation,Machtlosigkeit,powerlessness
+assoziation,Assoziation,Publikum,audience
+assoziation,Assoziation,Jude,Jew
+assoziation,Assoziation,Bosheit,evil
+assoziation,Assoziation,Gefangenschaft,imprisonment
+assoziation,Assoziation,Heimtücke,malice
+assoziation,Assoziation,Jerusalem,Jerusalem
+assoziation,Assoziation,Leid,suffering
+assoziation,Assoziation,Auspeitschung,whipping
+assoziation,Assoziation,Repoussoir,repoussoir
+assoziation,Assoziation,Venezianische Malerei,Venetian painting
+assoziation,Assoziation,Santa Prassede (Rom),Santa Prassede (Rome)
+assoziation,Assoziation,Sieben Schmerzen Mariä,Sieben Schmerzen Mariä
+atmosphäre,Atmosphäre,Unruhe,unrest
+atmosphäre,Atmosphäre,Dramatik,drama
+atmosphäre,Atmosphäre,Provokation,provocation
+atmosphäre,Atmosphäre,Schwere,heaviness
+atmosphäre,Atmosphäre,Leid,suffering
+atmosphäre,Atmosphäre,Gefahr,danger
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+emotion,Emotion,aufwühlend,churning
+emotion,Emotion,bedrückend,depressing
+emotion,Emotion,provozierend,provocative
+emotion,Emotion,wütend,enraged
+emotion,Emotion,ernsthaft,earnestly
+
+Kategorie,Anzahl der Ergebnisse
+motiv,9
+bildelement,50
+assoziation,23
+atmosphäre,7
+emotion,5

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a framed drawing of a woman and two children. The woman is sitting on clouds and has a halo above her head. The children are standing on the clouds next to her. The woman is wearing a long dress and has a serene expression on her face. The children are both wearing simple tunics and have their arms outstretched. The drawing is done in a realistic style and is finely detailed. The background is a light gray color.
+
+Output:
+Summary:
+"framed drawing of a woman and two children . the woman is sitting on clouds and has a halo above her head. the children are s."
+
+**Keywords for Atmosphere:**
+gray, light
+
+**Keywords for Emotion:**
+serene
+
+**Elements of the Picture:**
+background, children, clouds, detailed description, drawing, framed drawing, halo, her face, her head, image, long dress, realistic style, serene expression, simple tunics, their arms, two children, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, simple
+
+----------------------------------------

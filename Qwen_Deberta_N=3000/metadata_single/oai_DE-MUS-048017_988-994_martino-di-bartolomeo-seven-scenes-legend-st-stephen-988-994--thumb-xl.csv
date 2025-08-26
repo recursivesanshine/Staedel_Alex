@@ -1,0 +1,121 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Altarbild,altarpiece
+motiv,Motivgattung,Heiligendarstellung,depiction of a saint
+motiv,Motiv,Stephanus (Heiliger),Saint Stephen
+motiv,Motiv,Julian (Bischof),Julian (bishop)
+motiv,Motiv,Jesus Christus,Jesus Christ
+motiv,Motiv,Paulus (Apostel),Paul (apostle)
+motiv,Motiv,Teufel,devil
+motiv,Motiv,Jerusalem,Jerusalem
+motiv,Motiv,Frau,woman
+motiv,Motiv,Mann,man
+motiv,Motiv,Kind,child
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Tier,animal
+bildelement,Bildelement,Goldgrund,gold background
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Innenraum,interior space
+bildelement,Bildelement,Wiege,cradle
+bildelement,Bildelement,Stadt,city
+bildelement,Bildelement,Stadtmauer,city wall
+bildelement,Bildelement,Stadttor,city gate
+bildelement,Bildelement,Arkade,arcade
+bildelement,Bildelement,Basilika,basilica
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Junge,boy
+bildelement,Bildelement,Säugling,infant
+bildelement,Bildelement,Männergruppe,men's group
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Zuschauer,spectator (male)
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Stehende,standing woman (standing people)
+bildelement,Bildelement,Liegender,recumbent (male)
+bildelement,Bildelement,Kniender,kneeling man
+bildelement,Bildelement,Betender,orans (male)
+bildelement,Bildelement,Gebetsgestus,gesture of prayer
+bildelement,Bildelement,Heiligenschein,halo
+bildelement,Bildelement,Scheibennimbus,disk halo
+bildelement,Bildelement,Punzierung,hallmark
+bildelement,Bildelement,Diakon,deacon
+bildelement,Bildelement,Ornat,regalia
+bildelement,Bildelement,Dalmatika,dalmatic
+bildelement,Bildelement,Tonsur,tonsure
+bildelement,Bildelement,Wechselbalg,changeling
+bildelement,Bildelement,Wöchnerin,woman in childbed
+bildelement,Bildelement,Entführung,abduction
+bildelement,Bildelement,Mönch,monk
+bildelement,Bildelement,Bischof,bishop
+bildelement,Bildelement,Mitra,mitre
+bildelement,Bildelement,Oktogon,octagon
+bildelement,Bildelement,Fingerzeig,pointer
+bildelement,Bildelement,Segensgestus,sign of blessing
+bildelement,Bildelement,Geste,gesture
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Mimik,facial expression
+bildelement,Bildelement,Segnung,blessing
+bildelement,Bildelement,Gespräch,conversation
+bildelement,Bildelement,Zerstörung,demolition
+bildelement,Bildelement,Scheiterhaufen,stake
+bildelement,Bildelement,Flamme,flame
+bildelement,Bildelement,Feuer,fire
+bildelement,Bildelement,Verbrennung,combustion
+bildelement,Bildelement,Weihe,consecration
+bildelement,Bildelement,Fliesenboden,tile floor
+bildelement,Bildelement,Gesetzestafeln,Tablets of the Law
+bildelement,Bildelement,Libertiner,libertine
+bildelement,Bildelement,Steinigung,stoning
+bildelement,Bildelement,Kirche (Gebäude),church
+bildelement,Bildelement,Hirschkuh,fawn
+bildelement,Bildelement,Heiliger,saint
+bildelement,Bildelement,Zinnenmauer,crenellation
+bildelement,Bildelement,Erscheinung,apparition
+bildelement,Bildelement,Neues Testament,New Testament
+bildelement,Bildelement,Disput,dispute
+bildelement,Bildelement,Streit,quarrel
+bildelement,Bildelement,Versammlung,assembly
+bildelement,Bildelement,Märtyrer,martyr (male)
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Fels,rock
+bildelement,Bildelement,Jerusalem,Jerusalem
+assoziation,Assoziation,Legende,legend
+assoziation,Assoziation,Heiligenlegende,saint's legend
+assoziation,Assoziation,Wunder,miracle
+assoziation,Assoziation,Kulisse,backdrop
+assoziation,Assoziation,Gotik,Gothic style
+assoziation,Assoziation,Romanik,Romanesque
+assoziation,Assoziation,Zweidimensionalität,two-dimensionality
+assoziation,Assoziation,Antike,antiquity
+assoziation,Assoziation,Idolatrie,idolatry
+assoziation,Assoziation,Ikonoklasmus,iconoclasm
+assoziation,Assoziation,Kultbild,cult image
+assoziation,Assoziation,Heidentum,paganism
+assoziation,Assoziation,Judentum,Jewry
+assoziation,Assoziation,Christentum,Christianity
+assoziation,Assoziation,Tod,death
+assoziation,Assoziation,Folter,torture
+assoziation,Assoziation,Exorzismus,exorcism
+assoziation,Assoziation,Sakrament,sacrament
+assoziation,Assoziation,Ritual,ritual
+assoziation,Assoziation,Tradition,tradition
+atmosphäre,Atmosphäre,Spannung,tension
+atmosphäre,Atmosphäre,Aggressivität,aggressiveness
+atmosphäre,Atmosphäre,Geheimnis,secret
+atmosphäre,Atmosphäre,Schwere,heaviness
+atmosphäre,Atmosphäre,Irritation,irritation
+atmosphäre,Atmosphäre,Gefahr,danger
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+emotion,Emotion,unheimlich,eerie
+emotion,Emotion,neugierig,curious
+emotion,Emotion,schockierend,shocking
+emotion,Emotion,aufwühlend,churning
+emotion,Emotion,beängstigend,alarming
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,bedrückend,depressing
+
+Kategorie,Anzahl der Ergebnisse
+motiv,13
+bildelement,66
+assoziation,20
+atmosphäre,7
+emotion,7

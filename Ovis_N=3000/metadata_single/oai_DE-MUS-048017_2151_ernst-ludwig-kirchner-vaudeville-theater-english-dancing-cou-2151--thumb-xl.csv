@@ -1,0 +1,68 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Genre,genre
+motiv,Motiv,Tanz,dance
+motiv,Motiv,Paar,couple
+motiv,Motiv,Frau,woman
+motiv,Motiv,Mann,man
+bildelement,Bildelement,Paar,couple
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Inneneinrichtung,interior furnishing
+bildelement,Bildelement,Stuhl,chair
+bildelement,Bildelement,Glaskelch,glass chalice
+bildelement,Bildelement,Komplementärfarbe,complementary colour
+bildelement,Bildelement,Dekolleté,décolleté
+bildelement,Bildelement,Kleid,dress
+bildelement,Bildelement,Unterhose,underpants
+bildelement,Bildelement,Anzug,suit
+bildelement,Bildelement,Hemd,shirt
+bildelement,Bildelement,Tisch,table
+bildelement,Bildelement,Tanz,dance
+bildelement,Bildelement,Vorhang,drapery
+bildelement,Bildelement,Schnurrbart,moustache
+bildelement,Bildelement,Kopfschmuck,head ornament
+bildelement,Bildelement,Tanzkleid,dance dress
+bildelement,Bildelement,Tanzschuh,dancing shoe
+bildelement,Bildelement,Absatzschuh,heeled shoe
+bildelement,Bildelement,Damenschuh,woman's shoe
+bildelement,Bildelement,Herrenschuh,man's shoe
+bildelement,Bildelement,Handschuh,glove
+bildelement,Bildelement,Tänzerin,dancer (female)
+bildelement,Bildelement,Tänzer,dancer (male)
+bildelement,Bildelement,Tischdecke,tablecloth
+bildelement,Bildelement,Bewegung (Gestaltungselement),movement (design element)
+assoziation,Assoziation,Erotik,eroticism
+assoziation,Assoziation,Expressionismus,expressionism
+assoziation,Assoziation,Attraktivität,attractiveness
+assoziation,Assoziation,Spaß,amusement
+assoziation,Assoziation,Abend,evening
+assoziation,Assoziation,Auftritt,"entrance, appearance"
+assoziation,Assoziation,Voyeur,voyeur
+assoziation,Assoziation,Zuschauer,spectator (male)
+assoziation,Assoziation,Präsentation,presentation
+assoziation,Assoziation,Varieté,variety theatre
+assoziation,Assoziation,Frack,tailcoat
+assoziation,Assoziation,Rüsche,ruche
+assoziation,Assoziation,Sektglas,champagne glass
+assoziation,Assoziation,Weinglas,wine glass
+assoziation,Assoziation,Körperspannung,bodily tension
+atmosphäre,Atmosphäre,Heiterkeit,gaiety
+atmosphäre,Atmosphäre,Geheimnis,secret
+atmosphäre,Atmosphäre,Lust,lust
+atmosphäre,Atmosphäre,Anzüglichkeit,lewdness
+atmosphäre,Atmosphäre,Vertrauen,trust
+atmosphäre,Atmosphäre,Spannung,tension
+atmosphäre,Atmosphäre,Dramatik,drama
+emotion,Emotion,freudig,joyful
+emotion,Emotion,provozierend,provocative
+emotion,Emotion,sinnlich,sensuous
+emotion,Emotion,unbeschwert,carefree
+emotion,Emotion,sehnsüchtig,longing
+emotion,Emotion,begeisternd,exciting
+
+Kategorie,Anzahl der Ergebnisse
+motiv,5
+bildelement,27
+assoziation,15
+atmosphäre,7
+emotion,6

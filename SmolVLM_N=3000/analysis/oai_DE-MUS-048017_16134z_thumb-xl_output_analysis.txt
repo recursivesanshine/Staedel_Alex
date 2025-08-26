@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a house. The house has a porch and a balcony. There are people on the porch and balcony. The people are wearing clothes that are typical of the 19th century. The drawing is done in a realistic style.
+
+Output:
+Summary:
+"the image is a black and white drawing of a house . the house has a porch and a balcony . there are people on the porch and b."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+19th century, balcony, detailed description, drawing, house, image, people, porch, realistic style
+
+**Keywords for Motive:**
+typical
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a church. The church has a large arched doorway with a cross at the top. The doorway is flanked by two smaller arched windows. The church is decorated with intricate carvings and statues.
+
+Output:
+Summary:
+"the image is a pencil drawing of a church . the church has a large arched doorway with a cross at the top ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+church, cross, detailed description, doorway, image, intricate carvings, pencil drawing, top
+
+**Keywords for Motive:**
+intricate
+
+**Keywords for Association:**
+None
+
+----------------------------------------

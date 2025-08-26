@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a painting of a landscape. The painting depicts a scene of a snowy hill with a few trees. The trees are depicted in a realistic manner, with their branches and leaves clearly visible. The trees are positioned in a way that suggests they are growing on a hillside. The hill is covered in snow, which gives the scene a cold and wintry feel. The sky is depicted in a light grey color, with some clouds visible. The painting is done in a realistic style, with attention to detail in the depiction of the trees and the snow. The painting is framed in a light grey border, which helps to draw the viewer's attention to the scene.
+
+Output:
+Summary:
+"painting depicts a scene of a snowy hill with a few trees . trees are depicted in a realistic manner, with their branches and."
+
+**Keywords for Atmosphere:**
+cold, light, snowy
+
+**Keywords for Emotion:**
+visible
+
+**Elements of the Picture:**
+depiction, detailed description, few trees, hill, hillside, image, landscape, painting, realistic manner, realistic style, scene, sky, snow, snowy hill, some clouds, their branches, trees, viewers attention, way
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic
+
+----------------------------------------

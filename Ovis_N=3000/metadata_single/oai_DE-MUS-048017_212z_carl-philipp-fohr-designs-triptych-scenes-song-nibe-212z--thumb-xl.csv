@@ -1,0 +1,88 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Historie,historical narration
+motiv,Motivgattung,Literarische Darstellung,literary representation
+motiv,Motiv,Nibelungenlied,Nibelungenlied
+motiv,Motiv,Siegfried,Siegfried
+motiv,Motiv,Kriemhild,Kriemhild
+motiv,Motiv,Dietrich von Bern,Theoderic the Great
+motiv,Motiv,Hagen von Tronje,Hagen von Tronje
+motiv,Motiv,Frau,woman
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Schild (Rüstung),shield
+bildelement,Bildelement,Schwert,sword
+bildelement,Bildelement,Maßwerk,tracery
+bildelement,Bildelement,Säule,column
+bildelement,Bildelement,Kirche (Gebäude),church
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Rundbogen,round arch
+bildelement,Bildelement,Stufe,stair
+bildelement,Bildelement,Sarkophag,sarcophagus
+bildelement,Bildelement,Kapitell,capital (architecture)
+bildelement,Bildelement,Kuss,kiss
+bildelement,Bildelement,Helm,helmet
+bildelement,Bildelement,Kniekachel,knee guard
+bildelement,Bildelement,Schleier,veil
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Toter,corpse (male)
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Soldat,soldier
+bildelement,Bildelement,Fahne,standard
+bildelement,Bildelement,Kopfbedeckung,head covering
+bildelement,Bildelement,Vierpass,quatrefoil
+bildelement,Bildelement,Spitzbogen,pointed arch
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Kleid,dress
+bildelement,Bildelement,Treppe,stair
+bildelement,Bildelement,Thron,throne
+bildelement,Bildelement,Arkade,arcade
+bildelement,Bildelement,Nummerierung,numbering
+bildelement,Bildelement,Balustrade,balustrade
+bildelement,Bildelement,Rüstung,suit of armour
+bildelement,Bildelement,Hut,hat
+bildelement,Bildelement,Frisur,hairstyle
+bildelement,Bildelement,Menschenmenge,crowd of people
+bildelement,Bildelement,Quadrierung,squaring
+assoziation,Assoziation,Verrat,betrayal
+assoziation,Assoziation,Liebe,love
+assoziation,Assoziation,Epos,epic
+assoziation,Assoziation,Held,hero
+assoziation,Assoziation,Gemälde,painting (artwork)
+assoziation,Assoziation,Kupferstich,copperplate engraving
+assoziation,Assoziation,Rom,Rome
+assoziation,Assoziation,Bestattung,burial
+assoziation,Assoziation,Tod,death
+assoziation,Assoziation,Mord,murder
+assoziation,Assoziation,Trauer,mourning
+assoziation,Assoziation,Heldenepos,heroic epic
+assoziation,Assoziation,Dichtung,lyric poetry
+assoziation,Assoziation,Wandmalerei,mural painting
+assoziation,Assoziation,Triptychon,triptych
+assoziation,Assoziation,Italien,Italy
+assoziation,Assoziation,Trauerzug,funeral procession
+atmosphäre,Atmosphäre,Unruhe,unrest
+atmosphäre,Atmosphäre,Kontemplation,contemplation
+atmosphäre,Atmosphäre,Beklemmung,oppression
+atmosphäre,Atmosphäre,Dramatik,drama
+atmosphäre,Atmosphäre,Ehrfurcht,reverence
+atmosphäre,Atmosphäre,Fülle,abundance
+atmosphäre,Atmosphäre,Hoffnungslosigkeit,hopelessness
+atmosphäre,Atmosphäre,Leid,suffering
+atmosphäre,Atmosphäre,Liebe,love
+atmosphäre,Atmosphäre,Starre,rigidity
+atmosphäre,Atmosphäre,Trauer,mourning
+atmosphäre,Atmosphäre,Verzweiflung,despair
+emotion,Emotion,bedrückend,depressing
+emotion,Emotion,traurig,sad
+emotion,Emotion,nachdenklich,thoughtful
+emotion,Emotion,aufwühlend,churning
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,irritierend,annoying
+
+Kategorie,Anzahl der Ergebnisse
+motiv,10
+bildelement,35
+assoziation,17
+atmosphäre,12
+emotion,6

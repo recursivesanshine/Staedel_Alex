@@ -1,0 +1,168 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Architektur,architecture
+motiv,Motivgattung,Historie,historical narration
+motiv,Motivgattung,Biblische Darstellung,Biblical portrayal
+motiv,Motiv,Florenz,Florence
+motiv,Motiv,Italien,Italy
+motiv,Motiv,Mann,man
+motiv,Motiv,Frau,woman
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Portal,portal
+motiv,Motiv,Baptisterium San Giovanni (Florenz),Florence Baptistery
+motiv,Motiv,"Paradiespforte, Baptisterium San Giovanni (Florenz)","Gate of paradise, Baptistery San Giovanni (Florence)"
+motiv,Motiv,Adam,Adam
+motiv,Motiv,Eva,Eve
+motiv,Motiv,Kain,Cain
+motiv,Motiv,Abel,Abel
+motiv,Motiv,Noah,Noah
+motiv,Motiv,Abraham,Abraham
+motiv,Motiv,Isaak,Isaac
+motiv,Motiv,Jakob,Jacob
+motiv,Motiv,Josef (Patriarch),Joseph (patriarch)
+motiv,Motiv,Mose,Moses
+motiv,Motiv,Josua,Joshua
+motiv,Motiv,David (König von Israel),David (King of Israel)
+motiv,Motiv,Salomo (König von Israel),Solomon (King of Israel)
+motiv,Motiv,Königin von Saba,Queen of Sheba
+motiv,Motiv,Goliat,Goliath
+motiv,Motiv,Esau,Esau
+bildelement,Bildelement,Florenz,Florence
+bildelement,Bildelement,Italien,Italy
+bildelement,Bildelement,Portal,portal
+bildelement,Bildelement,Architekturdetail,architectural detail
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Baptisterium San Giovanni (Florenz),Florence Baptistery
+bildelement,Bildelement,"Paradiespforte, Baptisterium San Giovanni (Florenz)","Gate of paradise, Baptistery San Giovanni (Florence)"
+bildelement,Bildelement,Außenraum,exterior space
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Lichteinfall,incident light
+bildelement,Bildelement,Sonnenschein,sunshine
+bildelement,Bildelement,Tür,door
+bildelement,Bildelement,Flügeltür,double wing door
+bildelement,Bildelement,Rahmen,frame
+bildelement,Bildelement,Türrahmen,door frame
+bildelement,Bildelement,Relief,relief
+bildelement,Bildelement,Pforte,portal
+bildelement,Bildelement,Architrav,architrave
+bildelement,Bildelement,Säule,column
+bildelement,Bildelement,Volute,volute
+bildelement,Bildelement,Akanthusblatt,acanthus leaf
+bildelement,Bildelement,Korinthisches Kapitell,Corinthian capital
+bildelement,Bildelement,Blattwerk,foliage
+bildelement,Bildelement,Pflanzenornament,floral ornament
+bildelement,Bildelement,Ornament,ornament
+bildelement,Bildelement,Dekoration,decoration
+bildelement,Bildelement,Ionisches Kymation,Ionic cymation
+bildelement,Bildelement,Unschärfe,blurring
+bildelement,Bildelement,Tafel,panel
+bildelement,Bildelement,Flachrelief,bas relief
+bildelement,Bildelement,Hochrelief,high relief
+bildelement,Bildelement,Bild-im-Bild,picture-in-picture
+bildelement,Bildelement,Fries,frieze
+bildelement,Bildelement,Girlande,garland
+bildelement,Bildelement,Adler,eagle
+bildelement,Bildelement,Nische,niche
+bildelement,Bildelement,Muschel,shell
+bildelement,Bildelement,Porträt,portrait
+bildelement,Bildelement,Medaillon (Architektur),Medaillon (architecture)
+bildelement,Bildelement,Büste,bust (sculpture)
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Stehende,standing woman (standing people)
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Sitzende,seated woman
+bildelement,Bildelement,Liegender,recumbent (male)
+bildelement,Bildelement,Kniender,kneeling man
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Faltenwurf,drape
+bildelement,Bildelement,Engel,angel
+bildelement,Bildelement,Prophet,prophet
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Baumstamm,tree trunk
+bildelement,Bildelement,Berg,mountain
+bildelement,Bildelement,Hügel,hill
+bildelement,Bildelement,Rundbogen,round arch
+bildelement,Bildelement,Bogen (Architektur),arch
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Arkade,arcade
+bildelement,Bildelement,Tier,animal
+bildelement,Bildelement,Stier,bull
+bildelement,Bildelement,Löwe,lion
+bildelement,Bildelement,Elch,elk
+bildelement,Bildelement,Nacktheit,nudity
+bildelement,Bildelement,Rankenmuster,tendril pattern
+bildelement,Bildelement,Kopf,head
+bildelement,Bildelement,Ganzfigur,full figure
+bildelement,Bildelement,Treppe,stair
+bildelement,Bildelement,Stufe,stair
+bildelement,Bildelement,Amphore,amphora
+bildelement,Bildelement,Geste,gesture
+bildelement,Bildelement,Betender,orans (male)
+bildelement,Bildelement,Pflanze,plant
+bildelement,Bildelement,Kugel,orb
+bildelement,Bildelement,Kannelur,fluting
+bildelement,Bildelement,Gitter,grille
+bildelement,Bildelement,Pyramide,pyramid
+bildelement,Bildelement,Zelt,tent
+bildelement,Bildelement,Perspektive,perspective
+bildelement,Bildelement,Kontrast,contrast
+bildelement,Bildelement,Hell-Dunkel-Kontrast,light-dark contrast
+bildelement,Bildelement,Posaune,trombone
+bildelement,Bildelement,Ädikula,aedicula
+bildelement,Bildelement,Bronze,bronze
+bildelement,Bildelement,Gold,gold
+bildelement,Bildelement,Erde,soil
+bildelement,Bildelement,Goldschmiedearbeit,goldsmithing
+bildelement,Bildelement,Baumkrone,treetop
+bildelement,Bildelement,Blatt,leaf
+bildelement,Bildelement,Blume,flower
+bildelement,Bildelement,Christliche Kunst,Christian art
+bildelement,Bildelement,Dach,roof
+bildelement,Bildelement,Eichhörnchen,squirrel
+bildelement,Bildelement,Elefant,elephant
+bildelement,Bildelement,Esel,donkey
+bildelement,Bildelement,Eule,owl
+bildelement,Bildelement,Fassade,facade
+bildelement,Bildelement,Festung,fortress
+bildelement,Bildelement,Flügel (Engel),wing (angel)
+bildelement,Bildelement,Handgeste,hand gesture
+bildelement,Bildelement,Heilige,saint
+bildelement,Bildelement,Heiliger,saint
+bildelement,Bildelement,Heiligendarstellung,depiction of a saint
+bildelement,Bildelement,Hund,dog
+bildelement,Bildelement,Kachel,stove tile
+bildelement,Bildelement,Kampf,combat
+bildelement,Bildelement,Liegende,recumbent (female)
+bildelement,Bildelement,Ochse,ox
+bildelement,Bildelement,Pferd,horse
+bildelement,Bildelement,Prophetin,prophetess
+bildelement,Bildelement,Rechteck,rectangle
+bildelement,Bildelement,Rüstung,suit of armour
+bildelement,Bildelement,Satteldach,"pitched roof, saddle roof"
+bildelement,Bildelement,Vergoldung,gilding
+assoziation,Assoziation,Einfriedung,enclosure
+assoziation,Assoziation,Sehenswürdigkeit,place of interest
+assoziation,Assoziation,Tourismus,tourism
+assoziation,Assoziation,Kulturgeschichte,cultural history
+assoziation,Assoziation,Welterbe,world heritage
+assoziation,Assoziation,Santa Maria del Fiore (Florenz),Santa Maria del Fiore (Florence)
+assoziation,Assoziation,Dokumentation,documentation
+assoziation,Assoziation,Bibel,Bible
+assoziation,Assoziation,Renaissance,Renaissance
+atmosphäre,Atmosphäre,Erhabenheit,grandeur
+atmosphäre,Atmosphäre,Dramatik,drama
+atmosphäre,Atmosphäre,Fülle,abundance
+atmosphäre,Atmosphäre,Pracht,magnificence
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+emotion,Emotion,ausgeglichen,even-tempered
+emotion,Emotion,neugierig,curious
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,andächtig,devout
+
+Kategorie,Anzahl der Ergebnisse
+motiv,27
+bildelement,115
+assoziation,9
+atmosphäre,5
+emotion,4

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a bird with a long tail. The bird is red and brown in color. The bird is flying. The bird has two long tail feathers. The tail feathers are green in color. The bird is flying in the air. The background is white.
+
+Output:
+Summary:
+"the image is a drawing of a bird with a long tail . the bird is red and brown in color. The bird is flying ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+air, background, bird, detailed description, drawing, image, long tail, tail feathers
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

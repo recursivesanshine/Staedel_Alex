@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a man wearing a hat and coat. The man is standing and holding a coat over his shoulder. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The man's expression is serious and contemplative, with a slight frown on his face. He is wearing a hat that is decorated with feathers, and his coat is long and flowing, with a high collar. The coat is also decorated with various buttons and other embellishments. The man's legs are covered in boots, and his feet are bare. The background of the drawing is a simple, neutral color, which helps to make the man stand out. The drawing is done in a medium that is not specified, but it appears to be a pencil drawing or a pen drawing.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading . the man's expression is serious and contemplative, wi."
+
+**Keywords for Atmosphere:**
+bare, high, neutral, slight
+
+**Keywords for Emotion:**
+contemplative, fine, neutral
+
+**Elements of the Picture:**
+background, coat, detailed description, drawing, fine lines, hat, high collar, his coat, his face, his feet, his shoulder, image, man, mans expression, mans legs, medium, other embellishments, pen drawing, pencil drawing, realistic style, slight frown, various buttons
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, simple
+
+----------------------------------------

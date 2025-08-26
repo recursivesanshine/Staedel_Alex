@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of three girls on a paper. The drawing is done in a sketchy style, with simple lines and shading to indicate the figures. The girls are drawn in a realistic manner, with attention to detail in their facial expressions and body language. The first girl is sitting with her hands on her lap, looking at the viewer with a neutral expression. The second girl is sitting with her hands on her lap, looking down with a neutral expression. The third girl is sitting with her hands on her lap, looking down with a neutral expression. The paper is off-white in color, with a slightly textured surface. The drawing is signed in the lower right corner with the year 15629.
+
+Output:
+Summary:
+"the image is a drawing of three girls on a paper . the girls are drawn in a realistic manner, with attention to detail in the."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+neutral
+
+**Elements of the Picture:**
+body language, detailed description, drawing, figures, first girl, girls, her hands, her lap, image, neutral expression, paper, realistic manner, second girl, simple lines, sketchy style, their facial expressions, third girl, three girls, viewer, year
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

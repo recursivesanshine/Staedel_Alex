@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a rural scene. The drawing depicts a small village with several houses and trees. The houses are simple and have a rustic appearance, with wooden walls and pitched roofs. The trees are tall and leafy, and they provide a sense of depth and scale to the drawing. The drawing is done in a realistic style, with fine detail and shading to create a sense of depth and atmosphere. The overall composition of the drawing is simple and uncluttered, with the focus on the village and its natural surroundings.
+
+Output:
+Summary:
+"drawing depicts a small village with several houses and trees . houses are simple and have a rustic appearance, with wooden w."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+detailed description, drawing, fine detail, focus, houses, image, its natural surroundings, overall composition, pencil drawing, pitched roofs, realistic style, rural scene, rustic appearance, sense, several houses, small village, trees, village, wooden walls
+
+**Keywords for Motive:**
+leafy, rural
+
+**Keywords for Association:**
+None
+
+----------------------------------------

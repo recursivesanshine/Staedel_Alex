@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black-and-white drawing of a man lying on a bed. The man is wearing a hat and has a long beard. He is looking down at a book. There is a woman standing next to him. She is wearing a long dress and has long hair. She is holding a book. There is a man standing in the background. He is wearing a hat and has a long beard. He is looking at the man lying on the bed. There is a table next to the bed. On the table is a book. There is a window in the background. There is a curtain on the window. There is a tree outside the window.
+
+Output:
+Summary:
+"the image is a black-and-white drawing of a man lying on a bed . the man is wearing a hat and has a long beard . he is lookin."
+
+**Keywords for Atmosphere:**
+white
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, bed, blackandwhite drawing, book, curtain, detailed description, hat, image, long beard, long dress, long hair, man, table, tree, window, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, white
+
+----------------------------------------

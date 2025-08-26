@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a demon's face. The demon has horns, a beard, and a mouth that is open in a screaming expression. The demon's face is surrounded by a cloud-like structure.
+
+Output:
+Summary:
+"image is a black and white drawing of a demon's face . demon has horns, a beard, and a mouth that is open in a screaming expr."
+
+**Keywords for Atmosphere:**
+cloud
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+beard, cloudlike structure, demon, demons face, detailed description, image, mouth, screaming expression
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

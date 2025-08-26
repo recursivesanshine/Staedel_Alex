@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a person. The person is standing and holding a cane. The person is wearing a long dress. The person is wearing a hood.
+
+Output:
+Summary:
+"user:imageGive a detailed description of the image . the image is a pencil drawing of a person standing and holding a cane ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+cane, detailed description, hood, image, long dress, pencil drawing, person
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

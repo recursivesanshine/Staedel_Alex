@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of an ancient Egyptian obelisk. The obelisk is tall and narrow, with a pointed top and a square base. It is decorated with hieroglyphs, which are ancient Egyptian symbols. The obelisk is surrounded by a large number of buildings, which are also decorated with hieroglyphs. The buildings are in various states of disrepair, suggesting that they have been abandoned for a long time. The sky is clear, and there are no people or animals visible in the image.
+
+Output:
+Summary:
+"the image is a pencil drawing of an ancient Egyptian obelisk . it is decorated with hieroglyphs, which are ancient Egyptian s."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+ancient egyptian symbols, buildings, detailed description, image, large number, long time, no people, obelisk, pencil drawing, pointed top, sky, square base, various states
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

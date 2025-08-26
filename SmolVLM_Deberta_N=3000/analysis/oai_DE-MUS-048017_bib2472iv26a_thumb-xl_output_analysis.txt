@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a cityscape with a large building and a mountain in the background. The drawing is done in a simple, sketchy style with a few details. The drawing is labeled with the year 1650 in the upper left corner.
+
+Output:
+Summary:
+"drawing of a cityscape with a large building and a mountain in the background . labeled with the year 1650 in the upper left."
+
+**Keywords for Atmosphere:**
+sketchy
+
+**Keywords for Emotion:**
+large
+
+**Elements of the Picture:**
+background, cityscape, detailed description, drawing, few details, image, large building, mountain, year
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, left, simple
+
+----------------------------------------

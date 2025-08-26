@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of two people sitting on a table. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The two people are depicted in a simple, almost abstract manner, with their heads and torsos facing forward. The man on the left is holding a book in his hands, while the woman on the right is holding a book in her hands and pointing to it. The background is a simple, neutral color, with no other details or objects present. The drawing is signed by the artist, "S. Guttman," in the lower right corner.
+
+Output:
+Summary:
+"pencil drawing of two people sitting on a table . drawing done in a realistic style, with fine lines and shading . signed by."
+
+**Keywords for Atmosphere:**
+abstract, low, neutral, present
+
+**Keywords for Emotion:**
+fine, neutral, right
+
+**Elements of the Picture:**
+artist, background, book, detailed description, drawing, fine lines, her hands, his hands, image, left, man, no other details, pencil drawing, realistic style, right, simple, table, their heads, two people, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, simple
+
+----------------------------------------

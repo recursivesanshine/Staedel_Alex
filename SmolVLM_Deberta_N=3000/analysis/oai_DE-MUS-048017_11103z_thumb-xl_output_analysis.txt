@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a house with a number 2 below it. The drawing is done in a simple, sketchy style, with a few lines indicating the basic shapes of the house and its surroundings. The house is depicted as a three-story building with a steeply pitched roof and a large chimney. The walls of the house are made of wood, and the windows are small and rectangular. The front of the house has a large door and a few smaller windows. The roof of the house is made of tiles, and there is a small garden area in front of the house. The drawing is done in a light, sketchy style, with a few lines indicating the basic shapes of the house and its surroundings. The drawing is done in a light, sketchy style, with a few lines indicating the basic shapes of the house and its surroundings. The drawing is done in a light, sketchy style, with a few lines indicating the basic shapes of the house and its surroundings.
+
+Output:
+Summary:
+"the house is depicted as a three-story building with a steeply pitched roof and a large chimney . the walls of the house are."
+
+**Keywords for Atmosphere:**
+light, sketchy
+
+**Keywords for Emotion:**
+large
+
+**Elements of the Picture:**
+basic shapes, detailed description, drawing, few lines, front, house, image, its surroundings, large chimney, large door, number, roof, threestory building, walls, windows
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+basic, detailed, rectangular, simple, small
+
+----------------------------------------

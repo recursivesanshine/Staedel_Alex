@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a sketch of a church with trees and a castle in the background. The church is in the middle of the image, with a steeple and a large door. The trees are on the left side of the image, with a few leaves on them. The castle is in the background, with a tower and a few windows. The image is drawn in a simple, sketchy style, with a few lines to indicate the different elements. The image is not very detailed, but it is clear enough to see the basic shapes and structures of the church and the trees.
+
+Output:
+Summary:
+"sketch of a church with trees and a castle in the background . the image is drawn in a simple, sketchy style, with a few line."
+
+**Keywords for Atmosphere:**
+clear, sketchy
+
+**Keywords for Emotion:**
+large
+
+**Elements of the Picture:**
+background, basic shapes, castle, church, detailed description, different elements, few leaves, few lines, few windows, image, large door, left side, middle, sketch, steeple, tower, trees
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+basic, detailed, different, left, simple
+
+----------------------------------------

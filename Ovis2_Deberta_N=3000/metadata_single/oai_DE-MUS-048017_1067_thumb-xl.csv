@@ -1,0 +1,110 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Biblische Darstellung,Biblical portrayal
+motiv,Motivgattung,Historie,historical narration
+motiv,Motivgattung,Heiligendarstellung,depiction of a saint
+motiv,Motiv,Gekreuzigter,crucified man
+motiv,Motiv,Kreuzigung,crucifixion
+motiv,Motiv,Passion,the Passion
+motiv,Motiv,Gewalt,force
+motiv,Motiv,Marienleben,Life of the Virgin
+motiv,Motiv,Jesus Christus,Jesus Christ
+motiv,Motiv,Maria,Mary
+motiv,Motiv,Maria Magdalena,Mary Magdalene
+motiv,Motiv,Johannes der Evangelist,Saint John the Evangelist
+motiv,Motiv,Drei Marien,The Maries
+motiv,Motiv,Maria Kleophas,Cleopas
+motiv,Motiv,Maria Salome,Salome
+motiv,Motiv,Mann,man
+motiv,Motiv,Frau,woman
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Golgatha,Golgotha
+bildelement,Bildelement,Kreuzigung,crucifixion
+bildelement,Bildelement,Gekreuzigter,crucified man
+bildelement,Bildelement,Marienleben,Life of the Virgin
+bildelement,Bildelement,Passion,the Passion
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Gewalt,force
+bildelement,Bildelement,Leichnam,corpse
+bildelement,Bildelement,Neues Testament,New Testament
+bildelement,Bildelement,Kreuzigungsdarstellung,depiction of the Crucifixion
+bildelement,Bildelement,Toter,corpse (male)
+bildelement,Bildelement,Nacktheit,nudity
+bildelement,Bildelement,Barfüßigkeit,barefootedness
+bildelement,Bildelement,Lendentuch,waistcloth
+bildelement,Bildelement,Blut (Mensch),blood (human)
+bildelement,Bildelement,Dornenkrone,crown of thorns
+bildelement,Bildelement,Bart,beard
+bildelement,Bildelement,Inkarnat,flesh colour
+bildelement,Bildelement,Wunde,wound
+bildelement,Bildelement,Nagel,nail
+bildelement,Bildelement,Kreuz,cross
+bildelement,Bildelement,Trauernde,mourner (female)
+bildelement,Bildelement,Klagende,mourner(s)
+bildelement,Bildelement,Hockende,crouching woman
+bildelement,Bildelement,Kleid,dress
+bildelement,Bildelement,Heuke,medieval cloak
+bildelement,Bildelement,Goldbrokat,gold brocade
+bildelement,Bildelement,Muster,pattern
+bildelement,Bildelement,Ornament,ornament
+bildelement,Bildelement,Untergewand,undergarment
+bildelement,Bildelement,Umhang,cloak
+bildelement,Bildelement,Zopf,plait
+bildelement,Bildelement,Frisur,hairstyle
+bildelement,Bildelement,Kopfschmuck,head ornament
+bildelement,Bildelement,Band (Textilien),ribbon
+bildelement,Bildelement,Borte,edging
+bildelement,Bildelement,Edelstein,gem
+bildelement,Bildelement,Perle,pearl
+bildelement,Bildelement,Agraffe,fibula
+bildelement,Bildelement,Bewusstlosigkeit,unconsciousness
+bildelement,Bildelement,Schultertuch,shawl
+bildelement,Bildelement,Schleier,veil
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Mantel,"coat, cloak"
+bildelement,Bildelement,Kragen,collar
+bildelement,Bildelement,Locke,lock
+bildelement,Bildelement,Mimik,facial expression
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Handgeste,hand gesture
+bildelement,Bildelement,Pelzkragen,fur collar
+bildelement,Bildelement,Stehende,standing woman (standing people)
+bildelement,Bildelement,Betende,orans (female)
+bildelement,Bildelement,Hauptmann,captain
+bildelement,Bildelement,Fingerzeig,pointer
+bildelement,Bildelement,Turban,turban
+bildelement,Bildelement,Vollbart,full beard
+bildelement,Bildelement,Tappert,tabard
+bildelement,Bildelement,Wams,doublet
+bildelement,Bildelement,Schwert,sword
+bildelement,Bildelement,Goldsaum,gold hem
+bildelement,Bildelement,Schnurrbart,moustache
+bildelement,Bildelement,Hut,hat
+bildelement,Bildelement,Hellebarde,halberd
+bildelement,Bildelement,Blickführung,guiding of one's gaze
+bildelement,Bildelement,Helm,helmet
+bildelement,Bildelement,Kettenhemd,chain mail
+bildelement,Bildelement,Gefolgschaft,following
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Sonne,sun
+bildelement,Bildelement,Mond,moon
+bildelement,Bildelement,Mondsichel,crescent moon
+bildelement,Bildelement,Himmelskörper,heavenly body
+bildelement,Bildelement,Hell-Dunkel-Kontrast,light-dark contrast
+bildelement,Bildelement,Gras,grass
+bildelement,Bildelement,Holzkeil,wedge
+bildelement,Bildelement,Holzkreuz,wooden cross
+bildelement,Bildelement,Kreuzigung Christi,crucifixion of Christ
+assoziation,Assoziation,Nacht,night
+assoziation,Assoziation,Auferstehung,resurrection
+assoziation,Assoziation,Sieben Schmerzen Mariä,Sieben Schmerzen Mariä
+
+Kategorie,Anzahl der Ergebnisse
+motiv,19
+bildelement,80
+assoziation,3
+atmosphäre,0
+emotion,0

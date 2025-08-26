@@ -1,0 +1,64 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Historie,historical narration
+motiv,Motivgattung,Allegorie,allegory
+motiv,Motiv,Frau,woman
+motiv,Motiv,Mann,man
+motiv,Motiv,Paar,couple
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Pfeiler,pillar
+bildelement,Bildelement,Helm,helmet
+bildelement,Bildelement,Schädel,skull
+bildelement,Bildelement,Seil,"rope, cable"
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Pteryges,pteryges
+bildelement,Bildelement,Lendenschurz,loincloth
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Ornament,ornament
+bildelement,Bildelement,Liegender,recumbent (male)
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Architektur,architecture
+bildelement,Bildelement,Skelett,skeleton
+bildelement,Bildelement,Schild (Rüstung),shield
+bildelement,Bildelement,Knochen (Mensch),bone
+bildelement,Bildelement,Putto,putto
+bildelement,Bildelement,Rüstung,suit of armour
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Stadt,city
+assoziation,Assoziation,Engel,angel
+assoziation,Assoziation,Leichnam,corpse
+assoziation,Assoziation,Trennung,separation
+assoziation,Assoziation,Römer,Romans
+assoziation,Assoziation,Chiton,chiton
+assoziation,Assoziation,Tragödie,tragedy
+assoziation,Assoziation,Tod,death
+assoziation,Assoziation,Krieger,warrior (male)
+assoziation,Assoziation,Vergänglichkeit,transience
+assoziation,Assoziation,Abschied,parting
+assoziation,Assoziation,Flucht,escape
+assoziation,Assoziation,Liebespaar,pair of lovers
+assoziation,Assoziation,Renaissance,Renaissance
+atmosphäre,Atmosphäre,Hoffnungslosigkeit,hopelessness
+atmosphäre,Atmosphäre,Verzweiflung,despair
+atmosphäre,Atmosphäre,Dramatik,drama
+atmosphäre,Atmosphäre,Beklemmung,oppression
+atmosphäre,Atmosphäre,Unruhe,unrest
+atmosphäre,Atmosphäre,Spannung,tension
+atmosphäre,Atmosphäre,Gefahr,danger
+atmosphäre,Atmosphäre,Schmerz,pain
+atmosphäre,Atmosphäre,Leid,suffering
+atmosphäre,Atmosphäre,Aggressivität,aggressiveness
+emotion,Emotion,aufwühlend,churning
+emotion,Emotion,schockierend,shocking
+emotion,Emotion,irritierend,annoying
+emotion,Emotion,beängstigend,alarming
+emotion,Emotion,nachdenklich,thoughtful
+emotion,Emotion,unheimlich,eerie
+
+Kategorie,Anzahl der Ergebnisse
+motiv,5
+bildelement,22
+assoziation,13
+atmosphäre,10
+emotion,6

@@ -1,0 +1,34 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a portrait of a person, likely a male, with a serious facial expression. The person has curly, dark hair and is wearing a white or light-colored shirt with a high collar. The background is dark, which may indicate that the portrait is set in a dimly lit room or a shadowy environment.
+
+The person's face is the focal point of the image, and it is clear that the artist has paid close attention to detail in capturing the facial features. The eyes are slightly downcast, and the eyebrows are slightly furrowed, suggesting a thoughtful or contemplative mood. The nose is prominent and slightly upturned, and the lips are pursed, indicating a thoughtful or serious expression. The skin tone is fair, and the overall complexion is smooth and even.
+
+The person's hair is curly and appears to be dark brown or black, and it is styled in a way that suggests it is parted in the middle. The hair is thick and well-groomed, and it is styled to frame the face. The person's ears are visible, and they are positioned on either side of the face, indicating that they are in good health and well-cared for.
+
+The person's attire is simple and understated, with a white or light-colored shirt that has a high collar. The shirt is clean and appears to be well-maintained, suggesting that the person is of a certain social or economic status. The shirt is also slightly wrinkled, which may indicate that the person has been wearing it for some time.
+
+The background of the portrait is dark, which may be due to the lighting conditions or the artist's choice of color. The dark background helps to make the person's face and attire stand out more prominently.
+
+In summary, the image depicts a portrait of a person with curly, dark hair, fair skin, and a serious expression. The person is wearing a white or light-colored shirt with a high collar, and the background is dark. The person's facial features are well-defined, and the overall composition of the portrait is simple and understated.
+
+Output:
+Summary:
+"image depicts a portrait of a person, likely a male, with a serious facial expression . the person has curly, dark hair and i."
+
+**Keywords for Atmosphere:**
+brown, clean, clear, curly, dark, high, light, shadowy, smooth, white
+
+**Keywords for Emotion:**
+close, contemplative, downcast, facial, fair, good, overall, thoughtful, visible
+
+**Elements of the Picture:**
+artist, artists choice, background, close attention, curly dark hair, dark background, dark hair, detailed description, either side, eyebrows, eyes, face, facial features, fair skin, focal point, good health, hair, high collar, image, lighting conditions, lips, middle, nose, overall complexion, overall composition, person, persons attire, persons ears, persons face, persons hair, portrait, serious expression, shadowy environment, shirt, skin tone, some time, way
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, brown, certain, colored, detailed, economic, prominent, simple, social, thick, white
+
+----------------------------------------

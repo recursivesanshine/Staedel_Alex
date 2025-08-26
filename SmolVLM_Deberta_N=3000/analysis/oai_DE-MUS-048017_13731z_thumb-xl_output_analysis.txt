@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a man wearing a hat and holding papers in his hands. The man is standing and facing the viewer. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The man's hat is tall and has a wide brim, and he is wearing a long coat with a high collar. He is also wearing a pair of shoes and has a small object in his left hand, which appears to be a quill or pen. The man's face is not clearly visible, but his expression is serious and focused. The background of the drawing is a light gray color, which helps to make the man stand out. The drawing is signed by the artist, "13734".
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading . the man's hat is tall and has a wide brim, and he is."
+
+**Keywords for Atmosphere:**
+gray, high, light
+
+**Keywords for Emotion:**
+fine, visible
+
+**Elements of the Picture:**
+artist, background, detailed description, drawing, fine lines, high collar, his expression, his hands, his left hand, image, long coat, man, mans face, mans hat, pair, pencil drawing, quill, realistic style, small object, viewer, wide brim
+
+**Keywords for Motive:**
+focused
+
+**Keywords for Association:**
+detailed, left, realistic, small, tall
+
+----------------------------------------

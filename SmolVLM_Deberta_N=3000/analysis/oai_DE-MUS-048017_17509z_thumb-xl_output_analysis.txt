@@ -1,0 +1,32 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a scene, likely a landscape, given the presence of trees, mountains, and water. The drawing is framed, and the frame itself is visible at the edges of the image. The drawing depicts a scene with a large body of water, possibly a river or a lake, with a few people standing on the shore. The people are depicted as small figures, and they are engaged in some activity, possibly fishing or simply standing and observing the water.
+
+In the background, there are several trees, which are depicted with a high level of detail, including leaves and branches. The trees are positioned in a way that suggests they are part of a forest or wooded area. There is a large rock formation on the left side of the drawing, which adds to the natural beauty of the scene. The sky is depicted as clear, with no clouds or other atmospheric elements.
+
+The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The artist has used a variety of techniques to create the different elements of the scene, such as the water, the trees, and the rocks. The water is depicted with a series of curved lines, which suggest movement and depth. The trees are depicted with a variety of shapes and sizes, and the artist has used shading to create a sense of depth and texture. The rocks are depicted with a series of angular lines, which suggest their rough and uneven surfaces.
+
+The drawing is framed in a simple, rectangular frame, which adds to the overall simplicity and elegance of the piece. The frame is not overly ornate, and it does not detract from the drawing itself.
+
+In summary, the image is a black and white drawing of a scene, likely a landscape, with a large body of water, trees, mountains, and a large rock formation. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The drawing is framed in a simple, rectangular frame, which adds to the overall simplicity and elegance of the piece.
+
+Output:
+Summary:
+"the image is a black and white drawing of a scene, likely a landscape . the drawing depicts a large body of water, possibly a."
+
+**Keywords for Atmosphere:**
+atmospheric, clear, high, natural, white, wooded
+
+**Keywords for Emotion:**
+fine, large, overall, rough, visible
+
+**Elements of the Picture:**
+angular lines, artist, background, curved lines, detailed description, different elements, drawing, edges, few people, fine lines, frame, high level, image, lake, large body, left side, likely a landscape, natural beauty, no clouds, other atmospheric elements, overall simplicity, people, piece, possibly a river, presence, realistic style, rocks, scene, sense, series, several trees, shore, sky, small figures, some activity, trees, variety, water, way
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+angular, black, detailed, different, left, ornate, realistic, rectangular, simple, small, uneven, white
+
+----------------------------------------

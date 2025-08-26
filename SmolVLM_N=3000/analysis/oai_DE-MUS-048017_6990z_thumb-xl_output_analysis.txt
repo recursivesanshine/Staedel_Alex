@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of an old man with a beard and turban. The drawing is signed by W. Gent and dated 1951.
+
+Output:
+Summary:
+"the image is a pencil drawing of an old man with a beard and turban . the drawing is signed by w. Gent and dated 1951 ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+beard, detailed description, drawing, image, old man, pencil drawing, w gent
+
+**Keywords for Motive:**
+turban
+
+**Keywords for Association:**
+None
+
+----------------------------------------

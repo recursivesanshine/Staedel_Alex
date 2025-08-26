@@ -1,0 +1,92 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Architektur,architecture
+motiv,Motivgattung,Stadtansicht,city view
+motiv,Motiv,Pompeji,Pompeii
+motiv,Motiv,Casa del Balcone Pensile (Pompeij),Casa del Gran Balcone (Pompeii)
+motiv,Motiv,Region 7 (Pompeji),Region 7 (Pompeii)
+motiv,Motiv,Brunnen,well
+motiv,Motiv,Ruine,ruin
+motiv,Motiv,Gebäude,building
+motiv,Motiv,Kind,child
+bildelement,Bildelement,Haus,house
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Ruine,ruin
+bildelement,Bildelement,Pompeji,Pompeii
+bildelement,Bildelement,Casa del Balcone Pensile (Pompeij),Casa del Gran Balcone (Pompeii)
+bildelement,Bildelement,Italien,Italy
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Wand,wall
+bildelement,Bildelement,Fußboden,floor
+bildelement,Bildelement,Mosaik,mosaic
+bildelement,Bildelement,Mauerwerk,masonry
+bildelement,Bildelement,Stein,stone
+bildelement,Bildelement,Naturstein,natural stone
+bildelement,Bildelement,Putz,render
+bildelement,Bildelement,Fragment,fragment
+bildelement,Bildelement,Mauer,mural
+bildelement,Bildelement,Fresko,fresco
+bildelement,Bildelement,Wandmalerei,mural painting
+bildelement,Bildelement,Bild-im-Bild,picture-in-picture
+bildelement,Bildelement,Skulptur,sculpture
+bildelement,Bildelement,Statue,statue
+bildelement,Bildelement,Ganzfigur,full figure
+bildelement,Bildelement,Ornament,ornament
+bildelement,Bildelement,Dekoration,decoration
+bildelement,Bildelement,Stufe,stair
+bildelement,Bildelement,Brunnen,well
+bildelement,Bildelement,Brunnenbecken,fountain basin
+bildelement,Bildelement,Kannelur,fluting
+bildelement,Bildelement,Säule,column
+bildelement,Bildelement,Säulenstumpf,truncated column
+bildelement,Bildelement,Pfeiler,pillar
+bildelement,Bildelement,Brunnenfigur,fountain figure
+bildelement,Bildelement,Gefäß,vessel
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Pose,pose
+bildelement,Bildelement,Haltung (Mensch),posture
+bildelement,Bildelement,Kind,child
+bildelement,Bildelement,Junge,boy
+bildelement,Bildelement,Nacktheit,nudity
+bildelement,Bildelement,Barfüßigkeit,barefootedness
+bildelement,Bildelement,Umhang,cloak
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Podest,platform
+bildelement,Bildelement,Postament,pedestal
+bildelement,Bildelement,Sockel,pedestal (sculpture)
+bildelement,Bildelement,Garten,garden
+bildelement,Bildelement,Muschel,shell
+bildelement,Bildelement,Ausgrabungsstätte,excavation site
+bildelement,Bildelement,Menschenleere,void of human beings
+assoziation,Assoziation,Dokumentation,documentation
+assoziation,Assoziation,Vesuv,Mount Vesuvius
+assoziation,Assoziation,Vulkanausbruch,volcanic eruption
+assoziation,Assoziation,Geschichte,history
+assoziation,Assoziation,Zerstörung,demolition
+assoziation,Assoziation,Vergänglichkeit,transience
+assoziation,Assoziation,Gesellschaft,society
+assoziation,Assoziation,Repräsentation,social image
+assoziation,Assoziation,Antike,antiquity
+assoziation,Assoziation,Kultur,culture
+assoziation,Assoziation,Reise,travel
+assoziation,Assoziation,Archäologie,archaeology
+assoziation,Assoziation,Ausgrabung,excavation
+assoziation,Assoziation,Rekonstruktion,reconstruction
+assoziation,Assoziation,Putto,putto
+assoziation,Assoziation,Naturkatastrophe,natural disaster
+assoziation,Assoziation,Welterbe,world heritage
+assoziation,Assoziation,Weltkulturerbe,world cultural heritage
+assoziation,Assoziation,Villa,villa
+atmosphäre,Atmosphäre,Nachdenklichkeit,thoughtfulness
+atmosphäre,Atmosphäre,Unruhe,unrest
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+atmosphäre,Atmosphäre,Pracht,magnificence
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,nachdenklich,thoughtful
+emotion,Emotion,irritierend,annoying
+
+Kategorie,Anzahl der Ergebnisse
+motiv,9
+bildelement,49
+assoziation,19
+atmosphäre,4
+emotion,3

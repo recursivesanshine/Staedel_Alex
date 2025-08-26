@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a battle scene. The drawing is framed and depicts a chaotic battle scene with multiple figures engaged in combat. The figures are depicted in various poses, including those on horseback, on foot, and in the air. The background includes a landscape with hills and a river, suggesting a natural setting. The drawing is done in a classical style, with a focus on the action and movement of the figures. The figures are depicted in a variety of poses, including those engaged in combat, running, and falling. The drawing is detailed and captures the chaos and intensity of the battle scene.
+
+Output:
+Summary:
+"the drawing is framed and depicts a chaotic battle scene . the figures are depicted in various poses, including those on hors."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+action, air, background, battle scene, chaos, classical style, detailed description, drawing, figures, focus, image, landscape, multiple figures, natural setting, river, variety, various poses
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

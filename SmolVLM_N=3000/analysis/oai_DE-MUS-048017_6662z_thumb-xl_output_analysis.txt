@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of two women and a woman playing a tambourine. The woman playing the tambourine is wearing a long dress with a skirt and a scarf on her head. The woman on the left is wearing a long dress with a skirt and a scarf on her head. The woman on the right is wearing a long dress with a skirt and a scarf on her head. The woman playing the tambourine is holding the tambourine in her right hand. The woman on the left is holding the tambourine in her left hand. The woman on the right is holding the tambourine in her right hand. The woman playing the tambourine is looking at the woman on the left. The woman on the left is looking at the woman playing the tambourine. The woman on the right is looking at the woman playing the tambourine.
+
+Output:
+Summary:
+"woman playing the tambourine is wearing a long dress with a skirt and a scarf on her head . the woman on the left is looking."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+detailed description, her head, her left hand, her right hand, image, left, long dress, pencil drawing, right, scarf, skirt, tambourine, two women, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

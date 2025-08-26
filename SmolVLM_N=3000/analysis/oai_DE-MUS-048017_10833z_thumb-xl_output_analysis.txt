@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a building with a cross on top of it. The drawing is done in a simple, sketchy style, with a few lines indicating the basic shapes of the building. The building has a rectangular base, with a rounded top and a small tower on the right side. The tower has a cross on top of it, and there are some small windows on the side of the building. The drawing is done in a light, sketchy style, with a few lines indicating the basic shapes of the building. The building has a rectangular base, with a rounded top and a small tower on the right side. The tower has a cross on top of it, and there are some small windows on the side of the building. The drawing is done in a light, sketchy style, with a few lines indicating the basic shapes of the building.
+
+Output:
+Summary:
+"the drawing is done in a light, sketchy style, with a few lines indicating the basic shapes of the building . the tower has a."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+basic shapes, building, cross, detailed description, drawing, few lines, image, rectangular base, right side, rounded top, side, small tower, some small windows, tower
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

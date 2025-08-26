@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a rural scene. The drawing depicts a small, rustic house with a porch and a few trees. The house is made of stone and has a simple, rustic design. The porch is made of wood and has a few steps leading up to it. The trees are tall and leafy, and they provide shade over the house. There is a small cart in front of the house, which is used for transporting goods. The drawing is done in a realistic style, and the artist has used shading to create depth and texture. The overall mood of the drawing is peaceful and serene.
+
+Output:
+Summary:
+"the drawing depicts a small, rustic house with a porch and a few trees . the overall mood of the drawing is peaceful and sere."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+overall
+
+**Elements of the Picture:**
+artist, detailed description, drawing, few steps, few trees, house, image, overall mood, pencil drawing, porch, realistic style, rural scene, small cart, trees
+
+**Keywords for Motive:**
+leafy, rural
+
+**Keywords for Association:**
+None
+
+----------------------------------------

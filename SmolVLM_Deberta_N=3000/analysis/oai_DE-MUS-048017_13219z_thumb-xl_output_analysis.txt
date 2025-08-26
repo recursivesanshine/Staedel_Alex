@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of two scenes, one above the other. The top scene shows four nude figures, two of which are embracing each other. The bottom scene shows a group of nude figures, with one figure holding a baby. The figures are drawn in a realistic style, with shading to indicate the contours of their bodies. The background is plain, with no other details. The drawing is done in sepia tones, giving it a warm and muted appearance.
+
+Output:
+Summary:
+"the drawing is done in sepia tones, giving it a warm and muted appearance . the figures are drawn in a realistic style, with."
+
+**Keywords for Atmosphere:**
+plain, warm
+
+**Keywords for Emotion:**
+muted
+
+**Elements of the Picture:**
+baby, background, bottom scene, contours, detailed description, drawing, figures, four nude figures, group, image, no other details, nude figures, one figure, realistic style, sepia tones, their bodies, top scene, two scenes
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, nude, realistic
+
+----------------------------------------

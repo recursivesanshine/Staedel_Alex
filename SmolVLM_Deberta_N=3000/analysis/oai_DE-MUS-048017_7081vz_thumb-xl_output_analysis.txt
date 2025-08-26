@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a man's face. The man has a beard and is looking straight ahead. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The background is a light beige color, which helps to make the drawing stand out. The man's expression is serious and contemplative. He is wearing a hat, which is pulled down low over his eyes. The drawing is signed by the artist, but the signature is not legible in the image.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading . the background is a light beige color, which helps to."
+
+**Keywords for Atmosphere:**
+light
+
+**Keywords for Emotion:**
+contemplative, fine
+
+**Elements of the Picture:**
+artist, background, beard, detailed description, drawing, fine lines, hat, his eyes, image, man, mans expression, mans face, pencil drawing, realistic style, signature
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, legible, realistic
+
+----------------------------------------

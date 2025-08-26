@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of Jesus on the cross. The drawing is framed with text in Latin. The text is carved into the frame and is in a serif font. The drawing is in a realistic style and depicts Jesus on the cross with two figures, one on either side of him. The figures are both wearing long robes and have their heads bowed. The cross is in the center of the drawing and is surrounded by the figures. The drawing is bordered by a frame with text in Latin. The text is carved into the frame and is in a serif font.
+
+Output:
+Summary:
+"the drawing is in a realistic style and depicts Jesus on the cross with two figures, one on either side of him . the cross is."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+center, cross, detailed description, drawing, either side, figures, frame, image, long robes, realistic style, serif font, text, their heads, two figures
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

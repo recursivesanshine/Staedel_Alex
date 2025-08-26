@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a bridge over a river. The bridge is made of wood and has a wooden railing. The bridge is supported by two stone pillars. On the left side of the bridge, there is a tree with a large trunk. On the right side of the bridge, there is a house with a brick wall and a wooden roof. There are two people standing on the bridge. The people are wearing traditional clothes. The background of the image is a sky with clouds.
+
+Output:
+Summary:
+"the image is a black and white drawing of a bridge over a river . the bridge is made of wood and has a wooden railing . there."
+
+**Keywords for Atmosphere:**
+white, wooden
+
+**Keywords for Emotion:**
+large, right
+
+**Elements of the Picture:**
+background, brick wall, bridge, detailed description, house, image, large trunk, left side, people, right side, river, sky, traditional clothes, tree, two people, two stone pillars, wooden railing, wooden roof
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, left, traditional, white, wooden
+
+----------------------------------------

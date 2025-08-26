@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a person holding a stick. The person is wearing a hat and a coat. The drawing is on a light brown background.
+
+Output:
+Summary:
+"the image is a pencil drawing of a person holding a stick . the person is wearing a hat and a coat ."
+
+**Keywords for Atmosphere:**
+brown, light
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+coat, detailed description, drawing, hat, image, pencil drawing, person, stick
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+brown, detailed
+
+----------------------------------------

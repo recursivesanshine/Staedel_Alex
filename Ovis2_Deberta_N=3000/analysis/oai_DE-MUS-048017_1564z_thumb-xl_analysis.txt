@@ -1,0 +1,23 @@
+Input:
+The image is a classical painting depicting a pastoral scene with a group of people and horses in a landscape setting. In the foreground, there are three riders on horseback, with one rider in a red coat and black hat on a white horse, another in a blue coat on a brown horse, and a third in a beige coat on a spotted horse. To the left, a man in a red jacket is seated on the ground, accompanied by a dog lying beside him. In the background, there is a large, round stone tower with a conical roof, partially obscured by trees. The sky is partly cloudy, and the landscape includes rolling hills and a distant view of a river or lake with a few figures and a cart. The painting is rich in detail, with a focus on the natural environment and the figures within it, suggesting a scene of leisure or a hunt.
+
+Output:
+Summary:
+"the image is a classical painting depicting a pastoral scene with a group of people and horses . in the foreground, there are."
+
+**Keywords for Atmosphere:**
+beige, blue, brown, cloudy, natural, pastoral, red, white
+
+**Keywords for Emotion:**
+distant, large
+
+**Elements of the Picture:**
+background, beige coat, black hat, blue coat, brown horse, cart, classical painting, conical roof, distant view, dog, few figures, figures, focus, foreground, ground, group, hunt, image, landscape, landscape setting, left, man, natural environment, one rider, painting, pastoral scene, red coat, red jacket, river, rolling hills, scene, sky, spotted horse, third, three riders, white horse
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, brown, classical, conical, red, rich, round, spotted, white
+
+----------------------------------------

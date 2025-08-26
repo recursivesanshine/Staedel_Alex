@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a cow. The cow is standing and facing the left side of the image. The cow has a large head with two horns, a large body, and four legs. The cow is standing on the ground. The background of the image is a light color.
+
+Output:
+Summary:
+"the image is a pencil drawing of a cow . the cow is standing and facing the left side of the image . it has a large head with."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, cow, detailed description, four legs, ground, image, large body, large head, left side, light color, pencil drawing, two horns
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

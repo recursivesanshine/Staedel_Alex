@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a woman. The woman is depicted with long hair and a smile on her face. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The background is plain, with no other objects or details. The drawing is signed by the artist, "S.D. Mark."
+
+Output:
+Summary:
+"the woman is depicted with long hair and a smile on her face . the drawing is signed by the artist, "s.d. mark"."
+
+**Keywords for Atmosphere:**
+plain, white
+
+**Keywords for Emotion:**
+fine
+
+**Elements of the Picture:**
+artist, background, detailed description, drawing, fine lines, her face, image, long hair, no other objects, realistic style, smile, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, realistic, white
+
+----------------------------------------

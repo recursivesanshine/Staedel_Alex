@@ -1,0 +1,30 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a painting of a mountainous landscape. The painting is done in a realistic style, with attention to detail in the depiction of the natural elements. The foreground is dominated by a large, dark rock formation, which appears to be a mountain or a large boulder. The rock is textured and has a rough surface, with visible cracks and crevices. The rock is situated on a grassy hill, which is depicted in shades of green and brown. The grassy hill extends towards the bottom of the painting, providing a sense of depth and perspective.
+
+In the background, there is a mountain range, which is partially obscured by a layer of clouds. The mountains are depicted in shades of blue and gray, with a few peaks that are more prominent than others. The sky is light gray, with a few clouds that are scattered across the upper part of the painting. The clouds are depicted in various shades of gray and white, adding to the depth and atmosphere of the scene.
+
+The painting is framed by a white border, which helps to draw attention to the central elements of the artwork. The overall composition is well-balanced, with the large rock formation in the foreground providing a focal point for the viewer. The use of color and texture in the painting creates a sense of depth and realism, making the scene appear lifelike.
+
+The painting is likely intended to evoke a sense of awe and wonder at the natural beauty of the mountainous landscape. The artist has skillfully used color and texture to create a vivid and immersive scene, capturing the essence of the natural world. The painting is a beautiful and evocative work of art that invites viewers to contemplate the beauty of nature.
+
+Output:
+Summary:
+"the image depicts a painting of a mountainous landscape . the painting is done in a realistic style, with attention to detail."
+
+**Keywords for Atmosphere:**
+blue, brown, dark, gray, green, immersive, lifelike, light, natural, vivid, white
+
+**Keywords for Emotion:**
+beautiful, evocative, large, overall, rough, visible
+
+**Elements of the Picture:**
+artist, artwork, background, beauty, bottom, central elements, clouds, depiction, depth, detailed description, essence, few clouds, few peaks, focal point, foreground, grassy hill, image, large boulder, layer, mountain, mountain range, mountainous landscape, mountains, natural beauty, natural elements, natural world, overall composition, painting, realistic style, rock, rough surface, scene, sense, sky, upper part, use, various shades, viewer, visible cracks, white border
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+brown, central, detailed, mountainous, prominent, realistic, white
+
+----------------------------------------

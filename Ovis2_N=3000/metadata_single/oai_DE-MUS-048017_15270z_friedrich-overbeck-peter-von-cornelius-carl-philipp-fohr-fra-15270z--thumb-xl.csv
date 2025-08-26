@@ -1,0 +1,50 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Porträt,portrait
+motiv,Motiv,Kind,child
+bildelement,Bildelement,Brustbild,bust (portrait)
+bildelement,Bildelement,Kragen,collar
+bildelement,Bildelement,Halskette,necklace
+bildelement,Bildelement,Locke,lock
+bildelement,Bildelement,Kontur,contour
+bildelement,Bildelement,Physiognomie,physiognomy
+bildelement,Bildelement,Linie,line
+bildelement,Bildelement,Kinderporträt,child's portrait
+bildelement,Bildelement,Dreiviertelprofil,three-quarter profile
+bildelement,Bildelement,Oberteil,top (clothing)
+bildelement,Bildelement,Perlenkette,pearl necklace
+bildelement,Bildelement,Haarsträhne,strand of hair
+bildelement,Bildelement,Blick (Mensch),"look, gaze"
+bildelement,Bildelement,Perle,pearl
+bildelement,Bildelement,Kind,child
+assoziation,Assoziation,Schnitzerei,carving
+assoziation,Assoziation,Romantik,romanticism
+assoziation,Assoziation,Junge,boy
+assoziation,Assoziation,Kindlichkeit,childishness
+assoziation,Assoziation,Kindheit,childhood
+assoziation,Assoziation,Adoleszenz,adolescence
+assoziation,Assoziation,Volute,volute
+assoziation,Assoziation,Detailgenauigkeit,attention to detail
+assoziation,Assoziation,Nazarener,Nazarene
+assoziation,Assoziation,Mädchen,girl
+assoziation,Assoziation,Reinheit,purity
+assoziation,Assoziation,Jugend,youth
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Harmonie,harmony
+atmosphäre,Atmosphäre,Liebe,love
+atmosphäre,Atmosphäre,Vertrauen,trust
+atmosphäre,Atmosphäre,Traum,dream
+atmosphäre,Atmosphäre,Leichtigkeit,ease
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,ausgeglichen,even-tempered
+emotion,Emotion,freudig,joyful
+emotion,Emotion,beruhigend,"soothing, calming"
+emotion,Emotion,liebevoll,loving
+emotion,Emotion,begeisternd,exciting
+emotion,Emotion,geborgen,safe and sound
+
+Kategorie,Anzahl der Ergebnisse
+motiv,2
+bildelement,15
+assoziation,12
+atmosphäre,6
+emotion,7

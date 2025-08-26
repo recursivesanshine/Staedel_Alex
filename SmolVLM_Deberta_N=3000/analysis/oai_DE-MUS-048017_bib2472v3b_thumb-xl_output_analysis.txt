@@ -1,0 +1,30 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white sketch of a religious scene. The central figure is Jesus Christ, who is depicted carrying a wooden cross on his shoulder. He is surrounded by several other figures, including two men who are helping him carry the cross. One of the men is wearing a long robe and has a beard, while the other man is wearing a shorter tunic and has a more modern appearance. The figures are all depicted in a realistic style, with attention to detail in their clothing and expressions.
+
+In the background, there is a large building, which appears to be a church or a temple. The building has a large archway leading into it, and there are several smaller arches and columns visible. The building is depicted in a classical style, with a mix of architectural elements from different periods.
+
+The image is drawn in a sketchy style, with loose lines and a focus on the overall composition rather than the details of the figures. The figures are depicted in a realistic manner, with attention to their facial expressions and body language. The image conveys a sense of drama and emotion, with the central figure of Jesus Christ being the focal point.
+
+The image is likely intended to be a religious or historical depiction of the crucifixion of Jesus Christ. The style and composition of the image suggest that it is a work of art, rather than a purely factual representation of the event.
+
+Output:
+Summary:
+"the image is a black and white sketch of a religious scene . the central figure is Jesus Christ, who is depicted carrying a w."
+
+**Keywords for Atmosphere:**
+sketchy, white, wooden
+
+**Keywords for Emotion:**
+facial, historical, large, loose, overall, short, visible
+
+**Elements of the Picture:**
+architectural elements, background, beard, body language, building, central figure, church, classical style, cross, crucifixion, detailed description, details, different periods, event, figures, focal point, focus, his shoulder, image, jesus christ, large archway, large building, long robe, loose lines, men, mix, other man, overall composition, realistic manner, realistic style, religious scene, sense, several other figures, several smaller arches, shorter tunic, sketchy style, style, temple, their clothing, their facial expressions, two men, wooden cross, work
+
+**Keywords for Motive:**
+religious
+
+**Keywords for Association:**
+architectural, black, central, classical, detailed, different, factual, modern, realistic, small, white, wooden
+
+----------------------------------------

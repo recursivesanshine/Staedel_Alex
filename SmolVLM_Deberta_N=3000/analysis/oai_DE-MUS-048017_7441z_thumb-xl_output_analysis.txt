@@ -1,0 +1,32 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a pencil drawing of a person's face. The drawing is done in a realistic style, capturing the contours and features of the face with precision. The person depicted is facing the left side of the image, and their expression is serious and contemplative.
+
+The drawing is primarily focused on the person's face, which is composed of a prominent forehead, a slightly furrowed brow, and a prominent nose. The person's eyes are almond-shaped and are looking down, suggesting a thoughtful or introspective demeanor. The lips are slightly parted, and the person's chin is slightly pointed, contributing to a thoughtful expression. The hair is styled in a way that suggests it is short and neatly combed, adding to the overall impression of a well-groomed individual.
+
+The drawing is done in a medium that appears to be graphite or charcoal, as the lines are dark and distinct. The background of the drawing is a light beige color, which provides a neutral contrast to the darker lines of the face. The drawing is signed by the artist, "H.R. Denoak," in the lower right corner, indicating the artist's name and the date of creation.
+
+The drawing is a detailed and realistic depiction of a person's face, capturing the individual's expression and features with precision. The artist has used shading to create depth and dimension, enhancing the realism of the drawing. The overall composition of the drawing is well-balanced, with the person's face being the focal point.
+
+Given the detailed description, a text-based model can infer that the image is likely a portrait of a person, possibly a historical figure or an important individual. The artist has taken care to capture the person's likeness and expression, making the drawing a valuable historical document or a piece of art that captures the essence of the individual.
+
+Output:
+Summary:
+"image depicts a pencil drawing of a person's face . the drawing is done in a realistic style, capturing the contours of the f."
+
+**Keywords for Atmosphere:**
+dark, light, low, neutral
+
+**Keywords for Emotion:**
+contemplative, historical, introspective, likely, neutral, overall, right, short, thoughtful
+
+**Elements of the Picture:**
+artist, artists name, background, contours, darker lines, date, detailed description, drawing, essence, face, focal point, hair, image, important individual, individual, individuals expression, left side, lines, lips, medium, neutral contrast, overall composition, overall impression, pencil drawing, person, persons chin, persons eyes, persons face, persons likeness, piece, portrait, prominent forehead, prominent nose, realism, realistic style, textbased model, their expression, thoughtful expression, way, wellgroomed individual
+
+**Keywords for Motive:**
+thoughtful
+
+**Keywords for Association:**
+detailed, distinct, left, prominent, realistic
+
+----------------------------------------

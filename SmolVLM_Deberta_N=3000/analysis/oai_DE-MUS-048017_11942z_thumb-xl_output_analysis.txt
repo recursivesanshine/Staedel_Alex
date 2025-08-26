@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a plant. The drawing is on a piece of paper. The drawing is signed by Cronsberg.
+
+Output:
+Summary:
+"the image is a black and white drawing of a plant. the drawing is signed by Cronsberg . give a detailed description of the im."
+
+**Keywords for Atmosphere:**
+white
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+detailed description, drawing, image, piece, plant
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, white
+
+----------------------------------------

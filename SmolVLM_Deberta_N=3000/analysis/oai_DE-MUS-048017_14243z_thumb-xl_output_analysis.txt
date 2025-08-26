@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of two figures, one of which is Jesus. The drawing is divided into two parts, with the left side showing a woman and the right side showing Jesus. The woman is standing on the left side of the image, facing Jesus, who is standing on the right side. The woman is wearing a long dress and has long hair. She is holding a small object in her right hand. Jesus is standing in a long robe and has long hair. He is holding a staff in his left hand and is pointing with his right hand. The background of the image is a forest with trees and shrubs. The drawing is done in a realistic style, with fine lines and shading to create depth and texture.
+
+Output:
+Summary:
+"the drawing is divided into two parts, with the left side showing a woman and the right side showing Jesus . the background o."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+fine, right
+
+**Elements of the Picture:**
+background, detailed description, drawing, fine lines, forest, her right hand, his left hand, his right hand, image, left side, long dress, long hair, long robe, pencil drawing, realistic style, right side, small object, staff, two figures, two parts, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, left, realistic, small
+
+----------------------------------------

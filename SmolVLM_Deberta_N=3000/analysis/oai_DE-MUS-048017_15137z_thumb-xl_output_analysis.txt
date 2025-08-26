@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a woman holding a cross. The woman is standing on a cloud and is surrounded by a few creatures. The woman is wearing a long dress and has long hair. She is holding a cross in her right hand. The cross is in the shape of a cross. The woman is standing on a cloud. The cloud is in the shape of a cloud. The woman is surrounded by a few creatures. The creatures are in the shape of animals. The creatures are in different shapes and sizes. The creatures are in different colors. The woman is standing on a cloud. The cloud is in the shape of a cloud. The woman is surrounded by a few creatures. The creatures are in the shape of animals. The creatures are in different shapes and sizes. The creatures are in different colors. The woman is standing on a cloud. The cloud is in the shape of a cloud. The woman is surrounded by a few creatures. The creatures are in the shape of animals. The creatures are in different shapes and sizes. The creatures are in different colors.
+
+Output:
+Summary:
+"the image is a black and white drawing of a woman holding a cross . the woman is standing on a cloud and is surrounded by a f."
+
+**Keywords for Atmosphere:**
+white
+
+**Keywords for Emotion:**
+right
+
+**Elements of the Picture:**
+cloud, creatures, cross, detailed description, different colors, different shapes, few creatures, her right hand, image, long dress, long hair, shape, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, different, white
+
+----------------------------------------

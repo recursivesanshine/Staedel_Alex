@@ -1,0 +1,53 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Porträt,portrait
+motiv,Motiv,Doris Große,Doris Grosse
+motiv,Motiv,Frau,woman
+motiv,Motiv,Innenraum,interior space
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Inneneinrichtung,interior furnishing
+bildelement,Bildelement,Wand,wall
+bildelement,Bildelement,Erde,soil
+bildelement,Bildelement,Sofa,sofa
+bildelement,Bildelement,Chaiselongue,chaise longue
+bildelement,Bildelement,Komplementärfarbe,complementary colour
+bildelement,Bildelement,Kontrast,contrast
+bildelement,Bildelement,Streifenmuster,striped pattern
+bildelement,Bildelement,Vase,vase
+bildelement,Bildelement,Blume,flower
+bildelement,Bildelement,Schuh,shoe
+bildelement,Bildelement,Damenschuh,woman's shoe
+bildelement,Bildelement,Strumpf,stocking
+bildelement,Bildelement,Kleid,dress
+bildelement,Bildelement,Armring,bangle
+bildelement,Bildelement,Frisur,hairstyle
+bildelement,Bildelement,Dekolleté,décolleté
+bildelement,Bildelement,Rot,red
+bildelement,Bildelement,Gelb,yellow
+bildelement,Bildelement,Grün,green
+bildelement,Bildelement,Blau,blue
+bildelement,Bildelement,Innenraum,interior space
+assoziation,Assoziation,Geliebte,beloved (female)
+assoziation,Assoziation,Muse,muse
+assoziation,Assoziation,Voyeur,voyeur
+assoziation,Assoziation,Sinnlichkeit,sensuality
+assoziation,Assoziation,Verführung,seduction
+assoziation,Assoziation,Sonnenblume,sunflower
+assoziation,Assoziation,Schlafende,sleeping woman
+assoziation,Assoziation,Masturbation,masturbation
+assoziation,Assoziation,Schönheitsideal,ideal of beauty
+assoziation,Assoziation,Erotik,eroticism
+atmosphäre,Atmosphäre,Lust,lust
+atmosphäre,Atmosphäre,Frische,freshness
+atmosphäre,Atmosphäre,Intimität,intimacy
+atmosphäre,Atmosphäre,Leichtigkeit,ease
+atmosphäre,Atmosphäre,Erotik,eroticism
+emotion,Emotion,sinnlich,sensuous
+emotion,Emotion,sehnsüchtig,longing
+emotion,Emotion,unbeschwert,carefree
+
+Kategorie,Anzahl der Ergebnisse
+motiv,4
+bildelement,23
+assoziation,10
+atmosphäre,5
+emotion,3

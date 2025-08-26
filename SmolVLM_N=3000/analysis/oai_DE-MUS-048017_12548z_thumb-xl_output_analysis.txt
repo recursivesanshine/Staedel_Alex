@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a house and a tree. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The house is depicted as a simple structure with a peaked roof and a small porch. The tree is large and leafy, with a full canopy of branches. The drawing is set against a plain background, with no other objects or scenery. The drawing is signed by the artist, "Bonsard," and dated 12-25-1888.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading . the house is depicted as a simple structure with a pe."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+peaked
+
+**Elements of the Picture:**
+artist, detailed description, drawing, fine lines, full canopy, house, image, no other objects, peaked roof, pencil drawing, plain background, realistic style, simple structure, small porch, tree
+
+**Keywords for Motive:**
+leafy
+
+**Keywords for Association:**
+None
+
+----------------------------------------

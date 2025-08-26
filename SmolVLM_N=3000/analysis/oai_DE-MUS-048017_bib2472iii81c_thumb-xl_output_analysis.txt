@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of an angel. The angel is depicted with a halo and wings, and is wearing a long robe. The angel is holding a staff in one hand and a book in the other. The angel is standing on a flat surface. The drawing is done in a realistic style, and the artist has used shading to create depth and dimension. The angel's wings are large and detailed, and the artist has used a variety of line weights to create a sense of texture. The angel's face is serene and peaceful, and the artist has used a soft, muted color palette to create a sense of calm and tranquility. The drawing is signed by the artist, and the signature is located in the lower right corner.
+
+Output:
+Summary:
+"the angel is depicted with a halo and wings, and is wearing a long robe . the drawing is done in a realistic style, and the a."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+angel, angels face, angels wings, artist, book, detailed description, drawing, flat surface, halo, image, line weights, long robe, one hand, pencil drawing, realistic style, sense, signature, staff, variety
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

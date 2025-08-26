@@ -1,0 +1,50 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a small, rectangular piece of paper or cardstock with a pencil drawing of a building on it. The drawing is done in a simple, sketchy style, with a few lines indicating the basic structure of the building. The building appears to be a multi-story structure with a central courtyard or open space in the middle. The building has a series of arches and columns, suggesting it might be a classical or medieval architectural style. The drawing is not very detailed, but it captures the essential elements of the building, including the roof, windows, and the courtyard.
+
+The paper or cardstock is placed on a solid, neutral-colored surface, which could be a table or a wall. The background is plain and unadorned, allowing the drawing to stand out. The drawing is not overly detailed, but it is clear enough to identify the basic structure of the building.
+
+There are no other objects or elements in the image, such as people, animals, or additional buildings. The image is focused solely on the pencil drawing of the building.
+
+Given the description, here are some possible questions and answers:
+
+**Question:** What is the image depicting?
+
+**Answer:** The image depicts a pencil drawing of a building.
+
+**Question:** What architectural style is suggested by the drawing?
+
+**Answer:** The architectural style suggested by the drawing is classical or medieval.
+
+**Question:** What is the main feature of the building depicted in the drawing?
+
+**Answer:** The main feature of the building is the central courtyard or open space in the middle.
+
+**Question:** What is the architectural style of the building depicted in the drawing?
+
+**Answer:** The architectural style of the building is classical or medieval.
+
+**Question:** What is the purpose of the drawing?
+
+**Answer:** The purpose of the drawing is to represent a building, likely for educational, artistic, or illustrative purposes.
+
+Output:
+Summary:
+"image depicts a small, rectangular piece of paper or cardstock with a pencil drawing of a building on it . purpose of drawing."
+
+**Keywords for Atmosphere:**
+clear, neutral, plain, sketchy, unadorned
+
+**Keywords for Emotion:**
+additional, artistic, likely, main, neutral, open, story
+
+**Elements of the Picture:**
+additional buildings, architectural style, background, basic structure, building, central courtyard, courtyard, description, detailed description, drawing, essential elements, few lines, image, main feature, middle, multistory structure, no other objects, open space, paper, pencil drawing, purpose, roof, series, some possible questions, table, wall, what architectural style
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+architectural, basic, central, classical, colored, detailed, educational, essential, illustrative, medieval, possible, rectangular, simple, small, solid
+
+----------------------------------------

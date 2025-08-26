@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a person. The person is standing and holding an object in their hands. The person is wearing a long dress. The background is plain.
+
+Output:
+Summary:
+"image is a pencil drawing of a person holding an object in their hands . the person is wearing a long dress . background is p."
+
+**Keywords for Atmosphere:**
+plain
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, detailed description, image, long dress, object, pencil drawing, person, their hands
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

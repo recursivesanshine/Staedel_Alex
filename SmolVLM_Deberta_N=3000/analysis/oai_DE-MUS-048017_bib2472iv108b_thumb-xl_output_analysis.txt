@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a person with a halo and a long dress. The person is holding a staff in their right hand and is standing on a grassy field. There are several animals around the person, including sheep and cows. The drawing is done in a traditional style, with a focus on linework and shading. The person is wearing a long dress with a high collar and a long skirt. The person's hair is long and flowing, and they are wearing a headdress. The person is standing in a field of grass, with a few trees in the background. The drawing is done in a traditional style, with a focus on linework and shading.
+
+Output:
+Summary:
+"the image is a traditional drawing of a person with a halo and a long dress . the person is holding a staff in their right ha."
+
+**Keywords for Atmosphere:**
+grassy, high
+
+**Keywords for Emotion:**
+right
+
+**Elements of the Picture:**
+background, detailed description, drawing, few trees, field, focus, grassy field, halo, headdress, high collar, image, long dress, long skirt, person, persons hair, several animals, staff, their right hand, traditional style
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, traditional
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a circular scene with a central figure surrounded by other figures. The central figure is depicted as a person with a halo above their head and is surrounded by a circular formation of other figures. The figures are depicted in a variety of poses and gestures, some of which are more dynamic and expressive than others. The central figure is positioned in the center of the circular formation, and the other figures are arranged around them in a circular pattern. The figures are depicted in a variety of colors, with some figures being more brightly colored than others. The background of the drawing is a gradient of colors, with the colors transitioning from light to dark. The drawing is done in a realistic style, with the figures being depicted in a realistic manner. The drawing is framed in a rectangular shape, with a border around the drawing.
+
+Output:
+Summary:
+"drawing of a circular scene with a central figure surrounded by other figures . the figures are depicted in a variety of pose."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+expressive
+
+**Elements of the Picture:**
+background, border, center, central figure, circular formation, circular pattern, circular scene, colors, detailed description, drawing, figures, gradient, halo, image, other figures, person, realistic manner, realistic style, rectangular shape, some figures, their head, variety
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+central, circular, detailed, dynamic, realistic, rectangular
+
+----------------------------------------

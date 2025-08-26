@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black-and-white sketch of a mountainous landscape. The mountains are depicted in a simple, linear fashion, with a few peaks and ridges. The mountains are positioned in the background, with a few trees or other vegetation visible in the foreground. The foreground is relatively flat, with a few lines indicating the outline of a building or structure. The image is signed by Johann Sebastian Bach, dated 20th May 1873.
+
+Output:
+Summary:
+"the image is a black-and-white sketch of a mountainous landscape . the mountains are depicted in a simple, linear fashion, wi."
+
+**Keywords for Atmosphere:**
+flat, white
+
+**Keywords for Emotion:**
+visible
+
+**Elements of the Picture:**
+background, blackandwhite sketch, building, detailed description, few lines, few peaks, few trees, foreground, image, johann sebastian bach, mountainous landscape, mountains, other vegetation, outline
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, linear, mountainous, simple, white
+
+----------------------------------------

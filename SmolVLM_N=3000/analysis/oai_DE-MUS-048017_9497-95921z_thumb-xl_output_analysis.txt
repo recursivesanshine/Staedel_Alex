@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a painting of a forest scene. The painting is done in a realistic style, with attention to detail in the depiction of the trees and the ground. The trees are depicted in a variety of colors, with some appearing to be green and others appearing to be a mix of green and brown. The ground is depicted in a light brown color, with some areas appearing to be covered in grass or other vegetation. There is a person standing in the middle of the forest, but they are not clearly visible. The painting is bordered by a white frame.
+
+Output:
+Summary:
+"the painting is done in a realistic style, with attention to detail in the depiction of the trees and the ground . there is a."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+depiction, detailed description, forest, forest scene, ground, image, middle, mix, other vegetation, painting, person, realistic style, some areas, trees, variety, white frame
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

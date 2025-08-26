@@ -1,0 +1,29 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Akt,nude
+motiv,Motiv,Frau,woman
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Nacktheit,nudity
+bildelement,Bildelement,Barfüßigkeit,barefootedness
+bildelement,Bildelement,Zopf,plait
+bildelement,Bildelement,Haarband,hairband
+bildelement,Bildelement,Decke (Textilien),"cover, blanket"
+bildelement,Bildelement,Faltenwurf,drape
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Sitzende,seated woman
+assoziation,Assoziation,Bett,bed
+assoziation,Assoziation,Sommer,summer
+assoziation,Assoziation,Sindelsdorf,Sindelsdorf
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+atmosphäre,Atmosphäre,Frische,freshness
+atmosphäre,Atmosphäre,Fülle,abundance
+emotion,Emotion,einsam,lonely
+emotion,Emotion,geborgen,safe and sound
+emotion,Emotion,sinnlich,sensuous
+
+Kategorie,Anzahl der Ergebnisse
+motiv,2
+bildelement,10
+assoziation,3
+atmosphäre,3
+emotion,3

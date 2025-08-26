@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman and a dog. The woman is standing with her arms crossed and is looking down at the dog. The dog is sitting on the ground and is looking up at the woman. The drawing is done in a realistic style and the artist has used shading to create depth and texture. The background is plain and unadorned. The drawing is signed by the artist in the lower left corner. The signature is written in cursive and is difficult to read. The drawing is dated 14854.
+
+Output:
+Summary:
+"the image is a pencil drawing of a woman and a dog . the woman is standing with her arms crossed and is looking down at the d."
+
+**Keywords for Atmosphere:**
+low, plain, unadorned
+
+**Keywords for Emotion:**
+difficult
+
+**Elements of the Picture:**
+artist, background, detailed description, dog, drawing, ground, her arms, image, pencil drawing, realistic style, signature, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+cursive, detailed, left, realistic
+
+----------------------------------------

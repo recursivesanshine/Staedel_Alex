@@ -1,0 +1,42 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Porträt,portrait
+motiv,Motiv,Frau,woman
+bildelement,Bildelement,Dame,gentlewoman
+bildelement,Bildelement,Perlenkette,pearl necklace
+bildelement,Bildelement,Kragen,collar
+bildelement,Bildelement,Rahmung,framing
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Dreiviertelprofil,three-quarter profile
+bildelement,Bildelement,Pompon,pompom
+bildelement,Bildelement,Oval,oval
+assoziation,Assoziation,Unbekannte Person,unknown person
+assoziation,Assoziation,Frankreich,France
+assoziation,Assoziation,Konzentration (Psychologie),concentration
+assoziation,Assoziation,Bestimmtheit,determination
+assoziation,Assoziation,Wandspiegel,wall mirror
+assoziation,Assoziation,Kleid,dress
+assoziation,Assoziation,Selbstbewusstsein,self-assurance
+assoziation,Assoziation,Adel,nobility
+assoziation,Assoziation,Ehefrau,wife
+assoziation,Assoziation,Fixierung,fixing
+assoziation,Assoziation,Direktheit,directness
+assoziation,Assoziation,Geist,spirit
+assoziation,Assoziation,Distanz (Psychologie),detachment
+assoziation,Assoziation,Eleganz,elegance
+atmosphäre,Atmosphäre,Erhabenheit,grandeur
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Intimität,intimacy
+atmosphäre,Atmosphäre,Starre,rigidity
+emotion,Emotion,beruhigend,"soothing, calming"
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,nachdenklich,thoughtful
+emotion,Emotion,ausgeglichen,even-tempered
+emotion,Emotion,kühl,cool
+
+Kategorie,Anzahl der Ergebnisse
+motiv,2
+bildelement,8
+assoziation,14
+atmosphäre,5
+emotion,5

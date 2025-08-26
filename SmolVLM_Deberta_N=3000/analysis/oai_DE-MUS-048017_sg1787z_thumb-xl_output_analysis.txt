@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a person sitting on the ground. The person is depicted with elongated limbs and a large, flowing cloak or robe. The figure is seated with its head resting on its left arm, and its right arm is draped over its left leg. The cloak or robe appears to be flowing out from the figure's body, suggesting a sense of movement or energy. The background is plain and unadorned, with no other objects or details present. The drawing is done in a loose, sketchy style, with visible pencil strokes and a focus on the overall form and composition of the figure.
+
+Output:
+Summary:
+"pencil drawing of a person sitting on the ground . background is plain and unadorned, with no other objects or details presen."
+
+**Keywords for Atmosphere:**
+plain, present, sketchy, unadorned
+
+**Keywords for Emotion:**
+large, loose, overall, right, visible
+
+**Elements of the Picture:**
+background, cloak, detailed description, drawing, elongated limbs, figure, figures body, focus, ground, image, its head, its left arm, its left leg, its right arm, no other objects, overall form, pencil drawing, person, sense, visible pencil strokes
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, left
+
+----------------------------------------

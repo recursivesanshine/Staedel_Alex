@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of an ancient Egyptian temple. The temple is depicted in a classical style, with a large, rectangular structure flanked by two smaller buildings. The temple is surrounded by a wall and has a large, open courtyard in front of it. The courtyard is filled with large, rectangular stones. The temple is depicted in a classical style, with a large, rectangular structure flanked by two smaller buildings. The temple is surrounded by a wall and has a large, open courtyard in front of it. The courtyard is filled with large, rectangular stones.
+
+Output:
+Summary:
+"the image is a drawing of an ancient Egyptian temple . the temple is depicted in a classical style, with a large, rectangular."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+classical style, courtyard, detailed description, drawing, image, large rectangular stones, temple, two smaller buildings, wall
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

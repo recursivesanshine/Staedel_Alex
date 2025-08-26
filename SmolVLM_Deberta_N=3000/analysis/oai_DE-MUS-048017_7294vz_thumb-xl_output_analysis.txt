@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a man's face. The man has short hair and a beard. He is looking down with a neutral expression.
+
+Output:
+Summary:
+"pencil drawing of a man's face . the man has short hair and a beard . he is looking down with a neutral expression ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+neutral, short
+
+**Elements of the Picture:**
+beard, detailed description, image, man, mans face, neutral expression, pencil drawing, short hair
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

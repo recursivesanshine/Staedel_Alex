@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a painting of a rural landscape. The painting depicts a scene of a rural village with a few houses and a church. The houses are simple and have a rustic appearance, with wooden walls and thatched roofs. The church is located in the background and is made of stone with a steeple. The sky is cloudy and there are some trees scattered around the village. The painting is done in a realistic style and the colors are muted and earthy. The painting is framed in a simple wooden frame.
+
+Output:
+Summary:
+"the painting depicts a rural village with a few houses and a church . the painting is done in a realistic style and the color."
+
+**Keywords for Atmosphere:**
+cloudy, earthy, rustic, wooden
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, church, colors, detailed description, few houses, houses, image, painting, realistic style, rural landscape, rural village, rustic appearance, scene, sky, some trees, steeple, thatched roofs, village, wooden walls
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, rural, simple, wooden
+
+----------------------------------------

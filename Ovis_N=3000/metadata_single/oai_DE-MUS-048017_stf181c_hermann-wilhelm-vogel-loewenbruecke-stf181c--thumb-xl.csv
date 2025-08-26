@@ -1,0 +1,58 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Landschaft,landscape
+motiv,Motivgattung,Inszenierte Fotografie,staged photography
+motiv,Motiv,Park,park
+motiv,Motiv,Großer Tiergarten (Berlin),Grosser Tiergarten (Berlin)
+motiv,Motiv,Berlin-Tiergarten,Berlin-Tiergarten
+motiv,Motiv,Löwenbrücke (Berlin),Löwenbrücke (Berlin)
+motiv,Motiv,Berlin,Berlin
+motiv,Motiv,Mann,man
+bildelement,Bildelement,Park,park
+bildelement,Bildelement,Parklandschaft,park landscape
+bildelement,Bildelement,Berlin,Berlin
+bildelement,Bildelement,Berlin-Tiergarten,Berlin-Tiergarten
+bildelement,Bildelement,Großer Tiergarten (Berlin),Grosser Tiergarten (Berlin)
+bildelement,Bildelement,Löwenbrücke (Berlin),Löwenbrücke (Berlin)
+bildelement,Bildelement,Hängebrücke,suspension bridge
+bildelement,Bildelement,Gewässer,body of water
+bildelement,Bildelement,Ufer,shore
+bildelement,Bildelement,Skulptur,sculpture
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Löwe,lion
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Hut,hat
+bildelement,Bildelement,Spiegelung,mirroring
+bildelement,Bildelement,Reflexion (Physik),reflection (light)
+bildelement,Bildelement,Gegenlicht,backlight
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Unschärfe,blurring
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Laubbaum,deciduous tree
+bildelement,Bildelement,Schilf,reeds
+bildelement,Bildelement,Baumgruppe,copse
+bildelement,Bildelement,Baumstamm,tree trunk
+bildelement,Bildelement,Ast,bough
+bildelement,Bildelement,Zweig,branch
+assoziation,Assoziation,Idylle,idyll
+assoziation,Assoziation,Gegenlichtfotografie,backlit photography
+assoziation,Assoziation,Garten,garden
+assoziation,Assoziation,Erholung,recovery
+assoziation,Assoziation,Spaziergang,walk
+assoziation,Assoziation,Flaneur,flaneur
+assoziation,Assoziation,Flanieren,stroll
+atmosphäre,Atmosphäre,Frische,freshness
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Isolation,isolation
+atmosphäre,Atmosphäre,Harmonie,harmony
+emotion,Emotion,ausgeglichen,even-tempered
+emotion,Emotion,beruhigend,"soothing, calming"
+emotion,Emotion,nachdenklich,thoughtful
+emotion,Emotion,ernsthaft,earnestly
+
+Kategorie,Anzahl der Ergebnisse
+motiv,8
+bildelement,27
+assoziation,7
+atmosphäre,4
+emotion,4

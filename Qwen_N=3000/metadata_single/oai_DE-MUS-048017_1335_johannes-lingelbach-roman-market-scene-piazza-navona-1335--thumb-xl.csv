@@ -1,0 +1,188 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Genre,genre
+motiv,Motivgattung,Stadtansicht,city view
+motiv,Motiv,Straßenszene,street scene
+motiv,Motiv,Brunnen,well
+motiv,Motiv,Rom,Rome
+motiv,Motiv,Piazza Navona (Rom),Piazza Navona (Rome)
+motiv,Motiv,Vierströmebrunnen (Rom),Vierströmebrunnen (Rom)
+motiv,Motiv,Nostra Signora del Sacro Cuore (Rom),Nostra Signora del Sacro Cuore (Rome)
+motiv,Motiv,Palazzo Aldobrandini (Rom),Palazzo Aldobrandini (Rome)
+motiv,Motiv,Palazzo Bonadies Lancellotti (Rom),Palazzo Bonadies Lancellotti (Rome)
+motiv,Motiv,Sant'Andrea della Valle (Rom),Sant'Andrea della Valle (Rome)
+motiv,Motiv,Palazzo Orsini (Rom),Palazzo Orsini (Rome)
+motiv,Motiv,Palazzo Vincenza (Rom),Palazzo Vincenza (Rome)
+motiv,Motiv,Palazzo Rivaldi (Rom),Palazzo Rivaldi (Rome)
+motiv,Motiv,Palazzo dei Mellini (Rom),Palazzo dei Mellini (Rome)
+motiv,Motiv,Palazzo Cyboi (Rom),Palazzo Cyboi (Rome)
+motiv,Motiv,Frau,woman
+motiv,Motiv,Kind,child
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Tier,animal
+bildelement,Bildelement,Rom,Rome
+bildelement,Bildelement,Piazza Navona (Rom),Piazza Navona (Rome)
+bildelement,Bildelement,Palazzo Aldobrandini (Rom),Palazzo Aldobrandini (Rome)
+bildelement,Bildelement,Palazzo Bonadies Lancellotti (Rom),Palazzo Bonadies Lancellotti (Rome)
+bildelement,Bildelement,Sant'Andrea della Valle (Rom),Sant'Andrea della Valle (Rome)
+bildelement,Bildelement,Palazzo Orsini (Rom),Palazzo Orsini (Rome)
+bildelement,Bildelement,Palazzo Vincenza (Rom),Palazzo Vincenza (Rome)
+bildelement,Bildelement,Palazzo Rivaldi (Rom),Palazzo Rivaldi (Rome)
+bildelement,Bildelement,Palazzo dei Mellini (Rom),Palazzo dei Mellini (Rome)
+bildelement,Bildelement,Palazzo Cyboi (Rom),Palazzo Cyboi (Rome)
+bildelement,Bildelement,Brunnen,well
+bildelement,Bildelement,Wasser,water
+bildelement,Bildelement,Obelisk,obelisk
+bildelement,Bildelement,Skulptur,sculpture
+bildelement,Bildelement,Brunnenfigur,fountain figure
+bildelement,Bildelement,Markt,market
+bildelement,Bildelement,Platz,square (architecture)
+bildelement,Bildelement,Fassade,facade
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Fenster,window
+bildelement,Bildelement,Fensterladen,shutter
+bildelement,Bildelement,Balkon,balcony
+bildelement,Bildelement,Pflanze,plant
+bildelement,Bildelement,Pflanzgefäß,plant holder
+bildelement,Bildelement,Kuppel,cupola
+bildelement,Bildelement,Dach,roof
+bildelement,Bildelement,Torbogen,archway
+bildelement,Bildelement,Rundbogen,round arch
+bildelement,Bildelement,Stufe,stair
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Bewölkung,cloud cover
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Menschenmenge,crowd of people
+bildelement,Bildelement,Geistlicher,clergyman
+bildelement,Bildelement,Prediger,preacher
+bildelement,Bildelement,Talar,robe
+bildelement,Bildelement,Buch,book
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Birett,biretta
+bildelement,Bildelement,Kreuz,cross
+bildelement,Bildelement,Zuhörer,listener
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Stehende,standing woman (standing people)
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Sitzende,seated woman
+bildelement,Bildelement,Rückenfigur,figure seen from the back
+bildelement,Bildelement,Hut,hat
+bildelement,Bildelement,Gehstock,cane
+bildelement,Bildelement,Weste,vest
+bildelement,Bildelement,Hemd,shirt
+bildelement,Bildelement,Umhang,cloak
+bildelement,Bildelement,Mieder,bodice
+bildelement,Bildelement,Rock,skirt
+bildelement,Bildelement,Bluse,blouse
+bildelement,Bildelement,Schürze,apron
+bildelement,Bildelement,Knickerbocker,plus-fours
+bildelement,Bildelement,Kopfbedeckung,head covering
+bildelement,Bildelement,Schuh,shoe
+bildelement,Bildelement,Herrenschuh,man's shoe
+bildelement,Bildelement,Damenschuh,woman's shoe
+bildelement,Bildelement,Kind,child
+bildelement,Bildelement,Junge,boy
+bildelement,Bildelement,Mädchen,girl
+bildelement,Bildelement,Korb,basket
+bildelement,Bildelement,Kiepe,pannier
+bildelement,Bildelement,Brezel,pretzel
+bildelement,Bildelement,Verkäufer,salesman
+bildelement,Bildelement,Schuster,cobbler
+bildelement,Bildelement,Musikinstrument,musical instrument
+bildelement,Bildelement,Musikant,minstrel
+bildelement,Bildelement,Musiker,musician (male)
+bildelement,Bildelement,Musizierender,music-maker
+bildelement,Bildelement,Laute,lute
+bildelement,Bildelement,Bettler,beggar (male)
+bildelement,Bildelement,Mantel,"coat, cloak"
+bildelement,Bildelement,Esel,donkey
+bildelement,Bildelement,Markttreiben,market bustle
+bildelement,Bildelement,Spiel,game
+bildelement,Bildelement,Rollbild,scroll painting
+bildelement,Bildelement,Affe,monkey
+bildelement,Bildelement,Kurpfuscher,quack
+bildelement,Bildelement,Pillendose,pillbox
+bildelement,Bildelement,Mandola,mandola
+bildelement,Bildelement,Kaufmann,merchant
+bildelement,Bildelement,Händler,"dealer, merchant (male)"
+bildelement,Bildelement,Handel,trade
+bildelement,Bildelement,Magd,maid
+bildelement,Bildelement,Straßenverkäufer,street hawker
+bildelement,Bildelement,Straßenkomödiant,street comedian
+bildelement,Bildelement,Huhn,chicken
+bildelement,Bildelement,Kürbis,pumpkin
+bildelement,Bildelement,Gemüse,vegetable
+bildelement,Bildelement,Plane,tarp
+bildelement,Bildelement,Zelt,tent
+bildelement,Bildelement,Ofen,stove
+bildelement,Bildelement,Feuer,fire
+bildelement,Bildelement,Glut,glow
+bildelement,Bildelement,Rauch,smoke
+bildelement,Bildelement,Marone,edible chestnut
+bildelement,Bildelement,Schmied,smith (male)
+bildelement,Bildelement,Hellebarde,halberd
+bildelement,Bildelement,Kutsche,coach
+bildelement,Bildelement,Schimmel,white horse
+bildelement,Bildelement,Pferd,horse
+bildelement,Bildelement,Vordergrund,foreground
+bildelement,Bildelement,Mittelgrund,middle ground
+bildelement,Bildelement,Hintergrund,background
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Lichtführung,lighting design
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Mimik,facial expression
+bildelement,Bildelement,Blickführung,guiding of one's gaze
+bildelement,Bildelement,Blickkontakt,eye contact
+bildelement,Bildelement,Kommunikation,communication
+bildelement,Bildelement,Zaumzeug,bridle
+bildelement,Bildelement,Raucher,smoker (male)
+bildelement,Bildelement,Vollbart,full beard
+bildelement,Bildelement,Schnauzbart,large moustache
+bildelement,Bildelement,Hochsteckfrisur,updo
+bildelement,Bildelement,Hund,dog
+bildelement,Bildelement,Reiter,horseman
+bildelement,Bildelement,Straßentheater,street theatre
+bildelement,Bildelement,Marktplatz,Market place
+assoziation,Assoziation,Barock,Baroque
+assoziation,Assoziation,Sant'Agnese in Agone (Rom),Sant'Agnese in Agone (Rome)
+assoziation,Assoziation,Palazzo Pamphili (Rom),Palazzo Pamphili (Rome)
+assoziation,Assoziation,Palazzo Braschi (Rom),Palazzo Braschi (Rome)
+assoziation,Assoziation,Kulisse,backdrop
+assoziation,Assoziation,Bühne,stage
+assoziation,Assoziation,Handwerk,craft
+assoziation,Assoziation,Theater,theatre
+assoziation,Assoziation,Clown,clown
+assoziation,Assoziation,Verkaufsstand,sales stand
+assoziation,Assoziation,Marktstand,market stall
+assoziation,Assoziation,Knecht,farmhand
+assoziation,Assoziation,Bauer,"peasant, farmer (male)"
+assoziation,Assoziation,Bäuerin,"peasant, farmer (female)"
+assoziation,Assoziation,Wimmelbild,hidden-object picture
+assoziation,Assoziation,Niederlande,Netherlands
+assoziation,Assoziation,Geschäftigkeit,hustle and bustle
+assoziation,Assoziation,Einkauf,purchase
+assoziation,Assoziation,Alltag,everyday life
+assoziation,Assoziation,Gesellschaft,society
+assoziation,Assoziation,Ware,goods
+assoziation,Assoziation,Messe (Wirtschaft),fair
+assoziation,Assoziation,Denkmal,memorial
+atmosphäre,Atmosphäre,Unruhe,unrest
+atmosphäre,Atmosphäre,Fülle,abundance
+atmosphäre,Atmosphäre,Spannung,tension
+atmosphäre,Atmosphäre,Heiterkeit,gaiety
+atmosphäre,Atmosphäre,Frische,freshness
+emotion,Emotion,ausgeglichen,even-tempered
+emotion,Emotion,begeisternd,exciting
+emotion,Emotion,freudig,joyful
+emotion,Emotion,neugierig,curious
+emotion,Emotion,unbeschwert,carefree
+
+Kategorie,Anzahl der Ergebnisse
+motiv,21
+bildelement,126
+assoziation,23
+atmosphäre,5
+emotion,5

@@ -1,0 +1,74 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Allegorie,allegory
+motiv,Motiv,Engel,angel
+motiv,Motiv,Kind,child
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Innenraum,interior space
+bildelement,Bildelement,Innenraum,interior space
+bildelement,Bildelement,Amorette,amoretto
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Flügel (Mythologie),wing (mythology)
+bildelement,Bildelement,Nacktheit,nudity
+bildelement,Bildelement,Barfüßigkeit,barefootedness
+bildelement,Bildelement,Draperie,drapery
+bildelement,Bildelement,Locke,lock
+bildelement,Bildelement,Tuch,cloth
+bildelement,Bildelement,Stoff,fabric
+bildelement,Bildelement,Köcher,quiver
+bildelement,Bildelement,Pfeil (Waffe),arrow
+bildelement,Bildelement,Bogen (Waffe),bow (weapon)
+bildelement,Bildelement,Ornament,ornament
+bildelement,Bildelement,Edelstein,gem
+bildelement,Bildelement,Band (Textilien),ribbon
+bildelement,Bildelement,Hocker,stool
+bildelement,Bildelement,Glasflasche,glass bottle
+bildelement,Bildelement,Flüssigkeit,liquid
+bildelement,Bildelement,Lichtreflex,light reflection
+bildelement,Bildelement,Reflexion (Physik),reflection (light)
+bildelement,Bildelement,Tisch,table
+bildelement,Bildelement,Schnitzerei,carving
+bildelement,Bildelement,Kopf (Tier),head (animal)
+bildelement,Bildelement,Delfin,dolphin
+bildelement,Bildelement,Tischdecke,tablecloth
+bildelement,Bildelement,Münze,coin
+bildelement,Bildelement,Geld,money
+bildelement,Bildelement,Goldmünze,gold coin
+bildelement,Bildelement,Silbermünze,silver coin
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Feuer,fire
+bildelement,Bildelement,Kamin,"chimney, fireplace"
+bildelement,Bildelement,Glut,glow
+bildelement,Bildelement,Rauch,smoke
+bildelement,Bildelement,Blasebalg,bellows
+bildelement,Bildelement,Becher,mug
+bildelement,Bildelement,Zange,pliers
+bildelement,Bildelement,Kerze,candle
+bildelement,Bildelement,Kerzenleuchter,candlestick
+bildelement,Bildelement,Kugel,orb
+bildelement,Bildelement,Schnur,lace
+bildelement,Bildelement,Wandregal,wall shelf
+bildelement,Bildelement,Schachtel,packet
+bildelement,Bildelement,Karaffe,carafe
+bildelement,Bildelement,Haken,crochet
+bildelement,Bildelement,Hammer,hammer
+bildelement,Bildelement,Werkzeug,tool
+bildelement,Bildelement,Werkstatt,workshop
+bildelement,Bildelement,Alchemie,alchemy
+bildelement,Bildelement,Gefäß,vessel
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Holzdecke,wooden ceiling
+assoziation,Assoziation,Gesellschaftskritik,social criticism
+assoziation,Assoziation,Wissenschaft,science
+assoziation,Assoziation,Experiment,experiment
+assoziation,Assoziation,Erde (Planet),earth
+assoziation,Assoziation,Seifenblase,soap bubble
+assoziation,Assoziation,Liebe,love
+
+Kategorie,Anzahl der Ergebnisse
+motiv,5
+bildelement,55
+assoziation,6
+atmosphäre,0
+emotion,0

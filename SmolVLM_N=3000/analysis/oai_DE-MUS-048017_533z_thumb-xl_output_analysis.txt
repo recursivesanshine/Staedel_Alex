@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a framed drawing of a scene with two people riding a horse and a cow. The drawing is done in a sketchy style with a light brown color. The people are depicted in a simple, almost childlike manner, with the horse and cow also depicted in a simplified manner. The background is a light brown color, with a few lines indicating a grassy field. The drawing is framed with a white border, and the frame itself is decorated with a thin gold border. The drawing is signed by the artist, "Castiglione Bonechi," in the lower left corner.
+
+Output:
+Summary:
+"framed drawing shows two people riding a horse and a cow . drawing is done in a sketchy style with a light brown color . the."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, castiglione bonechi, cow, detailed description, drawing, few lines, frame, framed drawing, grassy field, horse, image, people, scene, simplified manner, sketchy style, two people, white border
+
+**Keywords for Motive:**
+framed
+
+**Keywords for Association:**
+None
+
+----------------------------------------

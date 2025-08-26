@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a person. The person is standing and has their hands on their hips. The person is not wearing any clothes. The person is standing in front of a white background. The drawing is done in a realistic style.
+
+Output:
+Summary:
+"the image is a pencil drawing of a person. the person is standing and has their hands on their hips. the drawing is done in a."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+any clothes, detailed description, drawing, image, pencil drawing, person, realistic style, their hands, their hips, white background
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

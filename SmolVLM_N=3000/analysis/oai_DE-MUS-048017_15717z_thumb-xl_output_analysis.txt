@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a leaf on a white background. The leaf is drawn in a realistic style, with detailed veins and serrated edges. The leaf is oriented vertically, with the stem at the bottom and the lobes pointing upwards. The lobes are arranged in a symmetrical pattern, with three lobes on each side of the central vein. The veins are drawn in a branching pattern, with the main vein running down the center of the leaf and the smaller veins branching off from it. The lobes are also drawn in a symmetrical pattern, with each lobe being slightly smaller than the one next to it. The leaf is drawn in a realistic style, with detailed veins and serrated edges. The leaf is oriented vertically, with the stem at the bottom and the lobes pointing upwards. The lobes are arranged in a symmetrical pattern, with three lobes on each side of the central vein. The veins are drawn in a branching pattern, with the main vein running down the center of the leaf and the smaller veins branching off from it. The lobes are also drawn in a symmetrical pattern, with each lobe being slightly smaller than the one next to it.
+
+Output:
+Summary:
+"leaf is drawn in a realistic style, with detailed veins and serrated edges . the leaf is oriented vertically, with the stem a."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+bottom, branching pattern, center, central vein, detailed description, detailed veins, drawing, each lobe, each side, image, leaf, lobes, main vein, one, realistic style, smaller veins, stem, symmetrical pattern, three lobes, veins, white background
+
+**Keywords for Motive:**
+main
+
+**Keywords for Association:**
+None
+
+----------------------------------------

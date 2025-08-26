@@ -1,0 +1,92 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Landschaft,landscape
+motiv,Motiv,Vesuv,Mount Vesuvius
+motiv,Motiv,Feuer,fire
+motiv,Motiv,Küstenlandschaft,coastal landscape
+motiv,Motiv,Golf von Neapel,Gulf of Naples
+motiv,Motiv,Mittelmeer,Mediterranean Sea
+motiv,Motiv,Neapel,Naples
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Tier,animal
+bildelement,Bildelement,Vulkanausbruch,volcanic eruption
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Rückenfigur,figure seen from the back
+bildelement,Bildelement,Esel,donkey
+bildelement,Bildelement,Meer,ocean
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Küste,coast
+bildelement,Bildelement,Vulkan,volcano
+bildelement,Bildelement,Lava,lava
+bildelement,Bildelement,Lavastrom,stream of lava
+bildelement,Bildelement,Rauch,smoke
+bildelement,Bildelement,Rauchwolke,cloud of smoke
+bildelement,Bildelement,Gestein,stone
+bildelement,Bildelement,Fels,rock
+bildelement,Bildelement,Ebene (Geografie),plain
+bildelement,Bildelement,Baumkrone,treetop
+bildelement,Bildelement,Hügel,hill
+bildelement,Bildelement,Bucht,bay
+bildelement,Bildelement,Segelschiff,sailing ship
+bildelement,Bildelement,Stadt,city
+bildelement,Bildelement,Neapel,Naples
+bildelement,Bildelement,Kampanien,Campania
+bildelement,Bildelement,Atrio del Cavallo (Vesuv),Atrio di Cavallo (Mount Vesuvius)
+bildelement,Bildelement,Golf von Neapel,Gulf of Naples
+bildelement,Bildelement,Landzunge,tongue of land
+bildelement,Bildelement,Insel,island
+bildelement,Bildelement,Ischia,Ischia
+bildelement,Bildelement,Kap Miseno,Cape Miseno
+bildelement,Bildelement,Horizont,horizon
+assoziation,Assoziation,Urgewalt,elemental force
+assoziation,Assoziation,Hilflosigkeit,helplessness
+assoziation,Assoziation,Machtlosigkeit,powerlessness
+assoziation,Assoziation,Naturkatastrophe,natural disaster
+assoziation,Assoziation,Gefahr,danger
+assoziation,Assoziation,Forschung,"study, research"
+assoziation,Assoziation,Wissenschaft,science
+assoziation,Assoziation,Macht,power
+assoziation,Assoziation,Ungezähmtheit,untamedness
+assoziation,Assoziation,Naturschauspiel,natural spectacle
+assoziation,Assoziation,Naturgewalt,force of nature
+assoziation,Assoziation,Temperament,temperament
+assoziation,Assoziation,Lebendigkeit,liveliness
+assoziation,Assoziation,Explosion,explosion
+assoziation,Assoziation,Zerstörung,demolition
+assoziation,Assoziation,Vier Elemente,four elements
+assoziation,Assoziation,Wasser,water
+assoziation,Assoziation,Luft,air
+assoziation,Assoziation,Erde,soil
+assoziation,Assoziation,Feuer,fire
+assoziation,Assoziation,Gegensatz,opposite
+assoziation,Assoziation,Bedrohung,menace
+assoziation,Assoziation,Vergänglichkeit,transience
+assoziation,Assoziation,Pompeji,Pompeii
+assoziation,Assoziation,Hitze,heat
+assoziation,Assoziation,Neugierde,curiosity
+assoziation,Assoziation,Sonnenuntergang,sunset
+assoziation,Assoziation,Dämmerung,twilight
+assoziation,Assoziation,Italienreise,Italian journey
+assoziation,Assoziation,Italiener,Italian
+assoziation,Assoziation,Reisender,traveller (male)
+assoziation,Assoziation,Geologe,geologist
+atmosphäre,Atmosphäre,Gefahr,danger
+atmosphäre,Atmosphäre,Spannung,tension
+atmosphäre,Atmosphäre,Dramatik,drama
+atmosphäre,Atmosphäre,Vertrauen,trust
+atmosphäre,Atmosphäre,Kontemplation,contemplation
+emotion,Emotion,begeisternd,exciting
+emotion,Emotion,befremdend,disconcerting
+emotion,Emotion,sehnsüchtig,longing
+emotion,Emotion,aufwühlend,churning
+emotion,Emotion,neugierig,curious
+emotion,Emotion,bedrückend,depressing
+emotion,Emotion,irritierend,annoying
+
+Kategorie,Anzahl der Ergebnisse
+motiv,10
+bildelement,30
+assoziation,32
+atmosphäre,5
+emotion,7

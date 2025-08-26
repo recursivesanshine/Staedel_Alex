@@ -1,0 +1,76 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Andachtsbild,devotional image
+motiv,Motivgattung,Heiligendarstellung,depiction of a saint
+motiv,Motiv,Mariendarstellung,depiction of the Virgin
+motiv,Motiv,Maria,Mary
+motiv,Motiv,Jesuskind,Christ Child
+motiv,Motiv,Petrus (Apostel),Peter (apostle)
+motiv,Motiv,Paulus (Apostel),Paul (apostle)
+motiv,Motiv,Katharina von Alexandria (Heilige),Saint Catherine of Alexandria
+motiv,Motiv,Aurelius Augustinus,Aurelius Augustinus
+motiv,Motiv,Engel,angel
+motiv,Motiv,Frau,woman
+motiv,Motiv,Kind,child
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Sitzende,seated woman
+bildelement,Bildelement,Thronende Madonna,Madonna enthroned
+bildelement,Bildelement,Kleid,dress
+bildelement,Bildelement,Mantel,"coat, cloak"
+bildelement,Bildelement,Goldsaum,gold hem
+bildelement,Bildelement,Heiligenschein,halo
+bildelement,Bildelement,Scheibennimbus,disk halo
+bildelement,Bildelement,Borte,edging
+bildelement,Bildelement,Junge,boy
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Barfüßigkeit,barefootedness
+bildelement,Bildelement,Hemd,shirt
+bildelement,Bildelement,Muster,pattern
+bildelement,Bildelement,Umarmung,embrace
+bildelement,Bildelement,Körperkontakt,physical contact
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Kahlköpfigkeit,baldness
+bildelement,Bildelement,Vollbart,full beard
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Buch,book
+bildelement,Bildelement,Schlüssel,key
+bildelement,Bildelement,Schwert,sword
+bildelement,Bildelement,Schriftrolle,scroll
+bildelement,Bildelement,Bischof,bishop
+bildelement,Bildelement,Mitra,mitre
+bildelement,Bildelement,Ordenstracht,habit
+bildelement,Bildelement,Bischofsstab,crozier
+bildelement,Bildelement,Krone,crown
+bildelement,Bildelement,Palmzweig,palm frond
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Engel,angel
+bildelement,Bildelement,Flügel (Engel),wing (angel)
+bildelement,Bildelement,Thron,throne
+bildelement,Bildelement,Podest,platform
+bildelement,Bildelement,Stufe,stair
+bildelement,Bildelement,Spitzgiebel,pointed gable
+bildelement,Bildelement,Ornamentband,ornamental band
+bildelement,Bildelement,Punzierung,hallmark
+bildelement,Bildelement,Goldgrund,gold background
+bildelement,Bildelement,Sacra Conversazione,Sacra Conversazione
+bildelement,Bildelement,Mariendarstellung,depiction of the Virgin
+bildelement,Bildelement,Apostel,apostle
+bildelement,Bildelement,Heilige,saint
+bildelement,Bildelement,Heiliger,saint
+bildelement,Bildelement,Bart,beard
+bildelement,Bildelement,Rückenfigur,figure seen from the back
+bildelement,Bildelement,Mimik,facial expression
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Faltenwurf,drape
+bildelement,Bildelement,Blickkontakt,eye contact
+bildelement,Bildelement,Dialog,dialogue
+bildelement,Bildelement,Blickführung,guiding of one's gaze
+bildelement,Bildelement,Dreieckskomposition,triangular composition
+
+Kategorie,Anzahl der Ergebnisse
+motiv,14
+bildelement,54
+assoziation,0
+atmosphäre,0
+emotion,0

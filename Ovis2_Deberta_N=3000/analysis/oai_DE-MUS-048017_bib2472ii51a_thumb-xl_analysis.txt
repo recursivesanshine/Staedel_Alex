@@ -1,0 +1,27 @@
+Input:
+The image is a detailed pencil sketch of a classical-style tomb monument. The tomb features a reclining figure, likely representing a deceased person, lying on a sarcophagus. The sarcophagus is supported by two columns, giving the monument a grand and formal appearance. The inscription on the sarcophagus reads "IOANNES LVSVITAN XXI. PONT. MAX. PONT. SVI MENS. VIII. MOR. TVR. -MCC.LXXXIII." This inscription is in Latin and provides information about the individual, including their name, title, and the date of their death, which is 1283.
+
+The sketch is on a piece of paper with a slightly worn and aged appearance, suggesting it might be an old document. The paper has a rough texture, and the edges are uneven, adding to its historical feel. In the bottom left corner, there is additional handwritten text in Italian, which translates to "sepulchral monument in the Duomo of Viterbo, drawn from the original by a hand, having been Pope for eight months." This text provides context about the monument's location and the artist's process.
+
+The overall composition of the sketch is centered, with the tomb monument occupying the majority of the space. The lines are precise and detailed, indicating careful attention to the architectural elements of the monument. The use of pencil allows for subtle shading and depth, enhancing the three-dimensional appearance of the tomb.
+
+Output:
+Summary:
+"the tomb features a reclining figure, likely representing a deceased person . the inscription on the sarcophagus reads "IOANN."
+
+**Keywords for Atmosphere:**
+grand, sepulchral, subtle
+
+**Keywords for Emotion:**
+additional, deceased, historical, overall, rough
+
+**Elements of the Picture:**
+additional handwritten text, architectural elements, artists process, bottom, careful attention, date, deceased person, duomo, edges, eight months, hand, image, individual, inscription, its historical feel, left corner, lines, majority, monument, monuments location, old document, original, overall composition, paper, piece, reclining figure, rough texture, sarcophagus, sarcophagus reads, sepulchral monument, sketch, space, subtle shading, svi mens, their death, their name, this inscription, this text, threedimensional appearance, tomb, tomb monument, two columns, use
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+aged, architectural, careful, classical, detailed, dimensional, formal, left, precise, sarcophagus, uneven, worn
+
+----------------------------------------

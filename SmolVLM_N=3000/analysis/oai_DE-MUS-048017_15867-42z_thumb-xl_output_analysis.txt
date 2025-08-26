@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white sketch of a building. The building has a large staircase leading up to it. The building has many windows and doors. The building is made of stone and has a large balcony.
+
+Output:
+Summary:
+"sketch of a building has many windows and doors . the building is made of stone and has a large balcony . give a detailed des."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+building, detailed description, image, large balcony, large staircase, many windows
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman sitting on the ground. The woman is depicted in a seated position, with her right hand resting on her head and her left hand on her lap. She is wearing a long dress that covers her legs and extends to the ground. The dress has a high collar and long sleeves, and it appears to be made of a light-colored fabric. The woman's hair is short and appears to be styled in a simple manner. Her face is not clearly visible, but her head is tilted slightly to the right, and her eyes are closed. The background of the drawing is plain, with no other objects or details present. The drawing is done in a realistic style, with fine lines and shading to create depth and texture.
+
+Output:
+Summary:
+"the woman is depicted in a seated position, with her right hand resting on her head . she is wearing a long dress that covers."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, detailed description, drawing, dress, fine lines, ground, her eyes, her face, her head, her lap, her left hand, her legs, her right hand, image, lightcolored fabric, long dress, no other objects, pencil drawing, realistic style, right, seated position, simple manner, woman, womans hair
+
+**Keywords for Motive:**
+present
+
+**Keywords for Association:**
+None
+
+----------------------------------------

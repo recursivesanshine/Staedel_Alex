@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a man's face. The man has curly hair and a beard. He is looking at the viewer with a neutral expression. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The background is a light color, which makes the man's face stand out.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading . the background is a light color, which makes the man'."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+neutral
+
+**Elements of the Picture:**
+background, beard, curly hair, detailed description, drawing, fine lines, image, light color, man, mans face, neutral expression, realistic style, viewer
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

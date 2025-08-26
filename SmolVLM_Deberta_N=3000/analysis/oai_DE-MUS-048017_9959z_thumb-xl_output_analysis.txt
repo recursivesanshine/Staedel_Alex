@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a landscape. The drawing is done in a simple, sketchy style, with a few details. The main elements of the drawing are a hill, some trees, and a person. The hill is in the background, and it is covered with grass and trees. The trees are in the middle ground, and they are tall and leafy. The person is in the foreground, and they are standing on a path. The person is wearing a hat and a long coat, and they are carrying a walking stick. The drawing is done in a light, sketchy style, and the lines are not very detailed. The drawing is signed by the artist, and the date is written in the lower left corner. The drawing is dated 30 Sept. 1859.
+
+Output:
+Summary:
+"the drawing is done in a simple, sketchy style, with a few details . the date is written in the lower left corner of the draw."
+
+**Keywords for Atmosphere:**
+leafy, light, low, sketchy
+
+**Keywords for Emotion:**
+main
+
+**Elements of the Picture:**
+artist, background, date, detailed description, drawing, few details, foreground, hat, hill, image, landscape, lines, long coat, main elements, middle ground, path, pencil drawing, person, some trees, trees, walking stick
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, left, simple, tall
+
+----------------------------------------

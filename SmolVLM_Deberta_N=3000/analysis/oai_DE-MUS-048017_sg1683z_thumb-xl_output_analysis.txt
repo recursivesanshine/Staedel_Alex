@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a bald man with a beard. The man is looking down with a sad expression on his face. He has a bald head and a long beard. The background is dark, and the man's face is illuminated by a light source from the top left. The drawing is done in a realistic style, and the artist has used shading to create depth and texture.
+
+Output:
+Summary:
+"the image is a drawing of a bald man with a beard . the artist has used shading to create depth and texture ."
+
+**Keywords for Atmosphere:**
+dark, light
+
+**Keywords for Emotion:**
+sad
+
+**Elements of the Picture:**
+artist, background, bald head, bald man, beard, detailed description, drawing, his face, image, light source, long beard, man, mans face, realistic style, sad expression, top
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+bald, detailed, realistic
+
+----------------------------------------

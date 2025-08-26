@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a house. The drawing is done in a simple, sketchy style, with a few lines indicating the basic shapes of the house. The house has a peaked roof and a small window on the front. The drawing is done in black ink on a light-colored background, and the artist has used shading to indicate the shadows and highlights of the house. The drawing is signed by the artist, "N. Newton," and dated "4th Aug 1893."
+
+Output:
+Summary:
+"the drawing is done in a simple, sketchy style, with a few lines indicating basic shapes . the house has a peaked roof and a."
+
+**Keywords for Atmosphere:**
+light, sketchy
+
+**Keywords for Emotion:**
+peaked
+
+**Elements of the Picture:**
+4th aug, artist, basic shapes, black ink, detailed description, drawing, few lines, front, house, image, lightcolored background, peaked roof, shadows, small window
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+basic, black, colored, detailed, simple, small
+
+----------------------------------------

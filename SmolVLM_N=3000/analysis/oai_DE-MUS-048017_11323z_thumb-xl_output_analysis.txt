@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a tree on a piece of paper. The drawing is done in pencil and is labeled with the number 5 in the upper left corner. The tree is drawn in a simple, minimalist style and is surrounded by a few other trees. The drawing is done in a light, sketchy style and is not very detailed. The drawing is signed by the artist, "Edv. Trumann," and dated "22 Oct. 1872."
+
+Output:
+Summary:
+"the drawing is done in pencil and is labeled with the number 5 in the upper left corner . the tree is drawn in a minimalist s."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, detailed description, drawing, edv trumann, image, number, piece, tree
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

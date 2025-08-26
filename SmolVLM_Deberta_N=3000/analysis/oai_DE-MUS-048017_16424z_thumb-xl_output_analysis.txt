@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a girl and a cat. The girl is standing on the left side of the image, and she is wearing a long dress. She has long hair and is looking at the cat. The cat is sitting on the right side of the image, and it is looking at the girl. The background of the image is a wall.
+
+Output:
+Summary:
+"the image is a pencil drawing of a girl and a cat . the girl is standing on the left side of the image, and she is wearing a."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+right
+
+**Elements of the Picture:**
+background, cat, detailed description, girl, image, left side, long dress, long hair, pencil drawing, right side, wall
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, left
+
+----------------------------------------

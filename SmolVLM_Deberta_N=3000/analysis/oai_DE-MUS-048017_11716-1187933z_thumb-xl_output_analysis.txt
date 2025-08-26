@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a collage of two drawings, each with a number. The top drawing is numbered 1 and depicts a castle on a hill. The bottom drawing is numbered 2 and shows a forest with bare trees. The drawings are done in a realistic style, with fine lines and shading to create depth and texture. The background of the drawings is plain, with a light beige color. The drawings are placed side by side, with the top drawing slightly overlapping the bottom drawing. The overall composition of the image is simple and elegant, with the focus on the drawings themselves.
+
+Output:
+Summary:
+"the image is a collage of two drawings, each with a number . the drawings are done in a realistic style, with fine lines and."
+
+**Keywords for Atmosphere:**
+bare, elegant, light, plain
+
+**Keywords for Emotion:**
+fine, overall
+
+**Elements of the Picture:**
+background, bare trees, bottom drawing, castle, collage, detailed description, drawings, fine lines, focus, forest, hill, image, number, overall composition, realistic style, top, top drawing, two drawings
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, simple
+
+----------------------------------------

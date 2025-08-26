@@ -1,0 +1,61 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Dokumentarfotografie,documentary photography
+motiv,Motivgattung,Landschaft,landscape
+motiv,Motiv,Feld,field
+motiv,Motiv,Gebäude,building
+motiv,Motiv,Baumgruppe,copse
+motiv,Motiv,Châlons-en-Champagne,Châlons-en-Champagne
+motiv,Motiv,Frankreich,France
+bildelement,Bildelement,Châlons-en-Champagne,Châlons-en-Champagne
+bildelement,Bildelement,Frankreich,France
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Horizont,horizon
+bildelement,Bildelement,Strauch,shrub
+bildelement,Bildelement,Laterne,lantern
+bildelement,Bildelement,Hütte,hut
+bildelement,Bildelement,Zelt,tent
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Haus,house
+bildelement,Bildelement,Fenster,window
+bildelement,Bildelement,Dach,roof
+bildelement,Bildelement,Turm,tower
+bildelement,Bildelement,Kirchturm,church tower
+bildelement,Bildelement,Kirche (Gebäude),church
+bildelement,Bildelement,Vordergrund,foreground
+bildelement,Bildelement,Hintergrund,background
+bildelement,Bildelement,Mittelgrund,middle ground
+bildelement,Bildelement,Lager (Militär),(military) camp
+bildelement,Bildelement,Unschärfe,blurring
+bildelement,Bildelement,Aussicht,view
+bildelement,Bildelement,Luftperspektive,aerial view
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Schornstein,chimney
+bildelement,Bildelement,Militär,military
+bildelement,Bildelement,Ebene (Geografie),plain
+assoziation,Assoziation,Gegner,opponent
+assoziation,Assoziation,Macht,power
+assoziation,Assoziation,Stärke,inner strength
+assoziation,Assoziation,Kampf,combat
+assoziation,Assoziation,Gewalt,force
+assoziation,Assoziation,Armee,army
+assoziation,Assoziation,Dokumentation,documentation
+assoziation,Assoziation,Kaiserreich,empire
+assoziation,Assoziation,Repräsentation,social image
+assoziation,Assoziation,Selbstdarstellung,self-expression
+assoziation,Assoziation,Weite,breadth
+assoziation,Assoziation,Deutsch-Französischer Krieg (1870-1871),Franco-Prussian War (1870–1871)
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+atmosphäre,Atmosphäre,Nüchternheit,sobriety
+atmosphäre,Atmosphäre,Nachdenklichkeit,thoughtfulness
+atmosphäre,Atmosphäre,Leere,emptiness
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,nachdenklich,thoughtful
+emotion,Emotion,kühl,cool
+
+Kategorie,Anzahl der Ergebnisse
+motiv,7
+bildelement,26
+assoziation,12
+atmosphäre,5
+emotion,3

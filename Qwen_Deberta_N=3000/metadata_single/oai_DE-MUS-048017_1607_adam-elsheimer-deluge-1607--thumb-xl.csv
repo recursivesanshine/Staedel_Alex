@@ -1,0 +1,112 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Biblische Darstellung,Biblical portrayal
+motiv,Motivgattung,Historie,historical narration
+motiv,Motivgattung,Nachtstück,nocturne
+motiv,Motiv,Frau,woman
+motiv,Motiv,Mann,man
+motiv,Motiv,Kind,child
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Tier,animal
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Kind,child
+bildelement,Bildelement,Säugling,infant
+bildelement,Bildelement,Wiege,cradle
+bildelement,Bildelement,Greis,old man
+bildelement,Bildelement,Fliehende,fleeing woman
+bildelement,Bildelement,Fliehender,fleeing man
+bildelement,Bildelement,Liegende,recumbent (female)
+bildelement,Bildelement,Kniende,kneeling woman
+bildelement,Bildelement,Reiterin,rider
+bildelement,Bildelement,Reiter,horseman
+bildelement,Bildelement,Vollbart,full beard
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Menschenmenge,crowd of people
+bildelement,Bildelement,Nacktheit,nudity
+bildelement,Bildelement,Natur,nature
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Baumstamm,tree trunk
+bildelement,Bildelement,Ast,bough
+bildelement,Bildelement,Zweig,branch
+bildelement,Bildelement,Blatt,leaf
+bildelement,Bildelement,Wald,forest
+bildelement,Bildelement,Anhöhe,rise
+bildelement,Bildelement,Tier,animal
+bildelement,Bildelement,Pferd,horse
+bildelement,Bildelement,Kamel,camel
+bildelement,Bildelement,Kuh,cow
+bildelement,Bildelement,Ochse,ox
+bildelement,Bildelement,Lamm,lamb
+bildelement,Bildelement,Ziege,goat
+bildelement,Bildelement,Kalb,calf
+bildelement,Bildelement,Schwein,pig
+bildelement,Bildelement,Vogel,bird
+bildelement,Bildelement,Truthahn,turkey (bird)
+bildelement,Bildelement,Wasser,water
+bildelement,Bildelement,Kadaver,cadaver
+bildelement,Bildelement,Toter,corpse (male)
+bildelement,Bildelement,Gepäck,"luggage, baggage"
+bildelement,Bildelement,Truhe,chest
+bildelement,Bildelement,Geldbeutel,purse
+bildelement,Bildelement,Sack,sack
+bildelement,Bildelement,Seil,"rope, cable"
+bildelement,Bildelement,Stoff,fabric
+bildelement,Bildelement,Stoffballen,bale of cloth
+bildelement,Bildelement,Brokat,brocade
+bildelement,Bildelement,Gewitter,thunderstorm
+bildelement,Bildelement,Unwetter,tempest
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Dunkelheit,darkness
+bildelement,Bildelement,Nacht,night
+bildelement,Bildelement,Blitz,lightning
+bildelement,Bildelement,Ferne,far distance
+bildelement,Bildelement,Boot,boat
+bildelement,Bildelement,Schiff,ship
+bildelement,Bildelement,Hut,hat
+bildelement,Bildelement,Turban,turban
+bildelement,Bildelement,Kleid,dress
+bildelement,Bildelement,Bluse,blouse
+bildelement,Bildelement,Rückenfigur,figure seen from the back
+bildelement,Bildelement,Raumtiefe,"room depth, spatial depth"
+bildelement,Bildelement,Proportion,proportion
+bildelement,Bildelement,Flut,high tide
+bildelement,Bildelement,Sintflut (Genesis),the Flood
+bildelement,Bildelement,Arche,ark
+bildelement,Bildelement,Altes Testament,Old Testament
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Dach,roof
+bildelement,Bildelement,Schornstein,chimney
+bildelement,Bildelement,Leiter,"ladder, leader"
+bildelement,Bildelement,Holz,wood
+bildelement,Bildelement,Mimik,facial expression
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Fauna,fauna
+assoziation,Assoziation,Rettung,rescue
+assoziation,Assoziation,Flucht,escape
+assoziation,Assoziation,Untergang,downfall
+assoziation,Assoziation,Tod,death
+assoziation,Assoziation,Hochwasser,flood
+assoziation,Assoziation,Überschwemmung,flooding
+assoziation,Assoziation,Katastrophe,catastrophe
+assoziation,Assoziation,Sündenfall,fall of man
+assoziation,Assoziation,Enttäuschung,disappointment
+assoziation,Assoziation,Strafe,punishment
+atmosphäre,Atmosphäre,Dramatik,drama
+atmosphäre,Atmosphäre,Beklemmung,oppression
+atmosphäre,Atmosphäre,Gefahr,danger
+atmosphäre,Atmosphäre,Leid,suffering
+atmosphäre,Atmosphäre,Unruhe,unrest
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+atmosphäre,Atmosphäre,Hoffnungslosigkeit,hopelessness
+atmosphäre,Atmosphäre,Verzweiflung,despair
+emotion,Emotion,aufwühlend,churning
+emotion,Emotion,bedrückend,depressing
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,traurig,sad
+
+Kategorie,Anzahl der Ergebnisse
+motiv,8
+bildelement,74
+assoziation,10
+atmosphäre,8
+emotion,4

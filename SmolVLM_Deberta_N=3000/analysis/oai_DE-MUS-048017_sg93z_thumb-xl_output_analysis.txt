@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a group of trees. The trees are depicted in a simple, sketchy style, with a few leaves and branches visible. The trees are arranged in a cluster, with the tallest tree in the middle and the other trees positioned around it. The trees are drawn with a few lines, capturing the basic shapes and forms of the trees. The background is a light beige color, providing a neutral backdrop for the trees. The drawing is done in a minimalist style, focusing on the essential elements of the trees without adding any additional details. The trees are drawn with a few lines, capturing the basic shapes and forms of the trees. The drawing is done in a simple, sketchy style, with a few lines, capturing the basic shapes and forms of the trees. The trees are arranged in a cluster, with the tallest tree in the middle and the other trees positioned around it. The trees are drawn with a few lines, capturing the basic shapes and forms of the trees. The background is a light beige color, providing a neutral backdrop for the trees.
+
+Output:
+Summary:
+"the drawing is done in a minimalist style, focusing on the essential elements of the trees without adding any additional deta."
+
+**Keywords for Atmosphere:**
+light, neutral, sketchy
+
+**Keywords for Emotion:**
+additional, neutral, visible
+
+**Elements of the Picture:**
+any additional details, background, basic shapes, cluster, detailed description, drawing, essential elements, few leaves, few lines, group, image, middle, minimalist style, neutral backdrop, other trees, pencil drawing, tallest tree, trees
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+basic, detailed, essential, minimalist, simple, tall
+
+----------------------------------------

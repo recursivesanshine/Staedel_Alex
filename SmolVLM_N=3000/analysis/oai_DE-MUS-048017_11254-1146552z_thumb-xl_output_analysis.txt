@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image displays two drawings on a beige background. The top drawing is of a building with a steep roof and a door. The bottom drawing is of a body of water with trees and hills in the background.
+
+Output:
+Summary:
+"the image displays two drawings on a beige background . the top drawing is of a building with a steep roof and a door ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, beige background, body, bottom drawing, building, detailed description, door, image, steep roof, top drawing, two drawings
+
+**Keywords for Motive:**
+steep
+
+**Keywords for Association:**
+None
+
+----------------------------------------

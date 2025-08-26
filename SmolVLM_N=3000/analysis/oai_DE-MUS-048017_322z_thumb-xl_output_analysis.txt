@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of two people, one of whom is kneeling and the other standing. The kneeling person is wearing a long dress and has their hands on their knees, while the standing person is wearing a long dress and has their hands on their hips. The kneeling person is looking at the standing person. The background is a drawing of a tree with leaves and flowers.
+
+Output:
+Summary:
+"the image is a black and white drawing of two people, one of whom is kneeling and the other standing . the kneeling person is."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, detailed description, drawing, image, kneeling person, long dress, standing person, their hands, their hips, their knees, tree, two people
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

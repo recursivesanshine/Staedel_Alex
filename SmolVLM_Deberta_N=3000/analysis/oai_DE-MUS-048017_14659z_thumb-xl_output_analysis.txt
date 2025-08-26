@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of two people, one of whom is sitting on the ground while the other is standing. The person who is sitting is wearing a dress and has a hand tied to their leg. The person who is standing is wearing a long dress and has their hand on the person who is sitting. The drawing is done in a sketchy style with a lot of shading. The background is plain and there are no other objects in the image.
+
+Output:
+Summary:
+"drawing of two people, one of whom is sitting on the ground while the other is standing . the drawing is done in a sketchy st."
+
+**Keywords for Atmosphere:**
+plain, sketchy
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, detailed description, drawing, dress, ground, hand, image, long dress, lot, no other objects, person, sketchy style, their hand, their leg, two people
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

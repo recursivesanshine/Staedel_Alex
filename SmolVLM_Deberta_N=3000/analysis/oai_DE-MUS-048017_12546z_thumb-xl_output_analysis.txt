@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a pencil drawing of a building, likely a church or a similar structure, on a piece of paper. The drawing is done in a simple, sketchy style, with a few details and shading. The building is depicted with a rectangular base, a peaked roof, and a large door or entrance. The door is flanked by two windows, and there is a small window above the door. The building is surrounded by a fence or railing, and there is a small sign or plaque on the right side of the building. The drawing is signed by the artist, "Boyer," and dated "1835." The paper is off-white in color, and the drawing is positioned on the right side of the image. The drawing is not overly detailed, but it captures the essence of the building's structure and design.
+
+Output:
+Summary:
+"image depicts a pencil drawing of a building, likely a church or similar structure . drawing is done in a simple, sketchy sty."
+
+**Keywords for Atmosphere:**
+sketchy, white
+
+**Keywords for Emotion:**
+large, peaked, right
+
+**Elements of the Picture:**
+artist, building, buildings structure, detailed description, door, drawing, essence, fence, few details, image, large door, likely a church, paper, peaked roof, pencil drawing, piece, rectangular base, right side, similar structure, small sign, small window, two windows
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, rectangular, similar, simple, small, white
+
+----------------------------------------

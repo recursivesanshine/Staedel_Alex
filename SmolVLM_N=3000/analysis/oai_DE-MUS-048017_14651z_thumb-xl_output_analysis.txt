@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a page from a book that contains two drawings. The first drawing is of a person with long hair and a man with a hat. The second drawing is of a woman with long hair holding a baby.
+
+Output:
+Summary:
+"the image is a page from a book that contains two drawings . the first drawing is of a person with long hair and a man with a."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+baby, book, detailed description, first drawing, hat, image, long hair, man, page, person, second drawing, two drawings, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

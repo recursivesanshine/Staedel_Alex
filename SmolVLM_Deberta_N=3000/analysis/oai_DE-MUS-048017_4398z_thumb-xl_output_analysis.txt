@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of Jesus holding a baby.
+
+Output:
+Summary:
+"the image is a black and white drawing of Jesus holding a baby . give a detailed description of the image . assistant: a draw."
+
+**Keywords for Atmosphere:**
+white
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+baby, detailed description, image
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, white
+
+----------------------------------------

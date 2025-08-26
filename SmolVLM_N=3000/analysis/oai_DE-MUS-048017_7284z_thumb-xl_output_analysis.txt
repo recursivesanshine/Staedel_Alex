@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a man's face. The man has short hair and is wearing a suit. The drawing is done in a realistic style, and the artist has captured the man's expression and features in detail. The man's eyes are looking down, and his mouth is closed. The drawing is on a white background, and there is no other information or text in the image.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, and the artist has captured the man's expression and features in detail . there is."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, detailed description, drawing, his mouth, image, man, mans expression, mans eyes, mans face, no other information, pencil drawing, realistic style, short hair, suit, white background
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

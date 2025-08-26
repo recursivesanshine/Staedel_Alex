@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of two women sitting on a bench. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The women are depicted in a simple, yet elegant manner, with their heads turned slightly towards each other. The woman on the left is wearing a long dress with a high collar, while the woman on the right is wearing a shorter dress with a more modern style. The bench they are sitting on is simple and unadorned, with a few folds in the fabric. The background is a plain, neutral color, which allows the figures to stand out. The overall composition of the drawing is simple and uncluttered, with the focus on the two women and their interaction.
+
+Output:
+Summary:
+"pencil drawing of two women sitting on a bench . background is simple and unadorned, with a few folds in the fabric . drawing."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, bench, detailed description, drawing, fabric, few folds, figures, fine lines, focus, high collar, image, left, long dress, overall composition, pencil drawing, realistic style, right, shorter dress, their heads, their interaction, two women, woman, women
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman. The woman is standing and is wearing a long dress. She has a scarf on her head.
+
+Output:
+Summary:
+"image is a pencil drawing of a woman . the woman is standing and is wearing a long dress. she has a scarf on her head."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+detailed description, her head, image, long dress, pencil drawing, scarf, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

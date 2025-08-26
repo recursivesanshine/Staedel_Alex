@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a circle. Inside the circle, there are several people and trees. The people are sitting on the ground and the trees are behind them.
+
+Output:
+Summary:
+"the image is a black and white drawing of a circle . inside the circle, there are several people and trees . give a detailed."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+circle, detailed description, ground, image, people, several people, trees
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a town. The drawing is done in a realistic style, and the artist has used shading to create depth and texture. The town is located on a hillside, and there are trees and other vegetation around it. There are also some buildings, including a church or other large building. The drawing is signed by the artist, and there is a date written below the signature.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, and the artist has used shading to create depth and texture . the town is located o."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+large
+
+**Elements of the Picture:**
+artist, church, date, detailed description, drawing, hillside, image, other large building, other vegetation, pencil drawing, realistic style, signature, some buildings, town
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic
+
+----------------------------------------

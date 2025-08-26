@@ -1,0 +1,87 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Landschaft,landscape
+motiv,Motivgattung,Genre,genre
+motiv,Motiv,Reiter,horseman
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Tier,animal
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Reiter,horseman
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Pferd,horse
+bildelement,Bildelement,Hügellandschaft,hilly landscape
+bildelement,Bildelement,Hügel,hill
+bildelement,Bildelement,Anhöhe,rise
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Laubbaum,deciduous tree
+bildelement,Bildelement,Baumgruppe,copse
+bildelement,Bildelement,Waldrand,forest edge
+bildelement,Bildelement,Gras,grass
+bildelement,Bildelement,Blume,flower
+bildelement,Bildelement,Strauch,shrub
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Horizont,horizon
+bildelement,Bildelement,Vogel,bird
+bildelement,Bildelement,Sonnenschein,sunshine
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Besiedelung,settlement
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Haus,house
+bildelement,Bildelement,Schimmel,white horse
+bildelement,Bildelement,Pferdegeschirr,harness
+bildelement,Bildelement,Reitsattel,riding saddle
+bildelement,Bildelement,Steigbügel,stirrup
+bildelement,Bildelement,Pferdewagen,horse-drawn carriage
+bildelement,Bildelement,Planwagen,covered wagon
+bildelement,Bildelement,Peitsche,whip
+bildelement,Bildelement,Gerte,riding crop
+bildelement,Bildelement,Kleidung,clothing
+bildelement,Bildelement,Kopfbedeckung,head covering
+bildelement,Bildelement,Hut,hat
+bildelement,Bildelement,Schuh,shoe
+bildelement,Bildelement,Hose,trousers
+bildelement,Bildelement,Mantel,"coat, cloak"
+bildelement,Bildelement,Halstuch,bandanna
+bildelement,Bildelement,Hemd,shirt
+bildelement,Bildelement,Hutfeder,hat feather
+bildelement,Bildelement,Schwert,sword
+bildelement,Bildelement,Waffe,weapon
+bildelement,Bildelement,Windmühle,windmill
+bildelement,Bildelement,Gewässer,body of water
+bildelement,Bildelement,Wasser,water
+bildelement,Bildelement,Ferne,far distance
+bildelement,Bildelement,Weg,route
+bildelement,Bildelement,Wagen,carriage
+bildelement,Bildelement,Plane,tarp
+bildelement,Bildelement,Überfall,assault
+bildelement,Bildelement,Angriff,attack
+bildelement,Bildelement,Räuber,robber
+bildelement,Bildelement,Raub,robbery
+bildelement,Bildelement,Reisender,traveller (male)
+bildelement,Bildelement,Reisende,traveller (female)
+bildelement,Bildelement,Bewegung (Körperbewegung),movement (of the body)
+bildelement,Bildelement,Bewegung (Gestaltungselement),movement (design element)
+bildelement,Bildelement,Vordergrund,foreground
+bildelement,Bildelement,Mittelgrund,middle ground
+bildelement,Bildelement,Hintergrund,background
+bildelement,Bildelement,Mimik,facial expression
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Zaun,fence
+bildelement,Bildelement,Schornstein,chimney
+bildelement,Bildelement,Rauch,smoke
+bildelement,Bildelement,Luftperspektive,aerial view
+assoziation,Assoziation,Schrei,scream
+assoziation,Assoziation,Flucht,escape
+assoziation,Assoziation,Bauernhof,farmyard
+assoziation,Assoziation,Bauer,"peasant, farmer (male)"
+assoziation,Assoziation,Reise,travel
+
+Kategorie,Anzahl der Ergebnisse
+motiv,6
+bildelement,68
+assoziation,5
+atmosphäre,0
+emotion,0

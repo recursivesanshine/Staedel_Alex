@@ -1,0 +1,88 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Andachtsbild,devotional image
+motiv,Motivgattung,Heiligendarstellung,depiction of a saint
+motiv,Motiv,Maria,Mary
+motiv,Motiv,Jesuskind,Christ Child
+motiv,Motiv,Engel,angel
+motiv,Motiv,Kind,child
+motiv,Motiv,Frau,woman
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Tier,animal
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Sitzende,seated woman
+bildelement,Bildelement,Thronende Madonna,Madonna enthroned
+bildelement,Bildelement,Umhang,cloak
+bildelement,Bildelement,Schleier,veil
+bildelement,Bildelement,Kopftuch,headscarf
+bildelement,Bildelement,Hermelin,ermine
+bildelement,Bildelement,Goldsaum,gold hem
+bildelement,Bildelement,Fransensaum,fringed hem
+bildelement,Bildelement,Ring (Schmuck),ring
+bildelement,Bildelement,Dreiviertelprofil,three-quarter profile
+bildelement,Bildelement,Heiligenschein,halo
+bildelement,Bildelement,Scheibennimbus,disk halo
+bildelement,Bildelement,Junge,boy
+bildelement,Bildelement,Kleinkind,toddler
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Barfüßigkeit,barefootedness
+bildelement,Bildelement,Wams,doublet
+bildelement,Bildelement,Hemd,shirt
+bildelement,Bildelement,Gürteltuch,waist scarf
+bildelement,Bildelement,Birne,pear
+bildelement,Bildelement,Engel,angel
+bildelement,Bildelement,Kniender,kneeling man
+bildelement,Bildelement,Betender,orans (male)
+bildelement,Bildelement,Diadem,diadem
+bildelement,Bildelement,Albe,alb
+bildelement,Bildelement,Flügel (Engel),wing (angel)
+bildelement,Bildelement,Thron,throne
+bildelement,Bildelement,Stufe,stair
+bildelement,Bildelement,Rundnische,roundel
+bildelement,Bildelement,Spitzgiebel,pointed gable
+bildelement,Bildelement,Goldgrund,gold background
+bildelement,Bildelement,Punzierung,hallmark
+bildelement,Bildelement,Ornamentband,ornamental band
+bildelement,Bildelement,Sternenmuster,star pattern
+bildelement,Bildelement,Schmuck,jewellery
+bildelement,Bildelement,Goldschmuck,gold jewellery
+bildelement,Bildelement,Armring,bangle
+bildelement,Bildelement,Stickerei,embroidery
+bildelement,Bildelement,Goldstickerei,gold embroidery
+bildelement,Bildelement,Podest,platform
+bildelement,Bildelement,Vogel,bird
+bildelement,Bildelement,Körperkontakt,physical contact
+bildelement,Bildelement,Faltenwurf,drape
+bildelement,Bildelement,Blickführung,guiding of one's gaze
+bildelement,Bildelement,Dreieckskomposition,triangular composition
+assoziation,Assoziation,Jungfrau,virgin
+assoziation,Assoziation,Herrschaftlichkeit,lordliness
+assoziation,Assoziation,Anbetung,worship
+assoziation,Assoziation,Marmor,marble
+assoziation,Assoziation,Gottessohn,Son of God
+assoziation,Assoziation,Muttergottes,"Mother of God, Virgin Mother"
+assoziation,Assoziation,Monumentalität,monumentality
+assoziation,Assoziation,Symbolik,imagery
+assoziation,Assoziation,Fruchtbarkeit,fertility
+assoziation,Assoziation,Stieglitz,goldfinch
+assoziation,Assoziation,Mutter-Kind-Beziehung,mother-child relationship
+assoziation,Assoziation,Königin,queen
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Kontemplation,contemplation
+atmosphäre,Atmosphäre,Erhabenheit,grandeur
+atmosphäre,Atmosphäre,Vertrauen,trust
+atmosphäre,Atmosphäre,Nachdenklichkeit,thoughtfulness
+atmosphäre,Atmosphäre,Harmonie,harmony
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+emotion,Emotion,andächtig,devout
+emotion,Emotion,beruhigend,"soothing, calming"
+emotion,Emotion,nachdenklich,thoughtful
+emotion,Emotion,liebevoll,loving
+emotion,Emotion,geborgen,safe and sound
+emotion,Emotion,ernsthaft,earnestly
+
+Kategorie,Anzahl der Ergebnisse
+motiv,9
+bildelement,46
+assoziation,12
+atmosphäre,7
+emotion,6

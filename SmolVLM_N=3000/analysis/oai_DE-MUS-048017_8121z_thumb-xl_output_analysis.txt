@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a cityscape. The drawing is done in a realistic style, with fine lines and shading to create depth and detail. The city is depicted as a series of buildings and structures, with a river running through the middle. The river is depicted as a long, winding line, with a few trees and other vegetation along its banks. The city is depicted as a series of buildings and structures, with a few trees and other vegetation along its banks. The buildings are depicted as tall, rectangular structures with pointed roofs. The sky is depicted as a light blue color, with a few clouds. The drawing is done in a realistic style, with fine lines and shading to create depth and detail.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading . the city is depicted as a series of buildings and str."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+buildings, city, cityscape, detailed description, drawing, few clouds, few trees, fine lines, image, its banks, middle, other vegetation, pencil drawing, pointed roofs, realistic style, river, series, sky, tall rectangular structures
+
+**Keywords for Motive:**
+winding
+
+**Keywords for Association:**
+None
+
+----------------------------------------

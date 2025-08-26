@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a painting of a man wearing a brown hat. The man is looking down.
+
+Output:
+Summary:
+"user:imageGive a detailed description of the image . assistant: the image is a painting of a man wearing a brown hat ."
+
+**Keywords for Atmosphere:**
+brown
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+brown hat, detailed description, image, man, painting
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+brown, detailed
+
+----------------------------------------

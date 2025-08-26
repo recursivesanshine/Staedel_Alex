@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman sitting on the ground. The woman is wearing a wide-brimmed hat and a long dress. She is sitting on the ground with her legs crossed and her hands resting on her lap. The woman is looking to the right of the image. There is a plant to the left of the woman.
+
+Output:
+Summary:
+"image is a pencil drawing of a woman sitting on the ground . woman is wearing a wide-brimmed hat and a long dress ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+detailed description, ground, her hands, her lap, her legs, image, left, long dress, pencil drawing, plant, right, widebrimmed hat, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

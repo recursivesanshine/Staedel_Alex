@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a linocut print by E.H. Gomme. The print depicts a woman running away from something, with her arms outstretched. The woman is depicted in a green dress and is surrounded by black lines. The background is white, and the print is bordered by black lines. The print is signed by Gomme in the lower right corner.
+
+Output:
+Summary:
+"the image is a linocut print by E.H. Gomme . it depicts a woman running away from something, with her arms outstretched ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, black lines, detailed description, eh gomme, green dress, her arms, image, linocut print, print, woman
+
+**Keywords for Motive:**
+linocut
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman wearing a hat. The drawing is dated 1859.
+
+Output:
+Summary:
+"pencil drawing of a woman wearing a hat is dated 1859 . the drawing is signed and dated by the artist ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+detailed description, drawing, hat, image, pencil drawing, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

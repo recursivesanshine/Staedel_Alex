@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a man and two children in front of a building. The man is standing in the center of the image, wearing a long, flowing robe. He has a serious expression on his face and is looking down at the children. The children are standing on either side of the man. The child on the left is wearing a short tunic and has short hair. The child on the right is wearing a long dress and has long hair. The children are both looking up at the man. In the background of the image, there is a building with a dome and a large archway. The building is made of stone and has a large, ornate door. The image is drawn in a realistic style and has a lot of detail.
+
+Output:
+Summary:
+"the image is a black and white drawing of a man and two children . the man is standing in the center of the image, wearing a."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, building, center, child, children, detailed description, dome, either side, his face, image, large archway, left, long dress, long hair, lot, man, realistic style, right, serious expression, short hair, short tunic, two children
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

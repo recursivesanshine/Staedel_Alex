@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman sitting on a chair. The woman is depicted with a serene expression on her face, and she is wearing a long dress. The dress is loose-fitting and has a pleated skirt. The woman's hair is long and flowing, and she is wearing a scarf or shawl around her neck. The background of the drawing is plain, with no other objects or details. The drawing is done in a realistic style, with fine lines and shading to create depth and texture.
+
+Output:
+Summary:
+"pencil drawing of a woman sitting on a chair . background of the drawing is plain, with no other objects or details . drawing."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+pleated, serene
+
+**Elements of the Picture:**
+background, chair, detailed description, drawing, dress, fine lines, her face, her neck, image, long dress, no other objects, pencil drawing, pleated skirt, realistic style, scarf, serene expression, woman, womans hair
+
+**Keywords for Motive:**
+fitting
+
+**Keywords for Association:**
+None
+
+----------------------------------------

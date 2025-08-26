@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a person lying down. The person is wearing a headband and has their hands on their chest. The drawing is signed by the artist, "Tikering" and dated 12.8.94.
+
+Output:
+Summary:
+"the image is a pencil drawing of a person lying down . the person is wearing a headband and has their hands on their chest ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, detailed description, drawing, headband, image, pencil drawing, person, their chest, their hands
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

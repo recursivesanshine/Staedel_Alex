@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white sketch of a landscape. The foreground shows a detailed depiction of a mountain range, with peaks and valleys. The mountains are depicted with a variety of shapes and sizes, and they appear to be covered in snow. The mountains are positioned in a way that suggests they are part of a larger mountain range, with the peaks extending into the sky. The sky is depicted as a simple, flat area with no clouds or other details. The overall composition of the image is simple and focused on the mountain range, with the mountains being the main subject.
+
+Output:
+Summary:
+"the image is a black and white sketch of a landscape . the foreground shows a mountain range, with peaks and valleys . overal."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+detailed depiction, detailed description, foreground, image, landscape, main subject, mountain range, mountains, no clouds, other details, overall composition, peaks, sky, variety, way
+
+**Keywords for Motive:**
+main
+
+**Keywords for Association:**
+None
+
+----------------------------------------

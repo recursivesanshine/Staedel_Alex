@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman holding a baby.
+
+Output:
+Summary:
+"user:imageGive a detailed description of the image . assistant: the image is a pencil drawing of a woman holding a baby ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+baby, detailed description, image, pencil drawing, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

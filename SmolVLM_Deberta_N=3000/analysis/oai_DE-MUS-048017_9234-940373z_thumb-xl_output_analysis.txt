@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a watercolor painting of a room with a bed and a window. The painting is done in a realistic style, with fine detail and shading. The bed is placed in the center of the room, and it is covered with a white sheet. The window is located to the right of the bed, and it is open, showing a view of the outside. The room is furnished with a few pieces of furniture, including a table and a bench. The floor is bare, and the walls are painted in a light brown color. The painting is signed by the artist, "J.B." in the lower right corner.
+
+Output:
+Summary:
+"watercolor painting of a room with a bed and a window . painting is done in a realistic style, with fine detail and shading ."
+
+**Keywords for Atmosphere:**
+bare, brown, light, low, white
+
+**Keywords for Emotion:**
+fine, open, right
+
+**Elements of the Picture:**
+artist, bed, bench, center, detailed description, few pieces, fine detail, floor, image, outside, painting, realistic style, right, room, table, view, walls, watercolor painting, white sheet, window
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+brown, detailed, realistic, white
+
+----------------------------------------

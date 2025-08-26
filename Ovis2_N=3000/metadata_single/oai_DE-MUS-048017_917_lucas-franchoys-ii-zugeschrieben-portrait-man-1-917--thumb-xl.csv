@@ -1,0 +1,48 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Porträt,portrait
+motiv,Motiv,Mann,man
+motiv,Motiv,Innenraum,interior space
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Stuhl,chair
+bildelement,Bildelement,Polsterung,upholstery
+bildelement,Bildelement,Polsternagel,Upholstery nail
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Halbfigur,half-figure
+bildelement,Bildelement,Dreiviertelprofil,three-quarter profile
+bildelement,Bildelement,Blickkontakt,eye contact
+bildelement,Bildelement,Dialog,dialogue
+bildelement,Bildelement,Schnurrbart,moustache
+bildelement,Bildelement,Kinnbart,goatee
+bildelement,Bildelement,Victor-Emanuel-Bart,Victor Emanuel beard
+bildelement,Bildelement,Locke,lock
+bildelement,Bildelement,Hemd,shirt
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Umhang,cloak
+bildelement,Bildelement,Kragen,collar
+bildelement,Bildelement,Stuhllehne,back of a chair
+bildelement,Bildelement,Brief,letter (document)
+bildelement,Bildelement,Knopf,button
+bildelement,Bildelement,Siegel,seal
+bildelement,Bildelement,Physiognomie,physiognomy
+bildelement,Bildelement,Inkarnat,flesh colour
+assoziation,Assoziation,Messing,brass
+assoziation,Assoziation,Niet,rivet
+assoziation,Assoziation,Adel,nobility
+assoziation,Assoziation,Botschaft,message
+assoziation,Assoziation,Geheimnis,secret
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Schwere,heaviness
+atmosphäre,Atmosphäre,Nachdenklichkeit,thoughtfulness
+atmosphäre,Atmosphäre,Melancholie,melancholy
+atmosphäre,Atmosphäre,Geheimnis,secret
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,neugierig,curious
+emotion,Emotion,nachdenklich,thoughtful
+emotion,Emotion,melancholisch,melancholic 
+
+Kategorie,Anzahl der Ergebnisse
+motiv,3
+bildelement,23
+assoziation,5
+atmosphäre,5
+emotion,4

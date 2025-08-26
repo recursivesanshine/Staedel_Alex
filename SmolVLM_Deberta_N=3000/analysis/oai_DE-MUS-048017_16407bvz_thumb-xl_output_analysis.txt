@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a girl sitting on a chair and holding a doll. The girl is wearing a dress and has long hair. She is holding a doll in her arms and is eating from a bowl. The drawing is done in a realistic style and the artist has used shading to create depth and texture. The background is plain and unadorned. The drawing is signed by the artist and dated 169075.
+
+Output:
+Summary:
+"pencil drawing of a girl sitting on a chair and holding a doll . signed by the artist and dated 169075 ."
+
+**Keywords for Atmosphere:**
+plain, unadorned
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, bowl, chair, detailed description, doll, drawing, dress, girl, her arms, image, long hair, pencil drawing, realistic style
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic
+
+----------------------------------------

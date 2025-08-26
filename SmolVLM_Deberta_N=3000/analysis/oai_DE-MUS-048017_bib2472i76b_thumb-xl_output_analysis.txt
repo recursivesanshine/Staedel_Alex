@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a mountain landscape. The drawing is done in a simple, sketchy style, with a few lines indicating the basic shapes of the mountains, trees, and buildings. The mountains are depicted as a series of peaks, with the highest point being in the center of the image. The trees are depicted as simple, vertical lines, and the buildings are depicted as small, rectangular shapes. The drawing is done in a light, sketchy style, with the lines being somewhat loose and sketchy. The image is signed by the artist, "S. Ercolino," and dated "1966."
+
+Output:
+Summary:
+"the drawing is done in a simple, sketchy style, with a few lines indicating basic shapes . the mountains are depicted as a se."
+
+**Keywords for Atmosphere:**
+high, light, sketchy
+
+**Keywords for Emotion:**
+loose
+
+**Elements of the Picture:**
+artist, basic shapes, buildings, center, detailed description, drawing, few lines, highest point, image, lines, mountain landscape, mountains, s ercolino, series, simple vertical lines, small rectangular shapes, trees
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+basic, detailed, rectangular, simple, small
+
+----------------------------------------

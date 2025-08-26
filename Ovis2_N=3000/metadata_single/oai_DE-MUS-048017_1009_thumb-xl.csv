@@ -1,0 +1,76 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Historie,historical narration
+motiv,Motivgattung,Geschichtliche Darstellung,portrayal of a historical event
+motiv,Motiv,Publius Cornelius Scipio Africanus,Publius Cornelius Scipio Africanus
+motiv,Motiv,Allucius (Fürst der Keltiberer),Allucius (Prince of the Celtiberians)
+motiv,Motiv,Frau,woman
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Stehende,standing woman (standing people)
+bildelement,Bildelement,Kleid,dress
+bildelement,Bildelement,Dekolleté,décolleté
+bildelement,Bildelement,Umhang,cloak
+bildelement,Bildelement,Blumenmuster,floral pattern
+bildelement,Bildelement,Medaillon,medallion
+bildelement,Bildelement,Frisur,hairstyle
+bildelement,Bildelement,Perlenohrring,pearl earring
+bildelement,Bildelement,Diadem,diadem
+bildelement,Bildelement,Perle,pearl
+bildelement,Bildelement,Haarband,hairband
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Kragen,collar
+bildelement,Bildelement,Ring (Schmuck),ring
+bildelement,Bildelement,Jüngling,boy
+bildelement,Bildelement,Greis,old man
+bildelement,Bildelement,Vollbart,full beard
+bildelement,Bildelement,Turban,turban
+bildelement,Bildelement,Rüschenkragen,ruched collar
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Blickkontakt,eye contact
+bildelement,Bildelement,Vorhang,drapery
+bildelement,Bildelement,Rundbogen,round arch
+bildelement,Bildelement,Innenraum,interior space
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Draperie,drapery
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Schmuck,jewellery
+bildelement,Bildelement,Kamee,cameo
+bildelement,Bildelement,Faltenwurf,drape
+bildelement,Bildelement,Ohrring,earring
+bildelement,Bildelement,Physiognomie,physiognomy
+bildelement,Bildelement,Blickführung,guiding of one's gaze
+bildelement,Bildelement,Römer,Roman (male)
+bildelement,Bildelement,Feldherr,commander
+bildelement,Bildelement,Braut,bride
+bildelement,Bildelement,Bräutigam,bridegroom
+bildelement,Bildelement,Enthaltsamkeit,abstinence
+assoziation,Assoziation,Keltiberer,Celtiberian
+assoziation,Assoziation,Krieg,war
+assoziation,Assoziation,Deckenmalerei,ceiling painting
+assoziation,Assoziation,Würzburg,Würzburg
+assoziation,Assoziation,Liebe,love
+assoziation,Assoziation,Schönheit,beauty
+assoziation,Assoziation,Vater,father
+assoziation,Assoziation,Tochter,daughter
+assoziation,Assoziation,Gefangene,prisoner (female)
+assoziation,Assoziation,Gefangener,prisoner (male)
+assoziation,Assoziation,Rüstung,suit of armour
+assoziation,Assoziation,Gemme,engraved gem
+atmosphäre,Atmosphäre,Spannung,tension
+atmosphäre,Atmosphäre,Erhabenheit,grandeur
+atmosphäre,Atmosphäre,Fülle,abundance
+atmosphäre,Atmosphäre,Pracht,magnificence
+atmosphäre,Atmosphäre,Schwere,heaviness
+emotion,Emotion,sinnlich,sensuous
+emotion,Emotion,neugierig,curious
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,sehnsüchtig,longing
+
+Kategorie,Anzahl der Ergebnisse
+motiv,7
+bildelement,40
+assoziation,12
+atmosphäre,5
+emotion,4

@@ -1,0 +1,81 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Landschaft,landscape
+motiv,Motivgattung,Architektur,architecture
+motiv,Motiv,Küstenlandschaft,coastal landscape
+motiv,Motiv,Gebäude,building
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Tier,animal
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Bewölkung,cloud cover
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Küste,coast
+bildelement,Bildelement,Villa,villa
+bildelement,Bildelement,Freitreppe,open stairway
+bildelement,Bildelement,Treppe,stair
+bildelement,Bildelement,Stufe,stair
+bildelement,Bildelement,Geländer,banister
+bildelement,Bildelement,Kugel,orb
+bildelement,Bildelement,Spaziergänger,walker (male)
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Kleidung,clothing
+bildelement,Bildelement,Hut,hat
+bildelement,Bildelement,Kopfbedeckung,head covering
+bildelement,Bildelement,Mantel,"coat, cloak"
+bildelement,Bildelement,Schuh,shoe
+bildelement,Bildelement,Umhang,cloak
+bildelement,Bildelement,Kniebundhose,"knickerbockers, knee breeches"
+bildelement,Bildelement,Kniestrumpf,knee sock
+bildelement,Bildelement,Degen,rapier
+bildelement,Bildelement,Rückenfigur,figure seen from the back
+bildelement,Bildelement,Kragen,collar
+bildelement,Bildelement,Vase,vase
+bildelement,Bildelement,Pflanze,plant
+bildelement,Bildelement,Staffage,staffage
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Meer,ocean
+bildelement,Bildelement,Ufer,shore
+bildelement,Bildelement,Strand,beach
+bildelement,Bildelement,Küstenlandschaft,coastal landscape
+bildelement,Bildelement,Hügel,hill
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Skulptur,sculpture
+bildelement,Bildelement,Fenster,window
+bildelement,Bildelement,Fensterladen,shutter
+bildelement,Bildelement,Rundfenster,oculus
+bildelement,Bildelement,Baluster (Architektur),baluster (architecture)
+bildelement,Bildelement,Balustrade,balustrade
+bildelement,Bildelement,Baumgruppe,copse
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Hund,dog
+bildelement,Bildelement,Fels,rock
+bildelement,Bildelement,Vordergrund,foreground
+bildelement,Bildelement,Mittelgrund,middle ground
+bildelement,Bildelement,Hintergrund,background
+bildelement,Bildelement,Stein,stone
+bildelement,Bildelement,Felsblock,boulder
+bildelement,Bildelement,Plastik,plastic art
+bildelement,Bildelement,Dachterrasse,roof terrace
+bildelement,Bildelement,Balkon,balcony
+bildelement,Bildelement,Pilaster,pilaster
+bildelement,Bildelement,Sprenggiebel,broken pediment
+bildelement,Bildelement,Tür,door
+bildelement,Bildelement,Eingang (Architektur),entrance
+bildelement,Bildelement,Attika (Architektur),attic
+bildelement,Bildelement,Hügellandschaft,hilly landscape
+bildelement,Bildelement,Sand,sand
+bildelement,Bildelement,Luftperspektive,aerial view
+bildelement,Bildelement,Schloss,chateau
+assoziation,Assoziation,Ideallandschaft,idealised landscape
+assoziation,Assoziation,Fantasie,fantasy 
+assoziation,Assoziation,Park,park
+
+Kategorie,Anzahl der Ergebnisse
+motiv,7
+bildelement,63
+assoziation,3
+atmosphäre,0
+emotion,0

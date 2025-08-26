@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a landscape. The drawing depicts a wide, open field with a few trees scattered around. The trees are depicted with a few branches and leaves, suggesting that they are not very tall. The ground is depicted with patches of grass and dirt, indicating that it is not a very fertile area. There is a house in the middle of the field, with a few windows and a door visible. The house is drawn with simple lines, and it appears to be a small, simple structure. There are two people standing near the house, both wearing long dresses. The people are drawn with simple lines, and they appear to be engaged in conversation. There is a large tree in the foreground of the drawing, with a few branches and leaves. The tree is drawn with simple lines, and it appears to be a large, majestic tree. The sky is depicted with a few clouds, and it appears to be a clear day. The drawing is done in a simple, yet effective style, and it captures the essence of a rural landscape.
+
+Output:
+Summary:
+"the drawing depicts a wide, open field with a few trees scattered around . there is a house in the middle of the field, with."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+clear day, detailed description, door, drawing, essence, few branches, few clouds, few trees, few windows, field, foreground, ground, house, image, landscape, large tree, long dresses, middle, people, rural landscape, simple lines, sky, tree, trees, two people
+
+**Keywords for Motive:**
+effective, fertile, majestic, rural
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a covered wagon on a dirt road. The wagon is being pulled by two horses and there are two people walking alongside it. The wagon is in the foreground of the image and the people are in the middle ground. The background of the image is a large, flat plain with a few trees and hills in the distance. The sky is cloudy and there is a large body of water in the background.
+
+Output:
+Summary:
+"the image is a pencil drawing of a covered wagon on a dirt road . the wagon is being pulled by two horses and there are two p."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, covered wagon, detailed description, dirt road, distance, few trees, foreground, image, large body, middle ground, pencil drawing, people, sky, two horses, two people, wagon
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

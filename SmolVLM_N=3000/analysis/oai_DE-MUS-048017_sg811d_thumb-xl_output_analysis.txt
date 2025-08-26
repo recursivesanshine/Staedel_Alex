@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a building. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The building is depicted in a perspective view, with the front of the building facing the viewer. The front of the building has a large door and a window. The door is flanked by two columns, and the window is divided into three sections. The building is surrounded by a fence, and there is a tree in the background. The drawing is signed by the artist, "E.M. Shepard," and dated 1954.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading . the front of the building faces the viewer . it is si."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, building, detailed description, door, drawing, fence, fine lines, front, image, large door, perspective view, realistic style, three sections, tree, two columns, viewer, window
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

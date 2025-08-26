@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of two figures, one of which is reaching out to the other.
+
+Output:
+Summary:
+"user:imageGive a detailed description of the image . assistant: the image is a pencil drawing of two figures, one of which is."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+detailed description, image, pencil drawing, two figures
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

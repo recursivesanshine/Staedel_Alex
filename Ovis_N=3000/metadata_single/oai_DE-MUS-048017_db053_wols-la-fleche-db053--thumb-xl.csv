@@ -1,0 +1,69 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Abstraktion,abstraction
+motiv,Motiv,Form,shape
+motiv,Motiv,Farbe,colour
+motiv,Motiv,Linie,line
+bildelement,Bildelement,Form,shape
+bildelement,Bildelement,Linie,line
+bildelement,Bildelement,Farbe,colour
+bildelement,Bildelement,Kreis,circle
+bildelement,Bildelement,Übermalung,overpainting
+bildelement,Bildelement,Kratzer,scratch
+bildelement,Bildelement,Ritzung,pricking out
+bildelement,Bildelement,Verwischung,erasure
+bildelement,Bildelement,Rot,red
+bildelement,Bildelement,Bewegung (Gestaltungselement),movement (design element)
+bildelement,Bildelement,Fingerabdruck,fingerprint
+bildelement,Bildelement,Spur,trace
+assoziation,Assoziation,Symbol,symbol
+assoziation,Assoziation,Zeichen,sign
+assoziation,Assoziation,Bogen (Waffe),bow (weapon)
+assoziation,Assoziation,Pfeil (Waffe),arrow
+assoziation,Assoziation,Pflanze,plant
+assoziation,Assoziation,Frucht,progeny
+assoziation,Assoziation,Feuer,fire
+assoziation,Assoziation,Organismus,organism
+assoziation,Assoziation,Gewebe (Mensch),tissue
+assoziation,Assoziation,Bewegung (Körperbewegung),movement (of the body)
+assoziation,Assoziation,Energie,energy
+assoziation,Assoziation,Auflösung,solution
+assoziation,Assoziation,Zerfall,decay
+assoziation,Assoziation,Spontanität,spontaneity
+assoziation,Assoziation,Unbewusstes,unconscious
+assoziation,Assoziation,Empfindung,feeling
+assoziation,Assoziation,Zufall,chance
+assoziation,Assoziation,Unvorhersehbarkeit,unpredictability
+assoziation,Assoziation,Unvollkommenheit,imperfection
+assoziation,Assoziation,Automatismus,automatism
+assoziation,Assoziation,Figuration,figuration
+assoziation,Assoziation,Tachismus,tachism
+assoziation,Assoziation,Surrealismus,surrealism
+assoziation,Assoziation,Fleck,spot
+assoziation,Assoziation,Klecks,"splotch, blot"
+assoziation,Assoziation,Geste,gesture
+assoziation,Assoziation,Malerei,art of painting
+assoziation,Assoziation,Transformation,transformation
+assoziation,Assoziation,Spiritualität,spirituality
+assoziation,Assoziation,Körper (Mensch),body (human)
+assoziation,Assoziation,Wahrnehmung,perception
+assoziation,Assoziation,Sehgewohnheit,visual habit
+assoziation,Assoziation,Vibration,vibration
+assoziation,Assoziation,Ambivalenz,ambivalence
+assoziation,Assoziation,Menschliche Existenz,human existence
+assoziation,Assoziation,Nachkriegszeit,post-war period
+atmosphäre,Atmosphäre,Irritation,irritation
+atmosphäre,Atmosphäre,Spannung,tension
+atmosphäre,Atmosphäre,Unruhe,unrest
+atmosphäre,Atmosphäre,Harmonie,harmony
+atmosphäre,Atmosphäre,Frische,freshness
+emotion,Emotion,aufwühlend,churning
+emotion,Emotion,irritierend,annoying
+emotion,Emotion,liebevoll,loving
+emotion,Emotion,sinnlich,sensuous
+
+Kategorie,Anzahl der Ergebnisse
+motiv,4
+bildelement,12
+assoziation,36
+atmosphäre,5
+emotion,4

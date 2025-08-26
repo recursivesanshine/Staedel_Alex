@@ -1,0 +1,121 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Altarbild,altarpiece
+motiv,Motivgattung,Biblische Darstellung,Biblical portrayal
+motiv,Motivgattung,Historie,historical narration
+motiv,Motivgattung,Heiligendarstellung,depiction of a saint
+motiv,Motiv,Martyrium,martyrdom
+motiv,Motiv,Gewalt,force
+motiv,Motiv,Matthäus (Evangelist),Saint Matthew (evangelist)
+motiv,Motiv,Jesus Christus,Jesus Christ
+motiv,Motiv,Petrus (Apostel),Peter (apostle)
+motiv,Motiv,Engel,angel
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+bildelement,Bildelement,Rundbogen,round arch
+bildelement,Bildelement,Rahmung,framing
+bildelement,Bildelement,Punzierung,hallmark
+bildelement,Bildelement,Giebel,gable
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Barfüßigkeit,barefootedness
+bildelement,Bildelement,Tisch,table
+bildelement,Bildelement,Tischdecke,tablecloth
+bildelement,Bildelement,Männergruppe,men's group
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Umhang,cloak
+bildelement,Bildelement,Heiligenschein,halo
+bildelement,Bildelement,Geldbeutel,purse
+bildelement,Bildelement,Schlüssel,key
+bildelement,Bildelement,Apostel,apostle
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Geste,gesture
+bildelement,Bildelement,Tür,door
+bildelement,Bildelement,Fenster,window
+bildelement,Bildelement,Rundbogenfenster,round-arched window
+bildelement,Bildelement,Innenraum,interior space
+bildelement,Bildelement,Bogenzwickel,spandrel
+bildelement,Bildelement,Schriftband,ribbon
+bildelement,Bildelement,Buchstabe,letter (typography)
+bildelement,Bildelement,Martyrium,martyrdom
+bildelement,Bildelement,Kniender,kneeling man
+bildelement,Bildelement,Ministrant,altar boy
+bildelement,Bildelement,Knüppel,cudgel
+bildelement,Bildelement,Wunde,wound
+bildelement,Bildelement,Blut (Mensch),blood (human)
+bildelement,Bildelement,Altar,altar
+bildelement,Bildelement,Mensa,mensa
+bildelement,Bildelement,Buch,book
+bildelement,Bildelement,Kreuz,cross
+bildelement,Bildelement,Schwert,sword
+bildelement,Bildelement,Schild (Rüstung),shield
+bildelement,Bildelement,Tonsur,tonsure
+bildelement,Bildelement,Mütze,close-fitting cap
+bildelement,Bildelement,Helm,helmet
+bildelement,Bildelement,Lanze,lance
+bildelement,Bildelement,Pluviale,pluvial
+bildelement,Bildelement,Bischofsstab,crozier
+bildelement,Bildelement,Fahne,standard
+bildelement,Bildelement,Palmzweig,palm frond
+bildelement,Bildelement,Schriftrolle,scroll
+bildelement,Bildelement,Hacke,pick
+bildelement,Bildelement,Ornament,ornament
+bildelement,Bildelement,Goldstickerei,gold embroidery
+bildelement,Bildelement,Mantel,"coat, cloak"
+bildelement,Bildelement,Heiliger,saint
+bildelement,Bildelement,Evangelist,evangelist
+bildelement,Bildelement,Waffe,weapon
+bildelement,Bildelement,Gebetsgestus,gesture of prayer
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Architektur,architecture
+bildelement,Bildelement,Bischof,bishop
+bildelement,Bildelement,Engel,angel
+bildelement,Bildelement,Gewalt,force
+bildelement,Bildelement,Rautenmuster,lozenge pattern
+bildelement,Bildelement,Rankenmuster,tendril pattern
+bildelement,Bildelement,Pilaster,pilaster
+bildelement,Bildelement,Kopfbedeckung,head covering
+bildelement,Bildelement,Märtyrer,martyr (male)
+bildelement,Bildelement,Zöllner,tollkeeper
+bildelement,Bildelement,Straße,street
+bildelement,Bildelement,Faltenwurf,drape
+bildelement,Bildelement,Schriftzeichen,"letter, character"
+bildelement,Bildelement,Sandale,sandal
+bildelement,Bildelement,Herrenschuh,man's shoe
+bildelement,Bildelement,Blickführung,guiding of one's gaze
+bildelement,Bildelement,Blickkontakt,eye contact
+bildelement,Bildelement,Vollbart,full beard
+bildelement,Bildelement,Kahlköpfigkeit,baldness
+bildelement,Bildelement,Stirnglatze,receding hairline
+bildelement,Bildelement,Halbglatze,bald patch
+bildelement,Bildelement,Saum,hem
+bildelement,Bildelement,Neues Testament,New Testament
+assoziation,Assoziation,Kafarnaum,Capernaum
+assoziation,Assoziation,Siena,Siena
+assoziation,Assoziation,Polyptychon,polyptych
+assoziation,Assoziation,Schutzpatron,patron saint (male)
+assoziation,Assoziation,Verkündigung,annunciation
+assoziation,Assoziation,Verkündigung Mariens,Annunciation to the Virgin Mary
+assoziation,Assoziation,Maria Annunziata,Maria Annunziata
+atmosphäre,Atmosphäre,Schwere,heaviness
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+atmosphäre,Atmosphäre,Erhabenheit,grandeur
+atmosphäre,Atmosphäre,Kontemplation,contemplation
+atmosphäre,Atmosphäre,Dramatik,drama
+atmosphäre,Atmosphäre,Nachdenklichkeit,thoughtfulness
+atmosphäre,Atmosphäre,Schmerz,pain
+atmosphäre,Atmosphäre,Leid,suffering
+emotion,Emotion,andächtig,devout
+emotion,Emotion,aufwühlend,churning
+emotion,Emotion,traurig,sad
+emotion,Emotion,nachdenklich,thoughtful
+emotion,Emotion,kühl,cool
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,bedrückend,depressing
+
+Kategorie,Anzahl der Ergebnisse
+motiv,12
+bildelement,79
+assoziation,7
+atmosphäre,8
+emotion,7

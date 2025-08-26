@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a building. The drawing is on a piece of paper. The drawing is of a building with a door and a window. The building has a roof. The drawing is signed by the artist. The drawing is dated 1845.
+
+Output:
+Summary:
+"drawing is of a building with a door and a window . drawing is signed by the artist . the drawing is dated 1845 ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, building, detailed description, door, drawing, image, pencil drawing, piece, roof, window
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

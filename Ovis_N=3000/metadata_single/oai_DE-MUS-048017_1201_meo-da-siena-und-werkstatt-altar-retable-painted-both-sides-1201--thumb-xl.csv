@@ -1,0 +1,68 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Altarbild,altarpiece
+motiv,Motivgattung,Heiligendarstellung,depiction of a saint
+motiv,Motiv,Jesus Christus,Jesus Christ
+motiv,Motiv,Zwölf Apostel,Twelve Apostles
+motiv,Motiv,Andreas (Apostel),Andrew (apostle)
+motiv,Motiv,Bartholomäus (Apostel),Bartholomew (apostle)
+motiv,Motiv,Jakobus der Ältere (Apostel),James the Elder (apostle)
+motiv,Motiv,Jakobus der Jüngere (Apostel),James the Less (apostle)
+motiv,Motiv,Johannes der Evangelist,Saint John the Evangelist
+motiv,Motiv,Judas Iskariot (Apostel),Judas Iscariot (apostle)
+motiv,Motiv,Judas Thaddäus (Apostel),Judas Thaddeus (apostle)
+motiv,Motiv,Matthäus (Evangelist),Saint Matthew (evangelist)
+motiv,Motiv,Petrus (Apostel),Peter (apostle)
+motiv,Motiv,Philippus (Apostel),Philip (apostle)
+motiv,Motiv,Simon der Zelot (Apostel),Simon the Zealot (apostle)
+motiv,Motiv,Thomas (Apostel),Thomas (apostle)
+motiv,Motiv,Engel,angel
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Heiliger,saint
+bildelement,Bildelement,Apostel,apostle
+bildelement,Bildelement,Engel,angel
+bildelement,Bildelement,Umhang,cloak
+bildelement,Bildelement,Buch,book
+bildelement,Bildelement,Heiligenschein,halo
+bildelement,Bildelement,Sandale,sandal
+bildelement,Bildelement,Herrenschuh,man's shoe
+bildelement,Bildelement,Thron,throne
+bildelement,Bildelement,Stufe,stair
+bildelement,Bildelement,Brokat,brocade
+bildelement,Bildelement,Goldgrund,gold background
+bildelement,Bildelement,Säule,column
+bildelement,Bildelement,Dreipassbogen,trefoil arch
+bildelement,Bildelement,Arkade,arcade
+bildelement,Bildelement,Pastiglia,pastiglia
+assoziation,Assoziation,Retabel,retable
+assoziation,Assoziation,Heilige,saint
+assoziation,Assoziation,Stifterbild,donor portrait
+assoziation,Assoziation,Segnung,blessing
+assoziation,Assoziation,Reliquie,relic
+assoziation,Assoziation,Absolution,absolution
+assoziation,Assoziation,Repräsentation,social image
+assoziation,Assoziation,Familie,family
+assoziation,Assoziation,Verwandtschaft,relationship
+assoziation,Assoziation,Zusammengehörigkeit,shared identity
+assoziation,Assoziation,Selbstvertrauen,self-confidence
+assoziation,Assoziation,Perugia,Perugia
+assoziation,Assoziation,Säulensarkophag,column sarcophagus
+assoziation,Assoziation,Symmetrie,symmetry
+assoziation,Assoziation,Jüngstes Gericht,Last Judgment
+atmosphäre,Atmosphäre,Ehrfurcht,reverence
+atmosphäre,Atmosphäre,Harmonie,harmony
+atmosphäre,Atmosphäre,Erhabenheit,grandeur
+atmosphäre,Atmosphäre,Pracht,magnificence
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+atmosphäre,Atmosphäre,Kontemplation,contemplation
+emotion,Emotion,andächtig,devout
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,nachdenklich,thoughtful
+
+Kategorie,Anzahl der Ergebnisse
+motiv,19
+bildelement,17
+assoziation,15
+atmosphäre,6
+emotion,3

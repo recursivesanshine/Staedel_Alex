@@ -1,0 +1,110 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Altarbild,altarpiece
+motiv,Motivgattung,Heiligendarstellung,depiction of a saint
+motiv,Motivgattung,Biblische Darstellung,Biblical portrayal
+motiv,Motivgattung,Historie,historical narration
+motiv,Motiv,Verkündigung,annunciation
+motiv,Motiv,Maria,Mary
+motiv,Motiv,Frau,woman
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Innenraum,interior space
+bildelement,Bildelement,Kniende,kneeling woman
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Faltenwurf,drape
+bildelement,Bildelement,Umhang,cloak
+bildelement,Bildelement,Saum,hem
+bildelement,Bildelement,Kleid,dress
+bildelement,Bildelement,Perspektive,perspective
+bildelement,Bildelement,Brüstung,"parapet, balustrade"
+bildelement,Bildelement,Fries,frieze
+bildelement,Bildelement,Scheibennimbus,disk halo
+bildelement,Bildelement,Heiligenschein,halo
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Ziegel,brick
+bildelement,Bildelement,Fenster,window
+bildelement,Bildelement,Stoff,fabric
+bildelement,Bildelement,Teppich,carpet
+bildelement,Bildelement,Verkündigung Mariens,Annunciation to the Virgin Mary
+bildelement,Bildelement,Verkündigung,annunciation
+bildelement,Bildelement,Hexagon,hexagon
+bildelement,Bildelement,Fensterbank,window seat
+bildelement,Bildelement,Gitter,grille
+bildelement,Bildelement,Lichtstrahl,ray of light
+bildelement,Bildelement,Krug,pitcher
+bildelement,Bildelement,Fensterladen,shutter
+bildelement,Bildelement,Rundbogenfenster,round-arched window
+bildelement,Bildelement,Holzdecke,wooden ceiling
+bildelement,Bildelement,Vorhang,drapery
+bildelement,Bildelement,Kissen,"pillow, cushion"
+bildelement,Bildelement,Bettdecke,coverlet
+bildelement,Bildelement,Bett,bed
+bildelement,Bildelement,Pult,lectern
+bildelement,Bildelement,Buch,book
+bildelement,Bildelement,Schlafzimmer,bedroom
+bildelement,Bildelement,Haarschmuck,hair accessory
+bildelement,Bildelement,Locke,lock
+bildelement,Bildelement,Truhe,chest
+bildelement,Bildelement,Gefäß,vessel
+bildelement,Bildelement,Myrtengewächse,myrtle family
+bildelement,Bildelement,Pflanzgefäß,plant holder
+bildelement,Bildelement,Physiognomie,physiognomy
+bildelement,Bildelement,Band (Textilien),ribbon
+bildelement,Bildelement,Goldstickerei,gold embroidery
+bildelement,Bildelement,Ärmel,sleeve
+bildelement,Bildelement,Frisur,hairstyle
+bildelement,Bildelement,Inneneinrichtung,interior furnishing
+bildelement,Bildelement,Tuch,cloth
+bildelement,Bildelement,Draperie,drapery
+bildelement,Bildelement,Balken,beam
+bildelement,Bildelement,Fransensaum,fringed hem
+bildelement,Bildelement,Stange,pole
+bildelement,Bildelement,Quaste,tassel
+bildelement,Bildelement,Ornament,ornament
+bildelement,Bildelement,Betende,orans (female)
+bildelement,Bildelement,Albarello,albarello
+bildelement,Bildelement,Neues Testament,New Testament
+assoziation,Assoziation,Bühne,stage
+assoziation,Assoziation,Theaterbau,theatre building
+assoziation,Assoziation,Botschaft,message
+assoziation,Assoziation,Empfängnis,conception
+assoziation,Assoziation,Geburt,birth
+assoziation,Assoziation,Bote,messenger (male)
+assoziation,Assoziation,Erscheinung,apparition
+assoziation,Assoziation,Prophezeiung,prophecy
+assoziation,Assoziation,Kniefall,genuflection
+assoziation,Assoziation,Erzengel,archangel
+assoziation,Assoziation,Muttergottes,"Mother of God, Virgin Mother"
+assoziation,Assoziation,Polyptychon,polyptych
+assoziation,Assoziation,Camerino,Camerino
+assoziation,Assoziation,Convento di San Domenico (Camerino),Convento di San Domenico (Camerino)
+assoziation,Assoziation,Gebet,prayer
+assoziation,Assoziation,Christentum,Christianity
+assoziation,Assoziation,Abenddämmerung,dusk
+assoziation,Assoziation,Jungfrau,virgin
+assoziation,Assoziation,Immaculata,Immaculata
+assoziation,Assoziation,Unbeflecktheit,immaculateness
+assoziation,Assoziation,Demut,humility
+assoziation,Assoziation,Hortus conclusus,hortus conclusus
+assoziation,Assoziation,Menschwerdung Gottes,incarnation of God
+assoziation,Assoziation,Passion,the Passion
+assoziation,Assoziation,Galiläa,Galilee
+assoziation,Assoziation,Marienleben,Life of the Virgin
+assoziation,Assoziation,Sieben Freuden Mariä,Seven Joys of the Virgin
+atmosphäre,Atmosphäre,Kontemplation,contemplation
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Erhabenheit,grandeur
+atmosphäre,Atmosphäre,Vertrauen,trust
+atmosphäre,Atmosphäre,Harmonie,harmony
+atmosphäre,Atmosphäre,Geheimnis,secret
+emotion,Emotion,andächtig,devout
+emotion,Emotion,nachdenklich,thoughtful
+emotion,Emotion,ausgeglichen,even-tempered
+emotion,Emotion,beruhigend,"soothing, calming"
+emotion,Emotion,liebevoll,loving
+
+Kategorie,Anzahl der Ergebnisse
+motiv,7
+bildelement,57
+assoziation,27
+atmosphäre,6
+emotion,5

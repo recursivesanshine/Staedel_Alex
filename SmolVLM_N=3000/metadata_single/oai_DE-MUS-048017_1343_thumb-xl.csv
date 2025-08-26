@@ -1,0 +1,48 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Porträt,portrait
+motiv,Motiv,Frau,woman
+motiv,Motiv,Alltagsgegenstand,everyday object
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Alltagsgegenstand,everyday object
+bildelement,Bildelement,Sitzende,seated woman
+bildelement,Bildelement,Lesende,woman reading
+bildelement,Bildelement,Hüftbild,half-length portrait
+bildelement,Bildelement,Dreiviertelprofil,three-quarter profile
+bildelement,Bildelement,Kleidung,clothing
+bildelement,Bildelement,Kopfbedeckung,head covering
+bildelement,Bildelement,Haube,Haube
+bildelement,Bildelement,Band (Textilien),ribbon
+bildelement,Bildelement,Schleife,bow
+bildelement,Bildelement,Brille,glasses
+bildelement,Bildelement,Hautfalte,skin fold
+bildelement,Bildelement,Blickführung,guiding of one's gaze
+bildelement,Bildelement,Haltung (Mensch),posture
+bildelement,Bildelement,Hand,hand
+bildelement,Bildelement,Buch,book
+bildelement,Bildelement,Fokussierung,focus
+bildelement,Bildelement,Lichtreflex,light reflection
+bildelement,Bildelement,Lesen,reading
+assoziation,Assoziation,Alltag,everyday life
+assoziation,Assoziation,Konzentration (Psychologie),concentration
+assoziation,Assoziation,Fotografie,photograph
+assoziation,Assoziation,Beobachtung,observation
+assoziation,Assoziation,Nähe,closeness
+assoziation,Assoziation,Bildung,learning
+assoziation,Assoziation,Lebensalter,age
+assoziation,Assoziation,Wirklichkeit,reality
+assoziation,Assoziation,Wissen,knowledge
+assoziation,Assoziation,Sozialstudie,social study
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+atmosphäre,Atmosphäre,Kontemplation,contemplation
+atmosphäre,Atmosphäre,Nüchternheit,sobriety
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,liebevoll,loving
+emotion,Emotion,melancholisch,melancholic 
+
+Kategorie,Anzahl der Ergebnisse
+motiv,3
+bildelement,20
+assoziation,10
+atmosphäre,4
+emotion,3

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a forest scene. The drawing is done in a realistic style, with fine detail and shading. The artist has used a variety of techniques to create depth and texture in the drawing, including cross-hatching, stippling, and blending. The drawing is set in a forest, with tall, slender trees and a dense understory. The trees are depicted in a variety of poses, with some leaning to the left and others to the right. The understory is made up of a variety of shrubs and ferns, which are depicted in a more abstract style. The ground is covered with a thick layer of leaves and moss. The drawing is done in a muted color palette, with shades of gray and brown. The artist has used a variety of techniques to create a sense of depth and perspective in the drawing, including the use of linear perspective and aerial perspective. The drawing is signed and dated by the artist, Bertoldo, in the lower left corner. The signature is written in a cursive script, and the date is written in a Roman numeral. The drawing is mounted on a piece of paper, which is slightly larger than the drawing itself. The paper is off-white in color and has a slightly textured surface. The drawing is in good condition, with no visible tears or stains.
+
+Output:
+Summary:
+"the drawing is set in a forest, with tall, slender trees and a dense understory . the artist has used a variety of techniques."
+
+**Keywords for Atmosphere:**
+abstract, aerial, brown, gray, low, white
+
+**Keywords for Emotion:**
+fine, good, large, muted, visible
+
+**Elements of the Picture:**
+aerial perspective, artist, cursive script, date, dense understory, detailed description, drawing, fine detail, forest, forest scene, good condition, ground, image, linear perspective, no visible tears, paper, pencil drawing, piece, realistic style, right, sense, signature, tall slender trees, thick layer, trees, use, variety
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+brown, cross, cursive, dense, detailed, hatching, left, linear, realistic, roman, slender, tall, textured, thick, white
+
+----------------------------------------

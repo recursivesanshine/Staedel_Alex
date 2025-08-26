@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a nude woman. The woman is standing with her left leg slightly bent and her right leg straight. Her arms are slightly bent, with her left arm resting on her left leg and her right arm hanging down. Her head is tilted slightly to the right, and her eyes are looking down. The woman's hair is short and curly, and she has a small, round face. Her body is smooth and unadorned, with no visible clothing or jewelry. The background is a light beige color, and there are no other objects or details in the image.
+
+Output:
+Summary:
+"the image is a pencil drawing of a nude woman . her hair is short and curly, and she has a small, round face . there are no o."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+round, small
+
+**Elements of the Picture:**
+background, detailed description, her arms, her body, her eyes, her head, her left arm, her left leg, her right arm, image, no other objects, no visible clothing, nude woman, pencil drawing, right, woman, womans hair
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

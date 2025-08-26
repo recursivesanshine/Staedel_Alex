@@ -1,0 +1,96 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Stadtansicht,city view
+motiv,Motiv,Amsterdam,Amsterdam
+motiv,Motiv,Börse (Amsterdam),Stock Exchange (Amsterdam)
+motiv,Motiv,Gebäude,building
+motiv,Motiv,Straßenszene,street scene
+motiv,Motiv,Frau,woman
+motiv,Motiv,Kind,child
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Tier,animal
+bildelement,Bildelement,Amsterdam,Amsterdam
+bildelement,Bildelement,Börse (Amsterdam),Stock Exchange (Amsterdam)
+bildelement,Bildelement,Stadt,city
+bildelement,Bildelement,Torbogen,archway
+bildelement,Bildelement,Rundbogen,round arch
+bildelement,Bildelement,Rundnische,roundel
+bildelement,Bildelement,Stadtwappen,city's coat of arms
+bildelement,Bildelement,Löwe,lion
+bildelement,Bildelement,Krone,crown
+bildelement,Bildelement,Kreuz,cross
+bildelement,Bildelement,Arkade,arcade
+bildelement,Bildelement,Innenhof,inner courtyard
+bildelement,Bildelement,Schild,shield
+bildelement,Bildelement,Schriftzeichen,"letter, character"
+bildelement,Bildelement,Tuchhalle,cloth hall
+bildelement,Bildelement,Vorplatz,plaza
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Menschenmenge,crowd of people
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Junge,boy
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Stehende,standing woman (standing people)
+bildelement,Bildelement,Rückenfigur,figure seen from the back
+bildelement,Bildelement,Hut,hat
+bildelement,Bildelement,Turban,turban
+bildelement,Bildelement,Haube (Kopfbedeckung),bonnet
+bildelement,Bildelement,Mantel,"coat, cloak"
+bildelement,Bildelement,Herrenschuh,man's shoe
+bildelement,Bildelement,Damenschuh,woman's shoe
+bildelement,Bildelement,Kragen,collar
+bildelement,Bildelement,Schürze,apron
+bildelement,Bildelement,Mimik,facial expression
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Hund,dog
+bildelement,Bildelement,Marktfrau,market woman
+bildelement,Bildelement,Korb,basket
+bildelement,Bildelement,Orange (Frucht),orange (fruit)
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Stab,staff
+bildelement,Bildelement,Zeitung,newspaper
+bildelement,Bildelement,Gemälde,painting (artwork)
+bildelement,Bildelement,Bild-im-Bild,picture-in-picture
+bildelement,Bildelement,Bilderrahmen,picture frame
+bildelement,Bildelement,Dachgaube,dormer
+bildelement,Bildelement,Fenster,window
+bildelement,Bildelement,Fensterladen,shutter
+bildelement,Bildelement,Spitzdach,pointed roof
+bildelement,Bildelement,Pilaster,pilaster
+bildelement,Bildelement,Säule,column
+bildelement,Bildelement,Gesims,cornice
+bildelement,Bildelement,Kreuzrippengewölbe,cross-ribbed vaulting
+bildelement,Bildelement,Sonnenstrahl,ray of sunlight
+bildelement,Bildelement,Ziegel,brick
+bildelement,Bildelement,Rundfenster,oculus
+bildelement,Bildelement,Kommunikation,communication
+bildelement,Bildelement,Kaufmann,merchant
+bildelement,Bildelement,Börse,stock exchange
+bildelement,Bildelement,Gesellschaft,society
+bildelement,Bildelement,Adel,nobility
+assoziation,Assoziation,Messe (Wirtschaft),fair
+assoziation,Assoziation,Händler,"dealer, merchant (male)"
+assoziation,Assoziation,Handel,trade
+assoziation,Assoziation,Kreuzgang,cloister
+assoziation,Assoziation,Fresko,fresco
+assoziation,Assoziation,Marktstand,market stall
+assoziation,Assoziation,Markt,market
+assoziation,Assoziation,Verkäufer,salesman
+assoziation,Assoziation,Goldenes Zeitalter (Niederlande),Golden Age (Netherlands)
+assoziation,Assoziation,Sänger,singer (male)
+assoziation,Assoziation,Notenblatt,sheet of music
+atmosphäre,Atmosphäre,Fülle,abundance
+atmosphäre,Atmosphäre,Pracht,magnificence
+atmosphäre,Atmosphäre,Spannung,tension
+emotion,Emotion,beruhigend,"soothing, calming"
+emotion,Emotion,unbeschwert,carefree
+emotion,Emotion,neugierig,curious
+
+Kategorie,Anzahl der Ergebnisse
+motiv,10
+bildelement,61
+assoziation,11
+atmosphäre,3
+emotion,3

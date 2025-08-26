@@ -1,0 +1,103 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Landschaft,landscape
+motiv,Motiv,Neapel,Naples
+motiv,Motiv,Italien,Italy
+motiv,Motiv,Capri,Capri
+motiv,Motiv,Baum,tree
+motiv,Motiv,Berg,mountain
+motiv,Motiv,Golf von Neapel,Gulf of Naples
+motiv,Motiv,Kampanien,Campania
+motiv,Motiv,Kind,child
+motiv,Motiv,Mann,man
+bildelement,Bildelement,Italien,Italy
+bildelement,Bildelement,Neapel,Naples
+bildelement,Bildelement,Capri,Capri
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Berg,mountain
+bildelement,Bildelement,Horizont,horizon
+bildelement,Bildelement,Außenraum,exterior space
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Meer,ocean
+bildelement,Bildelement,Golf von Neapel,Gulf of Naples
+bildelement,Bildelement,Gewässer,body of water
+bildelement,Bildelement,Wasser,water
+bildelement,Bildelement,Insel,island
+bildelement,Bildelement,Anhöhe,rise
+bildelement,Bildelement,Fels,rock
+bildelement,Bildelement,Felswand,cliff face
+bildelement,Bildelement,Felsküste,cliff-lined coast
+bildelement,Bildelement,Felsblock,boulder
+bildelement,Bildelement,Felslandschaft,rocky landscape
+bildelement,Bildelement,Gestein,stone
+bildelement,Bildelement,Stein,stone
+bildelement,Bildelement,Baumstamm,tree trunk
+bildelement,Bildelement,Blatt,leaf
+bildelement,Bildelement,Ast,bough
+bildelement,Bildelement,Zweig,branch
+bildelement,Bildelement,Pflanze,plant
+bildelement,Bildelement,Eiche,oak
+bildelement,Bildelement,Baumrinde,tree bark
+bildelement,Bildelement,Gebüsch,shrubs
+bildelement,Bildelement,Buschwerk,shrubbery
+bildelement,Bildelement,Kind,child
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Junge,boy
+bildelement,Bildelement,Hemd,shirt
+bildelement,Bildelement,Hose,trousers
+bildelement,Bildelement,Weste,vest
+bildelement,Bildelement,Kopfbedeckung,head covering
+bildelement,Bildelement,Barfüßigkeit,barefootedness
+bildelement,Bildelement,Haltung (Mensch),posture
+bildelement,Bildelement,Pose,pose
+bildelement,Bildelement,Blick (Mensch),"look, gaze"
+bildelement,Bildelement,Blickkontakt,eye contact
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Tageslicht,daylight
+bildelement,Bildelement,Lichteinfall,incident light
+bildelement,Bildelement,Kontrast,contrast
+bildelement,Bildelement,Hell-Dunkel-Kontrast,light-dark contrast
+bildelement,Bildelement,Stroh,straw
+bildelement,Bildelement,Konstruktion,construction
+bildelement,Bildelement,Erde,soil
+bildelement,Bildelement,Gras,grass
+bildelement,Bildelement,Baumgruppe,copse
+bildelement,Bildelement,Schiebermütze,flat cap
+bildelement,Bildelement,Baumkrone,treetop
+bildelement,Bildelement,Hügel,hill
+bildelement,Bildelement,Abhang,slope
+bildelement,Bildelement,Geröll,scree
+bildelement,Bildelement,Repoussoir,repoussoir
+assoziation,Assoziation,Dokument,document
+assoziation,Assoziation,Bildausschnitt,image detail
+assoziation,Assoziation,Rahmung,framing
+assoziation,Assoziation,Komposition,composition
+assoziation,Assoziation,Blickachse,viewing axis
+assoziation,Assoziation,Blickführung,guiding of one's gaze
+assoziation,Assoziation,Italienreise,Italian journey
+assoziation,Assoziation,Landleben,country life
+assoziation,Assoziation,Ländlichkeit,ruralness
+assoziation,Assoziation,Momentaufnahme,snapshot in time
+assoziation,Assoziation,Alltag,everyday life
+assoziation,Assoziation,Rast,rest
+assoziation,Assoziation,Einfachheit,simplicity
+assoziation,Assoziation,Ferne,far distance
+assoziation,Assoziation,Fernblick,distant view
+assoziation,Assoziation,Aussicht,view
+assoziation,Assoziation,Idylle,idyll
+assoziation,Assoziation,Sonnenschein,sunshine
+assoziation,Assoziation,Wärme,warmth
+assoziation,Assoziation,Bauer,"peasant, farmer (male)"
+assoziation,Assoziation,Ernte,harvest
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Frische,freshness
+atmosphäre,Atmosphäre,Harmonie,harmony
+emotion,Emotion,sehnsüchtig,longing
+emotion,Emotion,unbeschwert,carefree
+emotion,Emotion,ausgeglichen,even-tempered
+
+Kategorie,Anzahl der Ergebnisse
+motiv,10
+bildelement,58
+assoziation,21
+atmosphäre,3
+emotion,3

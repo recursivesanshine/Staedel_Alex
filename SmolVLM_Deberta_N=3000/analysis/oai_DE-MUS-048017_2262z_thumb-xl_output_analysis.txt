@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a castle with trees and a gate. The castle is large and has a round tower. The trees are tall and leafy. The gate is made of wood and has a large door. The background is a light color.
+
+Output:
+Summary:
+"the image is a pencil drawing of a castle with trees and a gate . the castle is large and has a round tower ."
+
+**Keywords for Atmosphere:**
+leafy, light
+
+**Keywords for Emotion:**
+large
+
+**Elements of the Picture:**
+background, castle, detailed description, gate, image, large door, light color, pencil drawing, round tower, trees
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, round, tall
+
+----------------------------------------

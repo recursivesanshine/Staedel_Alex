@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a boxing match. The drawing is done in a realistic style, and the artist has captured the action of the fight in great detail. The two boxers are in the middle of the ring, and they are both trying to knock each other out. The boxer on the left is wearing a white shirt and black shorts, while the boxer on the right is wearing a black shirt and white shorts. The referee is standing in the background, and he is trying to keep an eye on the fight. The crowd is watching the fight from the stands, and they are all excited to see who will win. The drawing is very detailed, and the artist has captured the action of the fight in great detail. The artist has used shading to create depth and dimension, and the drawing is very realistic.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, and the artist has captured the action of the fight in great detail . the two boxer."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+excited
+
+**Elements of the Picture:**
+action, artist, background, black shirt, black shorts, boxer, boxing match, crowd, detailed description, drawing, eye, fight, great detail, image, left, middle, realistic style, referee, right, ring, stands, two boxers, white shirt, white shorts
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

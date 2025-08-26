@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a chair. The chair is tall and has a round top. The chair is decorated with intricate designs. The chair is drawn in a simple, sketchy style. The drawing is done in black ink on a white background. The chair is positioned in the center of the image. The drawing is labeled "St. Marius" in the lower left corner.
+
+Output:
+Summary:
+"drawing of a chair is done in black ink on a white background . the chair is decorated with intricate designs . labeled "st."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+black ink, center, chair, detailed description, drawing, image, intricate designs, round top, st marius, white background
+
+**Keywords for Motive:**
+intricate
+
+**Keywords for Association:**
+None
+
+----------------------------------------

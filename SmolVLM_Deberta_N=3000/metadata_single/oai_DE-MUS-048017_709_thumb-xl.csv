@@ -1,0 +1,53 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Genre,genre
+motiv,Motiv,Mann,man
+motiv,Motiv,Innenraum,interior space
+bildelement,Bildelement,Bauer,"peasant, farmer (male)"
+bildelement,Bildelement,Innenraum,interior space
+bildelement,Bildelement,Lichteinfall,incident light
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Lichtquelle,light source
+bildelement,Bildelement,Lichtreflex,light reflection
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Pfeifenraucher,pipe smoker
+bildelement,Bildelement,Raucher,smoker (male)
+bildelement,Bildelement,Halbfigur,half-figure
+bildelement,Bildelement,Hut,hat
+bildelement,Bildelement,Halstuch,bandanna
+bildelement,Bildelement,Jacke,coat
+bildelement,Bildelement,Knopf,button
+bildelement,Bildelement,Knopfleiste,button facing
+bildelement,Bildelement,Manschette,cuff
+bildelement,Bildelement,Hose,trousers
+bildelement,Bildelement,Weste,vest
+bildelement,Bildelement,Tabak,tobacco
+bildelement,Bildelement,Pfeife,pipe
+bildelement,Bildelement,Tonpfeife,pitchpipe
+bildelement,Bildelement,Gefäß,vessel
+bildelement,Bildelement,Bierglas,beer glass
+bildelement,Bildelement,Glas,glass
+bildelement,Bildelement,Getränk,drink
+bildelement,Bildelement,Bier,beer
+bildelement,Bildelement,Papier,paper
+bildelement,Bildelement,Stuhl,chair
+bildelement,Bildelement,Tisch,table
+bildelement,Bildelement,Fensterrahmen,window frame
+bildelement,Bildelement,Fenster,window
+bildelement,Bildelement,Sitzgelegenheit,place to sit
+bildelement,Bildelement,Rauchutensilie,smoking utensils
+bildelement,Bildelement,Glutbecken,tray for embers
+bildelement,Bildelement,Kohlebecken,brazier
+assoziation,Assoziation,Bauernhaus,farmhouse
+assoziation,Assoziation,Wirtshaus,"Inn, tavern"
+assoziation,Assoziation,Gemälde,painting (artwork)
+assoziation,Assoziation,Bilderrahmen,picture frame
+assoziation,Assoziation,Trinker,drinker
+
+Kategorie,Anzahl der Ergebnisse
+motiv,3
+bildelement,37
+assoziation,5
+atmosphäre,0
+emotion,0

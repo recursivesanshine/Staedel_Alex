@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman sitting in a chair. The woman is wearing a long dress and has a kerchief tied around her head. She is holding a book in her hands and is reading it. The woman is sitting in a chair in front of a window. The window has a curtain and there is a plant in front of it. The background of the image is a wall with a picture frame on it.
+
+Output:
+Summary:
+"pencil drawing of a woman sitting in a chair . the woman is wearing a long dress and has a kerchief tied around her head. she."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, book, chair, curtain, detailed description, her hands, her head, image, kerchief, long dress, pencil drawing, picture frame, plant, wall, window, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

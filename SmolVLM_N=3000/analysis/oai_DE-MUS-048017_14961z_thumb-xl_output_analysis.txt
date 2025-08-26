@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of two people sitting on a rock in a natural setting. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The two people are depicted in a seated position, with the person on the left wearing a long dress and the person on the right wearing a shorter dress. The background of the drawing is a natural landscape, with trees and rocks visible in the distance. The drawing is not overly detailed, but it captures the essence of the scene, with the two people appearing to be engaged in conversation or some other activity. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The two people are depicted in a seated position, with the person on the left wearing a long dress and the person on the right wearing a shorter dress. The background of the drawing is a natural landscape, with trees and rocks visible in the distance. The drawing is not overly detailed, but it captures the essence of the scene, with the two people appearing to be engaged in conversation or some other activity.
+
+Output:
+Summary:
+"pencil drawing of two people sitting on a rock in a natural setting . background of drawing is natural landscape, with trees."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, detailed description, distance, drawing, essence, fine lines, image, left, long dress, natural landscape, natural setting, pencil drawing, person, realistic style, right, rock, scene, seated position, shorter dress, some other activity, two people
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

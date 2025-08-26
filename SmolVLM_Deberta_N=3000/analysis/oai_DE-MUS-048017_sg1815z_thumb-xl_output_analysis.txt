@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a sketch of a painting. The painting is of a group of people. The people are sitting on a bench. The people are wearing clothes. The people are sitting in a circle. The people are holding hands. The people are smiling. The people are happy. The painting is in a frame. The frame is made of wood. The frame is painted white. The painting is hanging on a wall. The wall is made of brick. The wall is painted white.
+
+Output:
+Summary:
+"user:imageGive a detailed description of the image . the painting is of a group of people. the people are wearing clothes. Th."
+
+**Keywords for Atmosphere:**
+white
+
+**Keywords for Emotion:**
+happy
+
+**Elements of the Picture:**
+bench, circle, detailed description, frame, group, image, painting, people, sketch, wall
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, white
+
+----------------------------------------

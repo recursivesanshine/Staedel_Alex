@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a watercolor painting of a cycling event. The painting depicts a group of cyclists riding their bicycles on a paved road. The cyclists are wearing colorful jerseys and helmets, and they are riding in a variety of different styles. The road is lined with trees and buildings, and there are mountains in the background. The painting is done in a colorful and abstract style, with bold brushstrokes and vibrant colors. The artist has used a variety of different colors to create a sense of depth and movement in the painting. The painting is signed by the artist, "E.M. 23".
+
+Output:
+Summary:
+"the painting depicts a group of cyclists riding their bicycles on a paved road . the road is lined with trees and buildings,."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, bold brushstrokes, colorful jerseys, cycling event, cyclists, detailed description, different colors, different styles, group, image, painting, paved road, road, sense, their bicycles, variety, vibrant colors, watercolor painting
+
+**Keywords for Motive:**
+paved
+
+**Keywords for Association:**
+None
+
+----------------------------------------

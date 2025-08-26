@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman. The woman is sitting down and has her hair tied up. She is wearing a dress. The drawing is on a white background.
+
+Output:
+Summary:
+"pencil drawing of a woman . the woman is sitting down and has her hair tied. she is wearing a dress. the drawing is on a whit."
+
+**Keywords for Atmosphere:**
+white
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+detailed description, drawing, dress, her hair, image, pencil drawing, white background, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, white
+
+----------------------------------------

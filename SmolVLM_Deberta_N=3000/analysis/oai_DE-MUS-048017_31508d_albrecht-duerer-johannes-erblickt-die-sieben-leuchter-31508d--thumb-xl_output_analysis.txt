@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a man kneeling in front of a bearded man who is sitting on a cloud. The man kneeling is wearing a long robe and has his hands together in front of him. The bearded man is wearing a long robe and has a book in his left hand and is pointing to the book with his right hand. There are 6 candles on the cloud behind the bearded man.
+
+Output:
+Summary:
+"man kneeling in front of a bearded man who is sitting on a cloud . there are 6 candles on the cloud behind him . image is a b."
+
+**Keywords for Atmosphere:**
+white
+
+**Keywords for Emotion:**
+right
+
+**Elements of the Picture:**
+6 candles, bearded man, book, cloud, detailed description, his hands, his left hand, his right hand, image, long robe, man kneeling
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+bearded, black, detailed, left, white
+
+----------------------------------------

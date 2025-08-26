@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image displays three drawings arranged vertically. The top drawing is the largest and depicts a wide, expansive landscape with a river running through it. The river is depicted with a few lines, and the land on the opposite side of the river is filled with a variety of trees and buildings. The drawing is done in a simple, sketchy style, with a few details and shading. The second drawing is smaller and depicts a more detailed scene, with a few buildings and a tower. The drawing is also done in a simple, sketchy style, with a few details and shading. The third drawing is the smallest and depicts a futuristic or alien-looking object. The object is a large, round structure with a number of small, circular shapes on its surface. The drawing is done in a simple, sketchy style, with a few details and shading.
+
+Output:
+Summary:
+"image displays three drawings arranged vertically . largest depicts expansive landscape with a river running through it . sec."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+detailed description, drawing, few buildings, few details, few lines, image, its surface, land, number, object, opposite side, river, second drawing, small circular shapes, third drawing, three drawings, top drawing, tower, variety
+
+**Keywords for Motive:**
+expansive, futuristic
+
+**Keywords for Association:**
+None
+
+----------------------------------------

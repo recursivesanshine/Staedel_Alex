@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of two people, one of whom is sitting on a bench and the other is lying down. The person who is sitting is wearing a hat and has their arm around the person who is lying down. The person who is lying down is wearing a shirt and has their eyes closed. The background is a light brown color.
+
+Output:
+Summary:
+"drawing of two people, one of whom is sitting on a bench and the other is lying down . background is a light brown color ."
+
+**Keywords for Atmosphere:**
+brown, light
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, bench, detailed description, drawing, hat, image, person, shirt, their arm, their eyes, two people
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+brown, detailed
+
+----------------------------------------

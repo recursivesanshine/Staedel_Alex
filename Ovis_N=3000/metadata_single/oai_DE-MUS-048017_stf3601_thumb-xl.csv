@@ -1,0 +1,70 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Porträt,portrait
+motiv,Motivgattung,Interieur,interior
+motiv,Motiv,Helene Erfurth,Helene Erfurth
+motiv,Motiv,Frau,woman
+motiv,Motiv,Innenraum,interior space
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Innenraum,interior space
+bildelement,Bildelement,Kleid,dress
+bildelement,Bildelement,Ganzfigur,full figure
+bildelement,Bildelement,Stehende,standing woman (standing people)
+bildelement,Bildelement,Physiognomie,physiognomy
+bildelement,Bildelement,Blickkontakt,eye contact
+bildelement,Bildelement,Dialog,dialogue
+bildelement,Bildelement,Frisur,hairstyle
+bildelement,Bildelement,Hochsteckfrisur,updo
+bildelement,Bildelement,Haarschmuck,hair accessory
+bildelement,Bildelement,Blumenschmuck,floral decoration
+bildelement,Bildelement,Brosche,brooch
+bildelement,Bildelement,Kamee,cameo
+bildelement,Bildelement,Armband,bracelet
+bildelement,Bildelement,Schmuck,jewellery
+bildelement,Bildelement,Ring (Schmuck),ring
+bildelement,Bildelement,Rüsche,ruche
+bildelement,Bildelement,Pose,pose
+bildelement,Bildelement,Haltung (Mensch),posture
+bildelement,Bildelement,Sonnenschirm,parasol
+bildelement,Bildelement,Stuhl,chair
+bildelement,Bildelement,Tuch,cloth
+bildelement,Bildelement,Kragen,collar
+bildelement,Bildelement,Ärmel,sleeve
+bildelement,Bildelement,Spitze,lace
+bildelement,Bildelement,Wand,wall
+bildelement,Bildelement,Kommode,dresser
+bildelement,Bildelement,Bild-im-Bild,picture-in-picture
+bildelement,Bildelement,Bilderrahmen,picture frame
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Tasse,cup
+bildelement,Bildelement,Untertasse,saucer
+bildelement,Bildelement,Brustbild,bust (portrait)
+bildelement,Bildelement,Landschaft,landscape
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Lichtreflex,light reflection
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Rüschenärmel,ruched sleeves
+bildelement,Bildelement,Ehefrau,wife
+bildelement,Bildelement,Ohrring,earring
+bildelement,Bildelement,Gemälde,painting (artwork)
+bildelement,Bildelement,Reifrock,crinoline
+bildelement,Bildelement,Muster,pattern
+assoziation,Assoziation,Inszenierung,staging
+assoziation,Assoziation,Modell,model (art)
+assoziation,Assoziation,Individualität,individuality
+assoziation,Assoziation,Mode,fashion
+assoziation,Assoziation,Eleganz,elegance
+assoziation,Assoziation,Dresden,Dresden
+atmosphäre,Atmosphäre,Geheimnis,secret
+atmosphäre,Atmosphäre,Pracht,magnificence
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Vertrauen,trust
+emotion,Emotion,beruhigend,"soothing, calming"
+emotion,Emotion,neugierig,curious
+emotion,Emotion,ausgeglichen,even-tempered
+
+Kategorie,Anzahl der Ergebnisse
+motiv,5
+bildelement,44
+assoziation,6
+atmosphäre,4
+emotion,3

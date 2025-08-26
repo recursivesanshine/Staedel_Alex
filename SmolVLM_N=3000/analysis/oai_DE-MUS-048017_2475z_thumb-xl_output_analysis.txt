@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a cow's head. The cow's head is facing the left side of the image. The cow has a large, round nose and a prominent hump on its forehead. The cow's ears are long and pointed, and its horns are curved and point upwards. The cow's fur is short and smooth. The background of the image is plain and white.
+
+Output:
+Summary:
+"the image is a pencil drawing of a cow's head . the cow has a large, round nose and a prominent hump on its forehead ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, cow, cows ears, cows fur, cows head, detailed description, image, its forehead, its horns, left side, pencil drawing, prominent hump
+
+**Keywords for Motive:**
+prominent
+
+**Keywords for Association:**
+None
+
+----------------------------------------

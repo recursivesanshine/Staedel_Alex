@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of an ancient building. The building has a large, arched doorway with a lion statue above it. The doorway is flanked by two columns with intricate carvings. The columns are supported by a series of arches, and the building has a large, coffered ceiling. The walls are decorated with reliefs depicting various scenes, including a battle scene and a scene of a woman and a man. The building is in ruins, with some of the columns missing and the roof caved in.
+
+Output:
+Summary:
+"the building has a large, arched doorway with a lion statue above it . the walls are decorated with reliefs depicting various."
+
+**Keywords for Atmosphere:**
+arched, coffered, white
+
+**Keywords for Emotion:**
+large
+
+**Elements of the Picture:**
+ancient building, battle scene, building, columns, detailed description, doorway, image, intricate carvings, lion statue, man, roof, scene, series, two columns, various scenes, walls, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+ancient, black, detailed, intricate, white
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a group of people, likely a family, with a man and woman at the center. The man is seated and appears to be talking to the woman, who is standing next to him. The man has a beard and is wearing a long-sleeved shirt, while the woman is wearing a long dress. The background is plain, with no other details. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The figures are depicted in a simple, yet expressive manner, capturing the emotions and interactions between the individuals. The overall composition is balanced and harmonious, with the figures arranged in a way that suggests a narrative or conversation.
+
+Output:
+Summary:
+"drawing of a group of people, likely a family, with a man and woman at the center . the man is seated and appears to be talki."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+expressive
+
+**Elements of the Picture:**
+background, beard, center, detailed description, drawing, emotions, figures, fine lines, group, image, individuals, likely a family, long dress, longsleeved shirt, man, narrative, no other details, overall composition, realistic style, way, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of two men, one with a beard and the other without a beard. The drawing is done in a sketchy style, with loose lines and a focus on the overall form of the figures. The figures are positioned side by side, with the man on the left having a beard and the man on the right not having a beard. The background is a solid color, which helps to make the figures stand out. The drawing is done in a realistic style, with attention to detail in the facial features and the hair. The figures are both looking towards the viewer, with the man on the left looking slightly to the left and the man on the right looking slightly to the right. The drawing is done in a medium that is not easily identifiable, but it appears to be a pencil drawing or a charcoal drawing. The drawing is not signed or dated, but it is likely that it was created in the 19th or 20th century.
+
+Output:
+Summary:
+"the drawing is done in a sketchy style, with loose lines and a focus on the overall form of the figures . the figures are pos."
+
+**Keywords for Atmosphere:**
+sketchy
+
+**Keywords for Emotion:**
+facial, likely, loose, overall, right
+
+**Elements of the Picture:**
+background, beard, charcoal drawing, detailed description, drawing, facial features, figures, focus, hair, image, left, loose lines, man, medium, overall form, pencil drawing, positioned side, realistic style, right, sketchy style, solid color, two men, viewer
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, identifiable, left, realistic, solid
+
+----------------------------------------

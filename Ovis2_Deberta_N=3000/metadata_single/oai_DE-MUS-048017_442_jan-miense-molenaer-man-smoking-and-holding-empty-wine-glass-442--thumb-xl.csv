@@ -1,0 +1,64 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Porträt,portrait
+motiv,Motiv,Mann,man
+motiv,Motiv,Innenraum,interior space
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Locke,lock
+bildelement,Bildelement,Schnurrbart,moustache
+bildelement,Bildelement,Halbfigur,half-figure
+bildelement,Bildelement,Dreiviertelprofil,three-quarter profile
+bildelement,Bildelement,Blickkontakt,eye contact
+bildelement,Bildelement,Dialog,dialogue
+bildelement,Bildelement,Tisch,table
+bildelement,Bildelement,Tischdecke,tablecloth
+bildelement,Bildelement,Tonpfeife,pitchpipe
+bildelement,Bildelement,Rauch,smoke
+bildelement,Bildelement,Mütze,close-fitting cap
+bildelement,Bildelement,Mantel,"coat, cloak"
+bildelement,Bildelement,Kragen,collar
+bildelement,Bildelement,Quaste,tassel
+bildelement,Bildelement,Weinglas,wine glass
+bildelement,Bildelement,Kanne,"jug, pitcher"
+bildelement,Bildelement,Glutbecken,tray for embers
+bildelement,Bildelement,Lichtreflex,light reflection
+bildelement,Bildelement,Reflexion (Physik),reflection (light)
+bildelement,Bildelement,Spiegelung,mirroring
+bildelement,Bildelement,Innenraum,interior space
+bildelement,Bildelement,Inneneinrichtung,interior furnishing
+bildelement,Bildelement,Raucher,smoker (male)
+bildelement,Bildelement,Trinker,drinker
+bildelement,Bildelement,Lächeln,smile
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Physiognomie,physiognomy
+bildelement,Bildelement,Inkarnat,flesh colour
+assoziation,Assoziation,Tabak,tobacco
+assoziation,Assoziation,Zinn,tin
+assoziation,Assoziation,Genuss,enjoyment
+assoziation,Assoziation,Adel,nobility
+assoziation,Assoziation,Reichtum,wealth
+assoziation,Assoziation,Selbstporträt,self-portrait
+assoziation,Assoziation,Künstlerporträt,artist portrait
+assoziation,Assoziation,Laster,vice (ethics)
+assoziation,Assoziation,Vanitas,vanitas
+assoziation,Assoziation,Alkohol,alcohol
+assoziation,Assoziation,Mode,fashion
+assoziation,Assoziation,Kostüm,costume
+assoziation,Assoziation,Choleriker,choleric person
+assoziation,Assoziation,Maßlosigkeit,excess
+assoziation,Assoziation,Lebensweise,way of life
+atmosphäre,Atmosphäre,Heiterkeit,gaiety
+atmosphäre,Atmosphäre,Leichtigkeit,ease
+atmosphäre,Atmosphäre,Frische,freshness
+atmosphäre,Atmosphäre,Intimität,intimacy
+atmosphäre,Atmosphäre,Pracht,magnificence
+atmosphäre,Atmosphäre,Lust,lust
+emotion,Emotion,freudig,joyful
+emotion,Emotion,unbeschwert,carefree
+emotion,Emotion,lustig,amusing
+
+Kategorie,Anzahl der Ergebnisse
+motiv,3
+bildelement,29
+assoziation,15
+atmosphäre,6
+emotion,3

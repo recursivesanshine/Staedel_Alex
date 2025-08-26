@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pen drawing of a landscape. The drawing depicts a scene of a body of water, possibly a lake or a river, with a group of trees in the background. The trees are depicted in a simple, stylized manner, with a few branches and leaves. The water is depicted with a few ripples and waves, suggesting a calm or still body of water. The background is a plain, light-colored surface, which might be a sky or a plain field. The drawing is done in a minimalist style, with a few simple lines and shapes to capture the essence of the scene. The overall composition is simple and uncluttered, with the trees and water being the main focus.
+
+Output:
+Summary:
+"the drawing depicts a scene of a body of water, possibly a lake or a river . the trees are depicted in a simple, stylized man."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, body, detailed description, drawing, essence, few branches, few ripples, group, image, landscape, main focus, minimalist style, overall composition, pen drawing, plain field, possibly a lake, river, scene, sky, still body, trees, water
+
+**Keywords for Motive:**
+main
+
+**Keywords for Association:**
+None
+
+----------------------------------------

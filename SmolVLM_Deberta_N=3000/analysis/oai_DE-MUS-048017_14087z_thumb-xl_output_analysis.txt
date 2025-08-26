@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image displays a piece of paper with a drawing of a person on it. The drawing is in black and white, and the person depicted is wearing armor. The person is standing with their arms at their sides, and they are holding a sword in their right hand. The drawing is surrounded by a light blue border, and there is text written below the drawing. The text is in Italian and reads "Tommasus Buldan miles. 1325." This indicates that the drawing is of a person from the 13th century.
+
+Output:
+Summary:
+"image displays a piece of paper with a drawing of a person on it . the person depicted is wearing armor and holding a sword ."
+
+**Keywords for Atmosphere:**
+blue, light, white
+
+**Keywords for Emotion:**
+right
+
+**Elements of the Picture:**
+13th century, detailed description, drawing, image, person, piece, sword, text, their arms, their right hand, their sides, tommasus buldan miles
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, italian, white
+
+----------------------------------------

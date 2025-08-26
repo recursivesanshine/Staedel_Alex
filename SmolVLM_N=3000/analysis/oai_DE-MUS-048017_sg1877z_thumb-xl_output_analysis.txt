@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a person. The person is standing and is wearing a long coat. The person is holding a cane in their right hand. The person is wearing a dress and shoes. The person is standing in front of a plain background.
+
+Output:
+Summary:
+"pencil drawing of a person . the person is standing and is wearing a long coat . person is holding a cane in their right hand."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+cane, detailed description, dress, image, long coat, pencil drawing, person, plain background, their right hand
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,64 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Seestück,seascape
+motiv,Motiv,Schiff,ship
+motiv,Motiv,Boot,boat
+motiv,Motiv,Ärmelkanal,English Channel
+motiv,Motiv,Frankreich,France
+motiv,Motiv,Cherbourg-en-Cotentin,Cherbourg-en-Cotentin
+motiv,Motiv,Cherbourg,Cherbourg
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Meer,ocean
+bildelement,Bildelement,Cherbourg-en-Cotentin,Cherbourg-en-Cotentin
+bildelement,Bildelement,Cherbourg,Cherbourg
+bildelement,Bildelement,Wasseroberfläche,water surface
+bildelement,Bildelement,Welle (Wasser),wave (water)
+bildelement,Bildelement,Schiff,ship
+bildelement,Bildelement,Segelschiff,sailing ship
+bildelement,Bildelement,Seil,"rope, cable"
+bildelement,Bildelement,Takelage,rigging
+bildelement,Bildelement,Fahne,standard
+bildelement,Bildelement,Schiffsdeck,ship's deck
+bildelement,Bildelement,Boot,boat
+bildelement,Bildelement,Rauch,smoke
+bildelement,Bildelement,Ufer,shore
+bildelement,Bildelement,Küste,coast
+bildelement,Bildelement,Küstenlandschaft,coastal landscape
+bildelement,Bildelement,Begrüßung,greeting
+bildelement,Bildelement,Schiffsmast,ship's mast
+bildelement,Bildelement,Marine,navy
+bildelement,Bildelement,Nationalflagge,national flag
+bildelement,Bildelement,Segel,sail
+bildelement,Bildelement,Segelboot,sailboat
+bildelement,Bildelement,Militär,military
+bildelement,Bildelement,Salut,salute
+assoziation,Assoziation,Hafen,harbour
+assoziation,Assoziation,Cherbourg-en-Cotentin,Cherbourg-en-Cotentin
+assoziation,Assoziation,Cherbourg,Cherbourg
+assoziation,Assoziation,Militär,military
+assoziation,Assoziation,Krieg,war
+assoziation,Assoziation,Frankreich,France
+assoziation,Assoziation,Großbritannien,Great Britain
+assoziation,Assoziation,Dokumentation,documentation
+assoziation,Assoziation,Kanone,cannon
+assoziation,Assoziation,Malerei,art of painting
+assoziation,Assoziation,Momentaufnahme,snapshot in time
+assoziation,Assoziation,Repräsentation,social image
+assoziation,Assoziation,Macht,power
+assoziation,Assoziation,Stärke,inner strength
+assoziation,Assoziation,Haus,house
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+atmosphäre,Atmosphäre,Nachdenklichkeit,thoughtfulness
+atmosphäre,Atmosphäre,Erhabenheit,grandeur
+atmosphäre,Atmosphäre,Gefahr,danger
+atmosphäre,Atmosphäre,Geheimnis,secret
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,nachdenklich,thoughtful
+emotion,Emotion,bedrückend,depressing
+
+Kategorie,Anzahl der Ergebnisse
+motiv,7
+bildelement,26
+assoziation,15
+atmosphäre,5
+emotion,3

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of two hands and a face. The drawing is done in a sketchy style, with loose lines and shading. The hands are positioned on the left side of the image, while the face is on the right side. The face is depicted with a neutral expression, with the eyes closed and the mouth slightly open. The hands are positioned in a way that suggests they are holding something, but the object is not visible in the drawing. The background of the drawing is a light beige color, which provides a neutral backdrop for the drawing. The drawing is signed by the artist, with the signature located in the lower right corner. The signature is written in a cursive script, and the letters are small and unobtrusive. The drawing is not dated, but it appears to be from the early 20th century.
+
+Output:
+Summary:
+"the drawing is done in a sketchy style, with loose lines and shading . the hands are positioned on the left side of the image."
+
+**Keywords for Atmosphere:**
+light, low, neutral, sketchy, unobtrusive
+
+**Keywords for Emotion:**
+early, loose, neutral, open, right, visible
+
+**Elements of the Picture:**
+artist, background, cursive script, detailed description, drawing, eyes, face, hands, image, left side, letters, loose lines, mouth, neutral backdrop, neutral expression, object, right side, signature, sketchy style, two hands, way
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+cursive, detailed, left, small
+
+----------------------------------------

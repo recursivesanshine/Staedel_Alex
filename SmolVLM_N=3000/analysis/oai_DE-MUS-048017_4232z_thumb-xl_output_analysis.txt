@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a group of people sitting around a table. The drawing is done in a sketchy style, with loose lines and shading. The people are depicted in a variety of poses, some sitting, some standing, and some leaning over the table. The table is set with a variety of objects, including a vase of flowers, a book, and a pitcher. The people are all engaged in conversation, and their expressions suggest that they are enjoying their time together. The background of the drawing is a simple, neutral color, which helps to focus attention on the people and the objects on the table.
+
+Output:
+Summary:
+"drawing of a group of people sitting around a table . drawing is done in a sketchy style, with loose lines and shading . tabl."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, book, detailed description, drawing, group, image, loose lines, people, pitcher, sketchy style, some sitting, some standing, table, their expressions, their time, variety, vase
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

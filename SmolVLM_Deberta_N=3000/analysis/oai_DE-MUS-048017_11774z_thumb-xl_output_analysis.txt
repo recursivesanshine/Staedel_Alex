@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a forest scene. The drawing is done in a realistic style, with fine detail and shading. The artist has used a variety of techniques to create the image, including hatching, cross-hatching, and stippling. The drawing is set in a forest, with tall trees and a dense underbrush. The trees are depicted in a variety of shapes and sizes, with some of them being tall and straight, while others are shorter and more rounded. The underbrush is depicted in a variety of shades of green, with some of the plants being taller and more prominent than others. The ground is depicted in a variety of shades of brown, with some of the patches of grass being lighter than others. The sky is depicted in a light grey, with some of the clouds being darker than others. The drawing is done in a realistic style, with fine detail and shading. The artist has used a variety of techniques to create the image, including hatching, cross-hatching, and stippling. The drawing is set in a forest, with tall trees and a dense underbrush. The trees are depicted in a variety of shapes and sizes, with some of them being tall and straight, while others are shorter and more rounded. The underbrush is depicted in a variety of shades of green, with some of the plants being taller and more prominent than others. The ground is depicted in a variety of shades of brown, with some of the patches of grass being lighter than others. The sky is depicted in a light grey, with some of the clouds being darker than others.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine detail and shading . the artist has used a variety of techniques to creat."
+
+**Keywords for Atmosphere:**
+dark, light, rounded, straight, white
+
+**Keywords for Emotion:**
+fine, short
+
+**Elements of the Picture:**
+artist, clouds, dense underbrush, detailed description, drawing, fine detail, forest, forest scene, ground, image, light grey, patches, plants, realistic style, sky, tall trees, trees, underbrush, variety
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, cross, dense, detailed, hatching, prominent, realistic, tall, white
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing on a white background. The drawing features a person sitting on the ground and working on a piece of fabric or cloth. The person is depicted in a simple, line-drawing style, with a few details such as a cap or head covering and a shirt or long-sleeved garment. The person is seated on the ground, with their legs crossed and their hands holding the fabric or cloth. The fabric or cloth is large and has a complex geometric pattern, with multiple stars and other shapes. The pattern is intricate and detailed, with many small lines and shapes forming a larger design. The background of the drawing is plain and unadorned, with no other objects or elements present. The drawing is done in a minimalist style, with the focus on the geometric pattern and the person's work. The drawing is simple and straightforward, with no additional elements or decorations.
+
+Output:
+Summary:
+"drawing features a person sitting on the ground and working on a piece of fabric or cloth . the background of the drawing is."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, cap, detailed description, drawing, fabric, few details, focus, geometric pattern, ground, head covering, image, larger design, longsleeved garment, many small lines, minimalist style, multiple stars, no additional elements, no other objects, other shapes, pattern, person, persons work, piece, shirt, their hands, their legs, white background
+
+**Keywords for Motive:**
+complex, intricate, present
+
+**Keywords for Association:**
+None
+
+----------------------------------------

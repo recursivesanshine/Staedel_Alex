@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a painting of a mountain landscape. The painting is done in a realistic style, with fine detail and shading. The mountains are depicted in a variety of colors, with the peaks being a light gray and the lower slopes being a darker gray. The mountains are also covered in vegetation, with some areas being green and others being brown. The sky is depicted as a light blue, with some clouds being visible. The painting is signed by the artist, "M.N.N."
+
+Output:
+Summary:
+"the painting is done in a realistic style, with fine detail and shading . the sky is depicted as a light blue, with some clou."
+
+**Keywords for Atmosphere:**
+brown, dark, green, light, low
+
+**Keywords for Emotion:**
+fine, visible
+
+**Elements of the Picture:**
+artist, darker gray, detailed description, fine detail, image, light blue, light gray, lower slopes, mountain landscape, mountains, painting, peaks, realistic style, sky, some areas, some clouds, variety
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+brown, detailed, realistic
+
+----------------------------------------

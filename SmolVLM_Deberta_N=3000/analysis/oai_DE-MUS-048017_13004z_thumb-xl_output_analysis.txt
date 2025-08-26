@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a pencil drawing of a cityscape. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The main focus of the image is a small, one-story building situated in the center of the drawing. The building has a simple, rectangular shape with a peaked roof. The walls are made of a light-colored material, possibly wood or plaster, and the roof is made of a darker material, possibly tile or slate. The building is surrounded by other buildings, which are of varying heights and shapes. The buildings are drawn in a simple, linear style, with no shading or details. The sky is depicted as a light gray, with a few clouds. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The overall composition of the drawing is simple and uncluttered, with the focus on the central building.
+
+Output:
+Summary:
+"image depicts a pencil drawing of a cityscape . the drawing is done in a realistic style, with fine lines and shading . main."
+
+**Keywords for Atmosphere:**
+dark, light, uncluttered
+
+**Keywords for Emotion:**
+fine, main, overall, peaked
+
+**Elements of the Picture:**
+building, buildings, center, central building, cityscape, darker material, detailed description, drawing, few clouds, fine lines, focus, image, light gray, lightcolored material, main focus, no shading, other buildings, overall composition, peaked roof, pencil drawing, possibly wood, realistic style, roof, sky, varying heights, walls
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+central, detailed, linear, realistic, rectangular, simple, small
+
+----------------------------------------

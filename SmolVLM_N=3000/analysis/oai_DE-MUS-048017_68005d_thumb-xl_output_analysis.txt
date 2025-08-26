@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a reproduction of a painting. The painting depicts two women in a room, with one woman standing and the other sitting. The standing woman is on the left side of the image, while the sitting woman is on the right side. The standing woman is nude, while the sitting woman is wearing a pink garment. The room is depicted with a blue floor and a white background. The floor has a few blue clouds painted on it. The standing woman is looking at the sitting woman, while the sitting woman is looking at the viewer. The painting is done in a minimalist style, with simple lines and colors. The image is framed with a white border.
+
+Output:
+Summary:
+"the image is a reproduction of a painting . it depicts two women in a room, with one woman standing and the other sitting . t."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+blue floor, detailed description, floor, image, left side, minimalist style, one woman, other sitting, painting, pink garment, reproduction, right side, room, simple lines, sitting woman, standing woman, two women, viewer, white background, white border
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

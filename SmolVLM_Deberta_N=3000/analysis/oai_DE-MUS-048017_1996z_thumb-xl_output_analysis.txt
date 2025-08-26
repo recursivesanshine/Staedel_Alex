@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a man sitting on the ground next to a horse. The man is wearing a hat and is looking down at the horse. The horse is standing next to the man and is wearing a saddle. In the background, there is a house and some trees. The drawing is done in a realistic style and the artist has used shading to create depth and texture.
+
+Output:
+Summary:
+"the image is a black and white drawing of a man sitting on the ground next to a horse . the horse is standing next to the man."
+
+**Keywords for Atmosphere:**
+white
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, detailed description, drawing, ground, hat, horse, house, image, man, realistic style, saddle, some trees
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, realistic, white
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a landscape, featuring a large tree with long, drooping branches. The tree is positioned on the left side of the image, and its branches are depicted as if they are blowing in the wind, giving it a dynamic appearance. The tree is surrounded by a few other trees and shrubs, and there is a structure on the right side of the image, which appears to be a castle or a large building. The castle is situated on a hill, and it has a tower that is visible in the background. The sky is depicted as a gradient, transitioning from light to dark, with some clouds visible. The ground is depicted as a mix of grass and dirt, with some rocks and debris scattered around. There are two human figures standing near the tree, one of whom is holding a stick or some object, and the other is standing next to them. The drawing is done in a realistic style, with fine, detailed lines and shading to create depth and texture. The overall composition of the image is balanced and harmonious, with the tree and the castle being the main focal points.
+
+Output:
+Summary:
+"the image is a drawing of a landscape, featuring a large tree with long, drooping branches . there is also a structure on the."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, castle, detailed description, drawing, dynamic appearance, fine detailed lines, gradient, ground, hill, image, its branches, landscape, large building, large tree, left side, mix, overall composition, realistic style, right side, sky, some clouds, some object, some rocks, stick, structure, tower, tree, two human figures, wind
+
+**Keywords for Motive:**
+dynamic, main
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,63 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Landschaft,landscape
+motiv,Motiv,Berg,mountain
+motiv,Motiv,Gebäude,building
+motiv,Motiv,Tal,valley
+motiv,Motiv,Kallmünz,Kallmünz
+motiv,Motiv,Deutschland,Germany
+bildelement,Bildelement,Kallmünz,Kallmünz
+bildelement,Bildelement,Deutschland,Germany
+bildelement,Bildelement,Bayern,Bavaria
+bildelement,Bildelement,Wiese,meadow
+bildelement,Bildelement,Natur,nature
+bildelement,Bildelement,Pflanze,plant
+bildelement,Bildelement,Gebüsch,shrubs
+bildelement,Bildelement,Hügel,hill
+bildelement,Bildelement,Berg,mountain
+bildelement,Bildelement,Tal,valley
+bildelement,Bildelement,Anhöhe,rise
+bildelement,Bildelement,Stein,stone
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Haus,house
+bildelement,Bildelement,Dach,roof
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Horizont,horizon
+bildelement,Bildelement,Pinselstrich,brushstroke
+bildelement,Bildelement,Fläche,area
+bildelement,Bildelement,Farbe,colour
+bildelement,Bildelement,Grün,green
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Tageslicht,daylight
+assoziation,Assoziation,Abstraktion,abstraction
+assoziation,Assoziation,Frühwerk,early work
+assoziation,Assoziation,Freilichtmalerei,plein-air painting
+assoziation,Assoziation,Fluss,river
+assoziation,Assoziation,Wasser,water
+assoziation,Assoziation,Ufer,shore
+assoziation,Assoziation,Ebene (Geografie),plain
+assoziation,Assoziation,Spachtel,Palette knife
+assoziation,Assoziation,Streifen,stripe
+assoziation,Assoziation,Struktur,structure
+assoziation,Assoziation,Spontanität,spontaneity
+assoziation,Assoziation,Idylle,idyll
+assoziation,Assoziation,Intensität,intensity
+assoziation,Assoziation,Gebäude,building
+assoziation,Assoziation,Burg Kallmünz,Castle Kallmünz
+assoziation,Assoziation,Naab,Naab
+assoziation,Assoziation,Vils,Vils
+atmosphäre,Atmosphäre,Fülle,abundance
+atmosphäre,Atmosphäre,Frische,freshness
+atmosphäre,Atmosphäre,Leichtigkeit,ease
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Nüchternheit,sobriety
+emotion,Emotion,ausgeglichen,even-tempered
+emotion,Emotion,beruhigend,"soothing, calming"
+emotion,Emotion,neugierig,curious
+emotion,Emotion,optimistisch,optimistic
+
+Kategorie,Anzahl der Ergebnisse
+motiv,6
+bildelement,23
+assoziation,17
+atmosphäre,5
+emotion,4

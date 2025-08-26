@@ -1,0 +1,195 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Altarbild,altarpiece
+motiv,Motivgattung,Heiligendarstellung,depiction of a saint
+motiv,Motivgattung,Literarische Darstellung,literary representation
+motiv,Motivgattung,Historie,historical narration
+motiv,Motiv,Kreuzlegende,legend of the Cross
+motiv,Motiv,Mann,man
+motiv,Motiv,Frau,woman
+motiv,Motiv,Kind,child
+motiv,Motiv,Engel,angel
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Helena (Römische Kaiserin),Helen (Roman empress)
+motiv,Motiv,Heraclius I. (Byzantinischer Kaiser),Heraclius I (Byzantine emperor)
+motiv,Motiv,Maria,Mary
+motiv,Motiv,Gottvater,God the Father
+motiv,Motiv,Sophronius Eusebius Hieronymus,Sophronius Eusebius Hieronymus
+motiv,Motiv,Mose,Moses
+motiv,Motiv,Abraham,Abraham
+motiv,Motiv,David (König von Israel),David (King of Israel)
+motiv,Motiv,Daniel (Prophet),Daniel
+motiv,Motiv,Jona (Prophet),Jonah
+motiv,Motiv,Stephanus (Heiliger),Saint Stephen
+motiv,Motiv,Laurentius (Heiliger),Saint Laurence
+motiv,Motiv,Ambrosius Mediolanensis,Ambrose
+motiv,Motiv,Aurelius Augustinus,Aurelius Augustinus
+motiv,Motiv,Gregor I.,Gregory I
+motiv,Motiv,Sebastian (Heiliger),Saint Sebastian
+motiv,Motiv,Maria Magdalena,Mary Magdalene
+motiv,Motiv,Katharina von Alexandria (Heilige),Saint Catherine of Alexandria
+motiv,Motiv,Franz von Assisi (Heiliger),Saint Francis of Assisi
+motiv,Motiv,Dominikus (Heiliger),Saint Dominic
+motiv,Motiv,Benedictus de Nursia,Benedict of Nursia
+motiv,Motiv,Adam,Adam
+motiv,Motiv,Eva,Eve
+motiv,Motiv,Joseph von Nazareth,Joseph of Nazareth
+motiv,Motiv,Isaak,Isaac
+motiv,Motiv,Markus (Evangelist),Saint Mark (evangelist)
+motiv,Motiv,Lukas (Evangelist),Saint Luke (evangelist)
+motiv,Motiv,Macarius I. Hierosolymitanus,Saint Macarius of Jerusalem
+motiv,Motiv,Judas Cyriakus,Judas Cyriacus
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Junge,boy
+bildelement,Bildelement,Bischof,bishop
+bildelement,Bildelement,Kaiserin,empress
+bildelement,Bildelement,Kaiser,emperor
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Heilige,saint
+bildelement,Bildelement,Architektur,architecture
+bildelement,Bildelement,Holzkreuz,wooden cross
+bildelement,Bildelement,Frauengruppe,group of women
+bildelement,Bildelement,Männergruppe,men's group
+bildelement,Bildelement,Apostel,apostle
+bildelement,Bildelement,Evangelist,evangelist
+bildelement,Bildelement,Prophet,prophet
+bildelement,Bildelement,Heiliger,saint
+bildelement,Bildelement,Märtyrer,martyr (male)
+bildelement,Bildelement,Märtyrerin,martyr (female)
+bildelement,Bildelement,Kirchenvater,Church Father
+bildelement,Bildelement,Neues Testament,New Testament
+bildelement,Bildelement,Altes Testament,Old Testament
+bildelement,Bildelement,Lichtstrahl,ray of light
+bildelement,Bildelement,Lichterscheinung,light phenomenon
+bildelement,Bildelement,Heiligenattribut,saint's attribute
+bildelement,Bildelement,Palmzweig,palm frond
+bildelement,Bildelement,Sudarium,sudarium
+bildelement,Bildelement,Arma Christi,instruments of the Passion
+bildelement,Bildelement,Barfüßigkeit,barefootedness
+bildelement,Bildelement,Hund,dog
+bildelement,Bildelement,Tuch,cloth
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Pferd,horse
+bildelement,Bildelement,Geste,gesture
+bildelement,Bildelement,Kreuztragung,carrying the cross
+bildelement,Bildelement,Hacke,pick
+bildelement,Bildelement,Schaufel,shovel
+bildelement,Bildelement,Leiter,"ladder, leader"
+bildelement,Bildelement,Mitra,mitre
+bildelement,Bildelement,Erde,soil
+bildelement,Bildelement,Loch,hole
+bildelement,Bildelement,Mauerwerk,masonry
+bildelement,Bildelement,Dunkelheit,darkness
+bildelement,Bildelement,Ausgrabung,excavation
+bildelement,Bildelement,Edelstein,gem
+bildelement,Bildelement,Goldschmuck,gold jewellery
+bildelement,Bildelement,Reitsattel,riding saddle
+bildelement,Bildelement,Teppich,carpet
+bildelement,Bildelement,Diadem,diadem
+bildelement,Bildelement,Boot,boat
+bildelement,Bildelement,Truhe,chest
+bildelement,Bildelement,Stadt,city
+bildelement,Bildelement,Tempel,temple
+bildelement,Bildelement,Ruine,ruin
+bildelement,Bildelement,Haus,house
+bildelement,Bildelement,Klippe,cliff
+bildelement,Bildelement,Kreuzlegende,legend of the Cross
+bildelement,Bildelement,Sarkophag,sarcophagus
+bildelement,Bildelement,Grabplatte,grave slab
+bildelement,Bildelement,Kerze,candle
+bildelement,Bildelement,Nacktheit,nudity
+bildelement,Bildelement,Kreuzverehrung,veneration of the cross
+bildelement,Bildelement,Marienkrönung,Coronation of the Virgin
+bildelement,Bildelement,Kreuzauffindung,discovery of the True Cross
+bildelement,Bildelement,Einschiffung,boarding
+bildelement,Bildelement,Erweckung,revival
+bildelement,Bildelement,Befragung,survey
+bildelement,Bildelement,Kreuzprobe,testing of the Cross
+bildelement,Bildelement,Einzug,entry
+assoziation,Assoziation,Konzert,concert
+assoziation,Assoziation,Musik,music
+assoziation,Assoziation,Rom,Rome
+assoziation,Assoziation,Kreuzerhöhung,elevation of the cross
+assoziation,Assoziation,Christentum,Christianity
+assoziation,Assoziation,Katholizismus,Catholicism
+assoziation,Assoziation,Ecclesia triumphans,ecclesia triumphans
+assoziation,Assoziation,Erlösung,salvation
+assoziation,Assoziation,Allegorie,allegory
+assoziation,Assoziation,Glaube,belief
+assoziation,Assoziation,Passion,the Passion
+assoziation,Assoziation,Hausaltar,domestic altar
+assoziation,Assoziation,Theologie,theology
+assoziation,Assoziation,Fest,"feast, celebration"
+assoziation,Assoziation,Christliche Kirche,Christian church
+assoziation,Assoziation,Geneologische Tafel,genealogical chart
+assoziation,Assoziation,Reformation,Reformation
+assoziation,Assoziation,Dialog,dialogue
+assoziation,Assoziation,Jerusalem,Jerusalem
+assoziation,Assoziation,Byzanz,Byzantium
+assoziation,Assoziation,Stadt,city
+assoziation,Assoziation,Zuschauer,spectator (male)
+assoziation,Assoziation,Umzug,parade
+assoziation,Assoziation,Stadttor,city gate
+assoziation,Assoziation,Demütigung,humiliation
+assoziation,Assoziation,Canossagang,act of self-abasement
+assoziation,Assoziation,Ecclesia militans,ecclesia militans
+assoziation,Assoziation,Macht,power
+assoziation,Assoziation,Investiturstreit,Investiture Controversy
+assoziation,Assoziation,Königin,queen
+assoziation,Assoziation,Bischof,bishop
+assoziation,Assoziation,Edelmann,nobleman
+assoziation,Assoziation,Arbeiter,worker (male)
+assoziation,Assoziation,Golgatha,Golgotha
+assoziation,Assoziation,Ruine,ruin
+assoziation,Assoziation,Höhle,cave
+assoziation,Assoziation,Steinbruch,stone quarry
+assoziation,Assoziation,Grube,pit
+assoziation,Assoziation,Nacht,night
+assoziation,Assoziation,Santissima Trinità dei Monti (Rom),Santissima Trinità dei Monti (Rome)
+assoziation,Assoziation,Kaiser,emperor
+assoziation,Assoziation,Sultan,sultan
+assoziation,Assoziation,Vision,vision
+assoziation,Assoziation,Last,burden
+assoziation,Assoziation,Insignien,insignia
+assoziation,Assoziation,Reiterstandbild,equestrian sculpture
+assoziation,Assoziation,Diener,"servant, server"
+assoziation,Assoziation,Brokat,brocade
+assoziation,Assoziation,Samt,velvet
+assoziation,Assoziation,Abreise,departure
+assoziation,Assoziation,Hafen,harbour
+assoziation,Assoziation,Aventin (Rom),Aventine Hill (Rome)
+assoziation,Assoziation,Flusslandschaft,riverscape
+assoziation,Assoziation,Tiber,Tiber
+assoziation,Assoziation,Fluss,river
+assoziation,Assoziation,Wunder,miracle
+assoziation,Assoziation,Erweckung,revival
+assoziation,Assoziation,Ministrant,altar boy
+assoziation,Assoziation,Zweifel,doubt
+assoziation,Assoziation,Gebet,prayer
+assoziation,Assoziation,Graböffnung,tomb opening
+assoziation,Assoziation,Krypta,crypt
+assoziation,Assoziation,Mitgefühl,compassion
+assoziation,Assoziation,Gnade,mercy
+assoziation,Assoziation,Jude,Jew
+assoziation,Assoziation,Offizier,officer
+assoziation,Assoziation,Suche,search
+atmosphäre,Atmosphäre,Kontemplation,contemplation
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+atmosphäre,Atmosphäre,Erhabenheit,grandeur
+atmosphäre,Atmosphäre,Pracht,magnificence
+atmosphäre,Atmosphäre,Fülle,abundance
+atmosphäre,Atmosphäre,Schwere,heaviness
+atmosphäre,Atmosphäre,Harmonie,harmony
+atmosphäre,Atmosphäre,Ehrfurcht,reverence
+atmosphäre,Atmosphäre,Frische,freshness
+emotion,Emotion,andächtig,devout
+emotion,Emotion,begeisternd,exciting
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,nachdenklich,thoughtful
+
+Kategorie,Anzahl der Ergebnisse
+motiv,39
+bildelement,68
+assoziation,67
+atmosphäre,9
+emotion,4

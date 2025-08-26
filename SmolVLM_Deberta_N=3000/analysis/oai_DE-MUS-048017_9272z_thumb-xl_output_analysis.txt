@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a building with a person standing next to it. The drawing is done in a simple, sketchy style, with a few details. The building is tall and narrow, with a steeply pitched roof and a few windows. The person standing next to the building is wearing a long coat and a hat, and they are carrying a bag. The drawing is done in black and white, and the background is a light gray. The drawing is signed by the artist, "Susanna Knoffler-Hotzbib." The drawing is dated 10th of July 1973.
+
+Output:
+Summary:
+"drawing of a building with a person standing next to it . drawing is done in a simple, sketchy style . the drawing is dated 1."
+
+**Keywords for Atmosphere:**
+gray, light, sketchy, white
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, bag, building, detailed description, drawing, few details, few windows, hat, image, long coat, person, susanna knofflerhotzbib
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, narrow, simple, tall, white
+
+----------------------------------------

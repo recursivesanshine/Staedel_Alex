@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a landscape. The drawing is done in a minimalist style, with simple lines and shapes. The image depicts a wide, open field with a few trees scattered around. The trees are depicted with simple, rounded shapes, and the leaves are represented by a few lines. The ground is depicted with a few lines, suggesting a grassy texture. In the background, there is a distant horizon line, indicating a flat plain or a plain with a hill. The sky is depicted with a few lines, suggesting a clear, bright day. The drawing is done in a light, neutral color palette, with the lines being the main focus. The drawing is not overly detailed, but it effectively captures the essence of a wide, open field with a few trees and a distant horizon.
+
+Output:
+Summary:
+"the drawing is done in a minimalist style, with simple lines and shapes . it depicts a wide, open field with a few trees scat."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, detailed description, distant horizon, drawing, essence, few lines, few trees, flat plain, grassy texture, ground, hill, image, landscape, leaves, lines, main focus, minimalist style, plain, simple lines, simple rounded shapes, sky, trees
+
+**Keywords for Motive:**
+main
+
+**Keywords for Association:**
+None
+
+----------------------------------------

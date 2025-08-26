@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a man's face. The man has a mustache and a beard. He is wearing a hat. The drawing is done in a realistic style, and the artist has used shading to create depth and texture. The drawing is signed "MB" in the lower left corner.
+
+Output:
+Summary:
+"pencil drawing of a man's face . the man has a mustache and a beard . artist has used shading to create depth and texture ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, beard, detailed description, drawing, hat, image, man, mans face, mustache, pencil drawing, realistic style
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

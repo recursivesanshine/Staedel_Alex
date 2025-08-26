@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a landscape. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The main focus of the drawing is a large, leafy tree in the foreground, with a smaller tree to the right and a building in the background. The trees are depicted with a variety of leaves, some of which are clustered together and some of which are more spread out. The building is depicted as a large, rectangular structure with a few windows and a chimney. The sky is depicted as a light blue color, with a few clouds. The ground is depicted as a light brown color, with some grass and other vegetation. The drawing is signed by the artist, "G.T. Tevere."
+
+Output:
+Summary:
+"drawing is done in a realistic style, with fine lines and shading to create depth and texture . main focus of the drawing is."
+
+**Keywords for Atmosphere:**
+blue, brown, leafy, light
+
+**Keywords for Emotion:**
+fine, large, main
+
+**Elements of the Picture:**
+artist, background, building, chimney, detailed description, drawing, few clouds, few windows, fine lines, foreground, ground, image, landscape, main focus, other vegetation, pencil drawing, realistic style, right, sky, smaller tree, some grass, trees, variety
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+brown, detailed, realistic, rectangular, small
+
+----------------------------------------

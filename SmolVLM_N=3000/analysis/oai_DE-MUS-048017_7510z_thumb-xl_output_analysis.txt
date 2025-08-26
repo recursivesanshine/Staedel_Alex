@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a castle. The castle is drawn in a realistic style, with fine lines and shading to create depth and texture. The castle is situated on a hill, with a large tower and several smaller buildings. The castle is surrounded by trees and hills, with a river running through the valley. The drawing is done in a light, sketchy style, with a few details left to the imagination of the viewer. The castle is drawn in a traditional European style, with a mix of Gothic and Renaissance elements. The drawing is not overly detailed, but it captures the essence of the castle and its surroundings.
+
+Output:
+Summary:
+"the image is a pencil drawing of a castle . the castle is drawn in a realistic style, with fine lines and shading . it is sit."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+castle, detailed description, drawing, essence, few details, fine lines, hill, image, imagination, its surroundings, large tower, mix, pencil drawing, realistic style, river, several smaller buildings, valley, viewer
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

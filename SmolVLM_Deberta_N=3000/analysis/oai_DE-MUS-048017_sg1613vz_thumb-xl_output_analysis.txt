@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman's face. The drawing is done in a realistic style, with attention to detail and shading. The woman's face is turned slightly to the right, and her eyes are looking down. Her hair is styled in a loose, wavy style, and she is wearing a simple dress. The background is a light gray, and there is no other information in the image.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with attention to detail and shading . the woman's face is turned slightly to the r."
+
+**Keywords for Atmosphere:**
+gray, light, wavy
+
+**Keywords for Emotion:**
+loose
+
+**Elements of the Picture:**
+background, detailed description, drawing, her eyes, her hair, image, no other information, pencil drawing, realistic style, right, simple dress, womans face
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, simple
+
+----------------------------------------

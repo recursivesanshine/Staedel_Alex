@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a mountain. The mountain is depicted in a realistic style, with detailed textures and shading. The mountain is large and imposing, with a steep, rocky face and a flat top. The mountain is surrounded by trees and shrubs, and there is a small body of water in front of it. There are three people standing on the shore of the water, all of whom are looking at the mountain. The people are all wearing traditional clothing, and they are all carrying fishing poles. The image is drawn in a realistic style, with fine detail and shading. The image is not overly detailed, but it is still clear and easy to understand.
+
+Output:
+Summary:
+"mountain depicted in realistic style, with detailed textures and shading . mountain is large and imposing, with a steep, rock."
+
+**Keywords for Atmosphere:**
+clear, flat
+
+**Keywords for Emotion:**
+fine, large, rocky, steep
+
+**Elements of the Picture:**
+detailed description, detailed textures, fine detail, fishing poles, flat top, image, mountain, pencil drawing, people, realistic style, shore, small body, three people, traditional clothing, water
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, easy, realistic, small, traditional
+
+----------------------------------------

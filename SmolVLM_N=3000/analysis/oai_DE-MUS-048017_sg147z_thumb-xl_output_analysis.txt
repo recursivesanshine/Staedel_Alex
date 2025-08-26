@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a narrow street with buildings on both sides. The buildings are tall and narrow, and the street is narrow and winding. The buildings are made of stone and have a lot of detail. The street is made of cobblestones and is narrow and winding. There are no people in the image.
+
+Output:
+Summary:
+"the image is a pencil drawing of a narrow street with buildings on both sides . the buildings are tall and narrow, and the st."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+both sides, buildings, detailed description, image, lot, narrow street, no people, pencil drawing, street
+
+**Keywords for Motive:**
+winding
+
+**Keywords for Association:**
+None
+
+----------------------------------------

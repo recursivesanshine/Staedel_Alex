@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of two people wrestling. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The two figures are depicted in a dynamic pose, with one figure on top of the other, and the other figure is trying to break free. The figures are both muscular and athletic, and their bodies are depicted in a realistic manner, with detailed anatomy and musculature. The background is a simple, neutral color, which helps to focus attention on the figures. The drawing is signed in the lower right corner, and the signature is written in a cursive script.
+
+Output:
+Summary:
+"the image is a black and white drawing of two people wrestling . the drawing is done in a realistic style, with fine lines an."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, cursive script, detailed anatomy, detailed description, drawing, dynamic pose, figures, fine lines, image, one figure, other figure, realistic manner, realistic style, signature, their bodies, two figures
+
+**Keywords for Motive:**
+athletic, dynamic, muscular
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a house with a tree next to it. The drawing is done in a simple, sketchy style, with a few details and shading. The house is a simple structure, with a peaked roof and a wooden frame. The tree is a large, leafy tree, with a thick trunk and branches that reach out to the sides. The drawing is done in a light, sketchy style, with a few details and shading. The background is a simple, light-colored background, with no other details. The drawing is signed by the artist, "P. Rosenbaum 2007."
+
+Output:
+Summary:
+"the drawing is done in a simple, sketchy style, with a few details and shading . the tree is a large, leafy tree with thick t."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+peaked
+
+**Elements of the Picture:**
+artist, background, detailed description, drawing, few details, house, image, no other details, peaked roof, pencil drawing, sides, simple structure, thick trunk, tree, wooden frame
+
+**Keywords for Motive:**
+leafy
+
+**Keywords for Association:**
+None
+
+----------------------------------------

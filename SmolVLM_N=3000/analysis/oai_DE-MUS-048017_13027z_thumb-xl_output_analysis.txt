@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a man's face. The man is looking to the right of the frame. He has a long, wavy hair and a beard. He is wearing a dark shirt with a white collar. The background is a light gray color.
+
+Output:
+Summary:
+"pencil drawing of a man's face . man has long, wavy hair and a beard . background is a light gray color ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, beard, dark shirt, detailed description, frame, image, man, mans face, pencil drawing, right, white collar
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

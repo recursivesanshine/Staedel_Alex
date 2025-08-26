@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a sketch of a room with three people in it. The room has a window and a door. The people are sitting at a table. The person on the left is sitting on a chair. The person in the middle is standing. The person on the right is sitting on a chair. The person in the middle is holding a cup. The person on the left is holding a book. The person on the right is holding a book.
+
+Output:
+Summary:
+"sketch of a room with three people in it. the room has a window and a door . the people are sitting at a table. the person in."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+book, chair, cup, detailed description, door, image, left, middle, people, person, right, room, sketch, table, three people, window
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

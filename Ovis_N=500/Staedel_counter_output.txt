@@ -1,0 +1,15 @@
+Processed 500 CSV files.
+
+Number of files (images) containing keywords for each category:
+Emotion: 28
+Picture Elements: 81
+Atmosphere: 28
+Association: 32
+Motiv: 464
+
+Total number of keywords found in each category:
+Emotion: 105
+Picture Elements: 1571
+Atmosphere: 132
+Association: 357
+Motiv: 887

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a decorative frieze featuring a bearded man holding a round object. The frieze is divided into three horizontal sections. The top section shows a man with a beard and a round object in his hand. The middle section shows a man with a beard and a round object in his hand. The bottom section shows a man with a beard and a round object in his hand.
+
+Output:
+Summary:
+"pencil drawing of a decorative frieze featuring a bearded man holding a round object . frieze is divided into three horizonta."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+beard, bearded man, bottom section, detailed description, his hand, image, man, middle section, pencil drawing, round object, three horizontal sections, top section
+
+**Keywords for Motive:**
+frieze
+
+**Keywords for Association:**
+None
+
+----------------------------------------

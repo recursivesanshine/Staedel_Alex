@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a sketch of a landscape. The foreground shows a large expanse of land with a few rocks scattered around. The background shows a vast expanse of water, with a few small islands or rocks in the distance. The water is calm and still, with no visible waves or ripples. The sky is clear, with no clouds or other obstructions. The overall scene is peaceful and serene.
+
+Output:
+Summary:
+"sketch of a landscape shows a large expanse of land with a few rocks scattered around . the water is calm and still, with no."
+
+**Keywords for Atmosphere:**
+calm, clear, peaceful, serene
+
+**Keywords for Emotion:**
+large, overall, peaceful, serene, visible
+
+**Elements of the Picture:**
+background, detailed description, distance, few rocks, foreground, image, landscape, large expanse, no clouds, no visible waves, other obstructions, overall scene, sketch, sky, vast expanse, water
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, small, vast
+
+----------------------------------------

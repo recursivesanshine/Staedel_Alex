@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a painting of two animals, a cat and a dog, on a gray background. The animals are depicted in a simple, almost abstract style, with no clear details of their fur or features. The cat is positioned on the right side of the painting, while the dog is on the left side. The cat is standing on its hind legs, while the dog is lying down. The animals are both facing the viewer, and their tails are extended behind them. The background is a solid gray color, with no other details or objects present. The painting is done in a minimalist style, with a focus on the simple forms of the animals.
+
+Output:
+Summary:
+"the image is a painting of two animals, a cat and a dog, on a gray background . the animals are depicted in a simple, almost."
+
+**Keywords for Atmosphere:**
+abstract, clear, gray, present
+
+**Keywords for Emotion:**
+right
+
+**Elements of the Picture:**
+animals, background, cat, detailed description, dog, focus, gray background, image, its hind legs, left side, minimalist style, no clear details, no other details, painting, right side, simple, simple forms, their fur, their tails, two animals, viewer
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, left, minimalist, simple, solid
+
+----------------------------------------

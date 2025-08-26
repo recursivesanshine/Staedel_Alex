@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a cow. The cow is standing on the ground and looking to the right. The cow has a large head and a long body. The cow's head is facing the right of the image. The cow's ears are pointing upwards. The cow's tail is pointing to the left of the image. The cow's legs are pointing to the left of the image. The ground is covered with grass. The grass is pointing to the right of the image.
+
+Output:
+Summary:
+"pencil drawing of a cow . the cow is standing on the ground and looking to the right . cow has a large head and a long body ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+cow, cows ears, cows head, cows legs, cows tail, detailed description, grass, ground, image, large head, left, long body, pencil drawing, right
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

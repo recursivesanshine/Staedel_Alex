@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman holding a baby. The woman is wearing a cap and a long dress. The baby is wrapped in a blanket. The background is plain and there are no other objects in the image.
+
+Output:
+Summary:
+"pencil drawing of a woman holding a baby . the woman is wearing a cap and a long dress. the baby is wrapped in a blanket ."
+
+**Keywords for Atmosphere:**
+plain
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+baby, background, blanket, cap, detailed description, image, long dress, no other objects, pencil drawing, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

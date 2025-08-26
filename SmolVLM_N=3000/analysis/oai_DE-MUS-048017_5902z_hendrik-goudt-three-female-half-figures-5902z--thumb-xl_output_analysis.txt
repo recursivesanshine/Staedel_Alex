@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of three women. The woman on the left is wearing a dress and has her hair tied up. The woman in the middle is wearing a dress and has her hair down. The woman on the right is wearing a dress and has her hair tied up.
+
+Output:
+Summary:
+"the image is a black and white drawing of three women . the woman on the left is wearing a dress and has her hair tied up ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+detailed description, dress, her hair, image, left, middle, right, three women, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

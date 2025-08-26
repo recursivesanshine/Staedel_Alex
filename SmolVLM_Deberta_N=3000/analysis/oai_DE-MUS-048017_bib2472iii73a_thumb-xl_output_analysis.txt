@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of three people in a church. The drawing is done in a simple, sketchy style, with a few lines indicating the figures and objects. The people are depicted in a traditional manner, with the central figure being a woman, flanked by two men. The woman is seated, with her hands holding a book, while the men are standing, with one holding a staff and the other holding a book. The background of the drawing is a simple, unadorned wall, with a few columns indicating the architectural style of the church. The drawing is bordered by a thin line, and the numbers "564" are written in the upper right corner. The drawing is a simple, yet effective representation of a scene from a church, capturing the essence of the religious and spiritual themes often associated with such settings.
+
+Output:
+Summary:
+"the drawing is done in a simple, sketchy style, with a few lines indicating the figures and objects . the woman is seated, wi."
+
+**Keywords for Atmosphere:**
+sketchy, unadorned
+
+**Keywords for Emotion:**
+right
+
+**Elements of the Picture:**
+architectural style, background, book, central figure, church, detailed description, drawing, essence, few columns, few lines, figures, her hands, image, men, numbers, people, scene, staff, such settings, thin line, three people, traditional manner, two men, woman
+
+**Keywords for Motive:**
+religious
+
+**Keywords for Association:**
+architectural, central, detailed, effective, simple, thin, traditional
+
+----------------------------------------

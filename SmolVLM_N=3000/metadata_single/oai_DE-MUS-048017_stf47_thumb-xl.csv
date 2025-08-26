@@ -1,0 +1,143 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Architektur,architecture
+motiv,Motiv,"Kathedrale Chartres (Chartres), Königsportal","Chartres cathredral (Chartres), Portail royal"
+motiv,Motiv,Kathedrale Chartres (Chartres),Chartres cathredral (Chartres)
+motiv,Motiv,Chartres,Chartres
+motiv,Motiv,Majestas Domini,Majestas Domini
+motiv,Motiv,Jesus Christus,Jesus Christ
+motiv,Motiv,Vierundzwanzig Älteste,Forty-four Elders
+motiv,Motiv,Zwölf Apostel,Twelve Apostles
+motiv,Motiv,David (König von Israel),David (King of Israel)
+motiv,Motiv,Salomo (König von Israel),Solomon (King of Israel)
+motiv,Motiv,Königin von Saba,Queen of Sheba
+motiv,Motiv,Gebäude,building
+motiv,Motiv,Säule,column
+motiv,Motiv,Mann,man
+motiv,Motiv,Frau,woman
+motiv,Motiv,Engel,angel
+motiv,Motiv,Portal,portal
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Kathedrale Chartres (Chartres),Chartres cathredral (Chartres)
+bildelement,Bildelement,"Kathedrale Chartres (Chartres), Königsportal","Chartres cathredral (Chartres), Portail royal"
+bildelement,Bildelement,Chartres,Chartres
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Neues Testament,New Testament
+bildelement,Bildelement,Altes Testament,Old Testament
+bildelement,Bildelement,Pfeiler,pillar
+bildelement,Bildelement,Mauer,mural
+bildelement,Bildelement,Mauerwerk,masonry
+bildelement,Bildelement,Fassade,facade
+bildelement,Bildelement,Baustein,building stone
+bildelement,Bildelement,Stein,stone
+bildelement,Bildelement,Architekturdetail,architectural detail
+bildelement,Bildelement,Fries,frieze
+bildelement,Bildelement,Basis,base
+bildelement,Bildelement,Sockel,base
+bildelement,Bildelement,Bogen (Architektur),arch
+bildelement,Bildelement,Spitzbogen,pointed arch
+bildelement,Bildelement,Ornament,ornament
+bildelement,Bildelement,Pflanzenornament,floral ornament
+bildelement,Bildelement,Blattwerk,foliage
+bildelement,Bildelement,Mischwesen,hybrid
+bildelement,Bildelement,Engel,angel
+bildelement,Bildelement,Flügel (Engel),wing (angel)
+bildelement,Bildelement,Tier,animal
+bildelement,Bildelement,Adler,eagle
+bildelement,Bildelement,Vogel,bird
+bildelement,Bildelement,Blendarkade,blind arcade
+bildelement,Bildelement,Säule,column
+bildelement,Bildelement,Kapitell,capital (architecture)
+bildelement,Bildelement,Prophet,prophet
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Bart,beard
+bildelement,Bildelement,Vollbart,full beard
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Schriftrolle,scroll
+bildelement,Bildelement,Tuch,cloth
+bildelement,Bildelement,Faltenwurf,drape
+bildelement,Bildelement,Archivolte,archivolt
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,König,king
+bildelement,Bildelement,Königin,queen
+bildelement,Bildelement,Kopfschmuck,head ornament
+bildelement,Bildelement,Krone,crown
+bildelement,Bildelement,Statue,statue
+bildelement,Bildelement,Tympanon,tympanum
+bildelement,Bildelement,Türsturz,door lintel
+bildelement,Bildelement,Portal,portal
+bildelement,Bildelement,Stufenportal,step portal
+bildelement,Bildelement,Gewände,jamb
+bildelement,Bildelement,Insignien,insignia
+bildelement,Bildelement,Umhang,cloak
+bildelement,Bildelement,Podest,platform
+bildelement,Bildelement,Schuh,shoe
+bildelement,Bildelement,Buch,book
+bildelement,Bildelement,Frisur,hairstyle
+bildelement,Bildelement,Locke,lock
+bildelement,Bildelement,Stier,bull
+bildelement,Bildelement,Löwe,lion
+bildelement,Bildelement,Geste,gesture
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Handgeste,hand gesture
+bildelement,Bildelement,Gebetsgestus,gesture of prayer
+bildelement,Bildelement,Flügel (Mythologie),wing (mythology)
+bildelement,Bildelement,Engelsfeder,angel wings
+bildelement,Bildelement,Mandorla,mandorla
+bildelement,Bildelement,Heiligenschein,halo
+bildelement,Bildelement,Kreuznimbus,cross-shaped nimbus
+bildelement,Bildelement,Barfüßigkeit,barefootedness
+bildelement,Bildelement,Jüngstes Gericht,Last Judgment
+bildelement,Bildelement,Wandpfeiler,wall pillar
+bildelement,Bildelement,Kirche (Gebäude),church
+bildelement,Bildelement,Eingang (Architektur),entrance
+bildelement,Bildelement,Blendbogen,blind arch
+bildelement,Bildelement,Arkade,arcade
+bildelement,Bildelement,Turm,tower
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Männergruppe,men's group
+bildelement,Bildelement,Tisch,table
+bildelement,Bildelement,Scheibennimbus,disk halo
+bildelement,Bildelement,Heiliger,saint
+bildelement,Bildelement,Heilige,saint
+bildelement,Bildelement,Stehende,standing woman (standing people)
+bildelement,Bildelement,Kopfbedeckung,head covering
+bildelement,Bildelement,Kopftuch,headscarf
+bildelement,Bildelement,Zopf,plait
+bildelement,Bildelement,Kleid,dress
+bildelement,Bildelement,Schleier,veil
+bildelement,Bildelement,Plastik,plastic art
+bildelement,Bildelement,Apostel,apostle
+bildelement,Bildelement,Symbol,symbol
+bildelement,Bildelement,Tür,door
+bildelement,Bildelement,Holztür,wooden door
+bildelement,Bildelement,Stufe,stair
+bildelement,Bildelement,Treppe,stair
+bildelement,Bildelement,Steinblock,block of stone
+bildelement,Bildelement,Säulenfigurenportal,column figure portal
+bildelement,Bildelement,Säulenfigur,column figure
+bildelement,Bildelement,Westfassade,west facade
+bildelement,Bildelement,Skulptur,sculpture
+bildelement,Bildelement,Gesetzestafeln,Tablets of the Law
+bildelement,Bildelement,Majestas Domini,Majestas Domini
+bildelement,Bildelement,Welle (Wasser),wave (water)
+assoziation,Assoziation,Monumentalität,monumentality
+assoziation,Assoziation,Detail,detail
+assoziation,Assoziation,Proportion,proportion
+assoziation,Assoziation,Weltuntergang,end of the world
+assoziation,Assoziation,Evangelist,evangelist
+assoziation,Assoziation,Dokumentation,documentation
+atmosphäre,Atmosphäre,Ehrfurcht,reverence
+atmosphäre,Atmosphäre,Erhabenheit,grandeur
+atmosphäre,Atmosphäre,Pracht,magnificence
+atmosphäre,Atmosphäre,Fülle,abundance
+emotion,Emotion,neugierig,curious
+emotion,Emotion,beruhigend,"soothing, calming"
+emotion,Emotion,ausgeglichen,even-tempered
+
+Kategorie,Anzahl der Ergebnisse
+motiv,17
+bildelement,105
+assoziation,6
+atmosphäre,4
+emotion,3

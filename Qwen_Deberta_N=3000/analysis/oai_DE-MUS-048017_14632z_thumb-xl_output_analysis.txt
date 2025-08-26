@@ -1,0 +1,67 @@
+Input:
+system
+You are a helpful assistant.
+user
+Give a detailed description of the image.
+assistant
+The image is a pencil sketch depicting two figures, likely drawn in a realistic style with attention to detail and shading. Here's a detailed description:
+
+### **Main Figure (Left)**
+1. **Pose and Posture**:
+   - The figure is standing with their body slightly turned to the side.
+   - Their arms are crossed over their chest, with one hand resting on the other arm, suggesting a contemplative or introspective pose.
+
+2. **Clothing**:
+   - The individual appears to be wearing a loose-fitting garment that resembles a robe or coat. The fabric drapes naturally, indicating soft material.
+   - A belt is visible around the waist, adding structure to the outfit.
+   - The sleeves are long and appear to be rolled up slightly at the wrists, exposing part of the forearms.
+
+3. **Head and Hair**:
+   - The hair is styled in a somewhat wavy manner, falling loosely around the head.
+   - The face is angled downward, with the gaze directed toward the ground, giving an impression of thoughtfulness or sadness.
+
+4. **Facial Features**:
+   - The facial features are delicately rendered, showing a sense of realism.
+   - The eyes are downcast, and the expression is neutral or melancholic.
+   - The nose and mouth are proportionally drawn, contributing to the overall naturalistic appearance.
+
+5. **Shading and Texture**:
+   - The artist uses subtle shading to define the contours of the face, clothing, and arms.
+   - The texture of the fabric is suggested through light hatching and cross-hatching techniques.
+
+### **Secondary Figure (Right)**
+1. **Position**:
+   - This figure is positioned to the right of the main subject and appears as a partial profile.
+   - Only the head and upper shoulders are visible, suggesting it may be a study or additional element rather than a full depiction.
+
+2. **Hair and Head**:
+   - The hair is styled similarly to the main figure, with a wavy texture.
+   - The head is angled downward, mirroring the posture of the main figure.
+
+3. **Details**:
+   - The secondary figure lacks the same level of detail as the main figure, appearing more abstract or less defined.
+   - It seems to serve as a complementary element, possibly for comparison or as a study of similar poses or expressions.
+
+### **Background and Setting**:
+- The background is plain and unadorned,
+
+Output:
+Summary:
+"image is a pencil sketch depicting two figures, likely drawn in a realistic style . main figure is standing with their body s."
+
+**Keywords for Atmosphere:**
+abstract, light, naturalistic, neutral, plain, subtle, unadorned, wavy
+
+**Keywords for Emotion:**
+additional, complementary, contemplative, facial, helpful, introspective, loose, main, melancholic, neutral, overall, partial, soft, visible
+
+**Elements of the Picture:**
+3 head, 4 facial features, additional element, artist, background, belt, complementary element, contours, crosshatching techniques, detailed description, expression, eyes, fabric, face, facial features, figure, forearms, full depiction, gaze, ground, hair, head, helpful assistant, image, impression, individual, light hatching, loosefitting garment, main figure, main subject, nose, one hand, only the head, other arm, outfit, partial profile, pencil sketch, posture, realistic style, right, robe, same level, secondary figure, sense, side, similar poses, sleeves, soft material, study, subtle shading, texture, their arms, their body, their chest, this figure, two figures, upper shoulders, waist, wavy texture, wrists
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+cross, detailed, fitting, hatching, realistic, secondary, similar
+
+----------------------------------------

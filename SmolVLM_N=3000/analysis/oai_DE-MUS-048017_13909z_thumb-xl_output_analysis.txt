@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a watercolor painting of a man in a costume. The man is dressed in a red vest with a white shirt and a long skirt. He is wearing a blue jacket over his shoulders. He has a mustache and is holding a cane in his right hand. He is standing in front of a light background. The painting is signed by the artist, "P. Brumfield" in the lower right corner.
+
+Output:
+Summary:
+"watercolor painting of a man in a costume . the painting is signed by the artist, "p. brumfield" in the lower right corner ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, blue jacket, cane, costume, detailed description, his right hand, his shoulders, image, light background, long skirt, man, mustache, p brumfield, painting, red vest, watercolor painting, white shirt
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

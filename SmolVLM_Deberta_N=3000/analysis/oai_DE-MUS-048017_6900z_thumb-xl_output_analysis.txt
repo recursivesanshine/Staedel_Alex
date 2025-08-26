@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a framed drawing of a woman with two cherubs and a man kneeling in front of her. The woman is seated on a rock, with her left hand holding a baby and her right hand holding a staff. The man is kneeling on the ground in front of her, with his left hand holding a staff and his right hand extended towards her. The cherubs are flying above the woman and the man. The woman is wearing a long dress with a sash tied around her waist, and the man is wearing a tunic with a cloak over his shoulders. The cherubs are both wearing tunics and have wings. The background of the drawing is a landscape with trees and hills. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The image is framed in a light brown wooden frame.
+
+Output:
+Summary:
+"the image is a framed drawing of a woman with two cherubs and a man kneeling in front of her . the woman is seated on a rock,."
+
+**Keywords for Atmosphere:**
+brown, light, wooden
+
+**Keywords for Emotion:**
+fine, right
+
+**Elements of the Picture:**
+baby, background, cherubs, cloak, detailed description, drawing, fine lines, framed drawing, ground, her left hand, her waist, his left hand, his right hand, his shoulders, image, landscape, long dress, man, realistic style, rock, sash, staff, tunic, two cherubs, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+brown, detailed, left, realistic, wooden
+
+----------------------------------------

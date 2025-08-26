@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a mountain range. The mountains are depicted in a foggy, misty manner, with the peaks obscured by clouds. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The mountains are positioned in the center of the frame, with the peaks extending upwards and the lower slopes fading into the mist. The drawing is signed by the artist, "Monteverdi," in the lower right corner.
+
+Output:
+Summary:
+"mountain range is depicted in a foggy, misty manner, with the peaks obscured by clouds . drawing is signed by the artist, "Mo."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, center, detailed description, drawing, fine lines, frame, image, lower slopes, mist, mountain range, mountains, peaks, realistic style
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

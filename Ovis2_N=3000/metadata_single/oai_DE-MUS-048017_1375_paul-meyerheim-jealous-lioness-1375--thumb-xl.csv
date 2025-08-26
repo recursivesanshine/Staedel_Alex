@@ -1,0 +1,54 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Genre,genre
+motiv,Motiv,Frau,woman
+motiv,Motiv,Tier,animal
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Stehende,standing woman (standing people)
+bildelement,Bildelement,Kleid,dress
+bildelement,Bildelement,Dekolleté,décolleté
+bildelement,Bildelement,Armring,bangle
+bildelement,Bildelement,Haarschmuck,hair accessory
+bildelement,Bildelement,Hochsteckfrisur,updo
+bildelement,Bildelement,Stab,staff
+bildelement,Bildelement,Peitsche,whip
+bildelement,Bildelement,Vogel,bird
+bildelement,Bildelement,Papagei,parrot
+bildelement,Bildelement,Löwe,lion
+bildelement,Bildelement,Löwin,lioness
+bildelement,Bildelement,Käfig,cage
+bildelement,Bildelement,Gitter,grille
+bildelement,Bildelement,Rad,wheel
+bildelement,Bildelement,Stoff,fabric
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Blickkontakt,eye contact
+bildelement,Bildelement,Blickführung,guiding of one's gaze
+assoziation,Assoziation,Dompteurin,trainer (female)
+assoziation,Assoziation,Rivalin,rival
+assoziation,Assoziation,Macht,power
+assoziation,Assoziation,Rollenbild,role model
+assoziation,Assoziation,Zirkus,circus
+assoziation,Assoziation,Zirkuswagen,circus caravan
+assoziation,Assoziation,Gefangenschaft,imprisonment
+assoziation,Assoziation,Zoo,zoo
+assoziation,Assoziation,Zivilisation,civilisation
+assoziation,Assoziation,Natur,nature
+assoziation,Assoziation,Wildnis,wilderness
+assoziation,Assoziation,Brokat,brocade
+atmosphäre,Atmosphäre,Eifersucht,jealousy
+atmosphäre,Atmosphäre,Geheimnis,secret
+atmosphäre,Atmosphäre,Gefahr,danger
+atmosphäre,Atmosphäre,Spannung,tension
+atmosphäre,Atmosphäre,Provokation,provocation
+atmosphäre,Atmosphäre,Aggressivität,aggressiveness
+emotion,Emotion,aufwühlend,churning
+emotion,Emotion,provozierend,provocative
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,einsam,lonely
+emotion,Emotion,traurig,sad
+
+Kategorie,Anzahl der Ergebnisse
+motiv,3
+bildelement,20
+assoziation,12
+atmosphäre,6
+emotion,5

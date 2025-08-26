@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a scene, likely from a religious or mythological story. The drawing is done in a classical style, with a focus on the figures and their interactions. The central figure is a woman, who is depicted as a goddess or a saint. She is standing on a cloud, surrounded by a group of angels and other heavenly beings. The woman is holding a staff or a scepter, which is a symbol of authority and power. She is wearing a long, flowing gown, which is typical of classical figures. Her hair is long and flowing, and she has a serene expression on her face. The angels around her are depicted as cherubs, with wings and halos, and they are all looking at her with expressions of awe and reverence. The background of the drawing is filled with clouds, which are depicted in a swirling and dynamic manner, suggesting a sense of movement and energy. The drawing is done in a light, sketchy style, with a focus on the figures and their interactions. The overall composition is harmonious and balanced, with the central figure being the focal point.
+
+Output:
+Summary:
+"drawing of a scene, likely from a religious or mythological story . the central figure is a woman, who is depicted as a godde."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+serene
+
+**Elements of the Picture:**
+angels, background, central figure, classical figures, classical style, cloud, detailed description, drawing, figures, focal point, focus, goddess, group, her face, her hair, image, other heavenly beings, overall composition, saint, scene, scepter, sense, serene expression, staff, symbol, their interactions, woman
+
+**Keywords for Motive:**
+dynamic, mythological, religious, typical
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a skeleton with a bird on its head. The skeleton is hunched over and has a long, pointed nose. The bird is perched on the skeleton's head and is facing the viewer. The skeleton is wearing a long, tattered cloak and has a long, pointed beard. The background is a simple, white background. The drawing is done in a realistic style and is very detailed.
+
+Output:
+Summary:
+"the image is a black and white drawing of a skeleton with a bird on its head . the drawing is done in a realistic style and i."
+
+**Keywords for Atmosphere:**
+tattered, white
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, bird, detailed description, drawing, image, its head, realistic style, skeleton, skeletons head, viewer
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, pointed, realistic, simple, white
+
+----------------------------------------

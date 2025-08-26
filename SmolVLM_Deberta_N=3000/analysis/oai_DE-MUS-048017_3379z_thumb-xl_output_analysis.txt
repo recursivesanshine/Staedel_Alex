@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a room. The room has a window, a clock, a table, and a chair. There are two people in the room. One person is sitting on the chair and the other person is sitting on the table.
+
+Output:
+Summary:
+"user:imageGive a detailed description of the image . the image is a pencil drawing of a room. the room has a window, a clock,."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+chair, clock, detailed description, image, one person, other person, pencil drawing, room, table, two people, window
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

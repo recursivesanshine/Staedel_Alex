@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman holding an umbrella. The woman is wearing a long dress and a bonnet. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The woman's expression is serious and focused, suggesting she is either walking or standing still. The background is plain, with no other objects or details. The drawing is simple and uncluttered, allowing the viewer to focus on the woman's figure and the details of her clothing.
+
+Output:
+Summary:
+"the image is a pencil drawing of a woman holding an umbrella . the woman is wearing a long dress and a bonnet . background is."
+
+**Keywords for Atmosphere:**
+plain, uncluttered
+
+**Keywords for Emotion:**
+fine
+
+**Elements of the Picture:**
+background, bonnet, detailed description, drawing, fine lines, her clothing, image, long dress, no other objects, pencil drawing, realistic style, umbrella, viewer, woman, womans expression, womans figure
+
+**Keywords for Motive:**
+focused
+
+**Keywords for Association:**
+detailed, realistic, simple
+
+----------------------------------------

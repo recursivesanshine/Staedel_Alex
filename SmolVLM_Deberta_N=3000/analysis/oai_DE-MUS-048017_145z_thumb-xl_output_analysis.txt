@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a landscape. The drawing depicts a scene of a body of water, possibly a lake or a river, with trees and other vegetation on the banks. The trees are depicted in a naturalistic style, with detailed branches and leaves. The water is depicted with a few ripples on the surface, suggesting a calm or still body of water. The sky is depicted with a few clouds, indicating a partly cloudy day. The overall composition of the drawing is simple and uncluttered, with the trees and water being the main focal points. The drawing is done in a realistic style, with attention to detail in the depiction of the trees and the water.
+
+Output:
+Summary:
+"drawing depicts a scene of a body of water, possibly a lake or a river . the trees are depicted in a naturalistic style, with."
+
+**Keywords for Atmosphere:**
+calm, cloudy, naturalistic, uncluttered
+
+**Keywords for Emotion:**
+main, overall
+
+**Elements of the Picture:**
+banks, body, depiction, detailed branches, detailed description, drawing, few clouds, few ripples, image, landscape, naturalistic style, other vegetation, overall composition, pencil drawing, possibly a lake, realistic style, river, scene, sky, surface, trees, water
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, simple
+
+----------------------------------------

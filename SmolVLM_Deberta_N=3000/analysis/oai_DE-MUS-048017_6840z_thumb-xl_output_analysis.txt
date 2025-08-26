@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a scene, likely depicting a religious or historical event. The drawing is framed and has a beige background. The central figure in the drawing is Jesus, who is depicted with long hair and wearing a robe. He is standing in the middle of the drawing, facing the viewer. He is surrounded by several other figures, including two women, one of whom is kneeling and holding a staff. The other woman is standing to the right of Jesus and is holding a book. There are also two men, one of whom is standing to the left of Jesus and is holding a staff, and the other is standing to the right of Jesus and is holding a book. The background of the drawing is a landscape with trees and hills. The drawing is done in a realistic style, with fine lines and shading to create depth and detail.
+
+Output:
+Summary:
+"the image is a black and white drawing of a scene, likely depicting a religious or historical event . the central figure in t."
+
+**Keywords for Atmosphere:**
+beige, white
+
+**Keywords for Emotion:**
+fine, historical
+
+**Elements of the Picture:**
+background, beige background, book, central figure, detailed description, drawing, fine lines, image, landscape, left, long hair, middle, other woman, realistic style, right, robe, scene, several other figures, staff, two men, two women, viewer
+
+**Keywords for Motive:**
+religious
+
+**Keywords for Association:**
+black, central, detailed, realistic, white
+
+----------------------------------------

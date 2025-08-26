@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a person's face and upper body. The person is depicted with a raised arm and a serious expression on their face. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The person's hair is long and flowing, and their face is slightly turned to the right. The background is a light color, which helps to make the drawing stand out. The drawing is signed by the artist, "X", and the date is "1386".
+
+Output:
+Summary:
+"pencil drawing of a person's face and upper body . the person is depicted with a raised arm and a serious expression on their."
+
+**Keywords for Atmosphere:**
+light
+
+**Keywords for Emotion:**
+fine
+
+**Elements of the Picture:**
+artist, background, date, detailed description, drawing, fine lines, image, light color, pencil drawing, person, persons face, persons hair, raised arm, realistic style, right, serious expression, their face, upper body
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic
+
+----------------------------------------

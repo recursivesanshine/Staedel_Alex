@@ -1,0 +1,5297 @@
+Processing file: oai_DE-MUS-048017_982_thumb-xl.csv
+===================================================
+== Bildelement ==
+0.98	basket
+0.96	arena
+0.94	architecture
+0.92	foreground
+0.91	head covering
+0.89	middle ground
+0.86	cross
+0.85	background
+0.84	round arch
+0.83	amphitheatre
+0.79	stone
+0.75	picture-in-picture
+0.75	woman
+0.73	group of people
+0.67	ruin
+0.64	wooden cross
+0.63	Colosseum (Rome)
+0.60	seated woman
+0.58	kneeling woman
+0.56	cloak
+0.53	standing woman (standing people)
+0.52	unconsciousness
+0.51	dress
+
+Recall Matching rate of the file: 23 out of 151 from all categories
+Recall Matching percentage of the file: 15.23%
+
+0/9 matches in Motiv from total
+23/116 matches in Bildelemente from total
+0/16 matches in Assoziation from total
+0/5 matches in Atmosphäre from total
+0/5 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf181c_hermann-wilhelm-vogel-loewenbruecke-stf181c--thumb-xl.csv
+====================================================================================================
+== Atmosphäre ==
+0.98	calm
+== Emotion ==
+0.53	thoughtful
+0.50	soothing, calming
+== Bildelement ==
+0.81	Berlin-Tiergarten
+0.80	tree
+0.77	suspension bridge
+0.77	Grosser Tiergarten (Berlin)
+0.75	shadow
+0.73	tree trunk
+0.72	light
+0.70	body of water
+0.68	deciduous tree
+0.64	reflection (light)
+0.62	Löwenbrücke (Berlin)
+0.58	lion
+0.56	backlight
+== Assoziation ==
+0.53	backlit photography
+
+Recall Matching rate of the file: 17 out of 50 from all categories
+Recall Matching percentage of the file: 34.00%
+
+0/8 matches in Motiv from total
+13/27 matches in Bildelemente from total
+1/7 matches in Assoziation from total
+1/4 matches in Atmosphäre from total
+2/4 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1987_thumb-xl.csv
+====================================================
+== Bildelement ==
+0.94	bench
+0.76	child
+0.75	posture
+0.65	red
+0.54	darkness
+0.53	gesture
+0.50	nudity
+0.50	boy
+
+Recall Matching rate of the file: 8 out of 29 from all categories
+Recall Matching percentage of the file: 27.59%
+
+0/2 matches in Motiv from total
+8/12 matches in Bildelemente from total
+0/4 matches in Assoziation from total
+0/5 matches in Atmosphäre from total
+0/6 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1964z_thumb-xl.csv
+=====================================================
+== Motiv ==
+0.68	depiction of a saint
+
+Recall Matching rate of the file: 1 out of 3 from all categories
+Recall Matching percentage of the file: 33.33%
+
+1/3 matches in Motiv from total
+0/0 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1216_thumb-xl.csv
+====================================================
+== Bildelement ==
+0.92	foreground
+0.92	landscape
+0.89	knife
+0.85	background
+0.84	infant
+0.77	book
+0.76	depiction of the Virgin
+0.76	cloth
+0.74	mountain range
+0.65	clothing
+0.65	boat
+0.53	masonry
+0.52	orange (fruit)
+
+Recall Matching rate of the file: 13 out of 75 from all categories
+Recall Matching percentage of the file: 17.33%
+
+0/8 matches in Motiv from total
+13/64 matches in Bildelemente from total
+0/3 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_12498z_thumb-xl.csv
+======================================================
+== Bildelement ==
+0.57	Frankfurt am Main
+
+Recall Matching rate of the file: 1 out of 2 from all categories
+Recall Matching percentage of the file: 50.00%
+
+0/1 matches in Motiv from total
+1/1 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf807_thumb-xl.csv
+======================================================
+== Atmosphäre ==
+0.98	calm
+== Bildelement ==
+0.95	pointed arch
+0.95	canal
+0.95	facade
+0.93	window
+0.87	decoration
+0.82	gemel window
+0.82	level
+0.81	floral ornament
+0.79	building
+0.78	round arch
+0.78	tracery
+0.78	boat
+0.75	round-arched window
+0.74	arch
+0.72	segmented arch
+0.71	capital (architecture)
+0.71	roof
+0.70	corridor (architecture)
+0.70	stone
+0.68	architrave
+0.67	ogee arch
+0.66	baluster (architecture)
+0.66	Grand Canal (Venice)
+0.64	door
+0.64	Medaillon (architecture)
+0.63	ornament
+0.61	blind arch
+0.60	portal
+0.60	column
+0.59	ornamental band
+0.58	console (architecture)
+0.56	roof tile
+0.54	masonry
+0.54	volute
+0.52	mural
+0.52	Twisted column
+== Assoziation ==
+0.61	power
+0.53	doge
+
+Recall Matching rate of the file: 39 out of 140 from all categories
+Recall Matching percentage of the file: 27.86%
+
+0/11 matches in Motiv from total
+36/111 matches in Bildelemente from total
+2/13 matches in Assoziation from total
+1/3 matches in Atmosphäre from total
+0/2 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf1354_thumb-xl.csv
+=======================================================
+== Atmosphäre ==
+0.76	grandeur
+== Emotion ==
+0.52	curious
+== Bildelement ==
+0.93	sculpture
+0.91	ceiling
+0.91	floor
+0.91	perspective
+0.85	frame
+0.84	collection
+0.78	painting (artwork)
+0.76	arts
+0.75	ceiling fresco
+0.75	picture-in-picture
+0.69	ceiling beams
+0.69	corridor (architecture)
+0.68	tile floor
+0.66	interior space
+0.66	tile
+0.66	bust (sculpture)
+0.57	mythology
+0.55	Christian art
+== Assoziation ==
+0.82	visual arts
+
+Recall Matching rate of the file: 21 out of 96 from all categories
+Recall Matching percentage of the file: 21.88%
+
+0/26 matches in Motiv from total
+18/52 matches in Bildelemente from total
+1/11 matches in Assoziation from total
+1/4 matches in Atmosphäre from total
+1/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1520_thumb-xl.csv
+====================================================
+== Bildelement ==
+0.96	fabric
+0.94	undergarment
+0.93	woman
+0.91	updo
+0.77	drape
+0.77	shadow
+0.74	smile
+0.73	standing woman (standing people)
+0.70	pearl earring
+0.67	incident light
+0.63	dress
+0.60	light
+0.57	eye contact
+0.57	half-length portrait
+0.51	light reflection
+
+Recall Matching rate of the file: 15 out of 43 from all categories
+Recall Matching percentage of the file: 34.88%
+
+0/3 matches in Motiv from total
+15/35 matches in Bildelemente from total
+0/5 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1859_thumb-xl.csv
+====================================================
+== Bildelement ==
+0.98	crucifixion
+0.96	skull
+0.96	wound
+0.86	cross
+0.85	crucifixion of Christ
+0.83	depiction of the Crucifixion
+0.82	nail
+0.79	representation of the cross
+0.71	crucified man
+0.67	Calvary
+0.67	crown of thorns
+0.64	wooden cross
+0.61	light-dark contrast
+0.58	stigmata of Christ
+0.56	waistcloth
+0.55	full figure
+
+Recall Matching rate of the file: 16 out of 50 from all categories
+Recall Matching percentage of the file: 32.00%
+
+0/11 matches in Motiv from total
+16/33 matches in Bildelemente from total
+0/6 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf1633-11_thumb-xl.csv
+==========================================================
+== Emotion ==
+0.57	curious
+== Bildelement ==
+0.86	pitched roof, saddle roof
+0.86	cross
+0.79	window
+0.76	building
+0.72	roof tile
+0.68	facade
+0.68	hip roof
+0.65	astragal window
+0.63	window opening
+0.62	shadow
+0.62	roof
+0.59	garden
+0.59	dormer
+0.58	Mansard roof
+0.53	roof gutter
+0.50	mural
+
+Recall Matching rate of the file: 17 out of 71 from all categories
+Recall Matching percentage of the file: 23.94%
+
+0/9 matches in Motiv from total
+16/45 matches in Bildelemente from total
+0/11 matches in Assoziation from total
+0/3 matches in Atmosphäre from total
+1/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_442_jan-miense-molenaer-man-smoking-and-holding-empty-wine-glass-442--thumb-xl.csv
+=====================================================================================================================
+== Bildelement ==
+0.99	three-quarter profile
+0.85	man
+0.85	table
+0.83	pitchpipe
+0.69	wine glass
+0.69	jug, pitcher
+0.67	half-figure
+0.66	tablecloth
+0.64	reflection (light)
+0.62	light reflection
+
+Recall Matching rate of the file: 10 out of 56 from all categories
+Recall Matching percentage of the file: 17.86%
+
+0/3 matches in Motiv from total
+10/29 matches in Bildelemente from total
+0/15 matches in Assoziation from total
+0/6 matches in Atmosphäre from total
+0/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_2108_hans-rottenhammer-flagellation-2108--thumb-xl.csv
+=========================================================================================
+== Atmosphäre ==
+0.54	danger
+== Emotion ==
+0.58	provocative
+== Bildelement ==
+0.95	halo
+0.92	foreground
+0.90	whip
+0.89	middle ground
+0.87	sky
+0.85	background
+0.85	flagellation
+0.85	man
+0.72	standing man
+0.63	cliff face
+0.61	Flagellation of Christ
+0.59	scourge
+0.57	head covering
+0.56	waistcloth
+0.55	headband
+0.53	whipping post
+0.51	torture
+0.51	henchman
+0.50	movement (design element)
+== Assoziation ==
+0.51	punishment
+
+Recall Matching rate of the file: 22 out of 94 from all categories
+Recall Matching percentage of the file: 23.40%
+
+0/9 matches in Motiv from total
+19/50 matches in Bildelemente from total
+1/23 matches in Assoziation from total
+1/7 matches in Atmosphäre from total
+1/5 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_2000_hans-thoma-war-2000--thumb-xl.csv
+=========================================================================
+== Atmosphäre ==
+0.58	aggressiveness
+0.54	danger
+== Bildelement ==
+0.98	helmet
+0.87	staff
+0.57	fire
+
+Recall Matching rate of the file: 5 out of 47 from all categories
+Recall Matching percentage of the file: 10.64%
+
+0/6 matches in Motiv from total
+3/12 matches in Bildelemente from total
+0/16 matches in Assoziation from total
+2/8 matches in Atmosphäre from total
+0/5 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf47_thumb-xl.csv
+=====================================================
+== Emotion ==
+0.52	curious
+== Bildelement ==
+0.98	pointed arch
+0.95	tympanum
+0.94	portal
+0.90	saint
+0.81	step portal
+0.80	column figure portal
+0.79	arch
+0.79	building
+0.74	architectural detail
+0.72	archivolt
+0.71	capital (architecture)
+0.70	blind arch
+0.67	sculpture
+0.66	base
+0.62	building stone
+0.62	church
+0.61	Chartres cathredral (Chartres), Portail royal
+0.60	column
+0.60	standing man
+0.58	standing woman (standing people)
+0.55	column figure
+0.55	gesture
+0.51	entrance
+
+Recall Matching rate of the file: 24 out of 135 from all categories
+Recall Matching percentage of the file: 17.78%
+
+0/17 matches in Motiv from total
+23/105 matches in Bildelemente from total
+0/6 matches in Assoziation from total
+0/4 matches in Atmosphäre from total
+1/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_30945d_hans-burgkmair-lovers-surprised-death-30945d--thumb-xl.csv
+====================================================================================================
+== Atmosphäre ==
+0.57	aggressiveness
+== Emotion ==
+0.53	thoughtful
+== Bildelement ==
+0.90	architecture
+0.75	city
+
+Recall Matching rate of the file: 4 out of 56 from all categories
+Recall Matching percentage of the file: 7.14%
+
+0/5 matches in Motiv from total
+2/22 matches in Bildelemente from total
+0/13 matches in Assoziation from total
+1/10 matches in Atmosphäre from total
+1/6 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_16806z_max-beckmann-bunch-grapes-16806z--thumb-xl.csv
+========================================================================================
+== Emotion ==
+0.53	thoughtful
+== Bildelement ==
+0.57	building
+0.56	mural
+
+Recall Matching rate of the file: 3 out of 64 from all categories
+Recall Matching percentage of the file: 4.69%
+
+0/8 matches in Motiv from total
+2/23 matches in Bildelemente from total
+0/23 matches in Assoziation from total
+0/6 matches in Atmosphäre from total
+1/4 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_996b_thumb-xl.csv
+====================================================
+== Emotion ==
+0.53	thoughtful
+0.50	soothing, calming
+== Bildelement ==
+0.93	woman
+0.87	staff
+0.86	old man
+0.85	framing
+0.73	full beard
+0.73	standing woman (standing people)
+0.72	gold background
+0.70	coat, cloak
+0.68	garment
+0.58	man
+0.51	standing man
+
+Recall Matching rate of the file: 13 out of 68 from all categories
+Recall Matching percentage of the file: 19.12%
+
+0/11 matches in Motiv from total
+11/32 matches in Bildelemente from total
+0/14 matches in Assoziation from total
+0/6 matches in Atmosphäre from total
+2/5 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf4466_thumb-xl.csv
+=======================================================
+== Emotion ==
+0.53	thoughtful
+== Bildelement ==
+0.81	pattern
+0.61	tendril pattern
+0.52	tracery
+== Assoziation ==
+0.56	Middle Ages
+
+Recall Matching rate of the file: 5 out of 67 from all categories
+Recall Matching percentage of the file: 7.46%
+
+0/15 matches in Motiv from total
+3/37 matches in Bildelemente from total
+1/8 matches in Assoziation from total
+0/4 matches in Atmosphäre from total
+1/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1743_thumb-xl.csv
+====================================================
+== Bildelement ==
+0.98	fur trim
+0.94	architecture
+0.85	background
+0.83	tassel
+0.75	shadow
+0.71	fur collar
+0.70	fur coat
+0.69	cord
+0.69	standing man
+0.68	baluster (architecture)
+0.65	gold embroidery
+0.64	balustrade
+0.60	hat
+0.58	boot
+0.58	belt
+0.55	child's portrait
+0.51	light reflection
+== Assoziation ==
+0.83	military
+
+Recall Matching rate of the file: 18 out of 65 from all categories
+Recall Matching percentage of the file: 27.69%
+
+0/3 matches in Motiv from total
+17/57 matches in Bildelemente from total
+1/5 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_bib2472iv108b_thumb-xl.csv
+=============================================================
+== Motiv ==
+0.68	depiction of a saint
+
+Recall Matching rate of the file: 1 out of 3 from all categories
+Recall Matching percentage of the file: 33.33%
+
+1/2 matches in Motiv from total
+0/1 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_879_altobello-meloni-narcissus-fountain-879--thumb-xl.csv
+============================================================================================
+== Atmosphäre ==
+0.98	calm
+== Emotion ==
+0.98	melancholic
+0.53	thoughtful
+0.52	soothing, calming
+== Bildelement ==
+0.87	sky
+0.80	bow
+0.63	cloud
+0.50	carved wreath
+== Assoziation ==
+0.53	punishment
+0.50	source
+
+Recall Matching rate of the file: 10 out of 57 from all categories
+Recall Matching percentage of the file: 17.54%
+
+0/4 matches in Motiv from total
+4/14 matches in Bildelemente from total
+2/26 matches in Assoziation from total
+1/7 matches in Atmosphäre from total
+3/6 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_sg533_thumb-xl.csv
+=====================================================
+== Bildelement ==
+0.99	white horse
+0.97	barrel
+0.93	woman
+0.92	foreground
+0.90	horse
+0.90	horizon
+0.85	background
+0.85	man
+0.82	horseman
+0.82	bridle
+0.80	sky
+0.75	tent
+0.73	standing woman (standing people)
+0.72	far distance
+0.72	standing man
+0.64	seated man
+0.64	hat
+0.63	tree
+0.63	cloud
+0.60	riding saddle
+0.59	figure seen from the back
+0.57	eye contact
+0.53	gesture
+0.53	physical contact
+0.52	close-fitting cap
+
+Recall Matching rate of the file: 25 out of 89 from all categories
+Recall Matching percentage of the file: 28.09%
+
+0/6 matches in Motiv from total
+25/74 matches in Bildelemente from total
+0/9 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_31513d_albrecht-duerer-der-engelkampf-aus-der-folge-der-apokalypse-31513d--thumb-xl.csv
+==========================================================================================================================
+== Atmosphäre ==
+0.52	aggressiveness
+== Emotion ==
+0.53	thoughtful
+== Bildelement ==
+0.91	altar
+0.84	sword
+0.81	angel
+0.76	halo, aureole
+0.72	group of people
+0.69	crowd of people
+0.66	figure seen from the back
+0.59	angel wings
+0.58	combat
+0.57	suit of armour
+0.54	force
+0.52	wing (angel)
+0.51	mitre
+0.50	gesturing
+== Assoziation ==
+0.65	army
+0.53	punishment
+== Motiv ==
+0.62	force
+
+Recall Matching rate of the file: 19 out of 147 from all categories
+Recall Matching percentage of the file: 12.93%
+
+1/9 matches in Motiv from total
+14/83 matches in Bildelemente from total
+2/38 matches in Assoziation from total
+1/11 matches in Atmosphäre from total
+1/6 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_sg2086z_thumb-xl.csv
+=======================================================
+== Motiv ==
+0.53	animal depiction
+
+Recall Matching rate of the file: 1 out of 2 from all categories
+Recall Matching percentage of the file: 50.00%
+
+1/2 matches in Motiv from total
+0/0 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_bib2472vi75b_thumb-xl.csv
+============================================================
+== Motiv ==
+0.68	depiction of a saint
+
+Recall Matching rate of the file: 1 out of 2 from all categories
+Recall Matching percentage of the file: 50.00%
+
+1/2 matches in Motiv from total
+0/0 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_952_rosso-fiorentino-madonna-and-child-infant-st-john-1-952--thumb-xl.csv
+============================================================================================================
+== Emotion ==
+0.50	soothing, calming
+== Bildelement ==
+0.95	halo
+0.93	woman
+0.82	drapery
+0.76	child
+0.73	standing woman (standing people)
+0.66	red
+0.66	veil
+0.61	darkness
+0.61	green
+0.56	cloak
+
+Recall Matching rate of the file: 11 out of 81 from all categories
+Recall Matching percentage of the file: 13.58%
+
+0/8 matches in Motiv from total
+10/43 matches in Bildelemente from total
+0/18 matches in Assoziation from total
+0/6 matches in Atmosphäre from total
+1/6 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf374_thumb-xl.csv
+======================================================
+== Atmosphäre ==
+0.76	grandeur
+0.53	magnificence
+== Emotion ==
+0.52	curious
+== Bildelement ==
+0.96	decoration
+0.75	stair
+0.66	clock
+0.66	balustrade
+0.63	paving stone
+0.63	equestrian sculpture
+0.61	square (architecture)
+0.60	shadow
+0.58	projection (architecture)
+0.58	Tower clock
+0.56	baluster (architecture)
+0.56	cloak
+0.55	mural
+0.55	capital (architecture)
+0.54	light
+0.53	open stairway
+0.51	well
+0.50	vase
+== Assoziation ==
+0.61	power
+0.58	architectural photography
+
+Recall Matching rate of the file: 23 out of 119 from all categories
+Recall Matching percentage of the file: 19.33%
+
+0/14 matches in Motiv from total
+18/74 matches in Bildelemente from total
+2/23 matches in Assoziation from total
+2/5 matches in Atmosphäre from total
+1/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1825_johan-christian-clausen-dahl-eruption-vesuvius-december-1820-1825--thumb-xl.csv
+=======================================================================================================================
+== Atmosphäre ==
+0.54	danger
+== Emotion ==
+0.60	exciting
+0.52	curious
+== Bildelement ==
+0.98	volcanic eruption
+0.96	lava
+0.95	smoke
+0.95	volcano
+0.90	horizon
+0.87	sky
+0.79	rock
+0.75	cloud of smoke
+0.73	stream of lava
+0.68	group of people
+0.67	tongue of land
+0.65	hill
+0.63	fire
+0.63	Atrio di Cavallo (Mount Vesuvius)
+
+Recall Matching rate of the file: 17 out of 84 from all categories
+Recall Matching percentage of the file: 20.24%
+
+0/10 matches in Motiv from total
+14/30 matches in Bildelemente from total
+0/32 matches in Assoziation from total
+1/5 matches in Atmosphäre from total
+2/7 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_2550_thumb-xl.csv
+====================================================
+== Atmosphäre ==
+0.51	freshness
+== Emotion ==
+0.68	soothing, calming
+== Bildelement ==
+0.87	brushstroke
+0.87	sky
+0.85	green
+0.65	hill
+0.59	area
+0.57	mountain
+0.51	colour
+== Assoziation ==
+0.60	structure
+
+Recall Matching rate of the file: 10 out of 55 from all categories
+Recall Matching percentage of the file: 18.18%
+
+0/6 matches in Motiv from total
+7/23 matches in Bildelemente from total
+1/17 matches in Assoziation from total
+1/5 matches in Atmosphäre from total
+1/4 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf1535_thumb-xl.csv
+=======================================================
+== Atmosphäre ==
+0.52	calm
+== Bildelement ==
+0.85	picture-in-picture
+0.79	building
+0.78	wall
+0.76	inner courtyard
+0.72	row of columns
+0.69	Pompeii
+0.67	ruin
+0.67	excavation site
+0.65	shadow
+0.61	corridor (architecture)
+0.60	column
+0.55	building brick
+0.55	capital (architecture)
+0.55	smoke
+0.54	mural
+== Assoziation ==
+0.98	archaeology
+
+Recall Matching rate of the file: 17 out of 76 from all categories
+Recall Matching percentage of the file: 22.37%
+
+0/9 matches in Motiv from total
+15/43 matches in Bildelemente from total
+1/18 matches in Assoziation from total
+1/3 matches in Atmosphäre from total
+0/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_sg359r_rheinischer-meister-um-1330-prayer-mount-olives-sg359r--thumb-xl.csv
+==============================================================================================================
+== Emotion ==
+0.53	thoughtful
+== Bildelement ==
+0.75	face
+0.56	coat, cloak
+
+Recall Matching rate of the file: 3 out of 57 from all categories
+Recall Matching percentage of the file: 5.26%
+
+0/10 matches in Motiv from total
+2/28 matches in Bildelemente from total
+0/6 matches in Assoziation from total
+0/7 matches in Atmosphäre from total
+1/6 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_864_philips-koninck-dutch-landscape-864--thumb-xl.csv
+========================================================================================
+== Atmosphäre ==
+0.98	calm
+0.64	freshness
+== Emotion ==
+0.53	thoughtful
+0.50	soothing, calming
+== Bildelement ==
+0.98	fishing rod
+0.87	sky
+0.85	man
+0.82	horseman
+0.73	field
+0.71	water
+0.70	body of water
+0.63	cloud
+0.60	deciduous tree
+0.60	child
+0.55	swan
+0.52	herdsman
+0.51	shrubbery
+== Assoziation ==
+0.90	ruralness
+0.66	peacefulness
+
+Recall Matching rate of the file: 19 out of 69 from all categories
+Recall Matching percentage of the file: 27.54%
+
+0/7 matches in Motiv from total
+13/39 matches in Bildelemente from total
+2/13 matches in Assoziation from total
+2/5 matches in Atmosphäre from total
+2/5 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1591_thumb-xl.csv
+====================================================
+== Bildelement ==
+0.98	bodice
+0.96	skirt
+0.93	woman
+0.78	ruched sleeves
+0.76	collar
+0.74	ruched collar
+0.70	seated woman
+0.68	back of a chair
+0.68	three-quarter-length portrait
+0.63	light
+0.62	light reflection
+
+Recall Matching rate of the file: 11 out of 31 from all categories
+Recall Matching percentage of the file: 35.48%
+
+0/2 matches in Motiv from total
+11/29 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1319z_hubert-robert-roman-fountain-woman-collecting-water-1319z--thumb-xl.csv
+================================================================================================================
+== Atmosphäre ==
+0.98	calm
+== Emotion ==
+0.52	curious
+0.50	soothing, calming
+== Bildelement ==
+0.87	sky
+0.86	fountain basin
+0.81	stone
+0.80	blouse
+0.71	water basin
+0.71	water
+0.68	grave slab
+0.64	tombstone
+0.61	water jet
+0.59	mural
+0.59	lion's head
+== Assoziation ==
+0.56	mural
+0.52	well
+
+Recall Matching rate of the file: 16 out of 80 from all categories
+Recall Matching percentage of the file: 20.00%
+
+0/7 matches in Motiv from total
+11/38 matches in Bildelemente from total
+2/26 matches in Assoziation from total
+1/4 matches in Atmosphäre from total
+2/5 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf4528-5_thumb-xl.csv
+=========================================================
+== Emotion ==
+0.52	curious
+== Bildelement ==
+0.96	sculpture
+0.96	crucifixion
+0.94	tree
+0.87	church
+0.86	cross
+0.82	base
+0.78	round arch
+0.70	window
+0.70	niche
+0.69	crucified man
+0.67	garment
+0.53	leaded glass
+0.53	gesticulation
+== Assoziation ==
+0.82	architectural detail
+0.58	Bible
+0.53	punishment
+
+Recall Matching rate of the file: 17 out of 108 from all categories
+Recall Matching percentage of the file: 15.74%
+
+0/21 matches in Motiv from total
+13/61 matches in Bildelemente from total
+3/17 matches in Assoziation from total
+0/5 matches in Atmosphäre from total
+1/4 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_2080_thumb-xl.csv
+====================================================
+== Bildelement ==
+0.86	drapery
+0.71	cloth
+0.69	sky
+0.68	group of people
+0.62	figure seen from the back
+0.57	group of boys
+
+Recall Matching rate of the file: 6 out of 38 from all categories
+Recall Matching percentage of the file: 15.79%
+
+0/5 matches in Motiv from total
+6/33 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_12392z_thumb-xl.csv
+======================================================
+== Bildelement ==
+0.54	Bacharach
+
+Recall Matching rate of the file: 1 out of 3 from all categories
+Recall Matching percentage of the file: 33.33%
+
+0/2 matches in Motiv from total
+1/1 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf3384_thumb-xl.csv
+=======================================================
+== Emotion ==
+0.57	curious
+== Bildelement ==
+0.94	structure
+0.85	cross section
+0.78	close-up
+0.69	shape
+0.60	plant
+0.59	detail
+0.50	part of a plant
+== Assoziation ==
+0.59	cell division
+0.53	natural science
+
+Recall Matching rate of the file: 10 out of 30 from all categories
+Recall Matching percentage of the file: 33.33%
+
+0/4 matches in Motiv from total
+7/9 matches in Bildelemente from total
+2/12 matches in Assoziation from total
+0/3 matches in Atmosphäre from total
+1/2 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_593_thumb-xl.csv
+===================================================
+== Bildelement ==
+0.97	far distance
+0.90	horizon
+0.87	sky
+0.82	cloud
+0.78	ship
+0.74	sailing ship
+0.71	water
+0.70	body of water
+0.70	ocean wave
+0.70	wind
+0.68	ship's mast
+0.67	incident light
+0.64	cloud cover
+0.62	wave (water)
+0.62	flag
+0.58	light
+0.57	seagull
+0.57	sailboat
+
+Recall Matching rate of the file: 18 out of 60 from all categories
+Recall Matching percentage of the file: 30.00%
+
+0/4 matches in Motiv from total
+18/52 matches in Bildelemente from total
+0/4 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf3988_thumb-xl.csv
+=======================================================
+== Bildelement ==
+0.88	basket
+0.85	background
+0.74	image detail
+0.68	light reflection
+0.67	fruit
+0.67	container
+0.62	chain (mechanical device)
+== Assoziation ==
+0.80	agriculture
+0.71	industrial product
+0.55	snapshot in time
+0.51	propaganda
+
+Recall Matching rate of the file: 11 out of 43 from all categories
+Recall Matching percentage of the file: 25.58%
+
+0/3 matches in Motiv from total
+7/20 matches in Bildelemente from total
+4/15 matches in Assoziation from total
+0/3 matches in Atmosphäre from total
+0/2 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_sg172_thumb-xl.csv
+=====================================================
+== Emotion ==
+0.53	thoughtful
+== Bildelement ==
+0.96	market stall
+0.93	woman
+0.90	goods
+0.89	cart
+0.86	cartwheel
+0.86	crowd of people
+0.80	blouse
+0.78	group of people
+0.76	building
+0.76	skylight
+0.73	standing woman (standing people)
+0.72	market bustle
+0.71	market
+0.70	seated woman
+0.59	figure seen from the back
+0.58	market woman
+
+Recall Matching rate of the file: 17 out of 56 from all categories
+Recall Matching percentage of the file: 30.36%
+
+0/7 matches in Motiv from total
+16/33 matches in Bildelemente from total
+0/9 matches in Assoziation from total
+0/4 matches in Atmosphäre from total
+1/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_bib2472i57b_thumb-xl.csv
+===========================================================
+== Bildelement ==
+0.98	San Gimignano
+
+Recall Matching rate of the file: 1 out of 2 from all categories
+Recall Matching percentage of the file: 50.00%
+
+0/1 matches in Motiv from total
+1/1 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1732_thumb-xl.csv
+====================================================
+== Bildelement ==
+0.98	full beard
+0.93	medallion
+0.85	ring
+0.85	man
+0.84	sword
+0.80	gold chain
+0.75	fur collar
+0.75	necklace
+0.72	standing man
+0.70	head portrait
+0.70	two-handed sword
+0.64	shoulder-length portrait
+0.60	chain (jewellery)
+0.59	stand-up collar
+0.59	look, gaze
+0.53	ruche
+== Assoziation ==
+0.60	social image
+
+Recall Matching rate of the file: 17 out of 41 from all categories
+Recall Matching percentage of the file: 41.46%
+
+0/2 matches in Motiv from total
+16/35 matches in Bildelemente from total
+1/4 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf1957_thumb-xl.csv
+=======================================================
+== Bildelement ==
+0.87	church
+0.86	city
+0.85	arch
+0.84	round arch
+0.84	Naples
+0.81	Castel Nuovo (Naples)
+0.80	archway
+0.79	segmented arch
+0.77	tower
+0.76	building
+0.75	fortress
+0.70	body of water
+0.69	round tower
+0.66	Castel Sant'Elmo (Neapel)
+0.66	city silhouette
+0.65	rise
+0.64	fort
+0.64	Waterspout
+0.61	Neapel-Vomero
+0.60	low-rise structure
+0.59	building brick
+0.58	boat
+0.55	defensive fortification
+0.55	Palazzo Municipale (Neapel)
+0.54	tree trunk
+0.52	Roof lantern (architecture)
+0.52	dock worker, longshoreman
+0.51	shed roof
+0.51	sacred building
+0.51	Porto di Napoli (Neapel)
+0.50	pitched roof, saddle roof
+0.50	hip roof
+0.50	sailing ship
+
+Recall Matching rate of the file: 33 out of 178 from all categories
+Recall Matching percentage of the file: 18.54%
+
+0/20 matches in Motiv from total
+33/132 matches in Bildelemente from total
+0/20 matches in Assoziation from total
+0/3 matches in Atmosphäre from total
+0/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_917_lucas-franchoys-ii-zugeschrieben-portrait-man-1-917--thumb-xl.csv
+========================================================================================================
+== Atmosphäre ==
+0.52	heaviness
+== Emotion ==
+0.53	thoughtful
+== Bildelement ==
+0.91	chair
+0.85	man
+0.80	shirt
+0.79	collar
+0.68	back of a chair
+0.67	button
+0.64	seated man
+0.59	moustache
+0.58	cloak
+0.51	eye contact
+
+Recall Matching rate of the file: 12 out of 40 from all categories
+Recall Matching percentage of the file: 30.00%
+
+0/3 matches in Motiv from total
+10/23 matches in Bildelemente from total
+0/5 matches in Assoziation from total
+1/5 matches in Atmosphäre from total
+1/4 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_53_thumb-xl.csv
+==================================================
+== Bildelement ==
+0.96	windmill
+0.95	carriage
+0.93	middle ground
+0.92	foreground
+0.90	covered wagon
+0.87	sky
+0.85	background
+0.85	man
+0.73	hill
+0.71	horse
+0.70	horse-drawn carriage
+0.70	cloud
+0.69	tree
+0.68	group of people
+0.68	white horse
+0.67	horseman
+0.64	seated man
+0.62	house
+0.60	hat
+0.60	hilly landscape
+0.57	deciduous tree
+0.55	attack
+0.50	clothing
+
+Recall Matching rate of the file: 23 out of 79 from all categories
+Recall Matching percentage of the file: 29.11%
+
+0/6 matches in Motiv from total
+23/68 matches in Bildelemente from total
+0/5 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1433_gustave-courbet-wave-1433--thumb-xl.csv
+===============================================================================
+== Atmosphäre ==
+0.54	danger
+0.50	tension
+== Emotion ==
+0.53	thoughtful
+== Bildelement ==
+0.91	ocean
+0.87	sky
+0.82	cloud
+0.76	rock
+0.72	wave crest
+0.72	ocean wave
+0.70	wave (water)
+
+Recall Matching rate of the file: 10 out of 37 from all categories
+Recall Matching percentage of the file: 27.03%
+
+0/3 matches in Motiv from total
+7/9 matches in Bildelemente from total
+0/16 matches in Assoziation from total
+2/6 matches in Atmosphäre from total
+1/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_77_frans-hals-portrait-man-77--thumb-xl.csv
+==============================================================================
+== Atmosphäre ==
+0.98	calm
+== Emotion ==
+0.53	thoughtful
+== Bildelement ==
+0.99	three-quarter profile
+0.90	cuff
+0.85	man
+0.78	ruff
+0.77	lace collar
+0.77	shadow
+0.71	lighting design
+0.71	Victor Emanuel beard
+0.67	half-figure
+0.58	oval
+
+Recall Matching rate of the file: 12 out of 31 from all categories
+Recall Matching percentage of the file: 38.71%
+
+0/2 matches in Motiv from total
+10/16 matches in Bildelemente from total
+0/5 matches in Assoziation from total
+1/5 matches in Atmosphäre from total
+1/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1855_alexej-von-jawlensky-abstract-head-symphony-pink-1855--thumb-xl.csv
+===========================================================================================================
+== Atmosphäre ==
+0.64	freshness
+0.52	calm
+== Emotion ==
+0.68	carefree
+0.53	thoughtful
+0.52	curious
+== Bildelement ==
+0.66	circle
+0.62	line
+0.50	colour gradient
+== Assoziation ==
+0.95	geometry
+0.70	circus
+
+Recall Matching rate of the file: 10 out of 47 from all categories
+Recall Matching percentage of the file: 21.28%
+
+0/2 matches in Motiv from total
+3/9 matches in Bildelemente from total
+2/24 matches in Assoziation from total
+2/5 matches in Atmosphäre from total
+3/7 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1490_thumb-xl.csv
+====================================================
+== Bildelement ==
+0.98	rocky landscape
+0.96	donkey
+0.96	pitcher
+0.93	middle ground
+0.92	foreground
+0.87	sky
+0.85	background
+0.78	woman
+0.74	rock
+0.73	group of people
+0.71	tree
+0.67	tree trunk
+0.62	figure seen from the back
+0.58	garment
+0.57	light source
+0.52	hilly landscape
+0.51	light reflection
+
+Recall Matching rate of the file: 17 out of 99 from all categories
+Recall Matching percentage of the file: 17.17%
+
+0/8 matches in Motiv from total
+17/91 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_2126_thumb-xl.csv
+====================================================
+== Bildelement ==
+0.75	picture-in-picture
+0.52	framing
+
+Recall Matching rate of the file: 2 out of 30 from all categories
+Recall Matching percentage of the file: 6.67%
+
+0/2 matches in Motiv from total
+2/7 matches in Bildelemente from total
+0/15 matches in Assoziation from total
+0/3 matches in Atmosphäre from total
+0/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf1633-7_thumb-xl.csv
+=========================================================
+== Atmosphäre ==
+0.66	freshness
+== Emotion ==
+0.52	curious
+== Bildelement ==
+0.95	roof
+0.93	window
+0.92	entrance
+0.81	chimney
+0.79	building
+0.79	woman
+0.78	roof gutter
+0.76	inner courtyard
+0.76	window opening
+0.74	roof tile
+0.73	standing woman (standing people)
+0.71	astragal window
+0.67	seated woman
+0.60	Frankfurt am Main
+0.60	city
+0.51	light
+0.51	dress
+
+Recall Matching rate of the file: 19 out of 78 from all categories
+Recall Matching percentage of the file: 24.36%
+
+0/8 matches in Motiv from total
+17/51 matches in Bildelemente from total
+0/12 matches in Assoziation from total
+1/4 matches in Atmosphäre from total
+1/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1133_tizian-portrait-young-man-1133--thumb-xl.csv
+====================================================================================
+== Atmosphäre ==
+0.52	calm
+== Emotion ==
+0.53	thoughtful
+0.52	soothing, calming
+== Bildelement ==
+0.92	doublet
+0.73	man
+0.70	shirt
+0.57	head covering
+0.52	bust (portrait)
+0.52	plissé
+== Assoziation ==
+0.51	youth
+0.50	wealth
+
+Recall Matching rate of the file: 11 out of 33 from all categories
+Recall Matching percentage of the file: 33.33%
+
+0/2 matches in Motiv from total
+6/10 matches in Bildelemente from total
+2/14 matches in Assoziation from total
+1/4 matches in Atmosphäre from total
+2/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_611_thumb-xl.csv
+===================================================
+== Bildelement ==
+0.93	middle ground
+0.92	foreground
+0.87	sky
+0.85	background
+0.76	light
+0.76	rock
+0.73	tree
+0.63	cloak
+0.63	cloud
+0.62	shadow
+0.62	deciduous tree
+
+Recall Matching rate of the file: 11 out of 48 from all categories
+Recall Matching percentage of the file: 22.92%
+
+0/7 matches in Motiv from total
+11/39 matches in Bildelemente from total
+0/2 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1009_thumb-xl.csv
+====================================================
+== Atmosphäre ==
+0.52	heaviness
+== Bildelement ==
+0.85	old man
+0.81	round arch
+0.79	collar
+0.76	ruched collar
+0.73	standing man
+0.69	sky
+0.64	man
+0.63	standing woman (standing people)
+0.58	group of people
+0.56	cloak
+0.50	woman
+== Assoziation ==
+0.67	prisoner (female)
+
+Recall Matching rate of the file: 13 out of 68 from all categories
+Recall Matching percentage of the file: 19.12%
+
+0/7 matches in Motiv from total
+11/40 matches in Bildelemente from total
+1/12 matches in Assoziation from total
+1/5 matches in Atmosphäre from total
+0/4 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_851_thumb-xl.csv
+===================================================
+== Bildelement ==
+0.95	gondola
+0.95	sailing ship
+0.87	sky
+0.84	round arch
+0.79	boat
+0.77	group of people
+0.76	campanile
+0.74	gondolier
+0.74	St Mark's Campanile (Venice)
+0.70	body of water
+0.70	palace
+0.68	facade
+0.65	paving stone
+0.63	tower
+0.62	sailboat
+0.62	city
+0.61	rowing boat
+0.60	sail
+0.60	shadow
+0.56	cloak
+0.54	Grand Canal (Venice)
+0.54	sailing mast
+0.53	oval
+0.51	dress
+0.51	ship
+0.50	sculpture
+== Assoziation ==
+0.72	panorama
+
+Recall Matching rate of the file: 27 out of 172 from all categories
+Recall Matching percentage of the file: 15.70%
+
+0/23 matches in Motiv from total
+26/112 matches in Bildelemente from total
+1/29 matches in Assoziation from total
+0/4 matches in Atmosphäre from total
+0/4 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_15270z_friedrich-overbeck-peter-von-cornelius-carl-philipp-fohr-fra-15270z--thumb-xl.csv
+===========================================================================================================================
+== Atmosphäre ==
+0.52	calm
+== Emotion ==
+0.60	exciting
+0.56	safe and sound
+0.52	soothing, calming
+== Bildelement ==
+0.95	necklace
+0.87	lock
+0.79	collar
+0.75	contour
+0.70	pearl necklace
+0.66	look, gaze
+0.63	strand of hair
+0.57	line
+== Assoziation ==
+0.51	youth
+
+Recall Matching rate of the file: 13 out of 42 from all categories
+Recall Matching percentage of the file: 30.95%
+
+0/2 matches in Motiv from total
+8/15 matches in Bildelemente from total
+1/12 matches in Assoziation from total
+1/6 matches in Atmosphäre from total
+3/7 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_3797z_thumb-xl.csv
+=====================================================
+== Bildelement ==
+0.50	Arch of Constantine (Rome)
+
+Recall Matching rate of the file: 1 out of 2 from all categories
+Recall Matching percentage of the file: 50.00%
+
+0/1 matches in Motiv from total
+1/1 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_2006_thumb-xl.csv
+====================================================
+== Bildelement ==
+0.98	kitchen
+0.93	woman
+0.91	chair
+0.91	glow
+0.87	kitchen equipment
+0.86	plate
+0.85	background
+0.82	pot
+0.81	chimney, fireplace
+0.80	kitchen utensil
+0.74	fire
+0.73	standing woman (standing people)
+0.73	firewood
+0.72	copper kettle
+0.71	lighting design
+0.70	seated woman
+0.68	dressing gown
+0.67	group of women
+0.67	incident light
+0.66	wooden door
+0.65	dresser
+0.64	reflection (light)
+0.63	silver plate
+0.62	dress
+0.58	wooden bench
+0.51	light reflection
+== Assoziation ==
+0.66	everyday life
+
+Recall Matching rate of the file: 27 out of 93 from all categories
+Recall Matching percentage of the file: 29.03%
+
+0/6 matches in Motiv from total
+26/81 matches in Bildelemente from total
+1/6 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf163_thumb-xl.csv
+======================================================
+== Bildelement ==
+0.94	pendant
+0.86	cross
+0.84	sword
+0.77	blade
+0.65	fastening
+0.60	chain (jewellery)
+0.58	wall
+
+Recall Matching rate of the file: 7 out of 35 from all categories
+Recall Matching percentage of the file: 20.00%
+
+0/2 matches in Motiv from total
+7/21 matches in Bildelemente from total
+0/7 matches in Assoziation from total
+0/3 matches in Atmosphäre from total
+0/2 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_sg3073d_thumb-xl.csv
+=======================================================
+== Emotion ==
+0.53	thoughtful
+== Bildelement ==
+0.91	gesture
+0.82	darkness
+0.79	collar
+0.76	hand gesture
+0.68	gesticulation
+0.60	shading
+0.59	look, gaze
+0.59	hair
+0.59	group of people
+0.55	facial expression
+0.54	posture
+
+Recall Matching rate of the file: 12 out of 118 from all categories
+Recall Matching percentage of the file: 10.17%
+
+0/15 matches in Motiv from total
+11/57 matches in Bildelemente from total
+0/35 matches in Assoziation from total
+0/5 matches in Atmosphäre from total
+1/6 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_3_thumb-xl.csv
+=================================================
+== Bildelement ==
+0.99	seated man
+0.99	wooden wall
+0.98	standing man
+0.95	bonnet
+0.94	candle
+0.93	woman
+0.91	chair
+0.91	stool
+0.85	meal
+0.85	table
+0.84	round arch
+0.82	wooden ceiling
+0.81	chimney, fireplace
+0.78	group of people
+0.76	cloth
+0.75	image
+0.75	picture-in-picture
+0.74	fire
+0.73	firewood
+0.72	man
+0.70	seated woman
+0.68	wooden door
+0.67	incident light
+0.66	tablecloth
+0.65	company at table
+0.64	round-arched window
+0.62	candlestick
+0.60	hat
+0.54	garment
+
+Recall Matching rate of the file: 29 out of 96 from all categories
+Recall Matching percentage of the file: 30.21%
+
+0/8 matches in Motiv from total
+29/84 matches in Bildelemente from total
+0/4 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_709_thumb-xl.csv
+===================================================
+== Bildelement ==
+0.91	coat
+0.85	man
+0.85	table
+0.82	glass
+0.68	beer glass
+0.67	incident light
+0.67	vessel
+0.66	shadow
+0.64	seated man
+0.64	hat
+0.59	button
+0.57	light source
+0.53	button facing
+0.51	light reflection
+
+Recall Matching rate of the file: 14 out of 45 from all categories
+Recall Matching percentage of the file: 31.11%
+
+0/3 matches in Motiv from total
+14/37 matches in Bildelemente from total
+0/5 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_980_thumb-xl.csv
+===================================================
+== Emotion ==
+0.50	soothing, calming
+== Bildelement ==
+0.94	book
+0.90	saint
+0.89	bird
+0.84	sword
+0.82	full beard
+0.76	old man
+0.72	gold background
+0.71	man
+0.67	dress
+0.61	half-figure
+0.58	veil
+0.58	gesture of prayer
+0.54	seated man
+0.54	belt
+0.52	goldfinch
+== Assoziation ==
+0.57	symbol
+
+Recall Matching rate of the file: 17 out of 80 from all categories
+Recall Matching percentage of the file: 21.25%
+
+0/12 matches in Motiv from total
+15/39 matches in Bildelemente from total
+1/17 matches in Assoziation from total
+0/6 matches in Atmosphäre from total
+1/6 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_4461z_thumb-xl.csv
+=====================================================
+== Emotion ==
+0.53	thoughtful
+== Bildelement ==
+0.97	garment
+0.85	arch
+0.85	man
+0.83	architectural detail
+0.76	hand gesture
+0.75	contour
+0.72	standing man
+0.68	half-figure
+0.68	old man
+0.63	posture
+0.62	figure seen from the back
+0.57	group of people
+0.55	full figure
+0.54	gesturing
+0.52	kneeling man
+0.50	gesticulation
+
+Recall Matching rate of the file: 17 out of 65 from all categories
+Recall Matching percentage of the file: 26.15%
+
+0/4 matches in Motiv from total
+16/30 matches in Bildelemente from total
+0/21 matches in Assoziation from total
+0/5 matches in Atmosphäre from total
+1/5 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1252_thumb-xl.csv
+====================================================
+== Bildelement ==
+0.98	middle ground
+0.96	sculpture
+0.96	sheep
+0.93	woman
+0.89	stone
+0.88	fountain figure
+0.87	staff
+0.86	fountain basin
+0.85	background
+0.79	foreground
+0.79	block of stone
+0.77	shadow
+0.74	herd of sheep
+0.71	dress
+0.70	seated woman
+0.68	light
+0.67	incident light
+0.67	ruin
+0.66	figure seen from the back
+0.66	well
+0.66	horn
+0.65	light reflection
+0.65	sky
+0.62	sleeve
+0.61	rise
+0.60	gesture
+0.57	architectural detail
+0.57	relief
+0.57	coat
+0.57	water
+0.56	tree trunk
+0.55	wall
+0.53	hat
+0.53	water jet
+0.51	dog collar
+0.50	truncated column
+0.50	lamb
+
+Recall Matching rate of the file: 37 out of 127 from all categories
+Recall Matching percentage of the file: 29.13%
+
+0/8 matches in Motiv from total
+37/116 matches in Bildelemente from total
+0/3 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_sg719_thumb-xl.csv
+=====================================================
+== Atmosphäre ==
+0.52	heaviness
+== Bildelement ==
+0.99	double chin
+0.93	collar
+0.88	three-quarter profile
+0.77	shadow
+0.67	eye contact
+0.64	shoulder-length portrait
+0.63	light
+0.54	skin fold
+== Assoziation ==
+0.67	imperfection
+
+Recall Matching rate of the file: 10 out of 43 from all categories
+Recall Matching percentage of the file: 23.26%
+
+0/4 matches in Motiv from total
+8/15 matches in Bildelemente from total
+1/17 matches in Assoziation from total
+1/4 matches in Atmosphäre from total
+0/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_sg842z_thumb-xl.csv
+======================================================
+== Bildelement ==
+0.50	Alban Hills
+
+Recall Matching rate of the file: 1 out of 5 from all categories
+Recall Matching percentage of the file: 20.00%
+
+0/2 matches in Motiv from total
+1/3 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_924_thumb-xl.csv
+===================================================
+== Bildelement ==
+0.88	belt buckle
+0.71	old man
+0.64	half-length portrait
+0.64	belt
+0.53	seated man
+
+Recall Matching rate of the file: 5 out of 38 from all categories
+Recall Matching percentage of the file: 13.16%
+
+0/4 matches in Motiv from total
+5/34 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_bib2472iv120a_thumb-xl.csv
+=============================================================
+== Motiv ==
+0.68	depiction of a saint
+
+Recall Matching rate of the file: 1 out of 2 from all categories
+Recall Matching percentage of the file: 50.00%
+
+1/2 matches in Motiv from total
+0/0 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1226_thumb-xl.csv
+====================================================
+== Bildelement ==
+0.87	tool
+0.85	table
+0.83	fire
+0.76	cloth
+0.70	glass bottle
+0.66	tablecloth
+0.64	reflection (light)
+0.64	coin
+0.63	light
+0.62	light reflection
+0.60	shadow
+0.59	wall shelf
+== Assoziation ==
+0.59	experiment
+
+Recall Matching rate of the file: 13 out of 66 from all categories
+Recall Matching percentage of the file: 19.70%
+
+0/5 matches in Motiv from total
+12/55 matches in Bildelemente from total
+1/6 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1167_thumb-xl.csv
+====================================================
+== Emotion ==
+0.53	thoughtful
+0.50	soothing, calming
+== Bildelement ==
+0.91	throne
+0.89	bird
+0.81	angel
+0.77	halo
+0.72	gold background
+0.67	drape
+0.67	gold jewellery
+0.66	gold hem
+0.59	veil
+0.56	cloak
+0.55	disk halo
+0.52	wing (angel)
+
+Recall Matching rate of the file: 14 out of 80 from all categories
+Recall Matching percentage of the file: 17.50%
+
+0/9 matches in Motiv from total
+12/46 matches in Bildelemente from total
+0/12 matches in Assoziation from total
+0/7 matches in Atmosphäre from total
+2/6 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_12790z_thumb-xl.csv
+======================================================
+== Bildelement ==
+0.50	Frankfurt am Main
+
+Recall Matching rate of the file: 1 out of 3 from all categories
+Recall Matching percentage of the file: 33.33%
+
+0/2 matches in Motiv from total
+1/1 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_165_adriaen-van-de-velde-shepherd-and-shepherdess-their-flock-we-165--thumb-xl.csv
+=====================================================================================================================
+== Atmosphäre ==
+0.98	calm
+== Emotion ==
+0.68	soothing, calming
+0.63	safe and sound
+== Bildelement ==
+0.93	woman
+0.88	dog
+0.85	man
+0.74	goat
+0.70	seated woman
+0.69	hat
+0.64	seated man
+0.61	herd
+0.59	relief
+0.58	shadow
+0.52	herdsman
+0.51	mural
+0.51	well
+== Assoziation ==
+0.66	everyday life
+
+Recall Matching rate of the file: 17 out of 76 from all categories
+Recall Matching percentage of the file: 22.37%
+
+0/7 matches in Motiv from total
+13/44 matches in Bildelemente from total
+1/18 matches in Assoziation from total
+1/4 matches in Atmosphäre from total
+2/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1441_giovanni-battista-tiepolo-patron-saints-crotta-family-1441--thumb-xl.csv
+================================================================================================================
+== Bildelement ==
+0.94	gold chain
+0.93	woman
+0.85	man
+0.68	architecture
+0.68	chair
+0.67	hand
+0.64	garter
+0.58	garment
+0.57	head
+0.56	cloak
+0.55	tonsure
+
+Recall Matching rate of the file: 11 out of 119 from all categories
+Recall Matching percentage of the file: 9.24%
+
+0/13 matches in Motiv from total
+11/57 matches in Bildelemente from total
+0/39 matches in Assoziation from total
+0/4 matches in Atmosphäre from total
+0/6 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_912_rembrandt-harmensz-van-rijn-portrait-maertgen-van-bilderbeec-912--thumb-xl.csv
+=====================================================================================================================
+== Emotion ==
+0.53	thoughtful
+== Bildelement ==
+0.93	woman
+0.78	ruff
+0.68	lace
+0.51	rouge
+
+Recall Matching rate of the file: 5 out of 28 from all categories
+Recall Matching percentage of the file: 17.86%
+
+0/3 matches in Motiv from total
+4/13 matches in Bildelemente from total
+0/4 matches in Assoziation from total
+0/5 matches in Atmosphäre from total
+1/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_11574z_thumb-xl.csv
+======================================================
+== Bildelement ==
+0.98	Aschaffenburg
+
+Recall Matching rate of the file: 1 out of 3 from all categories
+Recall Matching percentage of the file: 33.33%
+
+0/2 matches in Motiv from total
+1/1 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_lgbrd2_thumb-xl.csv
+======================================================
+== Atmosphäre ==
+0.76	grandeur
+== Emotion ==
+0.53	thoughtful
+0.50	soothing, calming
+== Bildelement ==
+0.92	round-arched window
+0.87	oculus
+0.85	man
+0.84	platform
+0.77	capital (architecture)
+0.76	group of women
+0.76	bishop
+0.74	stone floor
+0.73	group of people
+0.73	mitre
+0.72	standing man
+0.70	tile floor
+0.70	hand gesture
+0.69	choir robe
+0.68	interior space
+0.66	central perspective
+0.62	woman
+0.58	waistcloth
+0.57	men's group
+0.54	head covering
+0.54	deacon
+0.54	orans (female)
+0.50	baptist
+== Assoziation ==
+0.95	geometry
+0.72	symmetry
+
+Recall Matching rate of the file: 28 out of 93 from all categories
+Recall Matching percentage of the file: 30.11%
+
+0/10 matches in Motiv from total
+23/60 matches in Bildelemente from total
+2/14 matches in Assoziation from total
+1/5 matches in Atmosphäre from total
+2/4 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1721_thumb-xl.csv
+====================================================
+== Bildelement ==
+0.94	book
+0.93	medallion
+0.89	eye contact
+0.85	man
+0.85	ring
+0.85	table
+0.80	bookcase
+0.80	gold chain
+0.75	fold
+0.75	necklace
+0.72	standing man
+0.72	letter (document)
+0.70	book spine
+0.70	head portrait
+0.69	gem
+0.69	half-length portrait
+0.68	skin fold
+0.67	bookshelves
+0.66	tablecloth
+0.65	fur collar
+0.63	fur trim
+0.55	clasp
+0.53	collar
+0.53	ruche
+== Assoziation ==
+0.68	scholar (male)
+
+Recall Matching rate of the file: 25 out of 59 from all categories
+Recall Matching percentage of the file: 42.37%
+
+0/4 matches in Motiv from total
+24/50 matches in Bildelemente from total
+1/5 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_16802z_hubert-robert-draughtsman-ruins-palatine-16802z--thumb-xl.csv
+=======================================================================================================
+== Emotion ==
+0.53	thoughtful
+== Bildelement ==
+0.76	tree
+0.75	rock
+0.73	wooden door
+0.66	figure seen from the back
+0.51	root
+
+Recall Matching rate of the file: 6 out of 58 from all categories
+Recall Matching percentage of the file: 10.34%
+
+0/7 matches in Motiv from total
+5/23 matches in Bildelemente from total
+0/22 matches in Assoziation from total
+0/3 matches in Atmosphäre from total
+1/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_287_thumb-xl.csv
+===================================================
+== Bildelement ==
+0.98	middle ground
+0.92	foreground
+0.90	horizon
+0.87	sky
+0.86	city
+0.85	man
+0.76	reflection (light)
+0.73	water surface
+0.72	far distance
+0.72	standing man
+0.70	city silhouette
+0.70	body of water
+0.69	cloud
+0.68	garment
+0.68	hill
+0.63	cloud cover
+0.61	rise
+0.58	tree
+0.56	cloak
+0.54	hilly landscape
+0.52	herdsman
+0.51	hiking stick
+0.50	pilgrim's staff
+
+Recall Matching rate of the file: 23 out of 74 from all categories
+Recall Matching percentage of the file: 31.08%
+
+0/10 matches in Motiv from total
+23/61 matches in Bildelemente from total
+0/3 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_6145z_thumb-xl.csv
+=====================================================
+== Bildelement ==
+0.52	Wartburg
+
+Recall Matching rate of the file: 1 out of 3 from all categories
+Recall Matching percentage of the file: 33.33%
+
+0/2 matches in Motiv from total
+1/1 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_6956z_johann-wilhelm-schirmer-forest-landscape-lake-and-swans-6956z--thumb-xl.csv
+====================================================================================================================
+== Atmosphäre ==
+0.98	calm
+0.64	freshness
+== Emotion ==
+0.68	soothing, calming
+== Bildelement ==
+0.98	middle ground
+0.94	slope
+0.92	foreground
+0.87	sky
+0.85	background
+0.80	reeds
+0.71	tree
+0.67	tree trunk
+0.64	reflection (light)
+0.63	light
+0.61	tree root
+0.60	shadow
+0.55	cloud
+
+Recall Matching rate of the file: 16 out of 61 from all categories
+Recall Matching percentage of the file: 26.23%
+
+0/4 matches in Motiv from total
+13/31 matches in Bildelemente from total
+0/16 matches in Assoziation from total
+2/7 matches in Atmosphäre from total
+1/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_sg389_thumb-xl.csv
+=====================================================
+== Bildelement ==
+0.55	nudity
+0.52	seated woman
+
+Recall Matching rate of the file: 2 out of 21 from all categories
+Recall Matching percentage of the file: 9.52%
+
+0/2 matches in Motiv from total
+2/10 matches in Bildelemente from total
+0/3 matches in Assoziation from total
+0/3 matches in Atmosphäre from total
+0/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1067_thumb-xl.csv
+====================================================
+== Bildelement ==
+0.99	wooden cross
+0.98	crucifixion
+0.97	facial expression
+0.96	wound
+0.93	woman
+0.86	cross
+0.83	depiction of the Crucifixion
+0.82	waistcloth
+0.76	cloak
+0.75	crucifixion of Christ
+0.74	following
+0.73	standing woman (standing people)
+0.68	medieval cloak
+0.68	hand gesture
+0.66	crouching woman
+0.65	crucified man
+0.64	coat, cloak
+0.60	barefootedness
+0.59	veil
+0.58	heavenly body
+0.57	wedge
+0.55	mourner (female)
+0.54	light-dark contrast
+0.54	head ornament
+0.52	shawl
+0.52	unconsciousness
+0.51	edging
+0.50	hat
+
+Recall Matching rate of the file: 28 out of 102 from all categories
+Recall Matching percentage of the file: 27.45%
+
+0/19 matches in Motiv from total
+28/80 matches in Bildelemente from total
+0/3 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_2443_jusepe-de-ribera-saint-james-greater-2443--thumb-xl.csv
+===============================================================================================
+== Atmosphäre ==
+0.98	calm
+== Emotion ==
+0.53	thoughtful
+== Bildelement ==
+0.94	book
+0.90	saint
+0.87	staff
+0.76	red
+0.71	lighting design
+0.59	coat, cloak
+0.50	pilgrim's staff
+
+Recall Matching rate of the file: 9 out of 54 from all categories
+Recall Matching percentage of the file: 16.67%
+
+0/4 matches in Motiv from total
+7/15 matches in Bildelemente from total
+0/25 matches in Assoziation from total
+1/5 matches in Atmosphäre from total
+1/5 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1065_hans-holbein-d-j-portrait-simon-george-cornwall-1065--thumb-xl.csv
+==========================================================================================================
+== Emotion ==
+0.53	thoughtful
+== Bildelement ==
+0.98	full beard
+0.97	garment
+0.85	background
+0.85	man
+0.85	carnation
+0.70	shirt
+0.55	bird's feather
+0.52	bust (portrait)
+== Assoziation ==
+0.54	Reformation
+
+Recall Matching rate of the file: 10 out of 67 from all categories
+Recall Matching percentage of the file: 14.93%
+
+0/3 matches in Motiv from total
+8/28 matches in Bildelemente from total
+1/23 matches in Assoziation from total
+0/7 matches in Atmosphäre from total
+1/6 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_5254z_thumb-xl.csv
+=====================================================
+== Bildelement ==
+0.62	Egypt
+
+Recall Matching rate of the file: 1 out of 2 from all categories
+Recall Matching percentage of the file: 50.00%
+
+0/1 matches in Motiv from total
+1/1 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1428_thumb-xl.csv
+====================================================
+== Bildelement ==
+0.98	balustrade
+0.93	middle ground
+0.92	entrance
+0.85	background
+0.85	man
+0.85	dog
+0.79	building
+0.79	foreground
+0.72	standing man
+0.71	window
+0.68	baluster (architecture)
+0.68	balcony
+0.64	seated man
+0.62	figure seen from the back
+0.60	hilly landscape
+0.59	clothing
+0.57	coastal landscape
+0.56	cloak
+0.50	sculpture
+
+Recall Matching rate of the file: 19 out of 73 from all categories
+Recall Matching percentage of the file: 26.03%
+
+0/7 matches in Motiv from total
+19/63 matches in Bildelemente from total
+0/3 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_655_thumb-xl.csv
+===================================================
+== Bildelement ==
+0.99	seated man
+0.98	basket
+0.98	chimney
+0.97	farmyard
+0.94	bucket
+0.93	woman
+0.92	chicken
+0.88	dog
+0.87	sky
+0.80	blouse
+0.78	group of people
+0.78	straw roof
+0.73	standing woman (standing people)
+0.71	ladder, leader
+0.70	seated woman
+0.69	piglet
+0.69	stone
+0.66	farm building
+0.66	shirt
+0.64	hat
+0.63	tool
+0.62	figure seen from the back
+0.59	rooster
+0.58	grindstone
+0.52	house
+
+Recall Matching rate of the file: 25 out of 95 from all categories
+Recall Matching percentage of the file: 26.32%
+
+0/7 matches in Motiv from total
+25/84 matches in Bildelemente from total
+0/4 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1227_thumb-xl.csv
+====================================================
+== Bildelement ==
+0.98	chimney
+0.97	dance
+0.93	woman
+0.92	foreground
+0.88	house
+0.87	sky
+0.85	man
+0.85	background
+0.85	window
+0.75	straw roof
+0.74	dancing couple
+0.73	chimney, fireplace
+0.73	wooden door
+0.73	standing woman (standing people)
+0.72	standing man
+0.69	hand gesture
+0.69	musical instrument
+0.68	old man
+0.68	group of people
+0.67	bird
+0.66	cloud
+0.64	seated man
+0.60	hat
+0.60	close-fitting cap
+0.53	physical contact
+0.52	man dancing
+0.50	woman dancing
+0.50	bonnet
+
+Recall Matching rate of the file: 28 out of 86 from all categories
+Recall Matching percentage of the file: 32.56%
+
+0/8 matches in Motiv from total
+28/76 matches in Bildelemente from total
+0/2 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_sg42_wilhelm-truebner-stubble-field-ascending-path-near-wessling-sg42--thumb-xl.csv
+======================================================================================================================
+== Bildelement ==
+0.87	sky
+0.82	cloud
+== Assoziation ==
+0.80	agriculture
+
+Recall Matching rate of the file: 3 out of 35 from all categories
+Recall Matching percentage of the file: 8.57%
+
+0/4 matches in Motiv from total
+2/10 matches in Bildelemente from total
+1/11 matches in Assoziation from total
+0/5 matches in Atmosphäre from total
+0/5 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf426_thumb-xl.csv
+======================================================
+== Emotion ==
+0.60	exciting
+0.52	curious
+== Bildelement ==
+0.98	stone bridge
+0.97	arched bridge
+0.96	decoration
+0.95	canal
+0.95	facade
+0.88	bridge arch
+0.87	round-arched window
+0.87	sky
+0.85	arch
+0.84	round arch
+0.82	base
+0.81	bridge
+0.79	segmented arch
+0.79	building
+0.77	architrave
+0.77	capital (architecture)
+0.71	pedestrian bridge
+0.71	window
+0.71	ornament
+0.71	roof
+0.68	Arcade window
+0.67	baluster (architecture)
+0.67	sculpture
+0.66	bridge railing
+0.64	Medaillon (architecture)
+0.64	astragal window
+0.63	console (architecture)
+0.63	window jamb
+0.62	building stone
+0.62	ornamental band
+0.61	window opening
+0.60	outbuilding
+0.60	portal
+0.59	palace
+0.56	roof tile
+0.55	reflection (light)
+0.51	tendril pattern
+
+Recall Matching rate of the file: 39 out of 129 from all categories
+Recall Matching percentage of the file: 30.23%
+
+0/11 matches in Motiv from total
+37/99 matches in Bildelemente from total
+0/13 matches in Assoziation from total
+0/3 matches in Atmosphäre from total
+2/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_12489z_thumb-xl.csv
+======================================================
+== Bildelement ==
+0.69	Wiesbaden
+
+Recall Matching rate of the file: 1 out of 3 from all categories
+Recall Matching percentage of the file: 33.33%
+
+0/2 matches in Motiv from total
+1/1 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf60_thumb-xl.csv
+=====================================================
+== Emotion ==
+0.60	exciting
+0.52	curious
+== Bildelement ==
+0.95	facade
+0.95	roof
+0.93	window
+0.92	entrance
+0.91	balcony
+0.86	window glass
+0.82	gemel window
+0.82	door
+0.81	floral ornament
+0.79	building
+0.78	decoration
+0.78	round arch
+0.78	roof gutter
+0.78	street
+0.77	door opening
+0.76	paving stone
+0.74	plaza
+0.74	roof tile
+0.71	astragal window
+0.71	capital (architecture)
+0.68	trefoil arch
+0.61	blind arch
+0.60	wooden door
+0.58	console (architecture)
+0.56	street lamp
+0.52	tracery
+
+Recall Matching rate of the file: 28 out of 87 from all categories
+Recall Matching percentage of the file: 32.18%
+
+0/5 matches in Motiv from total
+26/71 matches in Bildelemente from total
+0/4 matches in Assoziation from total
+0/4 matches in Atmosphäre from total
+2/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_704_thumb-xl.csv
+===================================================
+== Bildelement ==
+0.94	architecture
+0.93	woman
+0.91	dress
+0.87	edging
+0.84	round arch
+0.80	bonnet
+0.78	arch
+0.74	architrave
+0.70	shadow
+0.70	seated woman
+0.67	incident light
+0.57	wall
+0.54	gesture
+
+Recall Matching rate of the file: 13 out of 40 from all categories
+Recall Matching percentage of the file: 32.50%
+
+0/3 matches in Motiv from total
+13/37 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_918_ferdinand-bol-portrait-young-man-1-918--thumb-xl.csv
+===========================================================================================
+== Atmosphäre ==
+0.98	calm
+0.52	heaviness
+== Emotion ==
+0.98	thoughtful
+== Bildelement ==
+0.90	cuff
+0.85	man
+0.79	collar
+== Assoziation ==
+0.51	youth
+
+Recall Matching rate of the file: 7 out of 43 from all categories
+Recall Matching percentage of the file: 16.28%
+
+0/3 matches in Motiv from total
+3/19 matches in Bildelemente from total
+1/10 matches in Assoziation from total
+2/6 matches in Atmosphäre from total
+1/5 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_37814d_thumb-xl.csv
+======================================================
+== Bildelement ==
+0.73	St Peter's Basilica (Rome)
+
+Recall Matching rate of the file: 1 out of 3 from all categories
+Recall Matching percentage of the file: 33.33%
+
+0/2 matches in Motiv from total
+1/1 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_9163z_thumb-xl.csv
+=====================================================
+== Bildelement ==
+0.51	Alban Hills
+
+Recall Matching rate of the file: 1 out of 2 from all categories
+Recall Matching percentage of the file: 50.00%
+
+0/1 matches in Motiv from total
+1/1 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_bib2472vii54b_thumb-xl.csv
+=============================================================
+== Motiv ==
+0.68	depiction of a saint
+
+Recall Matching rate of the file: 1 out of 3 from all categories
+Recall Matching percentage of the file: 33.33%
+
+1/3 matches in Motiv from total
+0/0 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf1961_thumb-xl.csv
+=======================================================
+== Emotion ==
+0.51	carefree
+== Bildelement ==
+0.94	mountain
+0.91	island
+0.87	sky
+0.80	tree
+0.73	tree trunk
+0.67	incident light
+0.63	tree bark
+0.63	rocky landscape
+0.60	shadow
+== Assoziation ==
+0.55	snapshot in time
+0.53	simplicity
+0.51	image detail
+
+Recall Matching rate of the file: 13 out of 95 from all categories
+Recall Matching percentage of the file: 13.68%
+
+0/10 matches in Motiv from total
+9/58 matches in Bildelemente from total
+3/21 matches in Assoziation from total
+0/3 matches in Atmosphäre from total
+1/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_lg51_thumb-xl.csv
+====================================================
+== Atmosphäre ==
+0.98	calm
+== Bildelement ==
+0.93	middle ground
+0.92	foreground
+0.90	goat
+0.90	horse
+0.87	sky
+0.82	cloud
+0.82	horseman
+0.76	hilly landscape
+0.73	woman
+0.72	far distance
+0.72	cow
+0.71	mountain landscape
+0.70	bodice
+0.65	shadow
+0.65	light
+0.62	figure seen from the back
+0.61	standing woman (standing people)
+0.61	herd
+0.50	herdsman
+
+Recall Matching rate of the file: 20 out of 97 from all categories
+Recall Matching percentage of the file: 20.62%
+
+0/9 matches in Motiv from total
+19/65 matches in Bildelemente from total
+0/14 matches in Assoziation from total
+1/5 matches in Atmosphäre from total
+0/4 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1052z_claude-mellan-portrait-lady-2-1052z--thumb-xl.csv
+==========================================================================================
+== Atmosphäre ==
+0.98	calm
+== Emotion ==
+0.53	thoughtful
+0.50	soothing, calming
+== Bildelement ==
+0.98	pearl necklace
+0.93	woman
+0.83	gentlewoman
+0.73	oval
+0.65	framing
+== Assoziation ==
+0.81	detachment
+0.55	concentration
+0.55	fixing
+
+Recall Matching rate of the file: 11 out of 34 from all categories
+Recall Matching percentage of the file: 32.35%
+
+0/2 matches in Motiv from total
+5/8 matches in Bildelemente from total
+3/14 matches in Assoziation from total
+1/5 matches in Atmosphäre from total
+2/5 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf3601_thumb-xl.csv
+=======================================================
+== Bildelement ==
+0.93	woman
+0.91	dress
+0.86	dresser
+0.85	man
+0.78	picture-in-picture
+0.78	picture frame
+0.78	wall
+0.73	standing woman (standing people)
+0.68	lace
+0.55	full figure
+0.53	floral decoration
+0.52	bust (portrait)
+0.51	light reflection
+0.51	painting (artwork)
+
+Recall Matching rate of the file: 14 out of 62 from all categories
+Recall Matching percentage of the file: 22.58%
+
+0/5 matches in Motiv from total
+14/44 matches in Bildelemente from total
+0/6 matches in Assoziation from total
+0/4 matches in Atmosphäre from total
+0/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_sg377_thumb-xl.csv
+=====================================================
+== Emotion ==
+0.59	joyful
+== Bildelement ==
+0.85	table
+0.68	apple
+0.66	tablecloth
+
+Recall Matching rate of the file: 4 out of 40 from all categories
+Recall Matching percentage of the file: 10.00%
+
+0/4 matches in Motiv from total
+3/14 matches in Bildelemente from total
+0/13 matches in Assoziation from total
+0/6 matches in Atmosphäre from total
+1/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf158_erich-salomon-new-york-view-manhatten-ellis-island-stf158--thumb-xl.csv
+=================================================================================================================
+== Bildelement ==
+0.86	city
+0.74	city silhouette
+0.56	block of buildings
+0.52	high-rise
+
+Recall Matching rate of the file: 4 out of 51 from all categories
+Recall Matching percentage of the file: 7.84%
+
+0/11 matches in Motiv from total
+4/15 matches in Bildelemente from total
+0/14 matches in Assoziation from total
+0/6 matches in Atmosphäre from total
+0/5 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1415_thumb-xl.csv
+====================================================
+== Atmosphäre ==
+0.52	heaviness
+0.52	calm
+== Bildelement ==
+0.85	man
+0.67	darkness
+0.67	incident light
+0.52	bust (portrait)
+0.51	eye contact
+0.51	light reflection
+
+Recall Matching rate of the file: 8 out of 37 from all categories
+Recall Matching percentage of the file: 21.62%
+
+0/3 matches in Motiv from total
+6/18 matches in Bildelemente from total
+0/6 matches in Assoziation from total
+2/6 matches in Atmosphäre from total
+0/4 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_16772z_hippolyte-flandrin-view-rome-night-16772z--thumb-xl.csv
+=================================================================================================
+== Atmosphäre ==
+0.98	calm
+0.52	heaviness
+== Bildelement ==
+0.94	full moon
+0.90	horizon
+0.87	sky
+0.77	church
+0.76	building
+0.75	city
+0.74	city silhouette
+0.74	darkness
+0.72	far distance
+0.70	contour
+0.70	night
+0.61	view
+
+Recall Matching rate of the file: 14 out of 44 from all categories
+Recall Matching percentage of the file: 31.82%
+
+0/5 matches in Motiv from total
+12/23 matches in Bildelemente from total
+0/8 matches in Assoziation from total
+2/5 matches in Atmosphäre from total
+0/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_824z_jan-van-huysum-crab-824z--thumb-xl.csv
+==============================================================================
+== Emotion ==
+0.52	curious
+== Bildelement ==
+0.95	carapace
+0.74	crab (animal)
+0.63	shadow
+== Assoziation ==
+0.81	realism
+0.64	anatomy (animal)
+
+Recall Matching rate of the file: 6 out of 30 from all categories
+Recall Matching percentage of the file: 20.00%
+
+0/3 matches in Motiv from total
+3/8 matches in Bildelemente from total
+2/9 matches in Assoziation from total
+0/5 matches in Atmosphäre from total
+1/5 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1090_thumb-xl.csv
+====================================================
+== Bildelement ==
+0.98	middle ground
+0.90	horizon
+0.88	house
+0.87	sky
+0.87	water surface
+0.85	background
+0.85	man
+0.80	tree
+0.79	foreground
+0.79	pitched roof, saddle roof
+0.72	far distance
+0.72	standing man
+0.72	dog
+0.70	body of water
+0.69	tree trunk
+0.64	seated man
+0.56	deciduous tree
+0.55	building
+0.53	light
+0.50	clothing
+
+Recall Matching rate of the file: 20 out of 65 from all categories
+Recall Matching percentage of the file: 30.77%
+
+0/6 matches in Motiv from total
+20/57 matches in Bildelemente from total
+0/2 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1234_frans-van-mieris-d-ae-portrait-woman-cap-1234--thumb-xl.csv
+===================================================================================================
+== Atmosphäre ==
+0.98	calm
+0.64	freshness
+0.53	magnificence
+== Bildelement ==
+0.93	woman
+0.91	dress
+0.88	three-quarter profile
+0.77	necklace
+0.61	lace
+0.52	bust (portrait)
+0.50	bird's feather
+
+Recall Matching rate of the file: 10 out of 48 from all categories
+Recall Matching percentage of the file: 20.83%
+
+0/2 matches in Motiv from total
+7/20 matches in Bildelemente from total
+0/16 matches in Assoziation from total
+3/6 matches in Atmosphäre from total
+0/4 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf121_thumb-xl.csv
+======================================================
+== Atmosphäre ==
+0.98	calm
+== Emotion ==
+0.62	exciting
+0.52	curious
+== Bildelement ==
+0.96	decoration
+0.87	sky
+0.85	gondola
+0.79	building
+0.77	square (architecture)
+0.76	arch
+0.76	round arch
+0.73	capital (architecture)
+0.71	water
+0.71	roof
+0.70	body of water
+0.69	row of columns
+0.66	Grand Canal (Venice)
+0.64	baluster (architecture)
+0.64	building stone
+0.57	blind arch
+0.56	roof tile
+0.52	pedestal (sculpture)
+0.52	street lamp
+0.51	Roof lantern (architecture)
+0.51	fence
+0.50	pitched roof, saddle roof
+== Assoziation ==
+0.74	culture
+0.66	promenade
+0.62	cat
+0.61	cultural history
+0.59	world cultural heritage
+
+Recall Matching rate of the file: 30 out of 169 from all categories
+Recall Matching percentage of the file: 17.75%
+
+0/14 matches in Motiv from total
+22/117 matches in Bildelemente from total
+5/27 matches in Assoziation from total
+1/5 matches in Atmosphäre from total
+2/6 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf1562_thumb-xl.csv
+=======================================================
+== Emotion ==
+0.53	thoughtful
+== Bildelement ==
+0.98	mural painting
+0.81	floral ornament
+0.80	Pompeii
+0.80	full figure
+0.75	drape
+0.57	pose
+0.57	wall
+0.55	garment
+0.55	mythology
+0.54	volute
+== Assoziation ==
+0.61	archaeology
+
+Recall Matching rate of the file: 12 out of 65 from all categories
+Recall Matching percentage of the file: 18.46%
+
+0/7 matches in Motiv from total
+10/31 matches in Bildelemente from total
+1/21 matches in Assoziation from total
+0/3 matches in Atmosphäre from total
+1/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf70_thumb-xl.csv
+=====================================================
+== Emotion ==
+0.50	soothing, calming
+== Bildelement ==
+0.67	ruin
+0.61	sky
+0.60	column
+0.60	Doric order
+0.58	fluting
+0.51	Greece
+0.51	Athens
+== Assoziation ==
+0.61	archaeology
+
+Recall Matching rate of the file: 9 out of 47 from all categories
+Recall Matching percentage of the file: 19.15%
+
+0/6 matches in Motiv from total
+7/25 matches in Bildelemente from total
+1/10 matches in Assoziation from total
+0/3 matches in Atmosphäre from total
+1/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf25_thumb-xl.csv
+=====================================================
+== Emotion ==
+0.52	curious
+== Bildelement ==
+0.89	stone
+0.83	amphitheatre
+0.79	block of stone
+0.76	round arch
+0.71	corridor (architecture)
+0.65	building stone
+0.56	mural
+0.52	Waterspout
+
+Recall Matching rate of the file: 9 out of 54 from all categories
+Recall Matching percentage of the file: 16.67%
+
+0/5 matches in Motiv from total
+8/38 matches in Bildelemente from total
+0/5 matches in Assoziation from total
+0/3 matches in Atmosphäre from total
+1/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_sg1132_lovis-corinth-walchensee-winter-sg1132--thumb-xl.csv
+==============================================================================================
+== Emotion ==
+0.50	soothing, calming
+== Bildelement ==
+0.90	leaves
+0.88	snow
+0.83	lake
+0.74	tree
+0.62	shore
+0.51	deciduous tree
+
+Recall Matching rate of the file: 7 out of 31 from all categories
+Recall Matching percentage of the file: 22.58%
+
+0/5 matches in Motiv from total
+6/10 matches in Bildelemente from total
+0/8 matches in Assoziation from total
+0/4 matches in Atmosphäre from total
+1/4 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1335_johannes-lingelbach-roman-market-scene-piazza-navona-1335--thumb-xl.csv
+===============================================================================================================
+== Emotion ==
+0.62	exciting
+0.52	curious
+== Bildelement ==
+0.98	middle ground
+0.96	donkey
+0.94	obelisk
+0.93	sculpture
+0.92	foreground
+0.88	fountain figure
+0.87	sky
+0.85	background
+0.81	crowd of people
+0.77	group of people
+0.76	round arch
+0.74	square (architecture)
+0.74	scroll painting
+0.71	lighting design
+0.71	water
+0.70	archway
+0.65	light
+0.62	horse
+0.62	white horse
+0.60	shadow
+0.59	figure seen from the back
+0.56	horseman
+0.56	coat, cloak
+0.56	cloak
+0.54	street theatre
+0.52	gesticulation
+
+Recall Matching rate of the file: 28 out of 180 from all categories
+Recall Matching percentage of the file: 15.56%
+
+0/21 matches in Motiv from total
+26/126 matches in Bildelemente from total
+0/23 matches in Assoziation from total
+0/5 matches in Atmosphäre from total
+2/5 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf114e_thumb-xl.csv
+=======================================================
+== Atmosphäre ==
+0.98	calm
+== Emotion ==
+0.53	thoughtful
+== Bildelement ==
+0.98	middle ground
+0.98	(military) camp
+0.92	foreground
+0.90	horizon
+0.87	sky
+0.85	background
+0.76	building
+0.67	tent
+0.51	military
+== Assoziation ==
+0.61	power
+0.50	force
+
+Recall Matching rate of the file: 13 out of 53 from all categories
+Recall Matching percentage of the file: 24.53%
+
+0/7 matches in Motiv from total
+9/26 matches in Bildelemente from total
+2/12 matches in Assoziation from total
+1/5 matches in Atmosphäre from total
+1/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_sg881_thumb-xl.csv
+=====================================================
+== Bildelement ==
+0.98	helmet
+0.96	doublet
+0.96	nobleman
+0.85	man
+0.72	standing man
+0.68	three-quarter portrait
+0.63	gentleman
+0.58	collar
+
+Recall Matching rate of the file: 8 out of 23 from all categories
+Recall Matching percentage of the file: 34.78%
+
+0/3 matches in Motiv from total
+8/20 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_sg358_rheinischer-meister-um-1330-annunciation-and-nativity-sg358--thumb-xl.csv
+==================================================================================================================
+== Emotion ==
+0.50	soothing, calming
+== Bildelement ==
+0.96	donkey
+0.96	vase
+0.95	manger
+0.95	musical instrument
+0.94	book
+0.93	Nativity
+0.88	woman
+0.87	staff
+0.84	infant
+0.72	gold background
+0.71	ox
+0.70	angel
+0.68	garment
+0.68	gesticulation
+0.67	animal
+0.66	gold colour
+0.66	green
+0.66	Life of the Virgin
+0.63	Annunciation to the Virgin Mary
+0.62	red
+0.57	diadem
+0.50	wing (angel)
+
+Recall Matching rate of the file: 23 out of 110 from all categories
+Recall Matching percentage of the file: 20.91%
+
+0/18 matches in Motiv from total
+22/57 matches in Bildelemente from total
+0/23 matches in Assoziation from total
+0/8 matches in Atmosphäre from total
+1/4 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_12799z_thumb-xl.csv
+======================================================
+== Bildelement ==
+0.58	Frankfurt am Main
+
+Recall Matching rate of the file: 1 out of 2 from all categories
+Recall Matching percentage of the file: 50.00%
+
+0/1 matches in Motiv from total
+1/1 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_sg457_hans-holbein-d-ae-portrait-member-weiss-family-augsburg-sg457--thumb-xl.csv
+====================================================================================================================
+== Emotion ==
+0.53	thoughtful
+== Bildelement ==
+0.93	collar
+0.87	tassel
+0.85	ring
+0.81	gold jewellery
+0.73	man
+0.71	green
+0.70	shirt
+0.64	hat
+0.59	hand guard
+0.55	gold embroidery
+== Assoziation ==
+0.54	engagement
+
+Recall Matching rate of the file: 12 out of 59 from all categories
+Recall Matching percentage of the file: 20.34%
+
+0/2 matches in Motiv from total
+10/37 matches in Bildelemente from total
+1/11 matches in Assoziation from total
+0/5 matches in Atmosphäre from total
+1/4 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_468z_thumb-xl.csv
+====================================================
+== Emotion ==
+0.60	exciting
+0.59	joyful
+0.52	curious
+== Bildelement ==
+0.96	decoration
+0.94	architecture
+0.93	woman
+0.89	chest
+0.87	relief
+0.85	frame
+0.85	man
+0.84	round arch
+0.82	full beard
+0.81	floral ornament
+0.78	drapery
+0.76	child
+0.75	picture-in-picture
+0.74	architrave
+0.73	cornice
+0.71	medallion
+0.70	window frame
+0.68	old man
+0.64	seated man
+0.64	crowd of people
+0.63	blind arch
+0.63	group of people
+0.61	console (architecture)
+0.60	beard
+0.59	building
+0.56	ornament
+0.56	cloak
+0.55	gesticulation
+0.52	kneeling man
+== Assoziation ==
+0.93	sculpture
+
+Recall Matching rate of the file: 33 out of 167 from all categories
+Recall Matching percentage of the file: 19.76%
+
+0/10 matches in Motiv from total
+29/112 matches in Bildelemente from total
+1/34 matches in Assoziation from total
+0/6 matches in Atmosphäre from total
+3/5 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_2474_abraham-bloemaert-moses-striking-rock-2-2474--thumb-xl.csv
+==================================================================================================
+== Bildelement ==
+0.93	woman
+0.93	middle ground
+0.92	foreground
+0.92	Old Testament
+0.89	darkness
+0.85	background
+0.85	man
+0.76	hand gesture
+0.73	standing woman (standing people)
+0.72	standing man
+0.70	seated woman
+0.68	group of people
+0.68	old man
+0.66	kneeling woman
+0.64	light-dark contrast
+0.64	cow
+0.62	figure seen from the back
+0.61	cloak
+0.51	mitre
+== Assoziation ==
+0.61	Meribah (Bible)
+0.54	Massah (Bible)
+
+Recall Matching rate of the file: 21 out of 130 from all categories
+Recall Matching percentage of the file: 16.15%
+
+0/10 matches in Motiv from total
+19/82 matches in Bildelemente from total
+2/27 matches in Assoziation from total
+0/6 matches in Atmosphäre from total
+0/5 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1238_thumb-xl.csv
+====================================================
+== Bildelement ==
+0.98	middle ground
+0.98	sailboat
+0.92	foreground
+0.88	fence
+0.87	sky
+0.85	background
+0.85	man
+0.84	river
+0.82	sail
+0.74	tree
+0.72	far distance
+0.72	standing man
+0.70	tree trunk
+0.65	light
+0.64	willow tree
+0.63	sheep
+0.62	light reflection
+0.59	tree bark
+0.58	cloud
+0.57	sandy ground
+0.52	wood fence
+0.52	sailing mast
+
+Recall Matching rate of the file: 22 out of 61 from all categories
+Recall Matching percentage of the file: 36.07%
+
+0/7 matches in Motiv from total
+22/54 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_314z_thumb-xl.csv
+====================================================
+== Bildelement ==
+0.66	Amalfi Coast
+
+Recall Matching rate of the file: 1 out of 3 from all categories
+Recall Matching percentage of the file: 33.33%
+
+0/1 matches in Motiv from total
+1/2 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_16729vz_camille-corot-view-vesuvius-16729vz--thumb-xl.csv
+============================================================================================
+== Bildelement ==
+0.98	sketch
+0.97	architecture
+0.79	sailboat
+0.76	building
+0.70	body of water
+
+Recall Matching rate of the file: 5 out of 40 from all categories
+Recall Matching percentage of the file: 12.50%
+
+0/6 matches in Motiv from total
+5/17 matches in Bildelemente from total
+0/10 matches in Assoziation from total
+0/4 matches in Atmosphäre from total
+0/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf36_thumb-xl.csv
+=====================================================
+== Atmosphäre ==
+0.76	grandeur
+== Emotion ==
+0.53	thoughtful
+0.52	curious
+== Bildelement ==
+0.96	decoration
+0.82	base
+0.78	window
+0.72	light
+0.70	gemel window
+0.69	pedestal (sculpture)
+0.68	interior space
+0.67	light reflection
+0.67	incident light
+0.67	sculptor (male)
+0.63	devotional image
+0.63	seated man
+0.62	building stone
+0.60	Atlas (architecture)
+0.58	tomb monument
+0.56	cloak
+0.55	capital (architecture)
+0.53	sacred building
+0.50	clasp
+== Assoziation ==
+0.66	baluster (architecture)
+
+Recall Matching rate of the file: 23 out of 132 from all categories
+Recall Matching percentage of the file: 17.42%
+
+0/15 matches in Motiv from total
+19/99 matches in Bildelemente from total
+1/11 matches in Assoziation from total
+1/4 matches in Atmosphäre from total
+2/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_2024+2054+2118+2119+2131+2140+2142_adam-elsheimer-altarpiece-holy-cross-2024+2054+2118+2119+2131+2140+2142--thumb-xl.csv
+===========================================================================================================================================================
+== Emotion ==
+0.62	exciting
+0.53	thoughtful
+== Bildelement ==
+0.96	temple
+0.94	architecture
+0.77	carrying the cross
+0.75	city
+0.74	legend of the Cross
+0.73	veneration of the cross
+0.72	discovery of the True Cross
+0.68	group of people
+0.66	testing of the Cross
+0.64	wooden cross
+0.57	men's group
+0.53	group of women
+0.53	saint
+0.51	cliff
+0.50	gesture
+0.50	empress
+
+Recall Matching rate of the file: 18 out of 187 from all categories
+Recall Matching percentage of the file: 9.63%
+
+0/39 matches in Motiv from total
+16/68 matches in Bildelemente from total
+0/67 matches in Assoziation from total
+0/9 matches in Atmosphäre from total
+2/4 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_855_antonello-da-saliba-st-sebastian-column-855--thumb-xl.csv
+================================================================================================
+== Atmosphäre ==
+0.98	calm
+== Emotion ==
+0.53	thoughtful
+== Bildelement ==
+0.73	man
+0.52	physiognomy
+== Assoziation ==
+0.51	youth
+0.50	mural
+
+Recall Matching rate of the file: 6 out of 52 from all categories
+Recall Matching percentage of the file: 11.54%
+
+0/7 matches in Motiv from total
+2/13 matches in Bildelemente from total
+2/20 matches in Assoziation from total
+1/7 matches in Atmosphäre from total
+1/5 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1044_thumb-xl.csv
+====================================================
+== Bildelement ==
+0.96	skull
+0.94	book
+0.93	middle ground
+0.89	lion
+0.87	sky
+0.85	background
+0.85	man
+0.79	foreground
+0.77	light reflection
+0.76	old man
+0.75	rock
+0.70	cloud
+0.65	hill
+0.64	seated man
+0.63	tree
+0.60	barefootedness
+0.58	frock
+0.55	full figure
+0.53	saint
+0.50	hilly landscape
+
+Recall Matching rate of the file: 20 out of 55 from all categories
+Recall Matching percentage of the file: 36.36%
+
+0/6 matches in Motiv from total
+20/43 matches in Bildelemente from total
+0/6 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_es22_thumb-xl.csv
+====================================================
+== Bildelement ==
+0.98	middle ground
+0.92	foreground
+0.90	horizon
+0.87	sky
+0.85	background
+0.83	grass
+0.76	light
+0.74	dirt road
+0.73	group of people
+0.72	far distance
+0.69	cloud
+0.68	hill
+0.68	cartwheel
+0.61	view
+0.60	hilly landscape
+0.59	house
+0.58	herd
+0.57	mountain
+0.57	building
+0.57	eye contact
+0.54	animal
+0.53	light-dark contrast
+
+Recall Matching rate of the file: 22 out of 118 from all categories
+Recall Matching percentage of the file: 18.64%
+
+0/10 matches in Motiv from total
+22/104 matches in Bildelemente from total
+0/4 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf74_thumb-xl.csv
+=====================================================
+== Atmosphäre ==
+0.56	aggressiveness
+== Bildelement ==
+0.97	serpent
+0.96	facial expression
+0.75	muscle
+0.72	arm
+0.72	pedestal (sculpture)
+0.69	pedestal
+0.62	man
+0.57	human
+0.50	movement (of the body)
+0.50	upper body
+0.50	posture
+== Assoziation ==
+0.53	punishment
+
+Recall Matching rate of the file: 13 out of 51 from all categories
+Recall Matching percentage of the file: 25.49%
+
+0/6 matches in Motiv from total
+11/27 matches in Bildelemente from total
+1/10 matches in Assoziation from total
+1/5 matches in Atmosphäre from total
+0/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_31508d_albrecht-duerer-johannes-erblickt-die-sieben-leuchter-31508d--thumb-xl.csv
+====================================================================================================================
+== Emotion ==
+0.56	safe and sound
+0.53	thoughtful
+0.52	soothing, calming
+== Bildelement ==
+0.82	cloud
+0.81	floral ornament
+0.80	candelabrum
+0.80	candle
+0.80	full figure
+0.77	drape
+0.77	book
+0.76	hand gesture
+0.72	kneeling man
+0.71	coat, cloak
+0.68	gesticulation
+0.63	seated man
+0.59	candlestick
+0.52	volute
+== Assoziation ==
+0.57	symbol
+0.50	seal
+
+Recall Matching rate of the file: 19 out of 104 from all categories
+Recall Matching percentage of the file: 18.27%
+
+0/7 matches in Motiv from total
+14/56 matches in Bildelemente from total
+2/28 matches in Assoziation from total
+0/7 matches in Atmosphäre from total
+3/6 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf1820_thumb-xl.csv
+=======================================================
+== Atmosphäre ==
+0.98	calm
+== Emotion ==
+0.53	thoughtful
+== Bildelement ==
+0.95	volcano
+0.88	house
+0.87	sky
+0.80	mountain
+0.79	building
+0.75	natural stone
+0.75	wall
+0.72	Casa del Fauno (Pompeii)
+0.72	stone
+0.69	architrave
+0.68	capital (architecture)
+0.68	row of columns
+0.67	Pompeii
+0.67	ruin
+0.67	excavation site
+0.60	segmented arch
+0.60	column
+0.57	fragment of a column
+0.55	mural
+0.55	building brick
+0.53	volute
+0.50	horizon
+== Assoziation ==
+0.98	archaeology
+0.93	volcanic eruption
+
+Recall Matching rate of the file: 26 out of 97 from all categories
+Recall Matching percentage of the file: 26.80%
+
+0/10 matches in Motiv from total
+22/62 matches in Bildelemente from total
+2/19 matches in Assoziation from total
+1/3 matches in Atmosphäre from total
+1/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1312_thumb-xl.csv
+====================================================
+== Bildelement ==
+0.95	facade
+0.93	window
+0.79	building
+0.78	street
+0.75	Market place
+0.75	street scene
+0.72	market bustle
+0.71	astragal window
+0.71	roof
+0.70	square (architecture)
+0.69	half-timber structure
+0.68	market
+0.65	facade painting
+0.65	wooden house
+0.65	wooden table
+0.61	market stall
+0.59	block of buildings
+0.59	dormer
+0.59	roof gutter
+0.56	drinking glass
+0.55	half-timbering
+0.54	sculpture
+0.53	wooden door
+0.51	light
+0.51	dress
+0.51	well
+== Assoziation ==
+0.54	well
+
+Recall Matching rate of the file: 27 out of 152 from all categories
+Recall Matching percentage of the file: 17.76%
+
+0/16 matches in Motiv from total
+26/136 matches in Bildelemente from total
+1/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_16240az_fra-bartolommeo-landscape-ruins-archway-16240az--thumb-xl.csv
+========================================================================================================
+== Atmosphäre ==
+0.52	calm
+== Emotion ==
+0.70	carefree
+== Bildelement ==
+0.76	tree
+0.75	archway
+== Assoziation ==
+0.55	incompleteness
+
+Recall Matching rate of the file: 5 out of 27 from all categories
+Recall Matching percentage of the file: 18.52%
+
+0/4 matches in Motiv from total
+2/5 matches in Bildelemente from total
+1/11 matches in Assoziation from total
+1/4 matches in Atmosphäre from total
+1/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf1816_thumb-xl.csv
+=======================================================
+== Emotion ==
+0.53	thoughtful
+0.52	curious
+== Bildelement ==
+0.79	arch
+0.79	round arch
+0.75	picture-in-picture
+0.74	capital (architecture)
+0.73	excavation site
+0.73	corridor (architecture)
+0.72	row of columns
+0.70	mural
+0.68	pedestal (sculpture)
+0.67	ruin
+0.66	figure seen from the back
+0.64	stone
+0.62	stone slab
+0.60	column
+0.59	fountain figure
+0.51	mural painting
+== Assoziation ==
+0.98	archaeology
+0.50	villa
+
+Recall Matching rate of the file: 20 out of 88 from all categories
+Recall Matching percentage of the file: 22.73%
+
+0/12 matches in Motiv from total
+16/54 matches in Bildelemente from total
+2/15 matches in Assoziation from total
+0/4 matches in Atmosphäre from total
+2/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf1289_thumb-xl.csv
+=======================================================
+== Atmosphäre ==
+0.98	calm
+0.51	freshness
+== Emotion ==
+0.73	carefree
+0.68	soothing, calming
+== Bildelement ==
+0.87	sky
+0.85	arch
+0.84	round arch
+0.80	tree
+0.79	segmented arch
+0.78	boat
+0.73	tree trunk
+0.71	water surface
+0.70	coast
+0.70	rock
+0.70	body of water
+0.67	masonry
+0.65	hill
+0.63	Sorrent
+0.63	coastal landscape
+0.63	clothing
+0.63	sailboat
+0.61	hatband
+0.60	hat
+0.59	fishing boat
+0.58	mole, breakwater
+0.54	mural
+0.51	movement (of the body)
+== Assoziation ==
+0.77	coastal landscape
+
+Recall Matching rate of the file: 28 out of 136 from all categories
+Recall Matching percentage of the file: 20.59%
+
+0/18 matches in Motiv from total
+23/102 matches in Bildelemente from total
+1/8 matches in Assoziation from total
+2/4 matches in Atmosphäre from total
+2/4 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_sg328_carl-spitzweg-widower-sg328--thumb-xl.csv
+==================================================================================
+== Emotion ==
+0.53	thoughtful
+== Bildelement ==
+0.99	seated man
+0.97	top hat
+0.94	bench
+0.85	man
+0.81	statue
+0.75	image
+0.75	woman
+0.75	hat
+0.68	pedestal (sculpture)
+0.67	hatband
+0.64	shoulder
+0.61	dress
+0.59	tailcoat
+0.59	look, gaze
+0.57	updo
+0.52	paving stone
+0.50	sculpture
+
+Recall Matching rate of the file: 18 out of 54 from all categories
+Recall Matching percentage of the file: 33.33%
+
+0/5 matches in Motiv from total
+17/31 matches in Bildelemente from total
+0/9 matches in Assoziation from total
+0/4 matches in Atmosphäre from total
+1/5 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf72_thumb-xl.csv
+=====================================================
+== Bildelement ==
+0.85	background
+0.84	architectural detail
+0.74	capital (architecture)
+0.74	fluting
+0.72	stone
+0.68	pattern
+0.61	column
+0.61	structural damage
+0.59	crack
+0.57	floral ornament
+0.54	ornament
+
+Recall Matching rate of the file: 11 out of 39 from all categories
+Recall Matching percentage of the file: 28.21%
+
+0/5 matches in Motiv from total
+11/24 matches in Bildelemente from total
+0/5 matches in Assoziation from total
+0/3 matches in Atmosphäre from total
+0/2 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1223_adriaen-brouwer-drunken-peasant-1223--thumb-xl.csv
+==========================================================================================
+== Bildelement ==
+0.99	wooden bench
+0.85	man
+0.72	standing man
+0.70	shirt
+0.64	seated man
+0.51	eye contact
+== Assoziation ==
+0.62	social study
+
+Recall Matching rate of the file: 7 out of 44 from all categories
+Recall Matching percentage of the file: 15.91%
+
+0/3 matches in Motiv from total
+6/18 matches in Bildelemente from total
+1/15 matches in Assoziation from total
+0/4 matches in Atmosphäre from total
+0/4 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_841a_carlo-crivelli-virgin-annunciate-841a--thumb-xl.csv
+===========================================================================================
+== Emotion ==
+0.65	devout
+0.53	thoughtful
+== Bildelement ==
+0.90	annunciation
+0.79	wooden ceiling
+0.77	halo
+0.72	window
+0.70	cloth
+0.69	interior space
+0.69	chest
+0.67	disk halo
+0.65	round-arched window
+0.64	interior furnishing
+0.63	Annunciation to the Virgin Mary
+0.62	window seat
+0.56	fabric
+0.56	cloak
+0.52	ray of light
+
+Recall Matching rate of the file: 17 out of 102 from all categories
+Recall Matching percentage of the file: 16.67%
+
+0/7 matches in Motiv from total
+15/57 matches in Bildelemente from total
+0/27 matches in Assoziation from total
+0/6 matches in Atmosphäre from total
+2/5 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1343_thumb-xl.csv
+====================================================
+== Atmosphäre ==
+0.52	calm
+== Bildelement ==
+0.94	book
+0.88	glasses
+0.72	woman
+0.69	half-length portrait
+0.60	clothing
+0.59	skin fold
+0.58	seated woman
+0.51	light reflection
+== Assoziation ==
+0.67	reality
+0.50	knowledge
+
+Recall Matching rate of the file: 11 out of 40 from all categories
+Recall Matching percentage of the file: 27.50%
+
+0/3 matches in Motiv from total
+8/20 matches in Bildelemente from total
+2/10 matches in Assoziation from total
+1/4 matches in Atmosphäre from total
+0/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1567_thumb-xl.csv
+====================================================
+== Bildelement ==
+0.98	basket
+0.93	string instrument
+0.93	woman
+0.91	stool
+0.87	door opening
+0.85	man
+0.85	table
+0.81	tabletop
+0.78	Inn, tavern
+0.73	standing woman (standing people)
+0.72	standing man
+0.71	lighting design
+0.71	wooden table
+0.70	seated woman
+0.70	old woman
+0.68	group of people
+0.68	old man
+0.67	dance
+0.64	seated man
+0.63	opening
+0.60	hat
+0.59	table leg
+0.55	conversation
+0.53	gesture
+0.51	light reflection
+
+Recall Matching rate of the file: 25 out of 139 from all categories
+Recall Matching percentage of the file: 17.99%
+
+0/7 matches in Motiv from total
+25/125 matches in Bildelemente from total
+0/7 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_525_thumb-xl.csv
+===================================================
+== Bildelement ==
+0.99	white horse
+0.92	foreground
+0.89	middle ground
+0.87	cliff face
+0.87	sky
+0.86	river
+0.85	man
+0.84	rock
+0.76	light
+0.74	mountain range
+0.74	rocky landscape
+0.72	standing man
+0.71	hunt
+0.71	water
+0.70	light reflection
+0.70	body of water
+0.69	coat
+0.69	horse
+0.69	incident light
+0.68	group of people
+0.68	hunter
+0.68	reflection (light)
+0.65	horseman
+0.64	seated man
+0.64	hat
+0.63	cloud
+0.60	figure seen from the back
+0.60	horse-drawn carriage
+0.59	hunting horn
+0.57	mountain
+0.57	men's group
+0.53	gesture
+
+Recall Matching rate of the file: 32 out of 103 from all categories
+Recall Matching percentage of the file: 31.07%
+
+0/9 matches in Motiv from total
+32/90 matches in Bildelemente from total
+0/4 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf1152_thumb-xl.csv
+=======================================================
+== Atmosphäre ==
+0.53	magnificence
+== Bildelement ==
+0.95	pointed arch
+0.93	window
+0.88	vault
+0.86	fountain basin
+0.84	round arch
+0.83	architectural detail
+0.79	arch
+0.79	building
+0.76	segmented arch
+0.76	inner courtyard
+0.76	window opening
+0.75	picture-in-picture
+0.75	stair
+0.74	capital (architecture)
+0.73	corridor (architecture)
+0.73	platform
+0.72	Romanesque groined vault
+0.71	round-arched window
+0.70	door
+0.68	pedestal (sculpture)
+0.63	blind arch
+0.62	keystone
+0.61	console (architecture)
+0.60	column
+0.56	vase
+0.53	open stairway
+== Assoziation ==
+0.52	well
+
+Recall Matching rate of the file: 28 out of 96 from all categories
+Recall Matching percentage of the file: 29.17%
+
+0/8 matches in Motiv from total
+26/74 matches in Bildelemente from total
+1/6 matches in Assoziation from total
+1/4 matches in Atmosphäre from total
+0/4 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_sgp24_thumb-xl.csv
+=====================================================
+== Bildelement ==
+0.96	donkey
+0.86	boy
+0.50	posture
+== Assoziation ==
+0.58	public space
+
+Recall Matching rate of the file: 4 out of 23 from all categories
+Recall Matching percentage of the file: 17.39%
+
+0/5 matches in Motiv from total
+3/6 matches in Bildelemente from total
+1/6 matches in Assoziation from total
+0/3 matches in Atmosphäre from total
+0/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_246_thumb-xl.csv
+===================================================
+== Bildelement ==
+0.92	bridle
+0.90	horizon
+0.90	horse
+0.85	background
+0.78	horsehair
+0.77	saddlecloth
+0.75	city
+0.75	white horse
+0.72	far distance
+0.64	stirrup
+0.64	sky
+0.61	meadow
+0.51	light reflection
+
+Recall Matching rate of the file: 13 out of 58 from all categories
+Recall Matching percentage of the file: 22.41%
+
+0/8 matches in Motiv from total
+13/48 matches in Bildelemente from total
+0/2 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_31385d_albrecht-duerer-sea-monster-31385d--thumb-xl.csv
+==========================================================================================
+== Bildelement ==
+0.94	castle
+0.87	cliff face
+0.87	sky
+0.84	round arch
+0.81	full beard
+0.80	archway
+0.76	light
+0.72	body of water
+0.69	window
+0.67	masonry
+0.67	beard
+0.66	tower
+0.65	shadow
+0.63	cloud
+0.59	round tower
+0.57	mural
+0.56	rock
+0.55	wave (water)
+0.51	riverscape
+0.50	gesturing
+== Assoziation ==
+0.95	mythology
+0.56	Middle Ages
+0.53	behemoth
+0.50	force
+
+Recall Matching rate of the file: 24 out of 146 from all categories
+Recall Matching percentage of the file: 16.44%
+
+0/10 matches in Motiv from total
+20/102 matches in Bildelemente from total
+4/21 matches in Assoziation from total
+0/7 matches in Atmosphäre from total
+0/6 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_sg324_thumb-xl.csv
+=====================================================
+== Emotion ==
+0.50	soothing, calming
+== Bildelement ==
+0.87	blossom
+0.87	sky
+0.69	tree
+0.68	green
+0.52	leaf
+
+Recall Matching rate of the file: 6 out of 34 from all categories
+Recall Matching percentage of the file: 17.65%
+
+0/3 matches in Motiv from total
+5/15 matches in Bildelemente from total
+0/8 matches in Assoziation from total
+0/4 matches in Atmosphäre from total
+1/4 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_621_bartholomeus-breenbergh-martyrdom-saint-lawrence-621--thumb-xl.csv
+=========================================================================================================
+== Atmosphäre ==
+0.53	aggressiveness
+== Emotion ==
+0.53	thoughtful
+== Bildelement ==
+0.87	sky
+0.85	man
+0.81	bridge
+0.81	crowd of people
+0.81	statue
+0.79	building
+0.75	city
+0.74	loincloth
+0.74	suit of armour
+0.72	standing man
+0.70	cloud
+0.67	mural
+0.61	column
+0.57	wood
+0.56	cloak
+0.55	dagger
+0.53	saint
+0.52	kneeling man
+0.52	gesticulation
+0.51	upper body
+
+Recall Matching rate of the file: 22 out of 143 from all categories
+Recall Matching percentage of the file: 15.38%
+
+0/15 matches in Motiv from total
+20/87 matches in Bildelemente from total
+0/29 matches in Assoziation from total
+1/8 matches in Atmosphäre from total
+1/4 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_lg2z_jakob-alt-garden-laudaya-lg2z--thumb-xl.csv
+===================================================================================
+== Atmosphäre ==
+0.98	calm
+0.51	freshness
+== Emotion ==
+0.68	soothing, calming
+0.51	joyful
+== Bildelement ==
+0.88	dog
+0.87	sky
+0.85	man
+0.78	blossom
+0.77	shadow
+0.76	tree
+0.74	flower
+0.71	lighting design
+0.71	round-arched window
+0.64	garden
+0.60	hat
+0.59	cloud
+0.56	cloak
+0.53	fruit tree
+0.50	gesture
+
+Recall Matching rate of the file: 19 out of 64 from all categories
+Recall Matching percentage of the file: 29.69%
+
+0/7 matches in Motiv from total
+15/36 matches in Bildelemente from total
+0/13 matches in Assoziation from total
+2/4 matches in Atmosphäre from total
+2/4 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1071_jan-van-goyen-haarlem-sea-1071--thumb-xl.csv
+====================================================================================
+== Atmosphäre ==
+0.98	calm
+0.62	harmony
+== Emotion ==
+0.50	soothing, calming
+== Bildelement ==
+0.98	fishing net
+0.96	windmill
+0.87	rowboat
+0.87	sky
+0.82	cloud
+0.75	rowing boat
+0.72	sailboat
+0.71	fishing boat
+0.70	body of water
+0.70	horizon
+0.58	sail
+0.50	shore
+
+Recall Matching rate of the file: 15 out of 74 from all categories
+Recall Matching percentage of the file: 20.27%
+
+0/7 matches in Motiv from total
+12/44 matches in Bildelemente from total
+0/16 matches in Assoziation from total
+2/4 matches in Atmosphäre from total
+1/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_dep12_thumb-xl.csv
+=====================================================
+== Emotion ==
+0.68	carefree
+0.57	provocative
+0.52	curious
+== Bildelement ==
+0.98	seated woman
+0.98	standing man
+0.97	tree trunk
+0.73	green
+0.72	man
+0.69	shirt
+0.68	blue
+0.66	deciduous tree
+0.62	figure seen from the back
+0.58	orange (colour)
+0.58	red
+0.57	woman
+0.53	hammock
+0.50	eye contact
+
+Recall Matching rate of the file: 17 out of 59 from all categories
+Recall Matching percentage of the file: 28.81%
+
+0/7 matches in Motiv from total
+14/27 matches in Bildelemente from total
+0/15 matches in Assoziation from total
+0/5 matches in Atmosphäre from total
+3/5 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_33744d_martin-schongauer-saint-anthony-tormented-demons-33744d--thumb-xl.csv
+===============================================================================================================
+== Bildelement ==
+0.71	man
+0.68	hybrid
+0.68	beak
+0.62	full beard
+0.59	claw
+0.55	attack
+0.54	tongue (animal)
+0.52	bird's feather
+== Assoziation ==
+0.76	reptile
+0.74	behemoth
+0.63	monk
+
+Recall Matching rate of the file: 11 out of 76 from all categories
+Recall Matching percentage of the file: 14.47%
+
+0/7 matches in Motiv from total
+8/30 matches in Bildelemente from total
+3/26 matches in Assoziation from total
+0/8 matches in Atmosphäre from total
+0/5 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_2558_thumb-xl.csv
+====================================================
+== Atmosphäre ==
+0.52	calm
+== Emotion ==
+0.53	thoughtful
+== Bildelement ==
+0.96	vase
+0.94	candle
+0.94	candlestick
+0.86	flame
+0.81	candlelight
+0.76	light
+0.70	light reflection
+0.68	shadow
+0.61	chestnut tree
+
+Recall Matching rate of the file: 11 out of 39 from all categories
+Recall Matching percentage of the file: 28.21%
+
+0/3 matches in Motiv from total
+9/21 matches in Bildelemente from total
+0/8 matches in Assoziation from total
+1/4 matches in Atmosphäre from total
+1/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1770_thumb-xl.csv
+====================================================
+== Bildelement ==
+0.93	woman
+0.92	foreground
+0.86	family
+0.85	background
+0.85	man
+0.82	tree trunk
+0.79	deciduous tree
+0.74	dress coat
+0.74	tree bark
+0.74	genealogical chart
+0.73	standing woman (standing people)
+0.72	standing man
+0.69	coat of arms
+0.66	family coat of arms
+0.61	hatband
+0.60	hat
+0.60	hilly landscape
+0.59	figure
+0.57	underarm
+0.56	round tower
+0.55	branch
+0.55	helmet
+0.55	rise
+== Assoziation ==
+0.93	aristocracy
+0.74	genealogical chart
+
+Recall Matching rate of the file: 25 out of 136 from all categories
+Recall Matching percentage of the file: 18.38%
+
+0/11 matches in Motiv from total
+23/122 matches in Bildelemente from total
+2/3 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_2547_thumb-xl.csv
+====================================================
+== Atmosphäre ==
+0.54	danger
+0.50	tension
+== Bildelement ==
+0.87	sky
+0.82	cloud
+0.78	cliff
+0.77	ship
+0.76	cliff face
+0.76	wave movement
+0.74	sailing ship
+0.72	ocean wave
+0.72	far distance
+0.70	wave (water)
+0.63	cliff-lined coast
+0.62	incident light
+0.60	rock
+0.57	shipwreck
+0.54	ship's mast
+
+Recall Matching rate of the file: 17 out of 88 from all categories
+Recall Matching percentage of the file: 19.32%
+
+0/5 matches in Motiv from total
+15/48 matches in Bildelemente from total
+0/23 matches in Assoziation from total
+2/8 matches in Atmosphäre from total
+0/4 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_sg4244d_thumb-xl.csv
+=======================================================
+== Emotion ==
+0.53	thoughtful
+== Bildelement ==
+0.69	man
+0.68	group of people
+0.65	coat
+0.56	clothing
+0.50	updo
+
+Recall Matching rate of the file: 6 out of 66 from all categories
+Recall Matching percentage of the file: 9.09%
+
+0/11 matches in Motiv from total
+5/32 matches in Bildelemente from total
+0/15 matches in Assoziation from total
+0/5 matches in Atmosphäre from total
+1/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_2052_thumb-xl.csv
+====================================================
+== Bildelement ==
+0.93	woman
+0.86	old man
+0.74	cloth
+0.73	standing woman (standing people)
+0.70	seated woman
+0.65	fringed hem
+0.57	man
+0.56	cloak
+
+Recall Matching rate of the file: 8 out of 42 from all categories
+Recall Matching percentage of the file: 19.05%
+
+0/11 matches in Motiv from total
+8/31 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf2583b_thumb-xl.csv
+========================================================
+== Atmosphäre ==
+0.98	calm
+0.51	freshness
+== Emotion ==
+0.63	safe and sound
+== Bildelement ==
+0.87	sky
+0.80	girl
+0.76	child
+0.66	double portrait
+0.53	physical contact
+
+Recall Matching rate of the file: 8 out of 44 from all categories
+Recall Matching percentage of the file: 18.18%
+
+0/5 matches in Motiv from total
+5/21 matches in Bildelemente from total
+0/10 matches in Assoziation from total
+2/5 matches in Atmosphäre from total
+1/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf117_thumb-xl.csv
+======================================================
+== Emotion ==
+0.53	thoughtful
+== Bildelement ==
+0.95	smoke
+0.93	sailing ship
+0.87	sky
+0.76	rigging
+0.74	ship
+0.71	water surface
+0.70	sailboat
+0.67	coast
+0.59	sail
+0.58	ship's deck
+0.51	wave (water)
+0.50	coastal landscape
+0.50	ship's mast
+== Assoziation ==
+0.61	power
+
+Recall Matching rate of the file: 15 out of 56 from all categories
+Recall Matching percentage of the file: 26.79%
+
+0/7 matches in Motiv from total
+13/26 matches in Bildelemente from total
+1/15 matches in Assoziation from total
+0/5 matches in Atmosphäre from total
+1/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_825_stefan-lochner-martyrdom-st-philip-825--thumb-xl.csv
+===========================================================================================
+== Atmosphäre ==
+0.53	aggressiveness
+== Emotion ==
+0.53	thoughtful
+== Bildelement ==
+0.98	basket
+0.87	stone
+0.85	man
+0.77	figure seen from the back
+0.76	wedge
+0.72	standing man
+0.72	gold background
+0.60	pointed hat
+0.58	close-fitting cap
+0.57	garment
+0.57	men's group
+0.56	Tau cross
+== Assoziation ==
+0.53	punishment
+0.53	scorn
+
+Recall Matching rate of the file: 16 out of 76 from all categories
+Recall Matching percentage of the file: 21.05%
+
+0/9 matches in Motiv from total
+12/42 matches in Bildelemente from total
+2/8 matches in Assoziation from total
+1/11 matches in Atmosphäre from total
+1/6 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1176_thumb-xl.csv
+====================================================
+== Bildelement ==
+0.93	woman
+0.85	background
+0.74	mountain range
+0.72	rock arch
+0.70	rock
+0.70	seated woman
+0.65	hill
+0.61	colour perspective
+0.61	meadow
+0.57	mountain
+0.56	cloak
+0.55	full figure
+0.54	perspective
+0.53	nudity
+0.53	gesture
+
+Recall Matching rate of the file: 15 out of 46 from all categories
+Recall Matching percentage of the file: 32.61%
+
+0/8 matches in Motiv from total
+15/38 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_970_thumb-xl.csv
+===================================================
+== Bildelement ==
+0.91	throne
+0.82	angel
+0.77	book
+0.76	hand gesture
+0.76	seated man
+0.76	depiction of the Virgin
+0.75	gold brocade
+0.70	angel wings
+0.69	cloak
+0.68	wing (angel)
+0.67	choir robe
+0.65	gold embroidery
+0.65	seated woman
+0.64	goldsmithing
+0.57	garment
+0.53	flower
+0.53	medieval cloak
+0.53	gesture
+0.51	harp
+0.51	nudity
+0.51	thistle
+0.51	violet
+0.50	clasp
+
+Recall Matching rate of the file: 23 out of 153 from all categories
+Recall Matching percentage of the file: 15.03%
+
+0/18 matches in Motiv from total
+23/128 matches in Bildelemente from total
+0/7 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_11557z_thumb-xl.csv
+======================================================
+== Bildelement ==
+0.78	Mühlheim am Main
+
+Recall Matching rate of the file: 1 out of 2 from all categories
+Recall Matching percentage of the file: 50.00%
+
+0/1 matches in Motiv from total
+1/1 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1527_giovanni-battista-crespi-gen-il-cerano-baptism-christ-1527--thumb-xl.csv
+================================================================================================================
+== Bildelement ==
+0.98	baptism
+0.98	baptist
+0.97	garment
+0.94	dove
+0.87	sky
+0.86	river
+0.85	background
+0.82	angel
+0.76	cloth
+0.73	river bend
+0.71	water
+0.67	waistcloth
+0.64	reeds
+0.62	wing (angel)
+0.61	cross staff
+0.61	movement (design element)
+0.60	cliff face
+0.58	fur garment
+0.56	cloak
+0.55	rise
+0.55	group of people
+0.51	water lily
+== Assoziation ==
+0.52	monumentality
+
+Recall Matching rate of the file: 23 out of 107 from all categories
+Recall Matching percentage of the file: 21.50%
+
+0/12 matches in Motiv from total
+22/76 matches in Bildelemente from total
+1/11 matches in Assoziation from total
+0/5 matches in Atmosphäre from total
+0/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_sg3354z_louis-soutter-le-catafalque-sans-pesanteur-sg3354z--thumb-xl.csv
+===========================================================================================================
+== Emotion ==
+0.53	thoughtful
+== Bildelement ==
+0.65	light-dark contrast
+0.57	area
+
+Recall Matching rate of the file: 3 out of 28 from all categories
+Recall Matching percentage of the file: 10.71%
+
+0/4 matches in Motiv from total
+2/5 matches in Bildelemente from total
+0/12 matches in Assoziation from total
+0/4 matches in Atmosphäre from total
+1/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_6546z_thumb-xl.csv
+=====================================================
+== Motiv ==
+0.68	depiction of a saint
+
+Recall Matching rate of the file: 1 out of 3 from all categories
+Recall Matching percentage of the file: 33.33%
+
+1/3 matches in Motiv from total
+0/0 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1201_meo-da-siena-und-werkstatt-altar-retable-painted-both-sides-1201--thumb-xl.csv
+======================================================================================================================
+== Atmosphäre ==
+0.54	grandeur
+== Emotion ==
+0.53	thoughtful
+== Bildelement ==
+0.94	book
+0.91	throne
+0.84	apostle
+0.77	halo
+0.72	gold background
+0.53	trefoil arch
+
+Recall Matching rate of the file: 8 out of 60 from all categories
+Recall Matching percentage of the file: 13.33%
+
+0/19 matches in Motiv from total
+6/17 matches in Bildelemente from total
+0/15 matches in Assoziation from total
+1/6 matches in Atmosphäre from total
+1/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1767_thumb-xl.csv
+====================================================
+== Bildelement ==
+0.96	doublet
+0.87	goatee
+0.85	man
+0.80	shirt
+0.66	coat of arms
+0.63	family coat of arms
+0.62	button
+0.59	moustache
+0.54	lace collar
+0.51	button facing
+
+Recall Matching rate of the file: 10 out of 34 from all categories
+Recall Matching percentage of the file: 29.41%
+
+0/2 matches in Motiv from total
+10/30 matches in Bildelemente from total
+0/2 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf1638_thumb-xl.csv
+=======================================================
+== Emotion ==
+0.52	curious
+== Bildelement ==
+0.98	shrubs
+0.96	decoration
+0.73	corridor (architecture)
+0.71	capital (architecture)
+0.70	ornament
+0.67	grass
+0.65	shadow
+0.52	mural
+== Assoziation ==
+0.82	architectural detail
+0.55	snapshot in time
+
+Recall Matching rate of the file: 11 out of 42 from all categories
+Recall Matching percentage of the file: 26.19%
+
+0/6 matches in Motiv from total
+8/22 matches in Bildelemente from total
+2/7 matches in Assoziation from total
+0/4 matches in Atmosphäre from total
+1/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_499_thumb-xl.csv
+===================================================
+== Bildelement ==
+0.92	foreground
+0.87	ship's hull
+0.87	sky
+0.86	storm
+0.85	background
+0.82	cloud
+0.79	ship
+0.77	flag
+0.76	light
+0.75	sailing ship
+0.75	rigging
+0.71	storm cloud
+0.71	lighting design
+0.71	water
+0.70	body of water
+0.68	flagpole
+0.68	sailing mast
+0.66	ship's mast
+0.65	thunderstorm
+0.64	cloud cover
+0.62	ocean wave
+0.60	wind
+0.57	wave (water)
+0.51	fishing boat
+
+Recall Matching rate of the file: 24 out of 59 from all categories
+Recall Matching percentage of the file: 40.68%
+
+0/6 matches in Motiv from total
+24/51 matches in Bildelemente from total
+0/2 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_212z_carl-philipp-fohr-designs-triptych-scenes-song-nibe-212z--thumb-xl.csv
+==============================================================================================================
+== Emotion ==
+0.53	thoughtful
+== Bildelement ==
+0.95	pointed arch
+0.84	round arch
+0.81	crowd of people
+0.77	capital (architecture)
+0.53	garment
+== Assoziation ==
+0.67	painting (artwork)
+0.55	mural painting
+
+Recall Matching rate of the file: 8 out of 80 from all categories
+Recall Matching percentage of the file: 10.00%
+
+0/10 matches in Motiv from total
+5/35 matches in Bildelemente from total
+2/17 matches in Assoziation from total
+0/12 matches in Atmosphäre from total
+1/6 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf1654_thumb-xl.csv
+=======================================================
+== Atmosphäre ==
+0.53	magnificence
+0.52	calm
+== Emotion ==
+0.53	thoughtful
+== Bildelement ==
+0.98	drapery
+0.96	sculpture
+0.95	facade
+0.94	posture
+0.93	window
+0.88	cloth
+0.78	framing
+0.75	drape
+0.73	segmented arch
+0.71	astragal window
+0.67	ruche
+0.64	building
+0.62	ornament
+0.60	light
+0.58	coat of arms
+
+Recall Matching rate of the file: 18 out of 73 from all categories
+Recall Matching percentage of the file: 24.66%
+
+0/8 matches in Motiv from total
+15/50 matches in Bildelemente from total
+0/8 matches in Assoziation from total
+2/4 matches in Atmosphäre from total
+1/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_sg988_thumb-xl.csv
+=====================================================
+== Bildelement ==
+0.97	goatee
+0.85	man
+0.65	moustache
+0.53	oval
+0.53	head covering
+0.52	bust (portrait)
+
+Recall Matching rate of the file: 6 out of 16 from all categories
+Recall Matching percentage of the file: 37.50%
+
+0/2 matches in Motiv from total
+6/14 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_lg124_thumb-xl.csv
+=====================================================
+== Bildelement ==
+0.97	tracery
+0.95	pointed arch
+0.82	quatrefoil
+0.82	superstructure
+0.69	red
+0.63	architectural detail
+0.62	trefoil
+
+Recall Matching rate of the file: 7 out of 21 from all categories
+Recall Matching percentage of the file: 33.33%
+
+0/1 matches in Motiv from total
+7/17 matches in Bildelemente from total
+0/3 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1704_georg-karl-urlaub-portrait-friedrich-adolph-carl-von-holzhau-1704--thumb-xl.csv
+=======================================================================================================================
+== Emotion ==
+0.53	thoughtful
+== Bildelement ==
+0.88	dog
+0.85	background
+0.79	foreground
+0.74	flower
+0.69	standing man
+0.66	tailcoat
+0.62	button
+0.60	oak leaf
+0.56	tree trunk
+0.55	full figure
+0.55	knickerbockers, knee breeches
+0.52	leaf
+0.51	buckled shoe
+0.50	child's portrait
+== Assoziation ==
+0.71	forest
+0.50	wealth
+
+Recall Matching rate of the file: 17 out of 63 from all categories
+Recall Matching percentage of the file: 26.98%
+
+0/4 matches in Motiv from total
+14/38 matches in Bildelemente from total
+2/13 matches in Assoziation from total
+0/4 matches in Atmosphäre from total
+1/4 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1470_thumb-xl.csv
+====================================================
+== Bildelement ==
+0.98	gold background
+0.95	halo
+0.94	book
+0.91	throne
+0.90	saint
+0.76	disk halo
+0.76	depiction of the Virgin
+0.74	gold hem
+0.62	figure seen from the back
+0.62	pattern
+0.56	garment
+0.52	coat, cloak
+0.50	seated woman
+== Motiv ==
+0.90	devotional image
+0.68	depiction of a saint
+
+Recall Matching rate of the file: 15 out of 68 from all categories
+Recall Matching percentage of the file: 22.06%
+
+2/14 matches in Motiv from total
+13/54 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_bib2472iii115a_thumb-xl.csv
+==============================================================
+== Motiv ==
+0.68	depiction of a saint
+
+Recall Matching rate of the file: 1 out of 2 from all categories
+Recall Matching percentage of the file: 50.00%
+
+1/2 matches in Motiv from total
+0/0 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_bib2472ii113b_thumb-xl.csv
+=============================================================
+== Motiv ==
+0.68	depiction of a saint
+
+Recall Matching rate of the file: 1 out of 3 from all categories
+Recall Matching percentage of the file: 33.33%
+
+1/2 matches in Motiv from total
+0/1 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1671_thumb-xl.csv
+====================================================
+== Atmosphäre ==
+0.54	danger
+== Emotion ==
+0.53	thoughtful
+== Bildelement ==
+0.95	halo
+0.95	triptych
+0.93	crown
+0.87	dragon
+0.84	sword
+0.78	gold hem
+0.78	architectural detail
+0.76	disk halo
+0.75	gold background
+0.74	goldfinch
+0.73	gold colour
+0.68	group of people
+0.68	architecture
+0.68	cloak
+0.63	suit of armour
+0.62	saint
+0.59	coat, cloak
+== Assoziation ==
+0.55	nun
+
+Recall Matching rate of the file: 20 out of 125 from all categories
+Recall Matching percentage of the file: 16.00%
+
+0/16 matches in Motiv from total
+17/68 matches in Bildelemente from total
+1/23 matches in Assoziation from total
+1/11 matches in Atmosphäre from total
+1/7 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_10436z_thumb-xl.csv
+======================================================
+== Bildelement ==
+0.50	Ingelheim-Ober-Ingelheim
+
+Recall Matching rate of the file: 1 out of 3 from all categories
+Recall Matching percentage of the file: 33.33%
+
+0/2 matches in Motiv from total
+1/1 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_13458z_thumb-xl.csv
+======================================================
+== Emotion ==
+0.53	thoughtful
+== Bildelement ==
+0.77	figure
+0.75	drape
+0.70	full figure
+0.62	figure seen from the back
+0.61	half-figure
+0.55	garment
+0.51	coat, cloak
+0.50	group of people
+
+Recall Matching rate of the file: 9 out of 68 from all categories
+Recall Matching percentage of the file: 13.24%
+
+0/8 matches in Motiv from total
+8/36 matches in Bildelemente from total
+0/15 matches in Assoziation from total
+0/4 matches in Atmosphäre from total
+1/5 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1824_thumb-xl.csv
+====================================================
+== Bildelement ==
+0.98	gold chain
+0.93	woman
+0.91	necklace
+0.90	horizon
+0.87	edging
+0.87	sky
+0.85	background
+0.84	river
+0.80	ring
+0.78	gold jewellery
+0.75	dress
+0.73	standing woman (standing people)
+0.72	far distance
+0.69	half-length portrait
+0.65	gold embroidery
+0.62	pasture
+0.60	headscarf
+0.60	ornament
+0.60	mountain landscape
+0.56	fork in a river
+0.55	fringed hem
+0.53	chain (jewellery)
+
+Recall Matching rate of the file: 22 out of 83 from all categories
+Recall Matching percentage of the file: 26.51%
+
+0/3 matches in Motiv from total
+22/74 matches in Bildelemente from total
+0/6 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_1822_veneto-byzantinischer-meister-des-15-jahrhunderts-baptism-ch-1822--thumb-xl.csv
+=======================================================================================================================
+== Bildelement ==
+0.98	baptist
+0.98	rocky landscape
+0.95	baptism
+0.95	halo
+0.94	desert
+0.92	landscape
+0.86	river
+0.82	angel
+0.81	tree
+0.79	rock
+0.76	disk halo
+0.72	gold background
+0.62	wing (angel)
+0.62	framing
+0.60	garment
+0.56	cloak
+0.54	waistcloth
+0.53	gesture
+0.51	wave (water)
+
+Recall Matching rate of the file: 19 out of 51 from all categories
+Recall Matching percentage of the file: 37.25%
+
+0/10 matches in Motiv from total
+19/41 matches in Bildelemente from total
+0/0 matches in Assoziation from total
+0/0 matches in Atmosphäre from total
+0/0 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf1811_thumb-xl.csv
+=======================================================
+== Emotion ==
+0.53	thoughtful
+0.52	curious
+== Bildelement ==
+0.97	fragment
+0.93	mythical creature
+0.82	mythology
+0.79	block of stone
+0.75	picture-in-picture
+0.74	capital (architecture)
+0.67	building brick
+0.61	mural
+0.55	wing (mythology)
+0.51	hair accessory
+== Assoziation ==
+0.98	archaeology
+
+Recall Matching rate of the file: 13 out of 57 from all categories
+Recall Matching percentage of the file: 22.81%
+
+0/8 matches in Motiv from total
+10/28 matches in Bildelemente from total
+1/15 matches in Assoziation from total
+0/3 matches in Atmosphäre from total
+2/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_536_job-andriesz-berckheyde-stock-exchange-amsterdam-536--thumb-xl.csv
+=========================================================================================================
+== Emotion ==
+0.51	carefree
+== Bildelement ==
+0.95	archway
+0.88	dog
+0.87	shield
+0.81	crowd of people
+0.77	group of people
+0.76	round arch
+0.75	picture-in-picture
+0.67	lion
+0.65	brick
+0.64	coat, cloak
+0.63	cross
+0.63	window
+0.60	pointed roof
+0.55	city's coat of arms
+0.54	painting (artwork)
+0.54	dormer
+0.52	standing woman (standing people)
+
+Recall Matching rate of the file: 18 out of 88 from all categories
+Recall Matching percentage of the file: 20.45%
+
+0/10 matches in Motiv from total
+17/61 matches in Bildelemente from total
+0/11 matches in Assoziation from total
+0/3 matches in Atmosphäre from total
+1/3 matches in Emotion from total
+
+Processing file: oai_DE-MUS-048017_stf558_thumb-xl.csv
+======================================================
+== Emotion ==
+0.52	curious
+== Bildelement ==
+0.96	cartwheel
+0.93	window
+0.91	balcony
+0.87	Cairo
+0.76	building
+0.76	window opening
+0.75	street scene
+0.64	building stone
+0.62	parapet, balustrade
+0.60	Souk al Silah (Cairo)
+0.60	shadow
+0.55	wooden door
+0.53	city
+
+Recall Matching rate of the file: 14 out of 72 from all categories
+Recall Matching percentage of the file: 19.44%
+
+0/9 matches in Motiv from total
+13/48 matches in Bildelemente from total
+0/9 matches in Assoziation from total
+0/3 matches in Atmosphäre from total
+1/3 matches in Emotion from total
+
+===============
+Overall average recall matching rate across all 191 files: 24.55%

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a cave. The cave is depicted as a large, dark opening in the side of a mountain. The entrance to the cave is surrounded by a few large rocks and boulders. Inside the cave, there is a small pool of water. The cave is lit by a few rays of light that are coming from the outside. The drawing is done in a realistic style, and the artist has used shading to create depth and texture. The cave is surrounded by a few trees and shrubs, and there is a small opening in the top of the cave that leads to the outside.
+
+Output:
+Summary:
+"cave is depicted as a large, dark opening in the side of a mountain . inside the cave is a small pool of water . artist has u."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, cave, detailed description, drawing, entrance, few rays, few trees, image, mountain, outside, pencil drawing, realistic style, side, small opening, small pool, top
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

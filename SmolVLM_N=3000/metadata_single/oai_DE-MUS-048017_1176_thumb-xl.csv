@@ -1,0 +1,54 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Andachtsbild,devotional image
+motiv,Motivgattung,Heiligendarstellung,depiction of a saint
+motiv,Motiv,Maria,Mary
+motiv,Motiv,Jesuskind,Christ Child
+motiv,Motiv,Johannesknabe,young John the Baptist
+motiv,Motiv,Frau,woman
+motiv,Motiv,Kind,child
+motiv,Motiv,Personengruppe,group of people
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Sitzende,seated woman
+bildelement,Bildelement,Dreiviertelprofil,three-quarter profile
+bildelement,Bildelement,Ganzfigur,full figure
+bildelement,Bildelement,Kleid,dress
+bildelement,Bildelement,Umhang,cloak
+bildelement,Bildelement,Junge,boy
+bildelement,Bildelement,Barfüßigkeit,barefootedness
+bildelement,Bildelement,Nacktheit,nudity
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Fingerzeig,pointer
+bildelement,Bildelement,Körperkontakt,physical contact
+bildelement,Bildelement,Umarmung,embrace
+bildelement,Bildelement,Blickkontakt,eye contact
+bildelement,Bildelement,Dialog,dialogue
+bildelement,Bildelement,Blickführung,guiding of one's gaze
+bildelement,Bildelement,Kreuzstab,cross staff
+bildelement,Bildelement,Wiese,meadow
+bildelement,Bildelement,Pflanze,plant
+bildelement,Bildelement,Fels,rock
+bildelement,Bildelement,Felsenbogen,rock arch
+bildelement,Bildelement,Gebirge,mountain range
+bildelement,Bildelement,Berg,mountain
+bildelement,Bildelement,Hügellandschaft,hilly landscape
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Ferne,far distance
+bildelement,Bildelement,Farbperspektive,colour perspective
+bildelement,Bildelement,Perspektive,perspective
+bildelement,Bildelement,Vordergrund,foreground
+bildelement,Bildelement,Mittelgrund,middle ground
+bildelement,Bildelement,Hintergrund,background
+bildelement,Bildelement,Geste,gesture
+bildelement,Bildelement,Physiognomie,physiognomy
+bildelement,Bildelement,Hügel,hill
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Kleinkind,toddler
+bildelement,Bildelement,Dreieckskomposition,triangular composition
+
+Kategorie,Anzahl der Ergebnisse
+motiv,8
+bildelement,38
+assoziation,0
+atmosphäre,0
+emotion,0

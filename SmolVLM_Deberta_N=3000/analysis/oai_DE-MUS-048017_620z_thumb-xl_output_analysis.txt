@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a scene with several muscular men. The men are depicted in various poses, some lying on the ground, others standing or sitting. The figures are muscular and have exaggerated features, with large, bulging muscles and prominent veins. The background is filled with abstract shapes and lines, which may represent the environment or the men's surroundings. The drawing has a sketchy, unfinished quality, with visible pencil strokes and shading. The overall composition is dynamic and conveys a sense of movement and tension.
+
+Output:
+Summary:
+"image is a black and white drawing of a scene with several muscular men . the men are depicted in various poses, some lying o."
+
+**Keywords for Atmosphere:**
+abstract, sketchy, white
+
+**Keywords for Emotion:**
+exaggerated, large, overall, unfinished, visible
+
+**Elements of the Picture:**
+abstract shapes, background, detailed description, drawing, environment, exaggerated features, figures, ground, image, men, mens surroundings, overall composition, prominent veins, scene, sense, several muscular men, various poses, visible pencil strokes
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, dynamic, muscular, prominent, white
+
+----------------------------------------

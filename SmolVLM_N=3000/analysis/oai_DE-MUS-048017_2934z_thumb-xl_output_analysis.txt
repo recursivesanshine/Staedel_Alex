@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a group of people and horses on a mountain. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The people are dressed in traditional clothing, and they are all riding horses. The horses are all saddled and bridled, and they are being led by the people. The people are all looking in different directions, and they are all wearing hats. The background of the drawing is a mountain, and there are some trees and rocks in the foreground. The drawing is signed by the artist, Mark Wasserman.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading to create depth and texture . the people are dressed in."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, detailed description, different directions, drawing, fine lines, foreground, group, horses, image, mark wasserman, mountain, people, realistic style, some trees, traditional clothing
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

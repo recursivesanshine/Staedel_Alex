@@ -1,0 +1,151 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Heiligendarstellung,depiction of a saint
+motiv,Motivgattung,Historie,historical narration
+motiv,Motivgattung,Literarische Darstellung,literary representation
+motiv,Motiv,Martyrium,martyrdom
+motiv,Motiv,Laurentius (Heiliger),Saint Laurence
+motiv,Motiv,Rom,Rome
+motiv,Motiv,Engelsburg (Rom),Castel Sant'Angelo (Rome)
+motiv,Motiv,Trajanssäule (Rom),Trajan's Column (Rome)
+motiv,Motiv,Peterskirche (Rom),St Peter's Basilica (Rome)
+motiv,Motiv,Engelsbrücke (Rom),Ponte Sant'Angelo (Rome)
+motiv,Motiv,Tiber,Tiber
+motiv,Motiv,Frau,woman
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Tier,animal
+bildelement,Bildelement,Martyrium,martyrdom
+bildelement,Bildelement,Heiliger,saint
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Junge,boy
+bildelement,Bildelement,Schwarzer,black person
+bildelement,Bildelement,Menschenmenge,crowd of people
+bildelement,Bildelement,Liegender,recumbent (male)
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Kniender,kneeling man
+bildelement,Bildelement,Stehende,standing woman (standing people)
+bildelement,Bildelement,Landschaft,landscape
+bildelement,Bildelement,Hügellandschaft,hilly landscape
+bildelement,Bildelement,Locke,lock
+bildelement,Bildelement,Bart,beard
+bildelement,Bildelement,Vollbart,full beard
+bildelement,Bildelement,Geste,gesture
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Fingerzeig,pointer
+bildelement,Bildelement,Physiognomie,physiognomy
+bildelement,Bildelement,Blickführung,guiding of one's gaze
+bildelement,Bildelement,Rüstung,suit of armour
+bildelement,Bildelement,Pteryges,pteryges
+bildelement,Bildelement,Umhang,cloak
+bildelement,Bildelement,Pferd,horse
+bildelement,Bildelement,Reiter,horseman
+bildelement,Bildelement,Blut (Mensch),blood (human)
+bildelement,Bildelement,Fesseln,shackles
+bildelement,Bildelement,Kette (Zugmittel),chain (mechanical device)
+bildelement,Bildelement,Axt,axe
+bildelement,Bildelement,Stein,stone
+bildelement,Bildelement,Korb,basket
+bildelement,Bildelement,Schneidwerkzeug,cutting tool
+bildelement,Bildelement,Dolch,dagger
+bildelement,Bildelement,Mistgabel,pitchfork
+bildelement,Bildelement,Schaufel,shovel
+bildelement,Bildelement,Bottich,keg
+bildelement,Bildelement,Lendenschurz,loincloth
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Oberkörper,upper body
+bildelement,Bildelement,Nacktheit,nudity
+bildelement,Bildelement,Hose,trousers
+bildelement,Bildelement,Kopfbedeckung,head covering
+bildelement,Bildelement,Rohr,tube
+bildelement,Bildelement,Rauch,smoke
+bildelement,Bildelement,Gewässer,body of water
+bildelement,Bildelement,Gebirge,mountain range
+bildelement,Bildelement,Berg,mountain
+bildelement,Bildelement,Kuppel,cupola
+bildelement,Bildelement,Schriftzeichen,"letter, character"
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Krone,crown
+bildelement,Bildelement,Mauer,mural
+bildelement,Bildelement,Eingang (Architektur),entrance
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Stadt,city
+bildelement,Bildelement,Säule,column
+bildelement,Bildelement,Sockel,base
+bildelement,Bildelement,Sockel,pedestal (sculpture)
+bildelement,Bildelement,Rom,Rome
+bildelement,Bildelement,Engelsburg (Rom),Castel Sant'Angelo (Rome)
+bildelement,Bildelement,Engelsbrücke (Rom),Ponte Sant'Angelo (Rome)
+bildelement,Bildelement,Peterskirche (Rom),St Peter's Basilica (Rome)
+bildelement,Bildelement,Rost (Feuerung),grill
+bildelement,Bildelement,Tiber,Tiber
+bildelement,Bildelement,Brücke,bridge
+bildelement,Bildelement,Ruine,ruin
+bildelement,Bildelement,Tempel,temple
+bildelement,Bildelement,Haus,house
+bildelement,Bildelement,Trajanssäule (Rom),Trajan's Column (Rome)
+bildelement,Bildelement,Turm,tower
+bildelement,Bildelement,Putto,putto
+bildelement,Bildelement,Engel,angel
+bildelement,Bildelement,Palmzweig,palm frond
+bildelement,Bildelement,Statue,statue
+bildelement,Bildelement,Zepter,sceptre
+bildelement,Bildelement,Flügelhaube,pinner
+bildelement,Bildelement,Holz,wood
+bildelement,Bildelement,Kohle,coal
+bildelement,Bildelement,Feuer,fire
+bildelement,Bildelement,Glut,glow
+bildelement,Bildelement,Weihrauchgefäß,censer
+bildelement,Bildelement,Fahne,standard
+bildelement,Bildelement,Schaulustige,curious onlooker (female)
+bildelement,Bildelement,Schaulustiger,curious onlooker (male)
+assoziation,Assoziation,Heiligenlegende,saint's legend
+assoziation,Assoziation,Italien,Italy
+assoziation,Assoziation,Folter,torture
+assoziation,Assoziation,Mord,murder
+assoziation,Assoziation,Gefangenschaft,imprisonment
+assoziation,Assoziation,Schmerz,pain
+assoziation,Assoziation,Diakon,deacon
+assoziation,Assoziation,Kirche (Gebäude),church
+assoziation,Assoziation,Adel,nobility
+assoziation,Assoziation,Soldat,soldier
+assoziation,Assoziation,Tempel,temple
+assoziation,Assoziation,Geldbeutel,purse
+assoziation,Assoziation,Heiligtum,shrine
+assoziation,Assoziation,Antike,antiquity
+assoziation,Assoziation,Erlösung,salvation
+assoziation,Assoziation,Himmelsreich,Kingdom of Heaven
+assoziation,Assoziation,Christentum,Christianity
+assoziation,Assoziation,Schutzpatron,patron saint (male)
+assoziation,Assoziation,Christenverfolgung,persecution of Christians
+assoziation,Assoziation,Heidentum,paganism
+assoziation,Assoziation,Priester,priest
+assoziation,Assoziation,Folterknecht,torturer
+assoziation,Assoziation,Schächer,thief
+assoziation,Assoziation,Pentiment,pentimento
+assoziation,Assoziation,Reichtum,wealth
+assoziation,Assoziation,Armut,poverty
+assoziation,Assoziation,Betrug,fraud
+assoziation,Assoziation,Raub,robbery
+assoziation,Assoziation,Götterbote,messenger of the gods
+atmosphäre,Atmosphäre,Leid,suffering
+atmosphäre,Atmosphäre,Hoffnungslosigkeit,hopelessness
+atmosphäre,Atmosphäre,Beklemmung,oppression
+atmosphäre,Atmosphäre,Unruhe,unrest
+atmosphäre,Atmosphäre,Gefahr,danger
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+atmosphäre,Atmosphäre,Aggressivität,aggressiveness
+atmosphäre,Atmosphäre,Dramatik,drama
+emotion,Emotion,bedrückend,depressing
+emotion,Emotion,nachdenklich,thoughtful
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,aufwühlend,churning
+
+Kategorie,Anzahl der Ergebnisse
+motiv,15
+bildelement,87
+assoziation,29
+atmosphäre,8
+emotion,4

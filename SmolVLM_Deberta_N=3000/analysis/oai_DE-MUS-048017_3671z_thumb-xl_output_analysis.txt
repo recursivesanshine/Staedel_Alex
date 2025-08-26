@@ -1,0 +1,34 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a group of people. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The people are depicted in a variety of poses and gestures, suggesting a lively and dynamic scene.
+
+The central figure in the drawing is a man in a formal outfit, possibly a king or other high-ranking official. He is wearing a long coat and a hat, and he has a stern expression on his face. He is standing in front of a group of other people, who are all dressed in similar formal attire. The people in the group are standing in a loose formation, and they are all looking at the central figure.
+
+The background of the drawing is a landscape, with trees and hills in the distance. The trees are depicted in a simple, stylized manner, with a few leaves and branches. The hills are also depicted in a simple, stylized manner, with a few peaks and valleys.
+
+The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The people are depicted in a variety of poses and gestures, suggesting a lively and dynamic scene. The central figure is in a formal outfit, possibly a king or other high-ranking official. He is wearing a long coat and a hat, and he has a stern expression on his face. He is standing in front of a group of other people, who are all dressed in similar formal attire. The people in the group are standing in a loose formation, and they are all looking at the central figure.
+
+The background of the drawing is a landscape, with trees and hills in the distance. The trees are depicted in a simple, stylized manner, with a few leaves and branches. The hills are also depicted in a simple, stylized manner, with a few peaks and valleys.
+
+The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The people are depicted in a variety of poses and gestures, suggesting a lively and dynamic scene. The central figure is in a formal outfit, possibly a king or other high-ranking official. He is wearing a long coat and a hat, and he has a stern expression on his face. He is standing in front of a group of other people, who are all dressed in similar formal attire. The people in the group are standing in a loose formation, and they are all looking at the central figure.
+
+Output:
+Summary:
+"drawing of a group of people is done in a realistic style, with fine lines and shading to create depth and texture . central."
+
+**Keywords for Atmosphere:**
+lively
+
+**Keywords for Emotion:**
+fine, loose, stern
+
+**Elements of the Picture:**
+background, central figure, detailed description, distance, drawing, few leaves, few peaks, fine lines, formal outfit, group, hat, hills, his face, image, landscape, long coat, loose formation, man, other highranking official, other people, pencil drawing, people, possibly a king, realistic style, similar formal attire, stern expression, trees, variety
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+central, detailed, dynamic, formal, realistic, similar, simple
+
+----------------------------------------

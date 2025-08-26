@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a woman in a white dress. The woman is sitting on a cloth. The drawing is made with charcoal. The background is a light brown color.
+
+Output:
+Summary:
+"the image is a drawing of a woman in a white dress. the woman is sitting on a cloth. the drawing is made with charcoal."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, cloth, detailed description, drawing, image, white dress, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

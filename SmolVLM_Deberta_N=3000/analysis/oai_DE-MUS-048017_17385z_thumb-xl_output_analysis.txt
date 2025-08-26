@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a landscape. The drawing depicts a rocky cliff face with a river flowing in front of it. The cliff face is covered with trees and shrubs, and there are some small plants growing along the riverbank. The river is depicted with a few ripples on its surface, suggesting that it is flowing slowly. The sky is clear, and there are no visible clouds in the sky. The drawing is done in a realistic style, with fine lines and shading to create depth and texture.
+
+Output:
+Summary:
+"the drawing depicts a rocky cliff face with a river flowing in front of it . the river is depicted with ripples on its surfac."
+
+**Keywords for Atmosphere:**
+clear, rocky
+
+**Keywords for Emotion:**
+fine, visible
+
+**Elements of the Picture:**
+cliff face, detailed description, drawing, few ripples, fine lines, image, its surface, landscape, no visible clouds, pencil drawing, realistic style, river, riverbank, sky, some small plants
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, small
+
+----------------------------------------

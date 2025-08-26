@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a group of sheep. The sheep are drawn in a simple, cartoonish style, with a few details to indicate their features. The sheep are drawn in a variety of poses, including standing, sitting, and lying down. The drawing is done in black and white, with a few shades of gray to indicate the different textures of the sheep's fur. The background is a light gray, with no other details. The drawing is done in a realistic style, with the sheep's fur and features being drawn in detail.
+
+Output:
+Summary:
+"the drawing is done in black and white, with a few shades of gray to indicate the different textures of the sheep's fur . the."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, detailed description, different textures, drawing, few details, few shades, group, image, no other details, pencil drawing, realistic style, sheep, sheeps fur, their features, variety
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

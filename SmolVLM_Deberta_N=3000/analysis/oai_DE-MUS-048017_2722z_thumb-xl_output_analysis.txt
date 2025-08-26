@@ -1,0 +1,30 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a drawing of a rectangular object with a label on top that reads "PP's P." The object appears to be a container or box with intricate designs and patterns on its surface. The drawing is done in a traditional style, with fine lines and shading to create depth and texture. The object is positioned in the center of the image, and it is surrounded by a white background.
+
+Below the object, there is a handwritten note that reads "grab Prie ice Daynusbuny." This text is written in a cursive script, and it appears to be a label or a caption that is not part of the main drawing. The handwriting is neat and legible, suggesting that the image was created by a skilled artist.
+
+The overall composition of the image is simple yet elegant, with the central object being the main focus. The use of traditional drawing techniques and the handwritten note add a personal touch to the piece, making it appear like a work of art rather than a mere illustration.
+
+Given the detailed description, it is evident that the image is a drawing of a rectangular object with a label on top that reads "PP's P." The object is surrounded by a white background and is accompanied by a handwritten note that reads "grab Prie ice Daynusbuny." The drawing is done in a traditional style, with fine lines and shading to create depth and texture. The image is simple yet elegant, with the central object being the main focus.
+
+Output:
+Summary:
+"the image depicts a drawing of a rectangular object with a label on top that reads "PP's P" the object appears to be a contai."
+
+**Keywords for Atmosphere:**
+elegant, white
+
+**Keywords for Emotion:**
+fine, main, overall, personal
+
+**Elements of the Picture:**
+caption, center, central object, container, cursive script, detailed description, drawing, fine lines, handwriting, handwritten note, image, intricate designs, its surface, label, main drawing, main focus, mere illustration, object, overall composition, personal touch, piece, pps p, prie ice daynusbuny, rectangular object, skilled artist, this text, traditional drawing techniques, traditional style, use, white background, work
+
+**Keywords for Motive:**
+mere
+
+**Keywords for Association:**
+central, cursive, detailed, evident, intricate, legible, neat, rectangular, simple, skilled, traditional, white
+
+----------------------------------------

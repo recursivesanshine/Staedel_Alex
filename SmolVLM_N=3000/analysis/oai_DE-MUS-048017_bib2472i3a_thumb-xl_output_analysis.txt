@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a landscape. The drawing is done in a sketchy style, with loose lines and a focus on the overall composition rather than the details. The drawing depicts a wide, open landscape with a central hill or mountain. The hill is topped with a castle or fortress, and there are several other buildings or structures on the hillside. The foreground of the drawing is a flat plain with a few trees and a small figure or group of figures. The drawing is done in a light, sketchy style, with a few details and a focus on the overall composition. The drawing is signed by the artist, "Anticoli."
+
+Output:
+Summary:
+"the drawing depicts a wide, open landscape with a central hill or mountain . the drawing is signed by the artist, "anticoli"."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, castle, central hill, detailed description, details, drawing, few details, few trees, flat plain, focus, foreground, hill, hillside, image, landscape, loose lines, overall composition, several other buildings, sketchy style, small figure
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

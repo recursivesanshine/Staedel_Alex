@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a door hinge and other door hardware. The drawing is done in a simple, sketchy style, with a few details and a few lines indicating the shape and design of the hardware. The drawing is labeled "Cardun. 20.1.1861" in the lower left corner.
+
+Output:
+Summary:
+"the image is a drawing of a door hinge and other door hardware . the drawing is labeled "cardun. 20.1.1861" in the lower left."
+
+**Keywords for Atmosphere:**
+low, sketchy
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+detailed description, door hinge, drawing, few details, few lines, hardware, image, other door hardware, shape
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, left, simple
+
+----------------------------------------

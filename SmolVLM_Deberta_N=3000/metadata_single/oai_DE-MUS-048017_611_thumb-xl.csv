@@ -1,0 +1,56 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Landschaft,landscape
+motiv,Motiv,Gebirge,mountain range
+motiv,Motiv,Berg,mountain
+motiv,Motiv,Baumgruppe,copse
+motiv,Motiv,Mann,man
+motiv,Motiv,Tier,animal
+motiv,Motiv,Schweiz,Switzerland
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Baumgruppe,copse
+bildelement,Bildelement,Berg,mountain
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Schweiz,Switzerland
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Fels,rock
+bildelement,Bildelement,Gestein,stone
+bildelement,Bildelement,Laubbaum,deciduous tree
+bildelement,Bildelement,Nadelbaum,conifer
+bildelement,Bildelement,Hütte,hut
+bildelement,Bildelement,Pflanze,plant
+bildelement,Bildelement,Strauch,shrub
+bildelement,Bildelement,Abhang,slope
+bildelement,Bildelement,Anhöhe,rise
+bildelement,Bildelement,Böschung,embankment
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Vogel,bird
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Hut,hat
+bildelement,Bildelement,Hose,trousers
+bildelement,Bildelement,Hemd,shirt
+bildelement,Bildelement,Stiefel,boot
+bildelement,Bildelement,Jacke,coat
+bildelement,Bildelement,Gehstock,cane
+bildelement,Bildelement,Wanderer,wanderer
+bildelement,Bildelement,Korb,basket
+bildelement,Bildelement,Umhang,cloak
+bildelement,Bildelement,Weg,route
+bildelement,Bildelement,Rast,rest
+bildelement,Bildelement,Vordergrund,foreground
+bildelement,Bildelement,Mittelgrund,middle ground
+bildelement,Bildelement,Hintergrund,background
+bildelement,Bildelement,Pappel,poplar
+bildelement,Bildelement,Bach,brook
+bildelement,Bildelement,Schnee,snow
+assoziation,Assoziation,Waldrand,forest edge
+assoziation,Assoziation,Alpen,Alps
+
+Kategorie,Anzahl der Ergebnisse
+motiv,7
+bildelement,39
+assoziation,2
+atmosphäre,0
+emotion,0

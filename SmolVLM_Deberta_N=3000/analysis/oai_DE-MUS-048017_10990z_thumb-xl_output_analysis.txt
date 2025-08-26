@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image displays a piece of paper with a drawing of a house on it. The drawing is done in a simple, sketchy style, with a few lines indicating the basic structure of the house. The house has a peaked roof and a small window on the right side. There is a tree to the right of the house, and a few other trees in the background. The drawing is done in black ink, and the lines are fairly thin. The paper is off-white, and the drawing is centered on the page. The drawing is signed by someone named "H.M.M." in the bottom right corner. The paper is also dated "27 Jul 1869" in the bottom left corner.
+
+Output:
+Summary:
+"drawing of a house is done in a simple, sketchy style . the house has a peaked roof and a small window on the right side . pa."
+
+**Keywords for Atmosphere:**
+sketchy, white
+
+**Keywords for Emotion:**
+peaked, right
+
+**Elements of the Picture:**
+27 jul, background, basic structure, black ink, bottom, detailed description, drawing, few lines, house, image, left corner, lines, page, paper, peaked roof, piece, right, right side, small window, tree
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+basic, black, detailed, left, simple, small, thin, white
+
+----------------------------------------

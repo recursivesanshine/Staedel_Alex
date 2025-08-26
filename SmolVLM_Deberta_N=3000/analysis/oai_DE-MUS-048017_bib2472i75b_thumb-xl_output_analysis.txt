@@ -1,0 +1,30 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a landscape. The drawing is done in a simple, sketchy style, with a few lines indicating the basic shapes of the objects in the scene. The drawing is not very detailed, but it captures the general impression of the scene.
+
+The scene depicted in the drawing is a landscape, with a few notable features. There is a large, flat area of land in the foreground, which is covered in grass and trees. There is a hill in the background, which is covered in trees and shrubs. There is a building in the middle ground, which is a house or a villa. There are some trees in the foreground, and there are some trees in the background. There is a fence in the foreground, and there is a fence in the background. There is a mountain in the background, and there are some mountains in the background.
+
+The drawing is done in a simple, sketchy style, with a few lines indicating the basic shapes of the objects in the scene. The lines are not very detailed, but they capture the general impression of the scene. The drawing is not very detailed, but it captures the general impression of the scene.
+
+The image is a pencil drawing of a landscape. The drawing is done in a simple, sketchy style, with a few lines indicating the basic shapes of the objects in the scene. The lines are not very detailed, but they capture the general impression of the scene. The drawing is not very detailed, but it captures the general impression of the scene.
+
+Output:
+Summary:
+"drawing is done in a simple, sketchy style, with a few lines indicating the basic shapes of the objects in the scene . the dr."
+
+**Keywords for Atmosphere:**
+flat, general, sketchy
+
+**Keywords for Emotion:**
+large
+
+**Elements of the Picture:**
+background, basic shapes, building, detailed description, drawing, fence, few lines, foreground, general impression, hill, house, image, landscape, lines, middle ground, mountain, objects, pencil drawing, scene, some mountains, some trees, villa
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+basic, detailed, simple
+
+----------------------------------------

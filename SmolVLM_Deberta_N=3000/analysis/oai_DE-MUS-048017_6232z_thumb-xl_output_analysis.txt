@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman's face. The drawing is done in a realistic style, with attention to detail and shading. The woman's face is turned slightly to the right, and she is looking down. Her hair is short and wavy, and she is wearing a simple dress. The background is plain, with no other details. The drawing is signed "W. 0252" in the lower left corner.
+
+Output:
+Summary:
+"pencil drawing of a woman's face . drawing done in a realistic style, with attention to detail and shading . signed "w. 0252"."
+
+**Keywords for Atmosphere:**
+low, plain, wavy
+
+**Keywords for Emotion:**
+short
+
+**Elements of the Picture:**
+background, detailed description, drawing, her hair, image, no other details, pencil drawing, realistic style, right, simple dress, womans face
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, left, realistic, simple
+
+----------------------------------------

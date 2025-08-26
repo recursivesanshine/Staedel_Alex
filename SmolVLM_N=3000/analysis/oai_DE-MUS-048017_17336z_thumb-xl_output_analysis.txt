@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a river with a boat on it. The boat is rowed by three people. The river is surrounded by trees and hills. The sky is cloudy.
+
+Output:
+Summary:
+"image is a pencil drawing of a river with a boat on it . the boat is rowed by three people. the river is surrounded by trees."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+boat, detailed description, image, pencil drawing, river, sky, three people
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

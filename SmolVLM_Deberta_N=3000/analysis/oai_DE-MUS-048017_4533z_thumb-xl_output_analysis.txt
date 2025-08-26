@@ -1,0 +1,32 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pen drawing of a landscape. The drawing is done in a sketchy style, with loose, expressive lines. The foreground is dominated by a large tree, which is depicted with a few simple strokes. The tree has a large, rounded crown and a thick trunk. The tree is positioned on the left side of the image, and its branches extend towards the right side.
+
+In the background, there is a body of water, which is depicted with a few simple lines. The water is depicted as a series of horizontal lines, which suggests that it is calm. There are also some small hills or mountains in the background, which are depicted with simple, curved lines.
+
+The sky is depicted with a few simple clouds, which are scattered around the top of the image. The clouds are depicted with a few simple lines, and they are positioned in a way that suggests that they are moving.
+
+There are a few other objects in the image, such as a few small trees and some grass. These objects are depicted with simple, loose lines, and they are positioned in a way that suggests that they are part of the landscape.
+
+The image is drawn in a pen, and the lines are done in a loose, expressive style. The image is not overly detailed, but it captures the essence of the landscape.
+
+Output:
+Summary:
+"the drawing is done in a sketchy style, with loose, expressive lines . the foreground is dominated by a large tree, which is."
+
+**Keywords for Atmosphere:**
+calm, rounded, sketchy
+
+**Keywords for Emotion:**
+expressive, large, loose, right
+
+**Elements of the Picture:**
+background, body, clouds, detailed description, drawing, essence, foreground, horizontal lines, image, its branches, landscape, large tree, left side, lines, loose expressive lines, pen, pen drawing, right side, series, simple curved lines, simple loose lines, sketchy style, sky, some grass, some small hills, these objects, thick trunk, top, tree, water, way
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+curved, detailed, left, simple, small, thick
+
+----------------------------------------

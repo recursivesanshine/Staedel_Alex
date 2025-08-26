@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a person's face. The person has curly hair and is looking to the left. The drawing is done in a realistic style, with shading to indicate the contours of the face and the hair. The person's expression is neutral, with a slight frown on their face. The background is a light gray, with no other details or objects present.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with shading to indicate the contours of the face and hair . the person's expressio."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, contours, curly hair, detailed description, drawing, face, hair, image, left, no other details, person, persons expression, persons face, realistic style, slight frown, their face
+
+**Keywords for Motive:**
+present
+
+**Keywords for Association:**
+None
+
+----------------------------------------

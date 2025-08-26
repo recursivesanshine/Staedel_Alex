@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of two figures, one of which is sitting on the ground and the other is lying down. The drawing is done in a sketchy style, with loose lines and no shading. The figures are both human, and they are both wearing clothes. The person sitting on the ground is wearing a long dress, and the person lying down is wearing a short-sleeved shirt and pants. The person sitting on the ground is holding a book in their hands, and the person lying down is holding their arm up. The background of the drawing is a light color, and there is no other scenery or objects in the image.
+
+Output:
+Summary:
+"drawing of two figures, one of which is sitting on the ground and the other is lying down . drawing is done in a sketchy styl."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, book, detailed description, drawing, figures, ground, image, light color, long dress, loose lines, no other scenery, no shading, pencil drawing, person, shortsleeved shirt, sketchy style, their arm, their hands, two figures
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

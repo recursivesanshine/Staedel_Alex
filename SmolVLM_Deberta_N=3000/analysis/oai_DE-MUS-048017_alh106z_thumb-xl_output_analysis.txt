@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white pencil drawing of a woman. The woman is facing the viewer and has a serene expression on her face. She is wearing a dress with a high collar and a large hat. The hat is decorated with flowers and ribbons. The woman's hair is pulled back into a bun. The background is a light gray color. The drawing is done in a realistic style and the artist has used shading to create depth and texture.
+
+Output:
+Summary:
+"the drawing is done in a realistic style and the artist has used shading to create depth and texture. the woman is wearing a."
+
+**Keywords for Atmosphere:**
+gray, high, light, white
+
+**Keywords for Emotion:**
+large, serene
+
+**Elements of the Picture:**
+artist, background, bun, detailed description, drawing, dress, hat, her face, high collar, image, large hat, realistic style, serene expression, viewer, woman, womans hair
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, realistic, white
+
+----------------------------------------

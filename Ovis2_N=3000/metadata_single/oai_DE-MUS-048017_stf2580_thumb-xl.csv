@@ -1,0 +1,36 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Porträt,portrait
+motiv,Motiv,Künstlerporträt,artist portrait
+motiv,Motiv,Sascha Schneider,Sascha Schneider
+motiv,Motiv,Mann,man
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Künstlerporträt,artist portrait
+bildelement,Bildelement,Künstler,artist
+bildelement,Bildelement,Henriquatre-Bart,Van Dyke beard
+bildelement,Bildelement,Bart,beard
+bildelement,Bildelement,Dresden,Dresden
+bildelement,Bildelement,Blickkontakt,eye contact
+bildelement,Bildelement,Dialog,dialogue
+bildelement,Bildelement,Unschärfe,blurring
+bildelement,Bildelement,en face,en face
+bildelement,Bildelement,Schulterstück,shoulder-length portrait
+bildelement,Bildelement,Physiognomie,physiognomy
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Innenraum,interior space
+assoziation,Assoziation,Psychologie,psychology
+assoziation,Assoziation,Individualität,individuality
+assoziation,Assoziation,Atelier,atelier
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+atmosphäre,Atmosphäre,Intimität,intimacy
+atmosphäre,Atmosphäre,Spannung,tension
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,nachdenklich,thoughtful
+emotion,Emotion,aufwühlend,churning
+
+Kategorie,Anzahl der Ergebnisse
+motiv,4
+bildelement,15
+assoziation,3
+atmosphäre,3
+emotion,3

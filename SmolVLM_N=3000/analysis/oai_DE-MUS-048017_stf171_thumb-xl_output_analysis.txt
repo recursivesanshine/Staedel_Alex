@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white photograph of a volcanic eruption. The photograph is framed and displayed on a white background. The photograph captures the moment of the eruption, with a large plume of smoke and ash rising from the volcano. The plume is white and fluffy, and it appears to be billowing upwards. The volcano is located on the edge of a body of water, which is likely a lake or a river. The water is calm, and there are no boats or other objects visible in the water. The sky is cloudy, and the clouds are thick and dark. The photograph is taken from a low angle, which makes the volcano appear larger and more imposing. The photograph is framed in a square, and the frame is made of a light-colored material. The frame has a white border, and the photograph is centered within the frame. The photograph is signed and dated in the lower right corner. The signature is illegible, but the date is "1903". The photograph is in a sepia tone, which gives it a warm and nostalgic feel.
+
+Output:
+Summary:
+"volcano is located on the edge of a body of water, likely a lake or a river . photograph is signed and dated in the lower rig."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+nostalgic
+
+**Elements of the Picture:**
+body, clouds, date, detailed description, edge, eruption, frame, image, lake, large plume, lightcolored material, low angle, moment, more imposing, no boats, other objects, photograph, plume, river, sepia tone, signature, sky, square, volcanic eruption, volcano, water, white background, white border
+
+**Keywords for Motive:**
+likely, volcanic
+
+**Keywords for Association:**
+None
+
+----------------------------------------

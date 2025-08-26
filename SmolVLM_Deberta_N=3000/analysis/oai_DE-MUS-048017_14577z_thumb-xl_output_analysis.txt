@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of an old woman. The woman is standing and looking down at her hand. She is wearing a long dress and a headscarf. The drawing is done in a realistic style, and the artist has used shading to create depth and texture. The background is a light color, and there is no other information in the image.
+
+Output:
+Summary:
+"the image is a pencil drawing of an old woman . she is wearing a long dress and a headscarf . artist has used shading to crea."
+
+**Keywords for Atmosphere:**
+light
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, detailed description, drawing, headscarf, her hand, image, light color, long dress, no other information, old woman, pencil drawing, realistic style, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic
+
+----------------------------------------

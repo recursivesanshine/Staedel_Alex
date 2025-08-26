@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a Greek temple. The temple is depicted in the center of the image, with a triangular roof and a row of columns extending from the front to the back. The columns are evenly spaced and support the triangular roof. The temple is surrounded by a flat, grassy area. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The artist has used a light grey color for the temple and the grassy area, with the sky in the background in a lighter shade. The drawing is signed by the artist, "W.L. 28 Nov 81," indicating the date it was created.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading . the artist has used a light grey color for the temple."
+
+**Keywords for Atmosphere:**
+flat, grassy, light
+
+**Keywords for Emotion:**
+fine
+
+**Elements of the Picture:**
+artist, back, background, center, columns, date, detailed description, drawing, fine lines, front, grassy area, greek temple, image, lighter shade, pencil drawing, realistic style, row, sky, temple, triangular roof
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, greek, realistic
+
+----------------------------------------

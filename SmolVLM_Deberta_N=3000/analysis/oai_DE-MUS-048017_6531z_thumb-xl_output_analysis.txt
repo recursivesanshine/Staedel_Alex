@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman wearing a cape and a hat. The woman is sitting down and holding a flower. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The woman's expression is serene and thoughtful, and she is looking down at the flower in her hand. The drawing is set against a plain background, which helps to focus attention on the woman and her flower.
+
+Output:
+Summary:
+"the image is a pencil drawing of a woman wearing a cape and a hat . she is sitting down and holding a flower . the drawing is."
+
+**Keywords for Atmosphere:**
+plain, serene
+
+**Keywords for Emotion:**
+fine, serene, thoughtful
+
+**Elements of the Picture:**
+cape, detailed description, drawing, fine lines, flower, hat, her flower, her hand, image, pencil drawing, plain background, realistic style, woman, womans expression
+
+**Keywords for Motive:**
+thoughtful
+
+**Keywords for Association:**
+detailed, realistic
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of two women. The woman on the left is sitting on a chair and sewing a piece of cloth. The woman on the right is sitting on a chair and sewing a piece of cloth.
+
+Output:
+Summary:
+"pencil drawing of two women . the woman on the left is sitting on a chair and sewing a piece of cloth . user:imageGive a deta."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+chair, detailed description, image, left, pencil drawing, piece, right, two women, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,82 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Ornament,ornament
+motiv,Motiv,Linie,line
+motiv,Motiv,Form,shape
+bildelement,Bildelement,Form,shape
+bildelement,Bildelement,Schwarz,black
+bildelement,Bildelement,Hell-Dunkel-Kontrast,light-dark contrast
+bildelement,Bildelement,Geflecht,network
+bildelement,Bildelement,Symmetrie,symmetry
+bildelement,Bildelement,Abstraktion,abstraction
+bildelement,Bildelement,Wellenlinie,wavy line
+bildelement,Bildelement,Rankenmuster,tendril pattern
+bildelement,Bildelement,Blatt,leaf
+bildelement,Bildelement,Linie,line
+bildelement,Bildelement,Bewegung (Gestaltungselement),movement (design element)
+bildelement,Bildelement,Weiß,white
+bildelement,Bildelement,Knoten,knot
+bildelement,Bildelement,Schild,shield
+bildelement,Bildelement,Kreis,circle
+bildelement,Bildelement,Ranke,tendril
+bildelement,Bildelement,Arabeske,arabesque
+bildelement,Bildelement,Pflanzenornament,floral ornament
+assoziation,Assoziation,Cartellino,cartellino
+assoziation,Assoziation,Muster,pattern
+assoziation,Assoziation,Regelmäßigkeit,regularity
+assoziation,Assoziation,Musik,music
+assoziation,Assoziation,Mikrokosmos,microcosm
+assoziation,Assoziation,Verbindung,connection
+assoziation,Assoziation,Geometrie,geometry
+assoziation,Assoziation,Mathematik,mathematics
+assoziation,Assoziation,Geschlossenheit,consistency
+assoziation,Assoziation,Vollkommenheit,flawlessness
+assoziation,Assoziation,Strenge,austerity
+assoziation,Assoziation,Räumlichkeit,spatiality
+assoziation,Assoziation,Labyrinth,labyrinth
+assoziation,Assoziation,Weinranke,vine tendril
+assoziation,Assoziation,Oberitalien,northern Italy
+assoziation,Assoziation,Mosaik,mosaic
+assoziation,Assoziation,Fliesenboden,tile floor
+assoziation,Assoziation,Schnur,lace
+assoziation,Assoziation,Anfang,beginning
+assoziation,Assoziation,Venedig,Venice
+assoziation,Assoziation,Reproduktion,reproduction
+assoziation,Assoziation,Dekoration,decoration
+assoziation,Assoziation,Unendlichkeit,infinity
+assoziation,Assoziation,Wiederholung,repetition
+assoziation,Assoziation,Struktur,structure
+assoziation,Assoziation,Makrokosmos,macrocosm
+assoziation,Assoziation,Faden,thread
+assoziation,Assoziation,Vorlage,reference
+assoziation,Assoziation,Stickerei,embroidery
+assoziation,Assoziation,System,system
+assoziation,Assoziation,Ordnung,"order, arrangement"
+assoziation,Assoziation,Schnitt,cut
+assoziation,Assoziation,Serialität,serialism
+assoziation,Assoziation,Gordischer Knoten,Gordian knot
+assoziation,Assoziation,Weinblatt,vine leaf
+assoziation,Assoziation,Deckenmalerei,ceiling painting
+assoziation,Assoziation,Fliese,tile
+assoziation,Assoziation,Fliesenmuster,tile pattern
+assoziation,Assoziation,Italienreise,Italian journey
+assoziation,Assoziation,Ende,end
+assoziation,Assoziation,Zentrum,centre
+atmosphäre,Atmosphäre,Fülle,abundance
+atmosphäre,Atmosphäre,Geheimnis,secret
+atmosphäre,Atmosphäre,Irritation,irritation
+atmosphäre,Atmosphäre,Monotonie,monotony
+atmosphäre,Atmosphäre,Spannung,tension
+atmosphäre,Atmosphäre,Unruhe,unrest
+emotion,Emotion,begeisternd,exciting
+emotion,Emotion,irritierend,annoying
+emotion,Emotion,sinnlich,sensuous
+emotion,Emotion,ausgeglichen,even-tempered
+emotion,Emotion,geborgen,safe and sound
+emotion,Emotion,neugierig,curious
+
+Kategorie,Anzahl der Ergebnisse
+motiv,3
+bildelement,18
+assoziation,41
+atmosphäre,6
+emotion,6

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a scene in a river. The drawing is done in a realistic style, with fine detail and shading. The scene depicts a river with a small boat on it. The boat is rowed by a single person, who is wearing a hat. The boat is surrounded by trees and shrubs, and there are several other boats in the background. The river is calm and still, and the sky is cloudy. The drawing is bordered by a white frame.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine detail and shading . the scene depicts a river with a small boat on it ."
+
+**Keywords for Atmosphere:**
+calm, cloudy, white
+
+**Keywords for Emotion:**
+fine, single
+
+**Elements of the Picture:**
+background, boat, detailed description, drawing, fine detail, hat, image, realistic style, river, scene, several other boats, single person, sky, small boat, white frame
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, realistic, small, white
+
+----------------------------------------

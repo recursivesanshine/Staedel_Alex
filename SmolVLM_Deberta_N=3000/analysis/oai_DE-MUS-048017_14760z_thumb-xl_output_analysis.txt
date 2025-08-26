@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a boy standing on a bridge. The boy is standing on the bridge, looking down at the ground below. The bridge is made of wood and is supported by two large trees. The trees are tall and have large branches. The ground is covered with grass and there are some bushes in the background. The drawing is done in a realistic style and the artist has used shading to create depth and texture.
+
+Output:
+Summary:
+"pencil drawing of a boy standing on a bridge . the drawing is done in a realistic style and the artist has used shading to cr."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+large
+
+**Elements of the Picture:**
+artist, background, boy, bridge, detailed description, drawing, ground, image, large branches, pencil drawing, realistic style, some bushes, trees, two large trees
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, tall
+
+----------------------------------------

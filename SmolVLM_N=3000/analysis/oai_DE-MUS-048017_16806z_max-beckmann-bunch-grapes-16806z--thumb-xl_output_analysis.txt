@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pen drawing of a man riding a donkey. The man is wearing a hat and is holding the reins of the donkey. The donkey is pulling a cart. The cart is filled with grapes. There is a tower next to the cart.
+
+Output:
+Summary:
+"the image is a pen drawing of a man riding a donkey . the donkey is pulling a cart. the cart is filled with grapes ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+cart, detailed description, donkey, hat, image, man, pen drawing, reins, tower
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

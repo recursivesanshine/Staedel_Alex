@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a building with an archway. The drawing is done in a simple, sketchy style, with a few lines indicating the basic shapes of the building and the archway. The building has a large, arched doorway and a smaller, rectangular window above it. The doorway is flanked by two columns, and there is a statue on the left side of the doorway. The drawing is done in a light, sketchy style, with a few lines indicating the basic shapes of the building and the archway. The drawing is done in a light, sketchy style, with a few lines indicating the basic shapes of the building and the archway. The drawing is done in a light, sketchy style, with a few lines indicating the basic shapes of the building and the archway. The drawing is done in a light, sketchy style, with a few lines indicating the basic shapes of the building and the archway.
+
+Output:
+Summary:
+"the drawing is done in a light, sketchy style, with a few lines indicating the basic shapes of the building and the archway ."
+
+**Keywords for Atmosphere:**
+arched, light, sketchy
+
+**Keywords for Emotion:**
+large
+
+**Elements of the Picture:**
+archway, basic shapes, building, detailed description, doorway, drawing, few lines, image, left side, pencil drawing, statue, two columns
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+basic, detailed, left, rectangular, simple, small
+
+----------------------------------------

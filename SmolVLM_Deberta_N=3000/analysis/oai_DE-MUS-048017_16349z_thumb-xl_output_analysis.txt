@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a large crowd of people gathered on a pier. The crowd is gathered around a large ship, and there are people standing on the pier. The people are dressed in a variety of ways, and some of them are wearing hats. The ship is large and has a large sail. The people are standing on the pier, and there are some people standing on the ship. The people are all looking at the ship. The image is drawn in a realistic style, and the people are all drawn in a realistic way.
+
+Output:
+Summary:
+"pencil drawing of large crowd of people gathered on a pier . crowd is gathered around a large ship, and there are people stan."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+large
+
+**Elements of the Picture:**
+crowd, detailed description, image, large crowd, large sail, large ship, pencil drawing, people, pier, realistic style, realistic way, ship, some people, variety
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic
+
+----------------------------------------

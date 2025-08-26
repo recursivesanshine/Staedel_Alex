@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman. The woman is standing and facing the viewer. She is wearing a long dress. The dress is long and has a pleated skirt. The woman is holding a cloth in her left hand. The woman is standing on the ground. The background is a light color.
+
+Output:
+Summary:
+"pencil drawing of a woman . the woman is standing and facing the viewer. she is wearing a long dress. the dress is long and h."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+pleated
+
+**Elements of the Picture:**
+background, cloth, detailed description, dress, ground, her left hand, image, light color, long dress, pencil drawing, pleated skirt, viewer, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

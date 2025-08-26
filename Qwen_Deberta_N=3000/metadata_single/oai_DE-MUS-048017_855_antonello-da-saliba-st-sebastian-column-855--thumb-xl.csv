@@ -1,0 +1,60 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Andachtsbild,devotional image
+motiv,Motivgattung,Heiligendarstellung,depiction of a saint
+motiv,Motivgattung,Historie,historical narration
+motiv,Motivgattung,Literarische Darstellung,literary representation
+motiv,Motiv,Martyrium,martyrdom
+motiv,Motiv,Sebastian (Heiliger),Saint Sebastian
+motiv,Motiv,Mann,man
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Jüngling,boy
+bildelement,Bildelement,Brustbild,bust (portrait)
+bildelement,Bildelement,Dreiviertelprofil,three-quarter profile
+bildelement,Bildelement,Nacktheit,nudity
+bildelement,Bildelement,Brust,breast
+bildelement,Bildelement,Heiligenschein,halo
+bildelement,Bildelement,Säule,column
+bildelement,Bildelement,Pfeil (Waffe),arrow
+bildelement,Bildelement,Wunde,wound
+bildelement,Bildelement,Locke,lock
+bildelement,Bildelement,Physiognomie,physiognomy
+bildelement,Bildelement,Pfahl,post
+assoziation,Assoziation,Martyrium,martyrdom
+assoziation,Assoziation,Verletzung,injury
+assoziation,Assoziation,Märtyrer,martyr (male)
+assoziation,Assoziation,Heiliger,saint
+assoziation,Assoziation,Christentum,Christianity
+assoziation,Assoziation,Jugend,youth
+assoziation,Assoziation,Gefangener,prisoner (male)
+assoziation,Assoziation,Fesselung,bondage
+assoziation,Assoziation,Folter,torture
+assoziation,Assoziation,Marmor,marble
+assoziation,Assoziation,Mauer,mural
+assoziation,Assoziation,Himmel,sky
+assoziation,Assoziation,Horizont,horizon
+assoziation,Assoziation,Gotik,Gothic style
+assoziation,Assoziation,Schutzpatron,patron saint (male)
+assoziation,Assoziation,Rom,Rome
+assoziation,Assoziation,Tod,death
+assoziation,Assoziation,Schönheit,beauty
+assoziation,Assoziation,Ikone,icon
+assoziation,Assoziation,Bildausschnitt,image detail
+atmosphäre,Atmosphäre,Melancholie,melancholy
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+atmosphäre,Atmosphäre,Nachdenklichkeit,thoughtfulness
+atmosphäre,Atmosphäre,Schmerz,pain
+atmosphäre,Atmosphäre,Leid,suffering
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Schwere,heaviness
+emotion,Emotion,nachdenklich,thoughtful
+emotion,Emotion,bedrückend,depressing
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,melancholisch,melancholic 
+emotion,Emotion,traurig,sad
+
+Kategorie,Anzahl der Ergebnisse
+motiv,7
+bildelement,13
+assoziation,20
+atmosphäre,7
+emotion,5

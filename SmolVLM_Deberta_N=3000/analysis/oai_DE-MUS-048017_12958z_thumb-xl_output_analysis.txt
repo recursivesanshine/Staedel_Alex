@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a rock formation. The rock appears to be a large, rounded mass of stone, possibly a boulder or a large outcrop. The rock is situated in a natural setting, surrounded by a sparse amount of vegetation, which includes a few small plants or shrubs. The rock is positioned in the center of the image, with the top of the rock extending beyond the frame. The rock is depicted in a realistic manner, with fine details and shading to suggest its texture and form. The vegetation surrounding the rock is depicted in a more abstract manner, with a few simple lines to indicate the presence of plants. The background of the image is a plain, neutral color, which allows the rock to stand out as the main focus. The drawing is done in a minimalist style, with a focus on the simplicity and elegance of the rock's form. The overall composition of the image is balanced and harmonious, with the rock being the central point of interest. The drawing is signed by the artist, "Espenot 26 Juli 1892," indicating the date and the artist's name.
+
+Output:
+Summary:
+"image is a pencil drawing of a rock formation . the rock appears to be a large, rounded mass of stone . drawing is signed by."
+
+**Keywords for Atmosphere:**
+abstract, balanced, harmonious, natural, neutral, plain, rounded, sparse
+
+**Keywords for Emotion:**
+fine, large, main, neutral, overall
+
+**Elements of the Picture:**
+artist, artists name, background, center, central point, date, detailed description, drawing, fine details, focus, frame, image, its texture, large outcrop, main focus, minimalist style, natural setting, overall composition, pencil drawing, possibly a boulder, presence, realistic manner, rock, rock formation, rocks form, simplicity, sparse amount, top, vegetation
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+central, detailed, minimalist, realistic, simple, small
+
+----------------------------------------

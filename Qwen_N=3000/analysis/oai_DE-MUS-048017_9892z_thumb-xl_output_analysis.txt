@@ -1,0 +1,68 @@
+Input:
+system
+You are a helpful assistant.
+user
+Give a detailed description of the image.
+assistant
+The image is a pencil sketch of an architectural structure, likely a historical building or mansion, drawn on a light-colored paper. The drawing appears to be a perspective view, showcasing the front facade and part of the side elevation of the building. Here is a detailed description:
+
+### **General Layout**
+- The building has a symmetrical design with multiple stories.
+- It features a central section flanked by two wings extending to the left and right.
+
+### **Central Section**
+- The central portion of the building is slightly elevated compared to the rest.
+- There is a prominent entrance in the center, marked by a set of steps leading up to a doorway.
+- Above the entrance, there is a small balcony or decorative element supported by columns.
+- The roofline of this central section is slightly higher than the wings, giving it prominence.
+
+### **Left Wing**
+- The left wing extends outward from the central section.
+- It has a similar height to the central section but lacks the prominent entrance.
+- The windows are evenly spaced along the facade, suggesting a consistent floor plan.
+- A small tower-like structure is visible at the far end of the left wing, adding vertical interest to the design.
+
+### **Right Wing**
+- The right wing mirrors the left wing in terms of height and window placement.
+- It also features a set of steps leading to a secondary entrance, which is less prominent than the main entrance.
+- The roofline of the right wing is slightly lower than that of the central section.
+
+### **Roof Details**
+- The roof is pitched and covered with what appears to be shingles or tiles.
+- Small dormer windows are visible on the roof, indicating attic spaces.
+- The rooflines are detailed with gables and chimneys, adding texture and character to the overall design.
+
+### **Windows**
+- The windows are rectangular and evenly distributed across all floors.
+- They are framed simply, without elaborate detailing, suggesting a functional yet elegant style.
+- Some windows have shutters, which are lightly indicated in the sketch.
+
+### **Ground Level**
+- The ground level includes the entrances and steps leading up to them.
+- The steps are depicted as wide and shallow, suitable for formal access.
+- Railings or balustrades are faintly sketched along the edges of the steps.
+
+### **Surrounding Area**
+- The area in front of the building appears to be a paved courtyard or plaza.
+- There are no trees or landscaping elements visible in the sketch, focusing
+
+Output:
+Summary:
+"drawing appears to be a perspective view, showcasing the front facade and part of the side elevation of the building . the ro."
+
+**Keywords for Atmosphere:**
+attic
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+all floors, architectural structure, area, attic spaces, building, center, central portion, central section, design, detailed description, doorway, drawing, edges, elaborate detailing, entrance, entrances, facade, far end, formal access, front facade, general layout, ground level, helpful assistant, image, landscaping elements, left, left wing, lightcolored paper, main entrance, multiple stories, no trees, overall design, paved courtyard, pencil sketch, perspective view, prominent entrance, railings, rest, right wing, roof, roof details, roofline, rooflines, secondary entrance, set, side elevation, similar height, sketch, some windows, steps, surrounding area, symmetrical design, this central section, two wings, vertical interest, windows, wings
+
+**Keywords for Motive:**
+functional, main, paved, prominent, secondary
+
+**Keywords for Association:**
+None
+
+----------------------------------------

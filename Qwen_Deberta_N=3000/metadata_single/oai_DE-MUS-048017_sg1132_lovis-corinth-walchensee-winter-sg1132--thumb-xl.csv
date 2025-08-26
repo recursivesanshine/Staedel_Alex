@@ -1,0 +1,39 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Landschaft,landscape
+motiv,Motiv,Winterlandschaft,winter landscape
+motiv,Motiv,Seelandschaft,lake landscape
+motiv,Motiv,Walchensee,Walchensee
+motiv,Motiv,Baum,tree
+bildelement,Bildelement,See,lake
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Laubbaum,deciduous tree
+bildelement,Bildelement,Hügel,hill
+bildelement,Bildelement,Schnee,snow
+bildelement,Bildelement,Berg,mountain
+bildelement,Bildelement,Hütte,hut
+bildelement,Bildelement,Laub,leaves
+bildelement,Bildelement,Nebel,fog
+bildelement,Bildelement,Ufer,shore
+assoziation,Assoziation,Herbst,autumn
+assoziation,Assoziation,Winter,winter
+assoziation,Assoziation,Kälte,cold
+assoziation,Assoziation,Skilauf,skiing
+assoziation,Assoziation,Bayern,Bavaria
+assoziation,Assoziation,Walchensee,Walchensee
+assoziation,Assoziation,Jahreszeit,season
+assoziation,Assoziation,Vergänglichkeit,transience
+atmosphäre,Atmosphäre,Frische,freshness
+atmosphäre,Atmosphäre,Leichtigkeit,ease
+atmosphäre,Atmosphäre,Unruhe,unrest
+atmosphäre,Atmosphäre,Harmonie,harmony
+emotion,Emotion,sehnsüchtig,longing
+emotion,Emotion,beruhigend,"soothing, calming"
+emotion,Emotion,unbeschwert,carefree
+emotion,Emotion,geborgen,safe and sound
+
+Kategorie,Anzahl der Ergebnisse
+motiv,5
+bildelement,10
+assoziation,8
+atmosphäre,4
+emotion,4

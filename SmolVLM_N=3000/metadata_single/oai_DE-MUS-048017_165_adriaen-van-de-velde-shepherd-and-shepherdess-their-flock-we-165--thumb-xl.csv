@@ -1,0 +1,84 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Genre,genre
+motiv,Motivgattung,Landschaft,landscape
+motiv,Motiv,Brunnen,well
+motiv,Motiv,Frau,woman
+motiv,Motiv,Mann,man
+motiv,Motiv,Tier,animal
+motiv,Motiv,Wald,forest
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Hirte,herdsman
+bildelement,Bildelement,Hut,hat
+bildelement,Bildelement,Knickerbocker,plus-fours
+bildelement,Bildelement,Jacke,coat
+bildelement,Bildelement,Stiefel,boot
+bildelement,Bildelement,Lederstiefel,leather boot
+bildelement,Bildelement,Herrenschuh,man's shoe
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Sitzende,seated woman
+bildelement,Bildelement,Hirtin,shepherdess
+bildelement,Bildelement,Frisur,hairstyle
+bildelement,Bildelement,Dutt,bun
+bildelement,Bildelement,Dekolleté,décolleté
+bildelement,Bildelement,Kleid,dress
+bildelement,Bildelement,Bluse,blouse
+bildelement,Bildelement,Fingerzeig,pointer
+bildelement,Bildelement,Hund,dog
+bildelement,Bildelement,Brunnen,well
+bildelement,Bildelement,Mauer,mural
+bildelement,Bildelement,Relief,relief
+bildelement,Bildelement,Wasserstrahl,water jet
+bildelement,Bildelement,Maske,mask
+bildelement,Bildelement,Sonnenstrahl,ray of sunlight
+bildelement,Bildelement,Ziege,goat
+bildelement,Bildelement,Vase,vase
+bildelement,Bildelement,Wald,forest
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Laubbaum,deciduous tree
+bildelement,Bildelement,Gebüsch,shrubs
+bildelement,Bildelement,Böschung,embankment
+bildelement,Bildelement,Strauch,shrub
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Wiese,meadow
+bildelement,Bildelement,Herde,herd
+bildelement,Bildelement,Schriftzeichen,"letter, character"
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Baumstamm,tree trunk
+bildelement,Bildelement,Ast,bough
+bildelement,Bildelement,Zweig,branch
+bildelement,Bildelement,Unterhaltung,entertainment
+bildelement,Bildelement,Kommunikation,communication
+assoziation,Assoziation,Abend,evening
+assoziation,Assoziation,Dämmerung,twilight
+assoziation,Assoziation,Pause,pause
+assoziation,Assoziation,Antike,antiquity
+assoziation,Assoziation,Italien,Italy
+assoziation,Assoziation,Sarkophag,sarcophagus
+assoziation,Assoziation,Kulisse,backdrop
+assoziation,Assoziation,Ideallandschaft,idealised landscape
+assoziation,Assoziation,Idylle,idyll
+assoziation,Assoziation,Bauer,"peasant, farmer (male)"
+assoziation,Assoziation,Schäfer,shepherd
+assoziation,Assoziation,Paar,couple
+assoziation,Assoziation,Hirtenfamilie,shepherd family
+assoziation,Assoziation,Naturalismus,naturalism
+assoziation,Assoziation,Alltag,everyday life
+assoziation,Assoziation,Staffage,staffage
+assoziation,Assoziation,Landleben,country life
+assoziation,Assoziation,Wasserspeier,gargoyle
+atmosphäre,Atmosphäre,Vertrauen,trust
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Harmonie,harmony
+atmosphäre,Atmosphäre,Schwere,heaviness
+emotion,Emotion,ausgeglichen,even-tempered
+emotion,Emotion,beruhigend,"soothing, calming"
+emotion,Emotion,geborgen,safe and sound
+
+Kategorie,Anzahl der Ergebnisse
+motiv,7
+bildelement,44
+assoziation,18
+atmosphäre,4
+emotion,3

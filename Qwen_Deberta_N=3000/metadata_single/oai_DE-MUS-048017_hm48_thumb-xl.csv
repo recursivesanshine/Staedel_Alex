@@ -1,0 +1,110 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Landschaft,landscape
+motiv,Motiv,Baum,tree
+motiv,Motiv,Gebäude,building
+motiv,Motiv,Frau,woman
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Tier,animal
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Laubbaum,deciduous tree
+bildelement,Bildelement,Falkner,falconer
+bildelement,Bildelement,Edelmann,nobleman
+bildelement,Bildelement,Gewässer,body of water
+bildelement,Bildelement,Ente,duck
+bildelement,Bildelement,Huhn,chicken
+bildelement,Bildelement,Vogelkäfig,birdcage
+bildelement,Bildelement,Musiker,musician (male)
+bildelement,Bildelement,Musikinstrument,musical instrument
+bildelement,Bildelement,Musizierender,music-maker
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Reiter,horseman
+bildelement,Bildelement,Reiterin,rider
+bildelement,Bildelement,Baumgruppe,copse
+bildelement,Bildelement,Hund,dog
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Paar,couple
+bildelement,Bildelement,Ufer,shore
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Weg,route
+bildelement,Bildelement,Pferd,horse
+bildelement,Bildelement,Hufeisen,horseshoe
+bildelement,Bildelement,Zügel,rein
+bildelement,Bildelement,Satteldecke,saddlecloth
+bildelement,Bildelement,Pferdeschmuck,horse ornaments
+bildelement,Bildelement,Stein,stone
+bildelement,Bildelement,Sackpfeife,bagpipes
+bildelement,Bildelement,Tanzende,woman dancing
+bildelement,Bildelement,Tanz,dance
+bildelement,Bildelement,Bauernhaus,farmhouse
+bildelement,Bildelement,Feld,field
+bildelement,Bildelement,Horizont,horizon
+bildelement,Bildelement,Stadtsilhouette,city silhouette
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Mühlsteinkragen,cartwheel ruff
+bildelement,Bildelement,Halskrause,ruff
+bildelement,Bildelement,Schimmel,white horse
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Sitzende,seated woman
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Rückenfigur,figure seen from the back
+bildelement,Bildelement,Körperkontakt,physical contact
+bildelement,Bildelement,Liegender,recumbent (male)
+bildelement,Bildelement,Kirche (Gebäude),church
+bildelement,Bildelement,Fenster,window
+bildelement,Bildelement,Kirchturm,church tower
+bildelement,Bildelement,Giebel,gable
+bildelement,Bildelement,Satteldach,"pitched roof, saddle roof"
+bildelement,Bildelement,Schornstein,chimney
+bildelement,Bildelement,Rauch,smoke
+bildelement,Bildelement,Tür,door
+bildelement,Bildelement,Eingang (Architektur),entrance
+bildelement,Bildelement,Treppe,stair
+bildelement,Bildelement,Stufe,stair
+bildelement,Bildelement,Holzbank,wooden bench
+bildelement,Bildelement,Vollbart,full beard
+bildelement,Bildelement,Wams,doublet
+bildelement,Bildelement,Kappe,cap
+bildelement,Bildelement,Hut,hat
+bildelement,Bildelement,Hose,trousers
+bildelement,Bildelement,Schwert,sword
+bildelement,Bildelement,Herrenschuh,man's shoe
+bildelement,Bildelement,Stiefel,boot
+bildelement,Bildelement,Falke,falcon
+bildelement,Bildelement,Vordergrund,foreground
+bildelement,Bildelement,Mittelgrund,middle ground
+bildelement,Bildelement,Hintergrund,background
+bildelement,Bildelement,Geste,gesture
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Handgeste,hand gesture
+bildelement,Bildelement,Gespräch,conversation
+bildelement,Bildelement,Windhund,sighthound 
+bildelement,Bildelement,Tümpel,tarn
+bildelement,Bildelement,Kleid,dress
+bildelement,Bildelement,Rock,skirt
+bildelement,Bildelement,Weste,vest
+bildelement,Bildelement,Perspektive,perspective
+bildelement,Bildelement,Schürze,apron
+bildelement,Bildelement,Bluse,blouse
+bildelement,Bildelement,Mieder,bodice
+bildelement,Bildelement,Blickkontakt,eye contact
+bildelement,Bildelement,Blickführung,guiding of one's gaze
+bildelement,Bildelement,Fingerzeig,pointer
+bildelement,Bildelement,Handschuh,glove
+bildelement,Bildelement,Hemd,shirt
+bildelement,Bildelement,Hutfeder,hat feather
+bildelement,Bildelement,Schnauzbart,large moustache
+bildelement,Bildelement,Rundbogenfenster,round-arched window
+bildelement,Bildelement,Ferne,far distance
+assoziation,Assoziation,Reetdach,thatched roof
+assoziation,Assoziation,Kathedrale,cathedral
+
+Kategorie,Anzahl der Ergebnisse
+motiv,7
+bildelement,93
+assoziation,2
+atmosphäre,0
+emotion,0

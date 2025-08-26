@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a landscape. The drawing depicts a scene with a house, trees, and a bridge. The house is positioned in the middle of the image, with a small structure on top of a hill. The house has a peaked roof and a small porch. The trees are positioned around the house, with some trees on the left side of the image and some on the right side. The bridge is positioned in the foreground of the image, with a small bridge leading from the bottom of the image to the middle. The bridge has a simple design with wooden planks and a railing. The background of the image is filled with a light gray color, which suggests that it is a cloudy day. The drawing is done in a realistic style, with fine lines and shading to create depth and texture.
+
+Output:
+Summary:
+"the drawing depicts a scene with a house, trees, and a bridge . the drawing is done in a realistic style, with fine lines and."
+
+**Keywords for Atmosphere:**
+cloudy, gray, light, wooden
+
+**Keywords for Emotion:**
+fine, peaked, right
+
+**Elements of the Picture:**
+background, bottom, bridge, cloudy day, detailed description, drawing, fine lines, foreground, hill, house, image, landscape, left side, middle, peaked roof, pencil drawing, railing, realistic style, right side, scene, simple design, small bridge, small porch, small structure, some trees, trees, wooden planks
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, left, realistic, simple, small, wooden
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a person sitting on a rock. The person is wearing a long dress and has a book in their hand. The person is sitting on a rock in front of a tree. The background is a forest.
+
+Output:
+Summary:
+"the image is a pencil drawing of a person sitting on a rock . the person is wearing a long dress and has a book in their hand."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, book, detailed description, forest, image, long dress, pencil drawing, person, rock, their hand, tree
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

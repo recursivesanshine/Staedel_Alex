@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a drawing of a building, likely a house or a structure, on a piece of paper. The drawing is done in a minimalist style, with simple lines and shapes. The building appears to be a two-story structure, with a peaked roof and a rectangular base. The front of the building features a series of windows, each with a rounded top and a rectangular frame. The windows are arranged in a symmetrical pattern, with two windows on the first floor and three windows on the second floor. The door is located on the right side of the building, and it is also rectangular with a rounded top. The building is drawn in a light, sketchy style, with a few details such as the windows and the door clearly visible. The background of the drawing is plain, with no additional elements or scenery. The drawing is likely intended to be a representation of a building, possibly for architectural purposes or as a study of architectural design.
+
+Output:
+Summary:
+"image depicts a drawing of a building, likely a house or a structure . the building appears to be a two-story structure, with."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+peaked
+
+**Elements of the Picture:**
+architectural design, architectural purposes, background, building, detailed description, door, drawing, few details, first floor, front, image, likely a house, minimalist style, no additional elements, peaked roof, piece, rectangular base, rectangular frame, representation, right side, rounded top, second floor, series, simple lines, structure, study, symmetrical pattern, three windows, two windows, twostory structure, windows
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

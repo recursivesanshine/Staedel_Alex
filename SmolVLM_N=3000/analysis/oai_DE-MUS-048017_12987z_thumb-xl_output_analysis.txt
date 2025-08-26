@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a child sitting on a crescent moon. The child is depicted with a serene expression, and the moon is positioned in the upper right corner of the drawing. The child is drawn with simple lines and has a smooth, rounded appearance. The child's body is outlined with a few lines, and the details of the face and limbs are not very detailed. The child is holding a small object in their right hand, which is positioned above their head. The child's left hand is resting on their left leg, and their right leg is bent at the knee. The child's feet are positioned on the ground, and the toes are slightly curled. The background of the drawing is a light brown color, and there is no other scenery or objects present. The drawing is done in a classical style, and the child's expression conveys a sense of peace and tranquility.
+
+Output:
+Summary:
+"the image is a drawing of a child sitting on a crescent moon . the child is depicted with a serene expression . there is no o."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+serene
+
+**Elements of the Picture:**
+background, child, childs body, childs expression, childs feet, classical style, crescent moon, detailed description, details, drawing, face, few lines, ground, image, knee, moon, no other scenery, sense, serene expression, simple lines, small object, their head, their left leg, their right hand, their right leg, toes
+
+**Keywords for Motive:**
+present
+
+**Keywords for Association:**
+None
+
+----------------------------------------

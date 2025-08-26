@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a girl sitting on a bed. The girl is wearing a long dress with a high collar and a small bow in her hair. She is looking to the left of the frame. The background is plain and light-colored.
+
+Output:
+Summary:
+"pencil drawing of a girl sitting on a bed . the girl is wearing a long dress with a high collar and a small bow in her hair ."
+
+**Keywords for Atmosphere:**
+high, light, plain
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, bed, detailed description, frame, girl, her hair, high collar, image, left, long dress, pencil drawing, small bow
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+colored, detailed, small
+
+----------------------------------------

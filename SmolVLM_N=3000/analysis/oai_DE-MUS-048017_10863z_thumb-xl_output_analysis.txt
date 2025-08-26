@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a building with a steep roof and a steeple. The drawing is done in a simple, sketchy style with a few lines indicating the basic shapes of the building. The building has a square base and a triangular roof. The steeple is located at the top of the building and has a cross on top of it. The drawing is done in black ink on a white background. The drawing is signed by Elingam on the bottom right corner.
+
+Output:
+Summary:
+"the drawing is done in a simple, sketchy style with a few lines indicating the basic shapes of the building . the building ha."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+basic shapes, black ink, building, cross, detailed description, drawing, few lines, image, square base, steep roof, steeple, top, triangular roof, white background
+
+**Keywords for Motive:**
+steep
+
+**Keywords for Association:**
+None
+
+----------------------------------------

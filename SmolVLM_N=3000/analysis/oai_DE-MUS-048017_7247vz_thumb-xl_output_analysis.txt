@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a nativity scene. The drawing is done in a traditional style, with a focus on the central figures of Jesus and Mary. Jesus is depicted as a young child, sitting on a bench and reaching out to Mary. Mary is depicted as a woman with long hair, kneeling next to Jesus. The background of the drawing is a simple, unadorned scene, with no other figures or objects present. The drawing is done in a realistic style, with attention to detail in the figures and their expressions. The figures are depicted in a realistic manner, with accurate anatomy and proportions. The drawing is done in a traditional style, with a focus on the central figures of Jesus and Mary.
+
+Output:
+Summary:
+"the drawing is done in a traditional style, with a focus on the central figures of Jesus and Mary . Jesus is depicted as a yo."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+accurate anatomy, background, bench, central figures, detailed description, drawing, figures, focus, image, long hair, nativity scene, no other figures, realistic manner, realistic style, their expressions, traditional style, woman, young child
+
+**Keywords for Motive:**
+present
+
+**Keywords for Association:**
+None
+
+----------------------------------------

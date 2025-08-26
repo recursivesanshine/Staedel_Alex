@@ -1,0 +1,56 @@
+Input:
+system
+You are a helpful assistant.
+user
+Give a detailed description of the image.
+assistant
+The image is a sketch, likely created with pencil or charcoal, depicting two figures seated side by side. The style is expressive and somewhat abstract, focusing on capturing the essence of the subjects rather than precise details. Here's a detailed breakdown:
+
+### **Overall Composition:**
+- The drawing is done on a light beige or off-white paper.
+- The background is minimalistic, with faint horizontal lines suggesting a simple setting, possibly a wall or a backdrop.
+
+### **Figure on the Left:**
+1. **Headwear:** 
+   - The figure wears a large, floppy hat or headscarf that covers most of their face and head. The hat appears to be loosely tied or draped, giving it a casual, rustic look.
+2. **Facial Features:**
+   - Due to the hat, only part of the face is visible. The eyes and nose are lightly sketched, and the mouth is not clearly defined.
+3. **Clothing:**
+   - The figure is dressed in loose, layered garments. The top layer appears to be a long-sleeved shirt or blouse with a wide collar or open neck.
+   - The sleeves are rolled up to the elbows, revealing parts of the arms.
+4. **Pose:**
+   - The figure’s posture is slightly hunched, with one arm resting on what seems to be a surface (possibly a table) and the other arm bent at the elbow, holding something small or gesturing.
+5. **Expression:**
+   - The overall expression is subdued or contemplative, given the limited visibility of facial features and the relaxed pose.
+
+### **Figure on the Right:**
+1. **Headwear:**
+   - This figure also wears a head covering, which looks like a bonnet or scarf wrapped around the head. It is less bulky compared to the first figure's hat.
+2. **Facial Features:**
+   - Similar to the first figure, the facial features are lightly sketched. The eyes and nose are indicated, but the mouth is not clearly defined.
+3. **Clothing:**
+   - The figure is wearing a loose-fitting garment that resembles a dress or robe. The neckline is high, and the fabric drapes naturally over the body.
+   - The sleeves appear to be long and slightly puffed at the shoulders.
+4. **Pose:**
+   - The figure sits upright, with one hand resting on a surface (likely the same table as the first figure). The other
+
+Output:
+Summary:
+"the style is expressive and somewhat abstract, focusing on capturing the essence of the subjects rather than precise details."
+
+**Keywords for Atmosphere:**
+abstract, casual, faint, floppy, high, layered, relaxed, rustic, white
+
+**Keywords for Emotion:**
+contemplative, expressive, facial, faint, helpful, large, loose, open, overall, relaxed, visible
+
+**Elements of the Picture:**
+2 facial features, 4 pose, 5 expression, arms, backdrop, background, body, bonnet, detailed breakdown, detailed description, drawing, dress, elbow, elbows, essence, eyes, face, facial features, faint horizontal lines, figure, figures posture, first figure, hat, head, head covering, helpful assistant, image, left, limited visibility, longsleeved shirt, loose layered garments, loosefitting garment, mouth, neckline, one arm, one hand, only part, open neck, other arm, overall composition, overall expression, possibly a table, possibly a wall, precise details, relaxed pose, right, shoulders, simple setting, sleeves, style, subjects, surface, their face, this figure, top layer, two figures, wide collar
+
+**Keywords for Motive:**
+upright
+
+**Keywords for Association:**
+bulky, detailed, fitting, minimalistic, precise, similar, simple, sketch, small, white
+
+----------------------------------------

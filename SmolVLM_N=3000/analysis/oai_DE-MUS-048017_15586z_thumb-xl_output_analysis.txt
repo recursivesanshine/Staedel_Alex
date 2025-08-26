@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a house. The house is in the center of the image. The house has a roof and a door. There are trees around the house.
+
+Output:
+Summary:
+"pencil drawing of a house in the center of the image . the house has a roof and a door. there are trees around the house ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+center, detailed description, door, house, image, pencil drawing, roof
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

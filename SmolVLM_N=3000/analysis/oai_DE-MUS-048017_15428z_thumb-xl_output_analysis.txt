@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a person holding a stick. The person is sitting on the ground and is wearing a tattered cloth. The person is holding the stick in their hands and is looking down. The drawing is done in a realistic style and the person's expression is serious. The background is a light gray color and there is no other information in the image.
+
+Output:
+Summary:
+"the image is a black and white drawing of a person holding a stick . the drawing is done in a realistic style and the person'."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, detailed description, drawing, ground, image, no other information, person, persons expression, realistic style, stick, tattered cloth, their hands
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

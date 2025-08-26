@@ -1,0 +1,119 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Allegorie,allegory
+motiv,Motiv,Victoria,Victoria
+motiv,Motiv,Frau,woman
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Kniender,kneeling man
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Profil,profile
+bildelement,Bildelement,Bart,beard
+bildelement,Bildelement,Locke,lock
+bildelement,Bildelement,Haarschmuck,hair accessory
+bildelement,Bildelement,Hochsteckfrisur,updo
+bildelement,Bildelement,Nacktheit,nudity
+bildelement,Bildelement,Rückenfigur,figure seen from the back
+bildelement,Bildelement,Waffenrock,tunic (uniform)
+bildelement,Bildelement,Waffe,weapon
+bildelement,Bildelement,Gefangener,prisoner (male)
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Schattierung,shading
+bildelement,Bildelement,Soldat,soldier
+bildelement,Bildelement,Schraffur,hatching
+bildelement,Bildelement,Faltenwurf,drape
+bildelement,Bildelement,Haarband,hairband
+bildelement,Bildelement,Kontur,contour
+bildelement,Bildelement,Taillenband,waistband
+bildelement,Bildelement,Gürtel,belt
+bildelement,Bildelement,Schild (Rüstung),shield
+bildelement,Bildelement,Löwenkopf,lion's head
+bildelement,Bildelement,Sandale,sandal
+bildelement,Bildelement,Hellebarde,halberd
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Palmzweig,palm frond
+bildelement,Bildelement,Stehende,standing woman (standing people)
+bildelement,Bildelement,Ganzfigur,full figure
+bildelement,Bildelement,Handgeste,hand gesture
+bildelement,Bildelement,Verlorenes Profil,lost profile
+bildelement,Bildelement,Vollbart,full beard
+bildelement,Bildelement,Brust,breast
+bildelement,Bildelement,Flechtfrisur,cornrows
+bildelement,Bildelement,Mimik,facial expression
+bildelement,Bildelement,Barbusigkeit,bare-breastedness
+bildelement,Bildelement,Muskulosität,muscularity
+bildelement,Bildelement,Rüstung,suit of armour
+bildelement,Bildelement,Trophäe,trophy
+bildelement,Bildelement,Flügel (Mythologie),wing (mythology)
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Diadem,diadem
+bildelement,Bildelement,Krieger,warrior (male)
+bildelement,Bildelement,Stoff,fabric
+bildelement,Bildelement,Gefesselter,captive
+bildelement,Bildelement,Helm,helmet
+bildelement,Bildelement,Kopfschmuck,head ornament
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Kleid,dress
+bildelement,Bildelement,Harnisch,armour
+bildelement,Bildelement,Nabel,navel
+bildelement,Bildelement,Schwert,sword
+bildelement,Bildelement,Panzer (Rüstung),suit of armour
+assoziation,Assoziation,Sieg,victory
+assoziation,Assoziation,Idealbildnis,idealised portrait
+assoziation,Assoziation,Schwangerschaft,pregnancy
+assoziation,Assoziation,Fruchtbarkeit,fertility
+assoziation,Assoziation,Friede,peace
+assoziation,Assoziation,Komposition,composition
+assoziation,Assoziation,Gerechtigkeit,justice
+assoziation,Assoziation,Denkmal,memorial
+assoziation,Assoziation,Antike,antiquity
+assoziation,Assoziation,Göttin,goddess
+assoziation,Assoziation,Körperlichkeit,physicality
+assoziation,Assoziation,Mythologie,mythology
+assoziation,Assoziation,Verehrung,veneration
+assoziation,Assoziation,Schutzpatronin,patron saint (female)
+assoziation,Assoziation,Macht,power
+assoziation,Assoziation,Gewalt,force
+assoziation,Assoziation,Krone,crown
+assoziation,Assoziation,Bühnenbild,stage set
+assoziation,Assoziation,Axt,axe
+assoziation,Assoziation,Geschlossenheit,consistency
+assoziation,Assoziation,Kampf,combat
+assoziation,Assoziation,Schwangere,pregnant woman
+assoziation,Assoziation,Krieg,war
+assoziation,Assoziation,Gegner,opponent
+assoziation,Assoziation,Dreieckskomposition,triangular composition
+assoziation,Assoziation,Präzision,precision
+assoziation,Assoziation,Triumph,triumph
+assoziation,Assoziation,Antikenrezeption,appreciation of antiquity
+assoziation,Assoziation,Heilige,saint
+assoziation,Assoziation,Lebendigkeit,liveliness
+assoziation,Assoziation,Plastizität,plasticity
+assoziation,Assoziation,Pose,pose
+assoziation,Assoziation,Weiblichkeit,femininity
+assoziation,Assoziation,Personifikation,personification
+assoziation,Assoziation,Rom,Rome
+assoziation,Assoziation,Triumphbogen,triumphal arch
+assoziation,Assoziation,Geschlechterkampf,battle of the sexes
+atmosphäre,Atmosphäre,Aggressivität,aggressiveness
+atmosphäre,Atmosphäre,Dramatik,drama
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+atmosphäre,Atmosphäre,Hoffnungslosigkeit,hopelessness
+atmosphäre,Atmosphäre,Schmerz,pain
+atmosphäre,Atmosphäre,Schwere,heaviness
+atmosphäre,Atmosphäre,Pracht,magnificence
+emotion,Emotion,bedrückend,depressing
+emotion,Emotion,geborgen,safe and sound
+emotion,Emotion,unheimlich,eerie
+emotion,Emotion,aufwühlend,churning
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,sinnlich,sensuous
+emotion,Emotion,wütend,enraged
+
+Kategorie,Anzahl der Ergebnisse
+motiv,5
+bildelement,55
+assoziation,37
+atmosphäre,7
+emotion,7

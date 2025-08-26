@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is an oval-shaped portrait of a woman. The woman is wearing a black hat with a white feather trim. She is also wearing a white dress with a pink rose on the left side of her chest. She has a necklace around her neck. The background of the portrait is dark.
+
+Output:
+Summary:
+"image is an oval-shaped portrait of a woman . the woman is wearing a black hat with a white feather trim . she has a necklace."
+
+**Keywords for Atmosphere:**
+dark, white
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, black hat, detailed description, her chest, her neck, image, left side, necklace, ovalshaped portrait, pink, portrait, white dress, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, left, white
+
+----------------------------------------

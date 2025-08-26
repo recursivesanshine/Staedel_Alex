@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white sketch of a person's face. The person is depicted with a thoughtful expression, and their face is turned slightly to the right. The person's hair is short and dark, and they are wearing a jacket or shirt with a collar. The person's hand is resting on their face, with their fingers touching their nose and mouth. The background is plain, with no other details or objects present. The sketch is done in a loose, expressive style, with visible brushstrokes.
+
+Output:
+Summary:
+"the sketch is done in a loose, expressive style, with visible brushstrokes . the person is depicted with a thoughtful express."
+
+**Keywords for Atmosphere:**
+dark, plain, present, white
+
+**Keywords for Emotion:**
+expressive, loose, short, thoughtful, visible
+
+**Elements of the Picture:**
+background, collar, detailed description, image, jacket, no other details, person, persons face, persons hair, persons hand, right, sketch, their face, their fingers, their nose, thoughtful expression, visible brushstrokes
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, white
+
+----------------------------------------

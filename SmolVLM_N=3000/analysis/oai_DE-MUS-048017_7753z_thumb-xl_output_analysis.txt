@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a castle. The castle is drawn in a realistic style, with fine lines and shading to create depth and texture. The castle is situated on a hill, with trees and other buildings around it. The castle has a large tower and a smaller tower, both with pointed roofs. The castle walls are thick and the windows are small and square. The castle is surrounded by trees and other buildings, which are drawn in a more abstract style. The drawing is signed by the artist, Egpystein, and dated 1840.
+
+Output:
+Summary:
+"castle is drawn in a realistic style, with fine lines and shading . castle is situated on a hill, with trees and other buildi."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, castle, castle walls, detailed description, drawing, fine lines, hill, image, large tower, other buildings, pencil drawing, pointed roofs, realistic style, smaller tower, windows
+
+**Keywords for Motive:**
+castle
+
+**Keywords for Association:**
+None
+
+----------------------------------------

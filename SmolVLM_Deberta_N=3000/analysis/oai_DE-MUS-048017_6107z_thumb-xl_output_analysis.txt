@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a man. The man is wearing a hat and holding a sword. The man is standing and facing away from the viewer. The man is wearing a long coat and boots. The man is standing on a flat surface. The man is holding the sword in his right hand. The man is wearing a hat. The man is wearing a long coat. The man is wearing boots. The man is standing on a flat surface. The man is facing away from the viewer. The man is wearing a long coat. The man is wearing boots. The man is standing on a flat surface.
+
+Output:
+Summary:
+"pencil drawing of a man . the man is wearing a hat and holding a sword . man is standing and facing away from the viewer ."
+
+**Keywords for Atmosphere:**
+flat
+
+**Keywords for Emotion:**
+right
+
+**Elements of the Picture:**
+detailed description, flat surface, hat, his right hand, image, long coat, man, pencil drawing, sword, viewer
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

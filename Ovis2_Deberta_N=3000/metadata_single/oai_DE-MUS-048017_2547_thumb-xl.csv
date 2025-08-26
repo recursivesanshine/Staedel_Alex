@@ -1,0 +1,96 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Seestück,seascape
+motiv,Motiv,Küstenlandschaft,coastal landscape
+motiv,Motiv,Schiff,ship
+motiv,Motiv,Welle (Wasser),wave (water)
+motiv,Motiv,Mann,man
+bildelement,Bildelement,Meer,ocean
+bildelement,Bildelement,Welle (Wasser),wave (water)
+bildelement,Bildelement,Meereswelle,ocean wave
+bildelement,Bildelement,Wellenbewegung,wave movement
+bildelement,Bildelement,Gischt,spray
+bildelement,Bildelement,Brandung,breakers
+bildelement,Bildelement,Wasser,water
+bildelement,Bildelement,Schiff,ship
+bildelement,Bildelement,Segelschiff,sailing ship
+bildelement,Bildelement,Schiffsmast,ship's mast
+bildelement,Bildelement,Bug,prow
+bildelement,Bildelement,Heck,stern
+bildelement,Bildelement,Holz,wood
+bildelement,Bildelement,Seil,"rope, cable"
+bildelement,Bildelement,Tau,rope
+bildelement,Bildelement,Takelage,rigging
+bildelement,Bildelement,Netz,net
+bildelement,Bildelement,Fels,rock
+bildelement,Bildelement,Küste,coast
+bildelement,Bildelement,Küstenlandschaft,coastal landscape
+bildelement,Bildelement,Felswand,cliff face
+bildelement,Bildelement,Felsküste,cliff-lined coast
+bildelement,Bildelement,Klippe,cliff
+bildelement,Bildelement,Stein,stone
+bildelement,Bildelement,Gestein,stone
+bildelement,Bildelement,Kieselstein,pebble
+bildelement,Bildelement,Sand,sand
+bildelement,Bildelement,Fass,barrel
+bildelement,Bildelement,Person,person
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Silhouette,silhouette
+bildelement,Bildelement,Tier,animal
+bildelement,Bildelement,Hund,dog
+bildelement,Bildelement,Möwe,seagull
+bildelement,Bildelement,Anhöhe,rise
+bildelement,Bildelement,Hügel,hill
+bildelement,Bildelement,Pfad,path
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Unwetter,tempest
+bildelement,Bildelement,Schiffbruch,shipwreck
+bildelement,Bildelement,Lichteinfall,incident light
+bildelement,Bildelement,Tageslicht,daylight
+bildelement,Bildelement,Horizont,horizon
+bildelement,Bildelement,Ferne,far distance
+bildelement,Bildelement,Verletzung,injury
+bildelement,Bildelement,Treibgut,flotsam
+assoziation,Assoziation,Sturm,storm
+assoziation,Assoziation,Seesturm,storm at sea
+assoziation,Assoziation,Wind,wind
+assoziation,Assoziation,Regen,rain
+assoziation,Assoziation,Naturgewalt,force of nature
+assoziation,Assoziation,Insel,island
+assoziation,Assoziation,Gewitter,thunderstorm
+assoziation,Assoziation,Gewitterwolke,storm cloud
+assoziation,Assoziation,Fischer,fisherman
+assoziation,Assoziation,Fernweh,wanderlust
+assoziation,Assoziation,Sehnsucht,longing
+assoziation,Assoziation,Abenteuer,adventure
+assoziation,Assoziation,Seefahrer,seafarer
+assoziation,Assoziation,Seemann,seaman
+assoziation,Assoziation,Hell-Dunkel-Kontrast,light-dark contrast
+assoziation,Assoziation,Intensität,intensity
+assoziation,Assoziation,Hilflosigkeit,helplessness
+assoziation,Assoziation,Tod,death
+assoziation,Assoziation,Machtlosigkeit,powerlessness
+assoziation,Assoziation,Hilfe,help
+assoziation,Assoziation,Not,distress
+assoziation,Assoziation,Vier Elemente,four elements
+assoziation,Assoziation,Gefahr,danger
+atmosphäre,Atmosphäre,Ehrfurcht,reverence
+atmosphäre,Atmosphäre,Gefahr,danger
+atmosphäre,Atmosphäre,Unruhe,unrest
+atmosphäre,Atmosphäre,Spannung,tension
+atmosphäre,Atmosphäre,Verzweiflung,despair
+atmosphäre,Atmosphäre,Leid,suffering
+atmosphäre,Atmosphäre,Hoffnungslosigkeit,hopelessness
+atmosphäre,Atmosphäre,Beklemmung,oppression
+emotion,Emotion,aufwühlend,churning
+emotion,Emotion,beängstigend,alarming
+emotion,Emotion,unheimlich,eerie
+emotion,Emotion,bedrückend,depressing
+
+Kategorie,Anzahl der Ergebnisse
+motiv,5
+bildelement,48
+assoziation,23
+atmosphäre,8
+emotion,4

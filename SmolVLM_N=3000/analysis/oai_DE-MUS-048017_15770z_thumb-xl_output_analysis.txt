@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a person sitting on a rock in front of a tree. The person is wearing a hat and is holding a small object in their hands. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The background is a simple, neutral color, which helps to focus attention on the person and the tree. The person is sitting in a relaxed pose, with their legs crossed and their head slightly tilted to the side. Their expression is calm and serene, and they seem to be enjoying the moment. The tree is large and leafy, with a thick trunk and a full canopy. The leaves are detailed, with a variety of shapes and sizes. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The background is a simple, neutral color, which helps to focus attention on the person and the tree.
+
+Output:
+Summary:
+"pencil drawing of a person sitting on a rock in front of tree . background is a simple, neutral color, which helps to focus a."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, detailed description, drawing, fine lines, full canopy, hat, image, leaves, moment, pencil drawing, person, realistic style, relaxed pose, rock, side, small object, their expression, their hands, their head, their legs, thick trunk, tree, variety
+
+**Keywords for Motive:**
+leafy
+
+**Keywords for Association:**
+None
+
+----------------------------------------

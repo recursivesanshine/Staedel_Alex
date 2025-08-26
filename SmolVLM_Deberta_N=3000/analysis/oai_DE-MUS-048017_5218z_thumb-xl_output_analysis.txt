@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a building, which appears to be a mosque or a cathedral. The drawing is done in a traditional style, with a focus on the architectural details of the building. The building has a large dome at the top, which is surrounded by a series of smaller domes. The domes are decorated with intricate patterns and arches. The building has a rectangular base, with a large rectangular structure in the middle. The structure has a large door at the front, which is flanked by two smaller doors. The building is surrounded by a series of arches, which are decorated with intricate patterns. The arches are supported by columns, which are decorated with intricate carvings. The drawing is done in a light, sketchy style, with a focus on the architectural details. The drawing is signed by the artist, "Mohammed Ahmed."
+
+Output:
+Summary:
+"the drawing is done in a traditional style, with a focus on the architectural details . the building has a large dome at the."
+
+**Keywords for Atmosphere:**
+light, sketchy
+
+**Keywords for Emotion:**
+large
+
+**Elements of the Picture:**
+arches, architectural details, artist, building, cathedral, detailed description, domes, drawing, focus, front, image, intricate carvings, intricate patterns, large dome, large door, middle, mosque, rectangular base, series, smaller domes, structure, top, traditional style, two smaller doors
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+architectural, detailed, intricate, rectangular, small, traditional
+
+----------------------------------------

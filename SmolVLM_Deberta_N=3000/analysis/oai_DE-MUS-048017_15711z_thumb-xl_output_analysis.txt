@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white silhouette of a plant with leaves and vines. The plant is depicted in a vertical orientation, with the leaves and vines extending from top to bottom. The leaves are large and have a serrated edge, with multiple lobes and veins. The vines are curly and extend from the base of the plant, curling around the leaves and forming a symmetrical pattern. The background is plain black, which makes the white silhouette of the plant stand out. The silhouette is simple and elegant, with a minimalist aesthetic.
+
+Output:
+Summary:
+"plant is depicted in a vertical orientation, with the leaves and vines extending from top to bottom . leaves are large and ha."
+
+**Keywords for Atmosphere:**
+aesthetic, curly, elegant, white
+
+**Keywords for Emotion:**
+large, multiple
+
+**Elements of the Picture:**
+background, base, detailed description, image, leaves, multiple lobes, plant, serrated edge, silhouette, symmetrical pattern, vertical orientation, vines, white silhouette
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, minimalist, simple, symmetrical, white
+
+----------------------------------------

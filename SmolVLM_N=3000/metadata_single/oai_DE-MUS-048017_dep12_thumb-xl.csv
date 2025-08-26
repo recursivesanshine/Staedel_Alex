@@ -1,0 +1,67 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Akt,nude
+motiv,Motiv,Badeszene,bathing scene
+motiv,Motiv,Moritzburger Teiche,Moritzburger Teiche
+motiv,Motiv,Wald,forest
+motiv,Motiv,Frau,woman
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+bildelement,Bildelement,Schilf,reeds
+bildelement,Bildelement,Baumstamm,tree trunk
+bildelement,Bildelement,Laubbaum,deciduous tree
+bildelement,Bildelement,Birke,birch
+bildelement,Bildelement,Wasser,water
+bildelement,Bildelement,Hängematte,hammock
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Rückenfigur,figure seen from the back
+bildelement,Bildelement,Nacktheit,nudity
+bildelement,Bildelement,Hemd,shirt
+bildelement,Bildelement,Blickkontakt,eye contact
+bildelement,Bildelement,Frisur,hairstyle
+bildelement,Bildelement,Schleife,bow
+bildelement,Bildelement,Kopfschmuck,head ornament
+bildelement,Bildelement,Rot,red
+bildelement,Bildelement,Blau,blue
+bildelement,Bildelement,Orange (Farbe),orange (colour)
+bildelement,Bildelement,Grün,green
+bildelement,Bildelement,Decke (Textilien),"cover, blanket"
+bildelement,Bildelement,Wiese,meadow
+bildelement,Bildelement,Sitzende,seated woman
+bildelement,Bildelement,Stehende,standing woman (standing people)
+bildelement,Bildelement,Liegende,recumbent (female)
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Teich,pond
+assoziation,Assoziation,Moritzburg (Dresden),Moritzburg (Dresden)
+assoziation,Assoziation,Sommer,summer
+assoziation,Assoziation,Freundin,friend (female)
+assoziation,Assoziation,Momentaufnahme,snapshot in time
+assoziation,Assoziation,Ausflug,excursion
+assoziation,Assoziation,Voyeurismus,voyeurism
+assoziation,Assoziation,Urlaub,holiday
+assoziation,Assoziation,Sand,sand
+assoziation,Assoziation,Freizeit,leisure time
+assoziation,Assoziation,Ufer,shore
+assoziation,Assoziation,Strand,beach
+assoziation,Assoziation,Freikörperkultur,nudism
+assoziation,Assoziation,Lebensreform,change of life
+assoziation,Assoziation,Badende,bather (female)
+assoziation,Assoziation,Badender,bather (male)
+atmosphäre,Atmosphäre,Heiterkeit,gaiety
+atmosphäre,Atmosphäre,Frische,freshness
+atmosphäre,Atmosphäre,Harmonie,harmony
+atmosphäre,Atmosphäre,Intimität,intimacy
+atmosphäre,Atmosphäre,Leichtigkeit,ease
+emotion,Emotion,freudig,joyful
+emotion,Emotion,ausgeglichen,even-tempered
+emotion,Emotion,provozierend,provocative
+emotion,Emotion,unbeschwert,carefree
+emotion,Emotion,neugierig,curious
+
+Kategorie,Anzahl der Ergebnisse
+motiv,7
+bildelement,27
+assoziation,15
+atmosphäre,5
+emotion,5

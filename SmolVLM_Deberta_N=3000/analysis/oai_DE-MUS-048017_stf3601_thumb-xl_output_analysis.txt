@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white photograph of a woman standing in a room. The woman is wearing a long, white dress with a lace overlay. She has a serene expression on her face and is looking directly at the camera. The background of the image is a wall with a framed picture on it. The frame is made of wood and is painted white. The picture is of a man and a woman standing together. The man is wearing a dark suit and the woman is wearing a light-colored dress. The background of the picture is a landscape with trees and mountains. The image is framed in a simple wooden frame with a white border.
+
+Output:
+Summary:
+"background of the image is a wall with a framed picture on it . the frame is made of wood and is painted white . picture is o."
+
+**Keywords for Atmosphere:**
+dark, light, white, wooden
+
+**Keywords for Emotion:**
+serene
+
+**Elements of the Picture:**
+background, camera, dark suit, detailed description, frame, framed picture, her face, image, lace overlay, landscape, lightcolored dress, man, picture, room, serene expression, wall, white border, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, framed, simple, white, wooden
+
+----------------------------------------

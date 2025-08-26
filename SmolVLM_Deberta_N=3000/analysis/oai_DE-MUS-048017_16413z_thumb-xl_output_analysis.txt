@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of two girls. The girl on the left is standing and holding a doll, while the girl on the right is sitting on a rocking chair and holding a doll.
+
+Output:
+Summary:
+"pencil drawing of two girls . one is standing and holding a doll, the other is sitting on a rocking chair . give a detailed d."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+detailed description, doll, girl, image, left, pencil drawing, right, rocking chair, two girls
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

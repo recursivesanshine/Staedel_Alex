@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a rural scene. The drawing depicts a group of people and animals in a field. The central figure is a man riding a horse, who is pulling a cart filled with hay. The man is wearing a hat and is holding the reins of the horse. The horse is standing on the left side of the image, facing the man. The man is wearing a long coat and a hat, and he is looking down at the ground. The man is surrounded by a group of people, including a woman and a child. The woman is standing on the left side of the image, and she is wearing a long dress and a bonnet. The child is standing on the right side of the image, and he is wearing a short-sleeved shirt and a cap. The people are standing in a field, and there are trees and a building in the background. The building is a large, rectangular structure with a peaked roof. The trees are tall and leafy, and they are located on the right side of the image. The sky is cloudy, and there are some clouds in the background. The drawing is done in a realistic style, and the artist has used shading to create depth and texture.
+
+Output:
+Summary:
+"the drawing depicts a group of people and animals in a field . the central figure is a man riding a horse, who is pulling a c."
+
+**Keywords for Atmosphere:**
+cloudy, leafy, white
+
+**Keywords for Emotion:**
+large, peaked, right
+
+**Elements of the Picture:**
+artist, background, bonnet, building, cap, cart, central figure, child, detailed description, drawing, field, ground, group, hat, horse, image, left side, long coat, long dress, man, peaked roof, people, realistic style, reins, right side, rural scene, shortsleeved shirt, sky, some clouds, trees, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, central, detailed, left, realistic, rectangular, rural, tall, white
+
+----------------------------------------

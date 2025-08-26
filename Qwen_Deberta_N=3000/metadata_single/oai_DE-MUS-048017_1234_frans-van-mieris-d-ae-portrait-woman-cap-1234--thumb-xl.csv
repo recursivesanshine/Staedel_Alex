@@ -1,0 +1,56 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Porträt,portrait
+motiv,Motiv,Frau,woman
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Dreiviertelprofil,three-quarter profile
+bildelement,Bildelement,Brustbild,bust (portrait)
+bildelement,Bildelement,Tränensack,tear sac
+bildelement,Bildelement,Locke,lock
+bildelement,Bildelement,Lächeln,smile
+bildelement,Bildelement,Doppelkinn,double chin
+bildelement,Bildelement,Hautrötung,reddened skin
+bildelement,Bildelement,Dekolleté,décolleté
+bildelement,Bildelement,Barett,beret
+bildelement,Bildelement,Kleid,dress
+bildelement,Bildelement,Tuch,cloth
+bildelement,Bildelement,Spitze,lace
+bildelement,Bildelement,Blume,flower
+bildelement,Bildelement,Schleife,bow
+bildelement,Bildelement,Band (Textilien),ribbon
+bildelement,Bildelement,Halskette,necklace
+bildelement,Bildelement,Perle,pearl
+bildelement,Bildelement,Vogelfeder,bird's feather
+bildelement,Bildelement,Craquelé,craquelure
+assoziation,Assoziation,Büste,bust (sculpture)
+assoziation,Assoziation,Samt,velvet
+assoziation,Assoziation,Bluse,blouse
+assoziation,Assoziation,Rose,rose
+assoziation,Assoziation,Nelke,carnation
+assoziation,Assoziation,Verlöbnis,engagement
+assoziation,Assoziation,Ehefrau,wife
+assoziation,Assoziation,Barock,Baroque
+assoziation,Assoziation,Eitelkeit,vanity
+assoziation,Assoziation,Spiegel,mirror
+assoziation,Assoziation,Spiegelbild,mirror image
+assoziation,Assoziation,Stolz,pride
+assoziation,Assoziation,Selbstbewusstsein,self-assurance
+assoziation,Assoziation,Frankreich,France
+assoziation,Assoziation,Niederlande,Netherlands
+assoziation,Assoziation,Tronie,tronie
+atmosphäre,Atmosphäre,Vertrauen,trust
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Pracht,magnificence
+atmosphäre,Atmosphäre,Liebe,love
+atmosphäre,Atmosphäre,Frische,freshness
+atmosphäre,Atmosphäre,Harmonie,harmony
+emotion,Emotion,ausgeglichen,even-tempered
+emotion,Emotion,neugierig,curious
+emotion,Emotion,geborgen,safe and sound
+emotion,Emotion,beruhigend,"soothing, calming"
+
+Kategorie,Anzahl der Ergebnisse
+motiv,2
+bildelement,20
+assoziation,16
+atmosphäre,6
+emotion,4

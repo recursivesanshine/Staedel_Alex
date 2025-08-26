@@ -1,0 +1,67 @@
+Input:
+system
+You are a helpful assistant.
+user
+Give a detailed description of the image.
+assistant
+The image is a vertical sketch featuring three distinct male portraits, each drawn in a minimalist and expressive style. The medium appears to be pencil or charcoal, with light shading and fine lines used to define facial features and clothing. Here's a detailed breakdown:
+
+### **Top Portrait:**
+- **Head:** Bald or nearly bald, with minimal hair visible on the sides.
+- **Facial Features:** 
+  - A prominent, slightly curved nose.
+  - Small, delicate eyes looking downward and to the right.
+  - Thin lips, giving a serious or contemplative expression.
+- **Expression:** Appears calm and introspective.
+- **Style:** Minimalist, with clean lines and no elaborate details.
+
+### **Middle Portrait:**
+- **Head:** Short, rounded hair with a receding hairline.
+- **Facial Features:**
+  - A long, pointed mustache extending outward from the mouth.
+  - A small goatee under the chin.
+  - Eyes looking directly forward, with a slight squint.
+  - A pronounced brow ridge and a strong jawline.
+- **Clothing:** 
+  - Wears a high-collared garment, possibly a robe or coat, with a visible collar that extends upward.
+- **Expression:** Appears stern or authoritative.
+- **Style:** More detailed than the top portrait, with attention given to the facial hair and clothing.
+
+### **Bottom Portrait:**
+- **Head:** Short, curly hair with a somewhat disheveled appearance.
+- **Facial Features:**
+  - A thick, bushy mustache and a full beard.
+  - Wrinkled forehead and bags under the eyes, suggesting age or fatigue.
+  - A prominent, slightly downturned mouth.
+  - A large, rounded nose.
+- **Clothing:**
+  - Wears a high-collared garment similar to the middle portrait, but the collar is less defined.
+- **Expression:** Appears weary or thoughtful, with a sense of gravity.
+- **Style:** Detailed, with emphasis on the texture of the facial hair and the wrinkles on the face.
+
+### **Overall Composition:**
+- The three portraits are stacked vertically, each occupying roughly equal space.
+- There is no background detail; the focus is entirely on the faces and upper torsos.
+- The sketches are done in a loose, expressive manner, capturing the essence of each subject rather than precise realism.
+- At the bottom left corner, there is faint text written in cursive,
+
+Output:
+Summary:
+"image features three distinct male portraits, each drawn in a minimalist and expressive style . medium appears to be pencil o."
+
+**Keywords for Atmosphere:**
+bushy, calm, clean, curly, disheveled, faint, light, rounded, slight
+
+**Keywords for Emotion:**
+contemplative, delicate, elaborate, expressive, facial, faint, fine, helpful, introspective, large, loose, pronounced, short, strong, thoughtful, visible, weary
+
+**Elements of the Picture:**
+a, bottom, chin, clean lines, collar, detailed breakdown, detailed description, each subject, essence, expression, eyes, face, faces, facial features, facial hair, faint text, fine lines, focus, full beard, helpful assistant, highcollared garment, image, left corner, light shading, medium, middle portrait, minimal hair, mouth, no background detail, no elaborate details, overall composition, possibly a robe, precise realism, receding hairline, right, roughly equal space, sense, sides, sketches, slight squint, strong jawline, style, style minimalist, texture, thick bushy mustache, thin lips, three portraits, top portrait, upper torsos, vertical sketch, visible collar, wrinkled forehead, wrinkles
+
+**Keywords for Motive:**
+thoughtful
+
+**Keywords for Association:**
+authoritative, bald, cursive, curved, detailed, distinct, equal, left, minimalist, precise, prominent, similar, small, thick, thin
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a white cow, standing on a grassy hill. The cow is facing the viewer, with its head slightly turned to the left. The cow has a long, thick coat of fur, and its horns are curved upwards and outwards. The cow's tail is long and hangs down to the ground. The background of the image is a light brown color, with a few darker brown lines to indicate shadows. The image is drawn in a realistic style, with fine, detailed lines.
+
+Output:
+Summary:
+"the image is a drawing of a white cow, standing on a grassy hill . the cow has a long, thick coat of fur, and its horns are c."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, cow, cows tail, detailed description, drawing, fine detailed lines, grassy hill, ground, image, its head, its horns, left, realistic style, viewer, white cow
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

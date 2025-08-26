@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white photograph of a church interior. The photograph is taken from a slightly elevated angle, looking down into the church. The church is large and ornate, with a high ceiling and a large altar. The altar is flanked by two large statues, and there are several smaller statues and reliefs on the walls. The floor is made of stone, and there is a long aisle leading up to the altar. The church is lit by natural light from the windows, and there are several large chandeliers hanging from the ceiling. The photograph is taken from a slightly elevated angle, looking down into the church. The church is large and ornate, with a high ceiling and a large altar. The altar is flanked by two large statues, and there are several smaller statues and reliefs on the walls. The floor is made of stone, and there is a long aisle leading up to the altar. The church is lit by natural light from the windows, and there are several large chandeliers hanging from the ceiling.
+
+Output:
+Summary:
+"photograph is taken from a slightly elevated angle, looking down into the church . the church is large and ornate, with a hig."
+
+**Keywords for Atmosphere:**
+elevated, high, natural, white
+
+**Keywords for Emotion:**
+large
+
+**Elements of the Picture:**
+altar, ceiling, church, church interior, detailed description, floor, high ceiling, image, large altar, long aisle, natural light, photograph, several large chandeliers, several smaller statues, two large statues, walls, windows
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, ornate, small, white
+
+----------------------------------------

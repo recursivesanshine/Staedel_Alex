@@ -1,0 +1,59 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Biblische Darstellung,Biblical portrayal
+motiv,Motivgattung,Historie,historical narration
+motiv,Motiv,Jesus Christus,Jesus Christ
+motiv,Motiv,Johannes der Täufer (Prophet),John the Baptist
+motiv,Motiv,Heiliger Geist,Holy Spirit
+motiv,Motiv,Engel,angel
+motiv,Motiv,Jordan,Jordan
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Tier,animal
+bildelement,Bildelement,Taufe,baptism
+bildelement,Bildelement,Täufer,baptist
+bildelement,Bildelement,Neues Testament,New Testament
+bildelement,Bildelement,Jordan,Jordan
+bildelement,Bildelement,Fluss,river
+bildelement,Bildelement,Fisch,fish
+bildelement,Bildelement,Schlange,serpent
+bildelement,Bildelement,Taube,dove
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Nacktheit,nudity
+bildelement,Bildelement,Barfüßigkeit,barefootedness
+bildelement,Bildelement,Lendentuch,waistcloth
+bildelement,Bildelement,Locke,lock
+bildelement,Bildelement,Bart,beard
+bildelement,Bildelement,Heiligenschein,halo
+bildelement,Bildelement,Scheibennimbus,disk halo
+bildelement,Bildelement,Kreuznimbus,cross-shaped nimbus
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Umhang,cloak
+bildelement,Bildelement,Faltenwurf,drape
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Geste,gesture
+bildelement,Bildelement,Engel,angel
+bildelement,Bildelement,Flügel (Engel),wing (angel)
+bildelement,Bildelement,Albe,alb
+bildelement,Bildelement,Landschaft,landscape
+bildelement,Bildelement,Fels,rock
+bildelement,Bildelement,Felslandschaft,rocky landscape
+bildelement,Bildelement,Flusslandschaft,riverscape
+bildelement,Bildelement,Pflanze,plant
+bildelement,Bildelement,Ufer,shore
+bildelement,Bildelement,Welle (Wasser),wave (water)
+bildelement,Bildelement,Wüste,desert
+bildelement,Bildelement,Sand,sand
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Schriftzeichen,"letter, character"
+bildelement,Bildelement,Goldgrund,gold background
+bildelement,Bildelement,Rahmung,framing
+bildelement,Bildelement,Ornamentband,ornamental band
+bildelement,Bildelement,Kreuzmuster,cross pattern
+
+Kategorie,Anzahl der Ergebnisse
+motiv,10
+bildelement,41
+assoziation,0
+atmosphäre,0
+emotion,0

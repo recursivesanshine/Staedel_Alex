@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a scene, likely depicting a religious or mythological theme. The drawing is done in a medium that resembles ink or colored pencil, and it features several figures. The central figure is a person, possibly a saint or a holy figure, who is standing and holding a sword. The person is dressed in a long robe, and their head is covered with a hood or a hat. The person is surrounded by several other figures, who are likely angels or other heavenly beings. These figures are depicted in a more abstract manner, with elongated limbs and large, expressive heads. The background of the drawing is filled with clouds and a few other figures, which are also depicted in a more abstract manner. The drawing is done in a style that is reminiscent of Renaissance or Baroque art, with a focus on the human form and the use of perspective to create a sense of depth. The figures are depicted in a realistic manner, with attention to detail and shading. The drawing is not overly detailed, but it captures the essence of the scene and conveys a sense of drama and emotion.
+
+Output:
+Summary:
+"drawing of a scene, likely depicting a religious or mythological theme . central figure is a person, possibly a saint or a ho."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+expressive
+
+**Elements of the Picture:**
+background, central figure, detailed description, drawing, elongated limbs, essence, figures, focus, hat, holy figure, hood, human form, image, large expressive heads, likely angels, long robe, medium, other heavenly beings, person, possibly a saint, realistic manner, scene, sense, several figures, several other figures, style, sword, their head, these figures, use
+
+**Keywords for Motive:**
+holy, likely, mythological, religious
+
+**Keywords for Association:**
+None
+
+----------------------------------------

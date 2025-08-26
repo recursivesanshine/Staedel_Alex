@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a scene with several people. The drawing is done in a sketchy style, with loose lines and shading. The people are depicted in various poses, some of them are fighting, while others are lying down. The background is a simple, neutral color, which helps to focus the viewer's attention on the figures in the foreground. The people are all depicted in a realistic manner, with their bodies and facial expressions conveying a sense of urgency and conflict. The drawing is done in a realistic style, with attention to detail and shading. The figures are depicted in various poses, some of them are fighting, while others are lying down. The background is a simple, neutral color, which helps to focus the viewer's attention on the figures in the foreground. The people are all depicted in a realistic manner, with their bodies and facial expressions conveying a sense of urgency and conflict.
+
+Output:
+Summary:
+"the drawing is done in a sketchy style, with loose lines and shading . people are depicted in various poses, some of them are."
+
+**Keywords for Atmosphere:**
+neutral, sketchy
+
+**Keywords for Emotion:**
+facial, loose, neutral
+
+**Elements of the Picture:**
+background, detailed description, drawing, facial expressions, figures, foreground, image, loose lines, people, realistic manner, realistic style, scene, sense, several people, sketchy style, their bodies, various poses, viewers attention
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, simple
+
+----------------------------------------

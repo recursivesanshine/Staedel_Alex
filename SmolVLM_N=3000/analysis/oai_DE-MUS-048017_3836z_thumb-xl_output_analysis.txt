@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a sepia-toned drawing of a rural scene. The drawing depicts a man walking with a pair of oxen in front of a ruined castle. The man is dressed in traditional clothing, and he is carrying a staff in his right hand. The oxen are walking in front of him, and they are both wearing harnesses. The castle is in the background, and it is in ruins. The castle is large and has a tall tower. The drawing is done in a realistic style, and the artist has used shading to create depth and texture. The drawing is bordered by a white frame.
+
+Output:
+Summary:
+"drawing depicts a man walking with a pair of oxen in front of a ruined castle . the drawing is done in a realistic style, and."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, castle, detailed description, drawing, his right hand, image, man, oxen, pair, realistic style, ruined castle, rural scene, sepiatoned drawing, staff, tall tower, traditional clothing, white frame
+
+**Keywords for Motive:**
+rural
+
+**Keywords for Association:**
+None
+
+----------------------------------------

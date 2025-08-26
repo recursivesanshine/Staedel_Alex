@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a building. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The building is depicted as a large, imposing structure with a central archway leading to a courtyard. The archway is flanked by two tall columns, and the building has a steeply pitched roof. The courtyard is surrounded by a fence, and there is a person standing in the foreground. The person is wearing a long dress and is looking towards the building. The drawing is done in a light, airy style, with the lines being delicate and the shading being subtle. The overall effect is one of beauty and grandeur.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading to create depth and texture . the building is depicted."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+archway, building, central archway, courtyard, detailed description, drawing, fence, fine lines, foreground, image, lines, long dress, overall effect, pencil drawing, person, realistic style, shading, two tall columns
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

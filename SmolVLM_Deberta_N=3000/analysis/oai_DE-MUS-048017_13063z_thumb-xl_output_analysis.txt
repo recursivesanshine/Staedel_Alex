@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of an angel holding a sword and a man. The angel is holding the man by the hair and the man is running away.
+
+Output:
+Summary:
+"image is of an angel holding a sword and a man . the angel is holding the man by the hair and the man is running away ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+angel, detailed description, drawing, hair, image, man, sword
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

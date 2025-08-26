@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a boy. The boy is depicted from the side, with his head turned slightly to the left. He has short hair and is wearing a shirt with a collar. The background is plain, with no other objects or details. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The boy's expression is serious and thoughtful, with his eyes downcast. The drawing captures the boy's likeness well, with his features and posture clearly defined. The overall composition of the drawing is simple and uncluttered, allowing the viewer to focus on the boy's face and expression. The drawing is signed and dated in the lower right corner, with the date "3/4.87" written in pencil.
+
+Output:
+Summary:
+"boy is depicted from the side, with his head turned slightly to the left . drawing is done in a realistic style, with fine li."
+
+**Keywords for Atmosphere:**
+low, plain, uncluttered
+
+**Keywords for Emotion:**
+fine, overall, right, short, thoughtful
+
+**Elements of the Picture:**
+background, boy, boys expression, boys face, boys likeness, collar, date, detailed description, drawing, fine lines, his eyes, his features, his head, image, left, no other objects, overall composition, pencil drawing, realistic style, shirt, short hair, side, viewer
+
+**Keywords for Motive:**
+thoughtful
+
+**Keywords for Association:**
+detailed, realistic, simple
+
+----------------------------------------

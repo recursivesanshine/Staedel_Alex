@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a framed painting depicting a scene with several people lying on the ground. The central figure appears to be a man with a beard, dressed in a toga, standing in front of a group of people who are lying on the ground. The man is gesturing with his right hand, possibly indicating a command or a blessing. The people lying on the ground are in various positions, some with their heads resting on the ground, others with their arms outstretched, and some with their eyes closed. The background of the painting is a cloudy sky with a hint of a building or structure, possibly a temple or a large building, with pillars and a fence. The painting is done in a realistic style, with fine detail and shading, and it appears to be a depiction of a religious or spiritual scene.
+
+Output:
+Summary:
+"the image is a framed painting depicting a scene with several people lying on the ground . the central figure appears to be a."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, beard, blessing, building, central figure, cloudy sky, command, depiction, detailed description, fence, fine detail, framed painting, ground, group, hint, his right hand, image, large building, man, painting, people, possibly a temple, realistic style, scene, several people, their arms, their eyes, their heads, toga, various positions
+
+**Keywords for Motive:**
+framed, religious
+
+**Keywords for Association:**
+None
+
+----------------------------------------

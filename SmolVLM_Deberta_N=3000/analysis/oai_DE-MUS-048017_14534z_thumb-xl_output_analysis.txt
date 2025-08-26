@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of two women. The woman on the left is sitting on the ground and has her right hand raised in the air. The woman on the right is standing and has her left hand raised in the air.
+
+Output:
+Summary:
+"the image is a pencil drawing of two women . the woman on the left is sitting on the ground and has her right hand raised in."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+right
+
+**Elements of the Picture:**
+air, detailed description, ground, her left hand, her right hand, image, left, pencil drawing, right, two women, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, left
+
+----------------------------------------

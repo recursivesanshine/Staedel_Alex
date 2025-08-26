@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a bench in a cemetery. The drawing is signed by the artist, Nassen, dated 8 Sept. 1888.
+
+Output:
+Summary:
+"the image is a pencil drawing of a bench in a cemetery . the drawing is signed by the artist, dated 8 sept. 1888 ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, bench, cemetery, detailed description, drawing, image, pencil drawing
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

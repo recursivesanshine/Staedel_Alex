@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white sketch of a building. The building is large and has a lot of detail. The building is in the center of the image. The building has a lot of windows and doors. The building is surrounded by trees and plants. The trees and plants are in the background of the image. The image is in a realistic style.
+
+Output:
+Summary:
+"the image is a black and white sketch of a building . the building is large and has a lot of detail . trees and plants are in."
+
+**Keywords for Atmosphere:**
+white
+
+**Keywords for Emotion:**
+large
+
+**Elements of the Picture:**
+background, building, center, detailed description, image, lot, realistic style, trees
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, realistic, white
+
+----------------------------------------

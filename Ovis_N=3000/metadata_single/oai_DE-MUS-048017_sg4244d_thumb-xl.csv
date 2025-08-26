@@ -1,0 +1,74 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Genre,genre
+motiv,Motivgattung,Historie,historical narration
+motiv,Motivgattung,Geschichtliche Darstellung,portrayal of a historical event
+motiv,Motiv,Mann,man
+motiv,Motiv,Frau,woman
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Berlin,Berlin
+motiv,Motiv,Berlin-Friedrichshain,Berlin-Friedrichshain
+motiv,Motiv,"Ehrenfriedhof der Märzgefallenen, Volkspark Friedrichshain (Berlin)","Cemetery of the March Fallen, Volkspark Friedrichshain (Berlin)"
+motiv,Motiv,Volkspark Friedrichshain (Berlin),Volkspark Friedrichshain (Berlin)
+motiv,Motiv,Deutschland,Germany
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Friedhof,cemetery
+bildelement,Bildelement,Deutschland,Germany
+bildelement,Bildelement,Volkspark Friedrichshain (Berlin),Volkspark Friedrichshain (Berlin)
+bildelement,Bildelement,Grab,"grave, tomb"
+bildelement,Bildelement,Kopfbedeckung,head covering
+bildelement,Bildelement,Schiffermütze,sailor's cap
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Fingerzeig,pointer
+bildelement,Bildelement,Muster,pattern
+bildelement,Bildelement,Hand,hand
+bildelement,Bildelement,Hose,trousers
+bildelement,Bildelement,Hochsteckfrisur,updo
+bildelement,Bildelement,Schrift,script
+bildelement,Bildelement,Buchstabe,letter (typography)
+bildelement,Bildelement,Gedenkstätte,historical site
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Berlin,Berlin
+bildelement,Bildelement,"Ehrenfriedhof der Märzgefallenen, Volkspark Friedrichshain (Berlin)","Cemetery of the March Fallen, Volkspark Friedrichshain (Berlin)"
+bildelement,Bildelement,Berlin-Friedrichshain,Berlin-Friedrichshain
+bildelement,Bildelement,Kleidung,clothing
+bildelement,Bildelement,Schirmmütze,visored cap
+bildelement,Bildelement,Geste,gesture
+bildelement,Bildelement,Handgeste,hand gesture
+bildelement,Bildelement,Tuch,cloth
+bildelement,Bildelement,Karomuster,checked pattern
+bildelement,Bildelement,Jacke,coat
+bildelement,Bildelement,Frisur,hairstyle
+bildelement,Bildelement,Kranz,wreath
+bildelement,Bildelement,Schriftzug,lettering
+bildelement,Bildelement,Pflanze,plant
+assoziation,Assoziation,Tod,death
+assoziation,Assoziation,Revolution,revolution (politics)
+assoziation,Assoziation,Demonstration,demonstration
+assoziation,Assoziation,Monarchie,monarchy
+assoziation,Assoziation,Macht,power
+assoziation,Assoziation,"Märzrevolution, Deutschland (1848)","March Revolution, Germany (1848)"
+assoziation,Assoziation,Internationalität,internationality
+assoziation,Assoziation,Opfer (Straftat),victim
+assoziation,Assoziation,Geschichte,history
+assoziation,Assoziation,Demokratie,democracy
+assoziation,Assoziation,Studentenbewegung,student movement
+assoziation,Assoziation,Arbeiter,worker (male)
+assoziation,Assoziation,Machtlosigkeit,powerlessness
+assoziation,Assoziation,Europa,Europe
+assoziation,Assoziation,Erinnerung,remembrance
+atmosphäre,Atmosphäre,Fülle,abundance
+atmosphäre,Atmosphäre,Schwere,heaviness
+atmosphäre,Atmosphäre,Spannung,tension
+atmosphäre,Atmosphäre,Unruhe,unrest
+atmosphäre,Atmosphäre,Trauer,mourning
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,nachdenklich,thoughtful
+emotion,Emotion,bedrückend,depressing
+
+Kategorie,Anzahl der Ergebnisse
+motiv,11
+bildelement,32
+assoziation,15
+atmosphäre,5
+emotion,3

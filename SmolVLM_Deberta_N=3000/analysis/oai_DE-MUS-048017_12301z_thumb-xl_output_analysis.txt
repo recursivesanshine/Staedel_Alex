@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a house. The drawing is labeled "Hottingen, Burg" and dated 11. Aug. 1882.
+
+Output:
+Summary:
+"the drawing is labeled "Hottingen, Burg" and dated 11. august 1882 . give a detailed description of the image ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+detailed description, drawing, hottingen burg, house, image, pencil drawing
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

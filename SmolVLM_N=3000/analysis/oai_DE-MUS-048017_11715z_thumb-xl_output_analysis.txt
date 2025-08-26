@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a castle. The castle is drawn in a simple, sketchy style, with a few details. The castle is surrounded by trees and has a tower on the left side. The drawing is signed by the artist, "Schloss Arbelnstein 1875".
+
+Output:
+Summary:
+"castle is drawn in a simple, sketchy style, with a few details . drawing is signed by the artist, "Schloss arbelnstein 1875"."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, castle, detailed description, drawing, few details, image, left side, pencil drawing, tower
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

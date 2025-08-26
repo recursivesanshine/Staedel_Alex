@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman kneeling on the ground. The woman is wearing a long dress and a headscarf. She is looking down at her hands, which are holding a small object. The background of the image is a blur of trees and plants.
+
+Output:
+Summary:
+"pencil drawing of a woman kneeling on the ground . woman is wearing a long dress and a headscarf . background is a blur of tr."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, blur, detailed description, ground, headscarf, her hands, image, long dress, pencil drawing, small object, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

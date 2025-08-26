@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a close-up of a brown paper, which is placed on a white surface. The paper is not perfectly flat, and there are some visible creases and folds. The edges of the paper are slightly irregular, and there are some small marks or stains on the surface. The paper is not perfectly aligned with the white surface, and there are some small gaps between the paper and the surface. The paper is not perfectly flat, and there are some visible creases and folds. The paper is not perfectly aligned with the white surface, and there are some small gaps between the paper and the surface.
+
+Output:
+Summary:
+"close-up of a brown paper, which is placed on a white surface . edges of the paper are slightly irregular, and there are some."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+brown paper, closeup, detailed description, edges, image, paper, some small gaps, some small marks, some visible creases, surface, white surface
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

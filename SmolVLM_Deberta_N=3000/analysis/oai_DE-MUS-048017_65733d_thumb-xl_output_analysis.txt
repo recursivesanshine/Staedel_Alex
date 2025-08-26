@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of two figures and a bull. The figures are both nude and appear to be interacting with the bull. The bull is standing on its hind legs and has its head turned towards the figures. The figures are standing on the ground and appear to be interacting with the bull. The drawing is done in a minimalist style, with simple lines and shapes. The background is white, and there is no shading or other details. The drawing is signed by the artist, "Wilhelm."
+
+Output:
+Summary:
+"the drawing is done in a minimalist style, with simple lines and shapes . the bull is standing on its hind legs and has its h."
+
+**Keywords for Atmosphere:**
+white
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, bull, detailed description, drawing, figures, ground, image, its head, its hind legs, minimalist style, no shading, other details, simple lines, two figures
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, minimalist, nude, simple, white
+
+----------------------------------------

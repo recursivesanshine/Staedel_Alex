@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a painting of two people, a man and a woman. The man is sitting on a chair, and the woman is standing in front of him. The woman is wearing a blue cloth, and the man is wearing a white cloth. The woman is holding a white cloth in her hands, and she is looking at the man. The man is looking at the woman. The background of the painting is a wall.
+
+Output:
+Summary:
+"image is a painting of two people, a man and a woman . man is sitting on a chair, and the woman is standing in front of him ."
+
+**Keywords for Atmosphere:**
+blue, white
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, blue cloth, chair, detailed description, her hands, image, man, painting, two people, wall, white cloth, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, white
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a reclining figure. The figure is lying on its side, with its head resting on its arm. The figure is covered with a drape that is draped over its body. The drape is drawn in a loose, flowing style, and it covers the figure's entire body. The figure's feet are visible, and they are drawn in a simple, stylized manner. The background of the drawing is a light color, and it is not clear what the background represents. The drawing is done in a realistic style, and the figure is drawn in a naturalistic way. The drape is drawn in a loose, flowing style, and it covers the figure's entire body. The figure's feet are visible, and they are drawn in a simple, stylized manner. The background of the drawing is a light color, and it is not clear what the background represents.
+
+Output:
+Summary:
+"pencil drawing of a reclining figure . the figure is lying on its side, with its head resting on its arm . figure's feet are."
+
+**Keywords for Atmosphere:**
+clear, light, naturalistic
+
+**Keywords for Emotion:**
+entire, loose, visible
+
+**Elements of the Picture:**
+background, detailed description, drape, drawing, figure, figures feet, image, its arm, its body, its head, its side, light color, naturalistic way, pencil drawing, realistic style, reclining figure
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, simple
+
+----------------------------------------

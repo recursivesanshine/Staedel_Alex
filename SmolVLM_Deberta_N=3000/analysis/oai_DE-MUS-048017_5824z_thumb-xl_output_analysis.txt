@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a woman in a long dress, with her arms outstretched. She is standing in a room with a candle on a table to her left. In the background, there are two men and a woman, all of whom are wearing long robes. The woman in the foreground is looking at the two men and woman in the background.
+
+Output:
+Summary:
+"the image is a black and white drawing of a woman in a long dress, with her arms outstretched . in the background, there are."
+
+**Keywords for Atmosphere:**
+white
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, candle, detailed description, foreground, her arms, image, long dress, long robes, room, table, two men, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, left, white
+
+----------------------------------------

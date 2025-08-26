@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a rural scene. The drawing is done in a realistic style, with fine, detailed lines. The image depicts a small village or town, with several buildings and structures. The buildings are simple and modest, with flat roofs and wooden walls. The most prominent building in the image is a church or cathedral, which is located in the center of the drawing. The church has a tall steeple, which is topped with a cross. The church is surrounded by trees, which are depicted in a simple, stylized manner. The trees are bare, with no leaves, and their branches are reaching out towards the sky. The ground is covered with grass and a few small plants, which are also depicted in a simple, stylized manner. The sky is clear, with a few clouds, and it appears to be a pleasant day. The overall mood of the image is peaceful and serene.
+
+Output:
+Summary:
+"the image depicts a small village or town, with several buildings and structures . the most prominent building in the image i."
+
+**Keywords for Atmosphere:**
+bare, clear, flat, peaceful, serene, wooden
+
+**Keywords for Emotion:**
+fine, modest, overall, peaceful, pleasant, serene
+
+**Elements of the Picture:**
+buildings, center, church, cross, detailed description, drawing, few clouds, fine detailed lines, flat roofs, ground, image, no leaves, overall mood, pencil drawing, pleasant day, realistic style, rural scene, several buildings, sky, small village, tall steeple, their branches, trees, wooden walls
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, prominent, realistic, rural, simple, small, tall, wooden
+
+----------------------------------------

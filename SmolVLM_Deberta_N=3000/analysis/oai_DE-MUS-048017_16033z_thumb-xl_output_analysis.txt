@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a landscape. The drawing depicts a scene of a body of water, with a castle or large building on the opposite shore. The water is depicted as calm and still, with a few small boats or ships visible on the water. The castle or building is large and imposing, with a tower or spire that rises above the rest of the structure. The castle or building is surrounded by trees and other vegetation, and there are a few small hills or mountains in the background. The sky is depicted as clear and blue, with a few clouds visible. The drawing is done in a realistic style, with fine detail and shading.
+
+Output:
+Summary:
+"the drawing depicts a scene of a body of water, with a castle or large building on the opposite shore . the water is depicted."
+
+**Keywords for Atmosphere:**
+blue, calm, clear
+
+**Keywords for Emotion:**
+fine, large, visible
+
+**Elements of the Picture:**
+background, body, castle, detailed description, drawing, few clouds, fine detail, image, landscape, opposite shore, other vegetation, pencil drawing, realistic style, rest, scene, sky, structure, tower, water
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+castle, detailed, opposite, realistic, small
+
+----------------------------------------

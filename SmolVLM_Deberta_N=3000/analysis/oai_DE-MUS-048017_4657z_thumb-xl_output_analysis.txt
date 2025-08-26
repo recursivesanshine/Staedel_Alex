@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a waterfall. The waterfall is in the middle of the image, and it is surrounded by rocks. The rocks are of different sizes and shapes, and they are all covered in a variety of plants. The waterfall is flowing down from the top of the image, and it is creating a lot of mist. The mist is rising up into the air, and it is creating a beautiful scene. The image is very peaceful and serene, and it is a perfect place to relax and enjoy the beauty of nature.
+
+Output:
+Summary:
+"the waterfall is in the middle of the image, and it is surrounded by rocks . the rocks are of different sizes and shapes, and."
+
+**Keywords for Atmosphere:**
+peaceful, serene, white
+
+**Keywords for Emotion:**
+beautiful, peaceful, perfect, serene
+
+**Elements of the Picture:**
+air, beautiful scene, beauty, detailed description, different sizes, image, lot, middle, mist, perfect place, rocks, top, variety, waterfall
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, different, white
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman's head. The woman has curly hair and is looking to the right of the frame. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The background is a light beige color, which helps to make the woman's head stand out. The drawing is not overly detailed, but it captures the woman's features well.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading . the background is a light beige color, which helps ma."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, curly hair, detailed description, drawing, fine lines, frame, image, pencil drawing, realistic style, right, woman, womans features, womans head
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

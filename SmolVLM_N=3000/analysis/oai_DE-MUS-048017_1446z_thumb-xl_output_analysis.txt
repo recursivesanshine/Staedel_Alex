@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a landscape. The drawing is done in a realistic style, with fine lines and shading to create depth and detail. The image depicts a scene of a mountainous landscape with a large tree in the center. The tree is depicted with a full canopy of leaves and branches, and its trunk is visible in the foreground. The tree is situated on a rocky hill, with a few shrubs and other trees scattered around it. The background of the image shows a mountainous landscape with rolling hills and a clear sky. The drawing is done in a realistic style, with fine lines and shading to create depth and detail. The image is bordered by a thin black line, and the number "1440" is written in the upper left corner.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading . the image depicts a scene of a mountainous landscape."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, center, clear sky, detailed description, drawing, few shrubs, fine lines, foreground, full canopy, image, its trunk, landscape, large tree, mountainous landscape, number, other trees, pencil drawing, realistic style, rocky hill, rolling hills, scene, tree
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

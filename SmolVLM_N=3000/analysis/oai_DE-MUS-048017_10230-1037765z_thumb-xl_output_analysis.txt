@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a page from a book that contains three drawings. The drawings are all in black and white. The top drawing is the largest and is located in the center of the page. It depicts a landscape with a fence in the foreground and a building in the background. The fence is made of wooden posts and horizontal boards. The building is large and has a rectangular shape. The building is made of stone and has a large door. The door is open. The top drawing is bordered by a thin black line. The bottom two drawings are smaller and are located below the top drawing. They are also in black and white and depict a landscape with a fence in the foreground and a building in the background. The fence is made of wooden posts and horizontal boards. The building is large and has a rectangular shape. The building is made of stone and has a large door. The bottom two drawings are bordered by a thin black line.
+
+Output:
+Summary:
+"the image is a page from a book that contains three drawings . the drawings are all in black and white and depict a landscape."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, book, building, center, detailed description, door, drawings, fence, foreground, horizontal boards, image, landscape, large door, page, rectangular shape, three drawings, top drawing, wooden posts
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

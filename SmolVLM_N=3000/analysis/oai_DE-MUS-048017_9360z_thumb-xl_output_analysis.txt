@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a pencil drawing of a small house or cottage. The drawing is done in a simple, sketchy style, with a few lines indicating the basic structure of the house. The house has a rectangular shape, with a door and what appears to be a window on the front. The door is located on the left side of the house, and the window is on the right side. The roof of the house is peaked, and there is a chimney on the right side. The house is surrounded by trees, which are drawn with simple lines and shapes. The trees are positioned in the background and appear to be fairly close to the house. The ground around the house is depicted with simple lines, suggesting grass or a similar surface. The drawing is done on a light-colored background, which might be a piece of paper or a canvas. The overall composition of the drawing is simple and uncluttered, with the focus on the house and its surroundings.
+
+Output:
+Summary:
+"image depicts a pencil drawing of a small house or cottage . the house has a rectangular shape, with a door and what appears."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, basic structure, canvas, chimney, detailed description, door, drawing, few lines, focus, front, ground, house, image, its surroundings, left side, lightcolored background, overall composition, pencil drawing, piece, rectangular shape, right side, roof, similar surface, simple lines, small house, trees, window
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

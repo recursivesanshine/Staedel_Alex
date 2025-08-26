@@ -1,0 +1,55 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Allegorie,allegory
+motiv,Motiv,Feuer,fire
+motiv,Motiv,Mann,man
+motiv,Motiv,Reiter,horseman
+motiv,Motiv,Tier,animal
+motiv,Motiv,Personengruppe,group of people
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Profil,profile
+bildelement,Bildelement,Helm,helmet
+bildelement,Bildelement,Drache,dragon
+bildelement,Bildelement,Ornament,ornament
+bildelement,Bildelement,Applike,appliqué
+bildelement,Bildelement,Pferd,horse
+bildelement,Bildelement,Reiter,horseman
+bildelement,Bildelement,Feuer,fire
+bildelement,Bildelement,Flamme,flame
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Stab,staff
+assoziation,Assoziation,Frau,woman
+assoziation,Assoziation,Gold,gold
+assoziation,Assoziation,Waffe,weapon
+assoziation,Assoziation,Speer,spear
+assoziation,Assoziation,Lanze,lance
+assoziation,Assoziation,Krieg,war
+assoziation,Assoziation,Krieger,warrior (male)
+assoziation,Assoziation,Tod,death
+assoziation,Assoziation,Schmerz,pain
+assoziation,Assoziation,Gefühl,feeling
+assoziation,Assoziation,Mimik,facial expression
+assoziation,Assoziation,Hölle,hell
+assoziation,Assoziation,Blut (Mensch),blood (human)
+assoziation,Assoziation,Ruine,ruin
+assoziation,Assoziation,Wut,rage
+assoziation,Assoziation,Wahn,delusion
+atmosphäre,Atmosphäre,Beklemmung,oppression
+atmosphäre,Atmosphäre,Aggressivität,aggressiveness
+atmosphäre,Atmosphäre,Dramatik,drama
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+atmosphäre,Atmosphäre,Gefahr,danger
+atmosphäre,Atmosphäre,Leid,suffering
+atmosphäre,Atmosphäre,Schmerz,pain
+atmosphäre,Atmosphäre,Spannung,tension
+emotion,Emotion,aufwühlend,churning
+emotion,Emotion,beängstigend,alarming
+emotion,Emotion,bedrückend,depressing
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,wütend,enraged
+
+Kategorie,Anzahl der Ergebnisse
+motiv,6
+bildelement,12
+assoziation,16
+atmosphäre,8
+emotion,5

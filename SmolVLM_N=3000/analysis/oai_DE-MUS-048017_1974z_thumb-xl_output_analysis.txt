@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a landscape. The drawing is framed with a black border. The image depicts a scene of an ancient ruin. The ruins are depicted in a classical style, with large, ornate columns and arches. The ruins are in various states of disrepair, with some of the columns missing or broken. The ground around the ruins is covered in rubble and debris. There are a few trees and shrubs growing around the ruins, and the sky is cloudy. The drawing is done in a realistic style, with fine detail and shading.
+
+Output:
+Summary:
+"the image is a black and white drawing of a landscape . it depicts a scene of an ancient ruin . the ruins are in various stat."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+ancient ruin, black border, classical style, columns, detailed description, drawing, few trees, fine detail, ground, image, landscape, large ornate columns, realistic style, ruins, scene, sky, various states
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a tree. The tree is tall and has a large trunk. The tree has many branches and leaves. The leaves are small and green. The tree is in front of a white background. The drawing is signed by the artist.
+
+Output:
+Summary:
+"the image is a pencil drawing of a tree. the tree is tall and has a large trunk . the drawing is signed by the artist ."
+
+**Keywords for Atmosphere:**
+green, white
+
+**Keywords for Emotion:**
+large
+
+**Elements of the Picture:**
+artist, detailed description, drawing, image, large trunk, leaves, many branches, pencil drawing, tree, white background
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, small, tall, white
+
+----------------------------------------

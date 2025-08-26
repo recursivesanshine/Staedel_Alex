@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of trees and a bench. The drawing is done in a simple, sketchy style, with a few lines indicating the basic shapes of the trees and the bench. The trees are depicted with a few branches and leaves, and the bench is shown as a simple, rectangular structure. The drawing is done in a light, neutral color palette, with the trees and bench being the main focus of the image. The drawing is not overly detailed, but it captures the basic shapes and forms of the objects. The drawing is done in a realistic style, with the trees and bench being depicted in a realistic manner. The drawing is not overly detailed, but it captures the basic shapes and forms of the objects. The drawing is done in a light, neutral color palette, with the trees and bench being the main focus of the image.
+
+Output:
+Summary:
+"drawing of trees and a bench is done in a simple, sketchy style . the trees are depicted with a few branches and leaves, and."
+
+**Keywords for Atmosphere:**
+light, neutral, sketchy
+
+**Keywords for Emotion:**
+main, neutral
+
+**Elements of the Picture:**
+basic shapes, bench, detailed description, drawing, few branches, few lines, image, main focus, objects, realistic manner, realistic style, trees
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+basic, detailed, realistic, rectangular, simple
+
+----------------------------------------

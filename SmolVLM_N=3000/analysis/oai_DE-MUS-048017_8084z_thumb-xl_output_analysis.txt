@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a tree on a paper. The drawing is done in a simple, sketchy style, with a few lines indicating the basic shapes of the tree and its branches. The tree is positioned in the center of the paper, and its branches extend towards the left side of the image. The leaves are depicted with a few simple lines, and the overall shape of the tree is fairly simple and straightforward. The background of the drawing is a light color, which contrasts with the darker lines of the tree and the leaves. The drawing is not very detailed, but it captures the basic shapes and forms of the tree.
+
+Output:
+Summary:
+"the drawing is done in a simple, sketchy style, with a few lines indicating the basic shapes of the tree . the tree is positi."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, basic shapes, center, darker lines, detailed description, drawing, few lines, image, its branches, leaves, left side, light color, overall shape, paper, tree
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

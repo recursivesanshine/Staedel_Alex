@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a street scene. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The scene depicts a street with two houses, one of which is a large, round building with a domed roof. The other house is smaller and has a rectangular shape. The street is lined with a low wall, and there are trees and bushes on either side. The drawing is done in a light, sketchy style, with the artist using a variety of line weights and shading to create a sense of depth and atmosphere. The drawing is signed by the artist, "R. Kiefer," and dated 1999.
+
+Output:
+Summary:
+"drawing is done in a realistic style, with fine lines and shading to create depth and texture . scene depicts a street with t."
+
+**Keywords for Atmosphere:**
+domed, light, low, sketchy
+
+**Keywords for Emotion:**
+fine, large
+
+**Elements of the Picture:**
+artist, detailed description, domed roof, drawing, either side, fine lines, image, line weights, low wall, other house, pencil drawing, realistic style, rectangular shape, scene, sense, street, street scene, two houses, variety
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, rectangular, round, small
+
+----------------------------------------

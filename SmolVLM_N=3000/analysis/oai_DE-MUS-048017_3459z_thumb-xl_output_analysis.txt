@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a European-style town. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The image depicts a quaint, small town with a church or other large building in the background. The church has a tall steeple and a large, arched doorway. The town is surrounded by trees and other greenery, suggesting a rural or semi-rural setting. The drawing is done in a muted color palette, with the buildings and trees in varying shades of gray and brown. The drawing is not overly detailed, but it captures the essence of a small town with a church or other large building in the background.
+
+Output:
+Summary:
+"drawing depicts a small town with a church or other large building in the background . drawing is done in a muted color palet."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, buildings, church, detailed description, drawing, essence, europeanstyle town, fine lines, image, other greenery, other large building, pencil drawing, quaint, realistic style, small town, tall steeple, town, varying shades
+
+**Keywords for Motive:**
+rural
+
+**Keywords for Association:**
+None
+
+----------------------------------------

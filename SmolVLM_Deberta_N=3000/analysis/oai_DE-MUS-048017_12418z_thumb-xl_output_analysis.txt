@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a castle, and the artist's name is Sibylla Weißbach. The drawing is dated 25th of June 1883.
+
+Output:
+Summary:
+"the image is a drawing of a castle, and the artist's name is sibylla weißbach . the drawing is dated 25th of June 1883 ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artists name, castle, detailed description, drawing, image, sibylla weißbach
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

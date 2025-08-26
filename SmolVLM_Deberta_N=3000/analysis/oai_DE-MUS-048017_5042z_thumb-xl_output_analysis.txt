@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a cityscape. The drawing is done in a realistic style, with fine lines and shading to create depth and detail. The cityscape features a large, domed building with a tall spire, which is likely a mosque or other religious building. The building is surrounded by other buildings, including a large tower and a few smaller structures. The city is depicted as being bustling with activity, with people and vehicles moving around. The drawing captures the essence of a busy city, with its mix of architecture and people.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading to create depth and detail. the cityscape features a la."
+
+**Keywords for Atmosphere:**
+domed
+
+**Keywords for Emotion:**
+busy, fine, large, likely
+
+**Elements of the Picture:**
+building, busy city, city, cityscape, detailed description, drawing, essence, fine lines, image, its mix, large tower, mosque, other buildings, other religious building, pencil drawing, realistic style, tall spire
+
+**Keywords for Motive:**
+religious
+
+**Keywords for Association:**
+detailed, realistic, small, tall
+
+----------------------------------------

@@ -1,0 +1,32 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a collection of two panels, each containing a sketch of a scene. The first panel shows a group of people gathered in a room, with one person kneeling and another standing. The second panel depicts a similar scene, with a person kneeling and another standing. Both panels are drawn in a simple, sketchy style, with minimal shading and linework.
+
+In the first panel, the kneeling person is positioned in the lower left corner, while the standing person is positioned in the upper right corner. The kneeling person is wearing a long robe, while the standing person is wearing a shorter robe. The kneeling person is looking down, while the standing person is looking up. The background of the first panel is a simple, unadorned wall.
+
+In the second panel, the kneeling person is positioned in the lower right corner, while the standing person is positioned in the upper left corner. The kneeling person is wearing a long robe, while the standing person is wearing a shorter robe. The kneeling person is looking down, while the standing person is looking up. The background of the second panel is a simple, unadorned wall.
+
+The text in the image is written in a handwritten font, and it appears to be a caption or description of the scene. The text reads: "Horse Vago da Pavia on Vago da Sanvitore". The text is positioned in the lower left corner of the first panel and in the lower right corner of the second panel.
+
+The overall style of the image is simple and unadorned, with a focus on the sketchy, line-based drawing. The use of minimal shading and linework gives the image a clean and modern look. The image is likely intended to be a historical or religious document, as it depicts a scene from a biblical or religious story.
+
+Output:
+Summary:
+"the image is a collection of two panels, each containing a sketch of a scene . the first panel shows a group of people gather."
+
+**Keywords for Atmosphere:**
+clean, low, sketchy, unadorned
+
+**Keywords for Emotion:**
+historical, overall, right, short
+
+**Elements of the Picture:**
+another standing, background, both panels, caption, collection, detailed description, first panel, focus, group, handwritten font, image, kneeling person, long robe, minimal shading, one person kneeling, overall style, person kneeling, room, scene, second panel, shorter robe, similar scene, sketch, standing person, text, two panels, use, vago da sanvitore
+
+**Keywords for Motive:**
+religious
+
+**Keywords for Association:**
+biblical, detailed, left, modern, second, similar, simple
+
+----------------------------------------

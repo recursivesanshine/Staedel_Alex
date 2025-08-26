@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a group of people and horses. The drawing is on a beige background. The people are riding in a wagon and horses are pulling the wagon. The people are wearing clothes that are typical of the time period. The horses are running and the people are sitting in the wagon. The drawing is done in a realistic style and the people and horses are depicted in a realistic manner.
+
+Output:
+Summary:
+"the image is a pencil drawing of a group of people and horses . the people are riding in a wagon and horses are pulling the w."
+
+**Keywords for Atmosphere:**
+beige
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+beige background, detailed description, drawing, group, horses, image, pencil drawing, people, realistic manner, realistic style, time period, wagon
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, typical
+
+----------------------------------------

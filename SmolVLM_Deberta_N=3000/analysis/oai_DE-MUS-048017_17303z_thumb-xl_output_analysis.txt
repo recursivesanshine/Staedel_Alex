@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of trees. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The trees are depicted in a simple, yet detailed manner, with their branches and leaves clearly visible. The trees are positioned in a way that suggests they are part of a larger landscape, with the background showing a plain, neutral background. The trees are drawn in a way that suggests they are in a forest or wooded area, with their leaves and branches creating a dense, natural setting. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The trees are depicted in a simple, yet detailed manner, with their branches and leaves clearly visible. The trees are positioned in a way that suggests they are part of a larger landscape, with the background showing a plain, neutral background.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading to create depth and texture . trees are depicted in sim."
+
+**Keywords for Atmosphere:**
+natural, neutral, plain, wooded
+
+**Keywords for Emotion:**
+fine, large, neutral, visible
+
+**Elements of the Picture:**
+background, detailed description, drawing, fine lines, image, larger landscape, realistic style, their branches, their leaves, trees, way
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+dense, detailed, realistic, simple
+
+----------------------------------------

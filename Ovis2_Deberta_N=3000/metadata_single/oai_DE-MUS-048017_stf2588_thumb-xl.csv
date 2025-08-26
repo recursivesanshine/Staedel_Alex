@@ -1,0 +1,37 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Porträt,portrait
+motiv,Motiv,Frau Schürmann,Frau Schürmann
+motiv,Motiv,Frau,woman
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Physiognomie,physiognomy
+bildelement,Bildelement,Dreiviertelprofil,three-quarter profile
+bildelement,Bildelement,Schulterstück,shoulder-length portrait
+bildelement,Bildelement,Blick (Mensch),"look, gaze"
+bildelement,Bildelement,Lächeln,smile
+bildelement,Bildelement,Welle (Haar),wave (hair)
+bildelement,Bildelement,Frisur,hairstyle
+bildelement,Bildelement,Dekolleté,décolleté
+bildelement,Bildelement,Muster,pattern
+bildelement,Bildelement,Innenraum,interior space
+bildelement,Bildelement,Positiv-Negativ-Darstellung,positive-negative portrayal
+assoziation,Assoziation,Schönheit,beauty
+assoziation,Assoziation,Eleganz,elegance
+assoziation,Assoziation,Mode,fashion
+assoziation,Assoziation,Weiblichkeit,femininity
+assoziation,Assoziation,Kleid,dress
+assoziation,Assoziation,Hochsteckfrisur,updo
+assoziation,Assoziation,Dresden,Dresden
+atmosphäre,Atmosphäre,Leichtigkeit,ease
+atmosphäre,Atmosphäre,Harmonie,harmony
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Frische,freshness
+emotion,Emotion,beruhigend,"soothing, calming"
+emotion,Emotion,ausgeglichen,even-tempered
+emotion,Emotion,sinnlich,sensuous
+
+Kategorie,Anzahl der Ergebnisse
+motiv,3
+bildelement,12
+assoziation,7
+atmosphäre,4
+emotion,3

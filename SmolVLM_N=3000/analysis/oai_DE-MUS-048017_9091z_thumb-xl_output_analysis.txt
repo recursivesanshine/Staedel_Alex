@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a building. The drawing is done in a realistic style, and the artist has used shading to create depth and dimension. The building is large and has a domed roof, with several arches supporting the structure. The arches are supported by columns, and there are a few trees and other vegetation visible in the background. The drawing is done in a light grey color, and the artist has used a variety of line weights to create a sense of depth and perspective. The drawing is signed by the artist, and the signature is located in the lower right corner.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, and the artist has used shading to create depth and dimension . the building is lar."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+arches, artist, background, building, detailed description, domed roof, drawing, few trees, image, line weights, other vegetation, pencil drawing, realistic style, sense, several arches, signature, structure, variety
+
+**Keywords for Motive:**
+domed
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,46 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a scene, likely depicting a biblical or religious event. The drawing is done in a simple, sketchy style, with a few lines indicating the figures and objects in the scene. Here is a detailed description of the image:
+
+### Description
+
+#### Scene and Characters
+
+- **Central Figure:** There is a central figure, likely a person, who is positioned in the center of the drawing. This figure is wearing a long, flowing robe, which is typical of religious or ceremonial attire. The robe is detailed with folds and seems to be made of a soft, flowing fabric.
+
+- **Additional Figures:** Surrounding the central figure, there are several other figures. These figures are also dressed in long robes, and they appear to be engaged in some form of activity or interaction. The robes are similar in style and fabric to the central figure, suggesting that they are part of the same group or event.
+
+- **Background:** The background is a simple, neutral color, which might be a wall or a plain surface. There are no distinct objects or details in the background, which helps to focus attention on the central figure and the surrounding figures.
+
+- **Additional Objects:** There are a few objects in the drawing, such as a small animal or creature, which is positioned near the central figure. This creature is drawn in a simple, stylized manner, and it appears to be interacting with the central figure.
+
+- **Text:** At the bottom right corner of the drawing, there is some text written in a cursive script. The text is illegible, but it appears to be a signature or a label of some kind.
+
+### Analysis and Description
+
+The drawing is likely a depiction of a biblical scene, possibly from the New Testament or a religious narrative. The central figure is likely a religious figure, such as a priest, a prophet, or a saint. The robes and the interaction between the figures suggest a formal or ceremonial setting. The neutral background and the simple, stylized objects help to focus attention on the central figure and the surrounding figures.
+
+### Conclusion
+
+The drawing is a simple yet detailed depiction of a biblical scene. The central figure is dressed in a long robe, and the surrounding figures are similarly dressed. The background is neutral, and there are a few objects, including a small animal or creature, which adds to the scene's narrative. The text at the bottom right corner is
+
+Output:
+Summary:
+"drawing is of a scene, likely depicting a biblical or religious event . the central figure is likely a religious figure, such."
+
+**Keywords for Atmosphere:**
+neutral, plain, sketchy
+
+**Keywords for Emotion:**
+illegible, likely, neutral, right, soft
+
+**Elements of the Picture:**
+additional figures, additional objects, analysis, background, biblical scene, center, central figure, conclusion, cursive script, depiction, description, detailed description, drawing, few lines, few objects, figures, image, interaction, label, likely a person, long robe, long robes, neutral background, new testament, no distinct objects, pencil drawing, plain surface, priest, prophet, religious figure, religious narrative, robe, robes, saint, same group, scene, scenes narrative, several other figures, signature, small animal, some form, some kind, some text, stylized objects, surrounding figures, text, these figures, this creature, this figure, wall
+
+**Keywords for Motive:**
+religious
+
+**Keywords for Association:**
+biblical, central, ceremonial, cursive, detailed, distinct, dressed, formal, illegible, similar, simple, small, typical
+
+----------------------------------------

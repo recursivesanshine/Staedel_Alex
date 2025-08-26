@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a knight on a horse. The knight is holding a flag in his right hand. The flag is large and has a cross on it. The knight is wearing a helmet and a cape. The horse is standing on its hind legs. The background is plain.
+
+Output:
+Summary:
+"the image is a pencil drawing of a knight on a horse . the knight is holding a flag in his right hand. the flag is large and."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, cape, cross, detailed description, flag, helmet, his right hand, horse, image, its hind legs, knight, pencil drawing
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

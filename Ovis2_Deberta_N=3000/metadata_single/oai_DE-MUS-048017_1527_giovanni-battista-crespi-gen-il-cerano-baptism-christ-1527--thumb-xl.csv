@@ -1,0 +1,115 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Biblische Darstellung,Biblical portrayal
+motiv,Motivgattung,Historie,historical narration
+motiv,Motivgattung,Heiligendarstellung,depiction of a saint
+motiv,Motiv,Jesus Christus,Jesus Christ
+motiv,Motiv,Johannes der Täufer (Prophet),John the Baptist
+motiv,Motiv,Heiliger Geist,Holy Spirit
+motiv,Motiv,Engel,angel
+motiv,Motiv,Jordan,Jordan
+motiv,Motiv,Mann,man
+motiv,Motiv,Frau,woman
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Tier,animal
+bildelement,Bildelement,Flusslandschaft,riverscape
+bildelement,Bildelement,Jordan,Jordan
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Engel,angel
+bildelement,Bildelement,Flügel (Engel),wing (angel)
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Stehende,standing woman (standing people)
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Barfüßigkeit,barefootedness
+bildelement,Bildelement,Locke,lock
+bildelement,Bildelement,Lendentuch,waistcloth
+bildelement,Bildelement,Bart,beard
+bildelement,Bildelement,Taube,dove
+bildelement,Bildelement,Taufe,baptism
+bildelement,Bildelement,Muschelschale,seashell
+bildelement,Bildelement,Fluss,river
+bildelement,Bildelement,Wasser,water
+bildelement,Bildelement,Schilf,reeds
+bildelement,Bildelement,Seerose,water lily
+bildelement,Bildelement,Ufer,shore
+bildelement,Bildelement,Stein,stone
+bildelement,Bildelement,Pflanze,plant
+bildelement,Bildelement,Laubwald,deciduous forest
+bildelement,Bildelement,Laubbaum,deciduous tree
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Fels,rock
+bildelement,Bildelement,Tal,valley
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Stadt,city
+bildelement,Bildelement,Aussicht,view
+bildelement,Bildelement,Tuch,cloth
+bildelement,Bildelement,Kreuzstab,cross staff
+bildelement,Bildelement,Fellgewand,fur garment
+bildelement,Bildelement,Umhang,cloak
+bildelement,Bildelement,Zettel,slip of paper
+bildelement,Bildelement,Cartellino,cartellino
+bildelement,Bildelement,Blatt (Papier),sheet
+bildelement,Bildelement,Schrift,script
+bildelement,Bildelement,Schriftzeichen,"letter, character"
+bildelement,Bildelement,Haus,house
+bildelement,Bildelement,Dach,roof
+bildelement,Bildelement,Giebel,gable
+bildelement,Bildelement,Turm,tower
+bildelement,Bildelement,Stadtsilhouette,city silhouette
+bildelement,Bildelement,Berg,mountain
+bildelement,Bildelement,Landschaft,landscape
+bildelement,Bildelement,Flussbiegung,river bend
+bildelement,Bildelement,Felswand,cliff face
+bildelement,Bildelement,Blickkontakt,eye contact
+bildelement,Bildelement,Dialog,dialogue
+bildelement,Bildelement,Blickführung,guiding of one's gaze
+bildelement,Bildelement,Nacktheit,nudity
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Gebetsgestus,gesture of prayer
+bildelement,Bildelement,Physiognomie,physiognomy
+bildelement,Bildelement,Betender,orans (male)
+bildelement,Bildelement,Faltenwurf,drape
+bildelement,Bildelement,Vollbart,full beard
+bildelement,Bildelement,Muschel,shell
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Baumstamm,tree trunk
+bildelement,Bildelement,Ast,bough
+bildelement,Bildelement,Zweig,branch
+bildelement,Bildelement,Blatt,leaf
+bildelement,Bildelement,Wald,forest
+bildelement,Bildelement,Waldrand,forest edge
+bildelement,Bildelement,Anhöhe,rise
+bildelement,Bildelement,Vordergrund,foreground
+bildelement,Bildelement,Mittelgrund,middle ground
+bildelement,Bildelement,Hintergrund,background
+bildelement,Bildelement,Neues Testament,New Testament
+bildelement,Bildelement,Täufer,baptist
+bildelement,Bildelement,Bewegung (Gestaltungselement),movement (design element)
+assoziation,Assoziation,Gottessohn,Son of God
+assoziation,Assoziation,Mailand,Milan
+assoziation,Assoziation,Manierismus,Mannerism
+assoziation,Assoziation,Sakrament,sacrament
+assoziation,Assoziation,Ritual,ritual
+assoziation,Assoziation,Symbolik,imagery
+assoziation,Assoziation,Christentum,Christianity
+assoziation,Assoziation,Glaube,belief
+assoziation,Assoziation,Passion,the Passion
+assoziation,Assoziation,Trinität,Trinity
+assoziation,Assoziation,Monumentalität,monumentality
+atmosphäre,Atmosphäre,Spannung,tension
+atmosphäre,Atmosphäre,Ehrfurcht,reverence
+atmosphäre,Atmosphäre,Erhabenheit,grandeur
+atmosphäre,Atmosphäre,Frische,freshness
+atmosphäre,Atmosphäre,Vertrauen,trust
+emotion,Emotion,andächtig,devout
+emotion,Emotion,geborgen,safe and sound
+emotion,Emotion,optimistisch,optimistic
+
+Kategorie,Anzahl der Ergebnisse
+motiv,12
+bildelement,76
+assoziation,11
+atmosphäre,5
+emotion,3

@@ -1,0 +1,23 @@
+Input:
+The image is a watercolor painting depicting a serene scene at a stone fountain with water flowing from three lion's head spouts. A woman in a red dress and white shawl is leaning over the basin, seemingly collecting water. The fountain is part of a larger stone structure with potted plants on top, adding a touch of greenery. The sky is partly cloudy, suggesting a calm day. The painting is framed with a simple border, and the artist's signature "H. Robert" is visible at the bottom right. The overall color palette is muted, with earthy tones dominating the scene.
+
+Output:
+Summary:
+"a watercolor painting depicts a serene scene at a stone fountain . a woman in a red dress and white shawl is leaning over the."
+
+**Keywords for Atmosphere:**
+calm, cloudy, earthy, red, serene, white
+
+**Keywords for Emotion:**
+large, overall, serene, visible
+
+**Elements of the Picture:**
+basin, bottom right, calm day, earthy tones, fountain, image, painting, potted plants, red dress, scene, serene scene, simple border, sky, stone fountain, touch, white shawl, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+potted, red, simple, white
+
+----------------------------------------

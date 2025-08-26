@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a building. The drawing is done in a realistic style, and the artist has used shading to create depth and dimension. The building is large and imposing, with a central archway that is flanked by two smaller arched windows. The building is made of stone, and the artist has used a variety of line weights to create a sense of texture. The drawing is also quite detailed, with the artist having included many small details, such as the window shutters and the door. The drawing is signed by the artist, and the date is written in the lower right corner.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, and the artist has used shading to create depth and dimension. the building is larg."
+
+**Keywords for Atmosphere:**
+arched, low
+
+**Keywords for Emotion:**
+large, right
+
+**Elements of the Picture:**
+artist, building, central archway, date, detailed description, door, drawing, image, line weights, many small details, pencil drawing, realistic style, sense, variety, window shutters
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+central, detailed, realistic, small
+
+----------------------------------------

@@ -1,0 +1,36 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Porträt,portrait
+motiv,Motiv,Maertgen van Bilderbeecq,Maertgen van Bilderbeecq
+motiv,Motiv,Frau,woman
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Halbfigur,half-figure
+bildelement,Bildelement,Dreiviertelprofil,three-quarter profile
+bildelement,Bildelement,Haube (Kopfbedeckung),bonnet
+bildelement,Bildelement,Flügelhaube,pinner
+bildelement,Bildelement,Mühlsteinkragen,cartwheel ruff
+bildelement,Bildelement,Halskrause,ruff
+bildelement,Bildelement,Knopfleiste,button facing
+bildelement,Bildelement,Spitze,lace
+bildelement,Bildelement,Doppelkinn,double chin
+bildelement,Bildelement,Hautrötung,reddened skin
+bildelement,Bildelement,Hautfalte,skin fold
+bildelement,Bildelement,Wangenrot,rouge
+assoziation,Assoziation,Bürgertum,bourgeoisie
+assoziation,Assoziation,Niederlande,Netherlands
+assoziation,Assoziation,Chiaroscuro,chiaroscuro
+assoziation,Assoziation,Hausfrau,housewife
+atmosphäre,Atmosphäre,Starre,rigidity
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Schwere,heaviness
+atmosphäre,Atmosphäre,Nüchternheit,sobriety
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+emotion,Emotion,kühl,cool
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,nachdenklich,thoughtful
+
+Kategorie,Anzahl der Ergebnisse
+motiv,3
+bildelement,13
+assoziation,4
+atmosphäre,5
+emotion,3

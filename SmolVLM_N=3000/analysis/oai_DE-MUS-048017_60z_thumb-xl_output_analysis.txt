@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman. The woman is standing and facing to the left side of the image. She is wearing a long dress. The dress is long and has a pleated skirt. The woman has a bun hairstyle.
+
+Output:
+Summary:
+"the image is a pencil drawing of a woman . the woman is standing and facing to the left side of the image . she is wearing a."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+pleated
+
+**Elements of the Picture:**
+bun hairstyle, detailed description, dress, image, left side, long dress, pencil drawing, pleated skirt, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

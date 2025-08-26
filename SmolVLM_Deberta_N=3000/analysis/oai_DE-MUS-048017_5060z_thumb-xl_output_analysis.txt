@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a sketch of a mosque. The mosque is drawn in a simple, minimalist style, with a few lines indicating the basic structure of the building. The mosque has a large dome and a minaret, which are typical features of many mosques. The mosque is surrounded by a wall, which is drawn in a simple, linear style. The background of the image is a simple, neutral color, which helps to make the mosque stand out. The image is drawn in a clear, concise style, and the artist has used a few simple lines to capture the essence of the mosque. The image is a good example of how a simple, minimalist style can be used to create a powerful and evocative image.
+
+Output:
+Summary:
+"mosque is drawn in a simple, minimalist style, with a few lines indicating the basic structure of the building . mosque has a."
+
+**Keywords for Atmosphere:**
+clear, neutral
+
+**Keywords for Emotion:**
+evocative, good, large, neutral
+
+**Elements of the Picture:**
+artist, background, basic structure, building, detailed description, essence, few lines, good example, image, large dome, many mosques, minaret, mosque, sketch, typical features, wall
+
+**Keywords for Motive:**
+powerful
+
+**Keywords for Association:**
+basic, concise, detailed, linear, minimalist, simple, typical
+
+----------------------------------------

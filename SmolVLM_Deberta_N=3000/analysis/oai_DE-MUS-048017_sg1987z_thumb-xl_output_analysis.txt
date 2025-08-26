@@ -1,0 +1,36 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a postcard that is divided into four sections. Each section features a different scene. The top left section shows a bird flying in the sky, while the top right section depicts a bird flying in the sky. The bottom left section shows a bird flying in the sky, and the bottom right section shows a bird flying in the sky. The center section is empty.
+
+The top left section is decorated with a bird flying in the sky. The bird is depicted with a long, curved beak and a small body. The bird is facing the right side of the image and is surrounded by a few small, decorative elements. The bird is flying in a blue sky with a few clouds.
+
+The top right section is decorated with a bird flying in the sky. The bird is depicted with a long, curved beak and a small body. The bird is facing the left side of the image and is surrounded by a few small, decorative elements. The bird is flying in a blue sky with a few clouds.
+
+The bottom left section is decorated with a bird flying in the sky. The bird is depicted with a long, curved beak and a small body. The bird is facing the right side of the image and is surrounded by a few small, decorative elements. The bird is flying in a blue sky with a few clouds.
+
+The bottom right section is decorated with a bird flying in the sky. The bird is depicted with a long, curved beak and a small body. The bird is facing the left side of the image and is surrounded by a few small, decorative elements. The bird is flying in a blue sky with a few clouds.
+
+The center section is empty.
+
+The image is drawn in a cartoon style, and the colors are muted and soft. The lines are simple and fluid, and the overall composition is balanced and harmonious.
+
+Output:
+Summary:
+"the image is a drawing of a postcard that is divided into four sections . each section depicts a different scene: a bird flyi."
+
+**Keywords for Atmosphere:**
+balanced, blue, harmonious
+
+**Keywords for Emotion:**
+overall, right, soft
+
+**Elements of the Picture:**
+bird, blue sky, bottom, cartoon style, center section, colors, detailed description, different scene, drawing, each section, few clouds, four sections, image, left side, lines, overall composition, postcard, right side, sky, small body
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+curved, decorative, detailed, different, fluid, left, simple, small
+
+----------------------------------------

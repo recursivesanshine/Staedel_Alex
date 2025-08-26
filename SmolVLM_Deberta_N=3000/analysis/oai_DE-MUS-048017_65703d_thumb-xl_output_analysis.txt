@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a room with many people in it. The room is depicted with a few windows and a staircase. The people in the room are drawn in a sketchy style, with simple lines and shapes. The people are engaged in various activities, such as talking, drinking, and eating. The room is cluttered with objects, such as furniture, books, and dishes. The image is drawn in a realistic style, with attention to detail and shading. The artist has used a variety of techniques to create a sense of depth and perspective in the image. The overall composition of the image is dynamic and engaging, with a sense of movement and energy.
+
+Output:
+Summary:
+"the image is a pencil drawing of a room with many people in it . the people in the room are drawn in a sketchy style, with si."
+
+**Keywords for Atmosphere:**
+sketchy
+
+**Keywords for Emotion:**
+cluttered, engaging, overall
+
+**Elements of the Picture:**
+artist, detailed description, few windows, image, many people, overall composition, pencil drawing, people, realistic style, room, sense, simple lines, sketchy style, staircase, variety, various activities
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, dynamic, realistic, simple
+
+----------------------------------------

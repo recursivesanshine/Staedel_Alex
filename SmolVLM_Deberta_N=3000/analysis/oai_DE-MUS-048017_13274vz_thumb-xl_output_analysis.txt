@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a collage of two different drawings. The top drawing is larger and depicts a scene with horses and a person. The bottom drawing is smaller and shows a person riding a horse. The top drawing is more detailed and shows a variety of horses, including one that is running and another that is being ridden by a person. The bottom drawing is less detailed and shows a person riding a horse. The top drawing is labeled "1865" in the bottom right corner.
+
+Output:
+Summary:
+"the image is a collage of two different drawings . the top drawing is labeled "1865" in the bottom right corner. the bottom d."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+large, right
+
+**Elements of the Picture:**
+bottom drawing, collage, detailed description, horse, image, person, scene, top drawing, two different drawings, variety
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, different, small
+
+----------------------------------------

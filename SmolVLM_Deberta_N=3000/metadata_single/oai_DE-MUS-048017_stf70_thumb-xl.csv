@@ -1,0 +1,55 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Architektur,architecture
+motiv,Motiv,Ruine,ruin
+motiv,Motiv,Säule,column
+motiv,Motiv,Akropolis (Athen),Acropolis (Athens)
+motiv,Motiv,Athen,Athens
+motiv,Motiv,Griechenland,Greece
+bildelement,Bildelement,Athen,Athens
+bildelement,Bildelement,Akropolis (Athen),Acropolis (Athens)
+bildelement,Bildelement,Griechenland,Greece
+bildelement,Bildelement,Tempel,temple
+bildelement,Bildelement,Ruine,ruin
+bildelement,Bildelement,Säule,column
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Bewölkung,cloud cover
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Berg,mountain
+bildelement,Bildelement,Gebirgszug,mountain chain
+bildelement,Bildelement,Architrav,architrave
+bildelement,Bildelement,Kannelur,fluting
+bildelement,Bildelement,Dorische Ordnung,Doric order
+bildelement,Bildelement,Steinquader,ashlar
+bildelement,Bildelement,Gras,grass
+bildelement,Bildelement,Platz,square (architecture)
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Stadt,city
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Menschenleere,void of human beings
+bildelement,Bildelement,Kirche (Gebäude),church
+bildelement,Bildelement,Sonnenschein,sunshine
+bildelement,Bildelement,Feuchtigkeit,dampness
+assoziation,Assoziation,Atmosphäre,atmosphere
+assoziation,Assoziation,Wetter,weather
+assoziation,Assoziation,Regen,rain
+assoziation,Assoziation,Reise,travel
+assoziation,Assoziation,Antike,antiquity
+assoziation,Assoziation,Antikenrezeption,appreciation of antiquity
+assoziation,Assoziation,Archäologie,archaeology
+assoziation,Assoziation,Wissenschaft,science
+assoziation,Assoziation,Forschung,"study, research"
+assoziation,Assoziation,Tourismus,tourism
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Harmonie,harmony
+atmosphäre,Atmosphäre,Frische,freshness
+emotion,Emotion,ausgeglichen,even-tempered
+emotion,Emotion,beruhigend,"soothing, calming"
+emotion,Emotion,sehnsüchtig,longing
+
+Kategorie,Anzahl der Ergebnisse
+motiv,6
+bildelement,25
+assoziation,10
+atmosphäre,3
+emotion,3

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a castle. The castle is drawn in a simple, cartoon style, with a few details. The castle is surrounded by trees and has a large tower. The castle is drawn in a light brown color. The drawing is signed by the artist, "26 day 1865".
+
+Output:
+Summary:
+"castle is drawn in a simple, cartoon style, with a few details . castle is surrounded by trees and has a large tower . drawin."
+
+**Keywords for Atmosphere:**
+brown, light
+
+**Keywords for Emotion:**
+large
+
+**Elements of the Picture:**
+artist, castle, detailed description, drawing, few details, image, large tower, pencil drawing
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+brown, detailed, simple
+
+----------------------------------------

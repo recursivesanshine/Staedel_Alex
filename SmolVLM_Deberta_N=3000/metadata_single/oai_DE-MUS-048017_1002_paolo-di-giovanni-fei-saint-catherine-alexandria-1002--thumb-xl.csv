@@ -1,0 +1,60 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Altarbild,altarpiece
+motiv,Motivgattung,Heiligendarstellung,depiction of a saint
+motiv,Motiv,Katharina von Alexandria (Heilige),Saint Catherine of Alexandria
+motiv,Motiv,Frau,woman
+bildelement,Bildelement,Heilige,saint
+bildelement,Bildelement,Rad,wheel
+bildelement,Bildelement,Heiligenattribut,saint's attribute
+bildelement,Bildelement,Krone,crown
+bildelement,Bildelement,Buch,book
+bildelement,Bildelement,Palmzweig,palm frond
+bildelement,Bildelement,Heiligenschein,halo
+bildelement,Bildelement,Goldgrund,gold background
+bildelement,Bildelement,Hermelin,ermine
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Untergewand,undergarment
+bildelement,Bildelement,Umhang,cloak
+bildelement,Bildelement,Mantel,"coat, cloak"
+bildelement,Bildelement,Taillenband,waistband
+bildelement,Bildelement,Zopf,plait
+assoziation,Assoziation,Märtyrerin,martyr (female)
+assoziation,Assoziation,Königstochter,king's daughter
+assoziation,Assoziation,Zypern,Cyprus
+assoziation,Assoziation,Nothelfer,helper in time of need
+assoziation,Assoziation,Jungfrau,virgin
+assoziation,Assoziation,Schutzpatronin,patron saint (female)
+assoziation,Assoziation,Christentum,Christianity
+assoziation,Assoziation,Reichtum,wealth
+assoziation,Assoziation,Schönheitsideal,ideal of beauty
+assoziation,Assoziation,Bildung,learning
+assoziation,Assoziation,Weisheit,wisdom
+assoziation,Assoziation,Perfektion,perfection
+assoziation,Assoziation,Tugend,virtue
+assoziation,Assoziation,Bekehrung,conversion
+assoziation,Assoziation,Missionarin,missionary (female)
+assoziation,Assoziation,Vermählung,wedding
+assoziation,Assoziation,Wunder,miracle
+assoziation,Assoziation,Rettung,rescue
+assoziation,Assoziation,Blitz,lightning
+assoziation,Assoziation,Donner,thunder
+assoziation,Assoziation,Feuer,fire
+assoziation,Assoziation,Schwert,sword
+assoziation,Assoziation,Enthauptung,beheading
+assoziation,Assoziation,Herrschaftlichkeit,lordliness
+atmosphäre,Atmosphäre,Erhabenheit,grandeur
+atmosphäre,Atmosphäre,Frische,freshness
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+atmosphäre,Atmosphäre,Kontemplation,contemplation
+atmosphäre,Atmosphäre,Geheimnis,secret
+atmosphäre,Atmosphäre,Nachdenklichkeit,thoughtfulness
+emotion,Emotion,nachdenklich,thoughtful
+emotion,Emotion,optimistisch,optimistic
+emotion,Emotion,andächtig,devout
+
+Kategorie,Anzahl der Ergebnisse
+motiv,4
+bildelement,15
+assoziation,24
+atmosphäre,6
+emotion,3

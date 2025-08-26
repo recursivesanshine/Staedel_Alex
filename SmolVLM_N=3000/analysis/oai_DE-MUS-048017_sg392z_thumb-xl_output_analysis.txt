@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a painting of a river flowing through a valley. The river is depicted in the foreground, with a boat floating on it. The river is depicted in shades of brown and white, with the water reflecting the light from the sky. The valley is depicted in shades of green and brown, with the mountains rising up from the sides of the valley. The mountains are depicted in shades of gray and brown, with some trees and shrubs growing on them. The sky is depicted in shades of blue and white, with some clouds floating in it. The painting is done in a realistic style, with the artist using a variety of brushstrokes to create the different textures of the water, the mountains, and the sky.
+
+Output:
+Summary:
+"the image is a realistic painting of a river flowing through a valley . the valley is depicted in shades of green and brown,."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, boat, detailed description, different textures, foreground, image, light, mountains, painting, realistic style, river, sides, sky, some clouds, some trees, valley, variety, water
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

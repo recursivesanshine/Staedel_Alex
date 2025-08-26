@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a sketch of three people sitting on a rock. The people are wearing simple clothing. The person on the left is wearing a long dress, the person in the middle is wearing a short dress, and the person on the right is wearing a long dress. The person in the middle is holding a piece of cloth. The people are sitting on a rock. The background is a white wall.
+
+Output:
+Summary:
+"sketch of three people sitting on a rock. the people are wearing simple clothing . the background is a white wall . give a de."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, detailed description, image, left, long dress, middle, people, person, piece, right, rock, short dress, simple clothing, sketch, three people, white wall
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

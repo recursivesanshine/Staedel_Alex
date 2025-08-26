@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a group of people. The drawing is done in a realistic style, and the people are depicted in a variety of poses and gestures. The people are all wearing simple clothing, and they are all looking in different directions. The background is a simple, neutral color, and there is no other scenery or objects in the image. The drawing is done in a realistic style, and the people are depicted in a variety of poses and gestures. The people are all wearing simple clothing, and they are all looking in different directions. The background is a simple, neutral color, and there is no other scenery or objects in the image.
+
+Output:
+Summary:
+"image is a black and white drawing of a group of people . drawing is done in a realistic style, and the people are depicted i."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, detailed description, different directions, drawing, group, image, no other scenery, people, realistic style, simple clothing, variety
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

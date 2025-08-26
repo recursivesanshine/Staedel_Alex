@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a woman holding a baby. The woman is sitting on the ground and is wearing a dress. The baby is in her arms and is wearing a dress. The background is a light brown color.
+
+Output:
+Summary:
+"the image is a drawing of a woman holding a baby . the woman is sitting on the ground and is wearing a dress ."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+baby, background, detailed description, drawing, dress, ground, her arms, image, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

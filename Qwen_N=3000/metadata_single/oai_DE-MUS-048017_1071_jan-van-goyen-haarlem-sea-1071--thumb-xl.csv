@@ -1,0 +1,82 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Landschaft,landscape
+motiv,Motiv,Seelandschaft,lake landscape
+motiv,Motiv,Haarlem,Haarlem
+motiv,Motiv,Schiff,ship
+motiv,Motiv,Gebäude,building
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+bildelement,Bildelement,Haarlem,Haarlem
+bildelement,Bildelement,Segelboot,sailboat
+bildelement,Bildelement,Kahn,rowing boat
+bildelement,Bildelement,Fischerboot,fishing boat
+bildelement,Bildelement,Fischer,fisherman
+bildelement,Bildelement,Fischernetz,fishing net
+bildelement,Bildelement,Windmühle,windmill
+bildelement,Bildelement,Vogel,bird
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Schilf,reeds
+bildelement,Bildelement,Gewässer,body of water
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Wolke,cloud
+bildelement,Bildelement,Spiegelung,mirroring
+bildelement,Bildelement,Ruderboot,rowboat
+bildelement,Bildelement,Insel,island
+bildelement,Bildelement,Stab,staff
+bildelement,Bildelement,Horizont,horizon
+bildelement,Bildelement,Haus,house
+bildelement,Bildelement,Kirche (Gebäude),church
+bildelement,Bildelement,Segel,sail
+bildelement,Bildelement,Stadtsilhouette,city silhouette
+bildelement,Bildelement,Kirchturm,church tower
+bildelement,Bildelement,Männergruppe,men's group
+bildelement,Bildelement,Hut,hat
+bildelement,Bildelement,Mütze,close-fitting cap
+bildelement,Bildelement,Jacke,coat
+bildelement,Bildelement,Hose,trousers
+bildelement,Bildelement,Stiefel,boot
+bildelement,Bildelement,Herrenschuh,man's shoe
+bildelement,Bildelement,Ruder,rudder
+bildelement,Bildelement,Stange,pole
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Turm,tower
+bildelement,Bildelement,Dach,roof
+bildelement,Bildelement,Schornstein,chimney
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Fahne,standard
+bildelement,Bildelement,Segelmast,sailing mast
+bildelement,Bildelement,Ufer,shore
+bildelement,Bildelement,Gras,grass
+bildelement,Bildelement,Wiese,meadow
+bildelement,Bildelement,Bauernhof,farmyard
+bildelement,Bildelement,Fischerhaus,fisherman's house
+assoziation,Assoziation,Fluss,river
+assoziation,Assoziation,Meer,ocean
+assoziation,Assoziation,Vanitas,vanitas
+assoziation,Assoziation,Ruhe,calm
+assoziation,Assoziation,Unwetter,tempest
+assoziation,Assoziation,Sturm,storm
+assoziation,Assoziation,Spaziergang,walk
+assoziation,Assoziation,Erholung,recovery
+assoziation,Assoziation,Handel,trade
+assoziation,Assoziation,Goldenes Zeitalter (Niederlande),Golden Age (Netherlands)
+assoziation,Assoziation,Fernweh,wanderlust
+assoziation,Assoziation,Ufer,shore
+assoziation,Assoziation,Kanal,canal
+assoziation,Assoziation,Panorama,panorama
+assoziation,Assoziation,Niederlande,Netherlands
+assoziation,Assoziation,Bauernhof,farmyard
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Melancholie,melancholy
+atmosphäre,Atmosphäre,Harmonie,harmony
+atmosphäre,Atmosphäre,Schwere,heaviness
+emotion,Emotion,sehnsüchtig,longing
+emotion,Emotion,beruhigend,"soothing, calming"
+emotion,Emotion,ausgeglichen,even-tempered
+
+Kategorie,Anzahl der Ergebnisse
+motiv,7
+bildelement,44
+assoziation,16
+atmosphäre,4
+emotion,3

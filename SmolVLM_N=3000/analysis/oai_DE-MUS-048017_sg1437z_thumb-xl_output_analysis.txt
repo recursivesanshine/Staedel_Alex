@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of two people. The man is on the left side of the image and the woman is on the right side. The man is lying on the ground and the woman is standing over him. The man has a beard and the woman has long hair. The woman is wearing a long dress and the man is wearing a short tunic. The woman is looking at the man with a sad expression and the man is looking at the woman with a worried expression. The background is a dark color.
+
+Output:
+Summary:
+"the image is a black and white drawing of two people . man is lying on the ground and the woman is standing over him . the wo."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+sad, worried
+
+**Elements of the Picture:**
+background, beard, dark color, detailed description, ground, image, left side, long dress, long hair, man, right side, sad expression, short tunic, two people, woman, worried expression
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,111 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Architektur,architecture
+motiv,Motiv,Gebäude,building
+motiv,Motiv,Italien,Italy
+motiv,Motiv,Pisa,Pisa
+motiv,Motiv,Camposanto Monumentale (Pisa),Camposanto Monumentale (Pisa)
+motiv,Motiv,Santa Maria Assunta (Pisa),Santa Maria Assunta (Pisa)
+motiv,Motiv,Schiefer Turm von Pisa,Leaning Tower of Pisa
+motiv,Motiv,Baptisterium Pisa,Pisa Baptistery
+motiv,Motiv,Mura di Pisa (Pisa),Mura di Pisa (Pisa)
+motiv,Motiv,Toskana,Tuscany
+bildelement,Bildelement,Italien,Italy
+bildelement,Bildelement,Pisa,Pisa
+bildelement,Bildelement,Friedhof,cemetery
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Sakralbau,sacred building
+bildelement,Bildelement,Turm,tower
+bildelement,Bildelement,Mura di Pisa (Pisa),Mura di Pisa (Pisa)
+bildelement,Bildelement,Schiefer Turm von Pisa,Leaning Tower of Pisa
+bildelement,Bildelement,Santa Maria Assunta (Pisa),Santa Maria Assunta (Pisa)
+bildelement,Bildelement,Baptisterium Pisa,Pisa Baptistery
+bildelement,Bildelement,Campanile,campanile
+bildelement,Bildelement,Camposanto Monumentale (Pisa),Camposanto Monumentale (Pisa)
+bildelement,Bildelement,Glockenturm,bell tower
+bildelement,Bildelement,Überlagerung,overlay
+bildelement,Bildelement,Neigung (Mathematik),gradient
+bildelement,Bildelement,Säule,column
+bildelement,Bildelement,Kapitell,capital (architecture)
+bildelement,Bildelement,Arkade,arcade
+bildelement,Bildelement,Gesims,cornice
+bildelement,Bildelement,Glocke,bell
+bildelement,Bildelement,Rundbogen,round arch
+bildelement,Bildelement,Aussicht,view
+bildelement,Bildelement,Einfriedung,enclosure
+bildelement,Bildelement,Haus,house
+bildelement,Bildelement,Satteldach,"pitched roof, saddle roof"
+bildelement,Bildelement,Schornstein,chimney
+bildelement,Bildelement,Kathedrale,cathedral
+bildelement,Bildelement,Fassade,facade
+bildelement,Bildelement,Kuppel,cupola
+bildelement,Bildelement,Galerie (Architektur),gallery (architecture)
+bildelement,Bildelement,Obergaden,clerestory
+bildelement,Bildelement,Fenster,window
+bildelement,Bildelement,Rundfenster,oculus
+bildelement,Bildelement,Tambour,tambour
+bildelement,Bildelement,Kreuz,cross
+bildelement,Bildelement,Ornament,ornament
+bildelement,Bildelement,Kirchenschiff,nave
+bildelement,Bildelement,Vierung,crossing
+bildelement,Bildelement,Dachfirst,roof ridge
+bildelement,Bildelement,Giebel,gable
+bildelement,Bildelement,Archivolte,archivolt
+bildelement,Bildelement,Raute,"rhombus, lozenge"
+bildelement,Bildelement,Apsis,apse
+bildelement,Bildelement,Gang (Architektur),corridor (architecture)
+bildelement,Bildelement,Pilaster,pilaster
+bildelement,Bildelement,Seitenschiff,nave aisle
+bildelement,Bildelement,Mittelschiff,central nave
+bildelement,Bildelement,Statue,statue
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Stehende,standing woman (standing people)
+bildelement,Bildelement,Laterne (Architektur),Roof lantern (architecture)
+bildelement,Bildelement,Rundbau,circular building
+bildelement,Bildelement,Brustbild,bust (portrait)
+bildelement,Bildelement,Rundbogenfenster,round-arched window
+bildelement,Bildelement,Wimperg,wimperg
+bildelement,Bildelement,Mauer,mural
+bildelement,Bildelement,Stadtmauer,city wall
+bildelement,Bildelement,Mauerwerk,masonry
+bildelement,Bildelement,Zinne,merlon
+bildelement,Bildelement,Gras,grass
+bildelement,Bildelement,Rasen,lawn
+bildelement,Bildelement,Baum,tree
+bildelement,Bildelement,Pflanze,plant
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Zaun,fence
+bildelement,Bildelement,Baumreihe,line of trees
+assoziation,Assoziation,Weltkulturerbe,world cultural heritage
+assoziation,Assoziation,Taufe,baptism
+assoziation,Assoziation,Wahrzeichen,emblem
+assoziation,Assoziation,Sehenswürdigkeit,place of interest
+assoziation,Assoziation,Tourismus,tourism
+assoziation,Assoziation,Kultur,culture
+assoziation,Assoziation,Religion,religion
+assoziation,Assoziation,Menschenleere,void of human beings
+assoziation,Assoziation,Apostel,apostle
+assoziation,Assoziation,Prophet,prophet
+assoziation,Assoziation,Volute,volute
+assoziation,Assoziation,Akanthusblatt,acanthus leaf
+assoziation,Assoziation,Pflanzenornament,floral ornament
+assoziation,Assoziation,Postkarte,postcard
+assoziation,Assoziation,Reihung,sequence
+assoziation,Assoziation,Italienreise,Italian journey
+assoziation,Assoziation,Reise,travel
+assoziation,Assoziation,Piazza del Duomo (Pisa),Piazza del Duomo (Pisa)
+assoziation,Assoziation,Sarazenen,Saracen
+assoziation,Assoziation,Erzbischof,archbishop
+atmosphäre,Atmosphäre,Erhabenheit,grandeur
+atmosphäre,Atmosphäre,Pracht,magnificence
+atmosphäre,Atmosphäre,Harmonie,harmony
+atmosphäre,Atmosphäre,Fülle,abundance
+emotion,Emotion,andächtig,devout
+emotion,Emotion,begeisternd,exciting
+emotion,Emotion,neugierig,curious
+
+Kategorie,Anzahl der Ergebnisse
+motiv,10
+bildelement,66
+assoziation,20
+atmosphäre,4
+emotion,3

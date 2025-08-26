@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of two dogs. The dogs are drawn in a simple, cartoon style, with a few lines to indicate their features. The dogs are both lying down, and they are facing the left side of the image. The dog on the left is smaller than the dog on the right. The dog on the right is looking up at the dog on the left. The background is a light color, and it is not clear what the background is.
+
+Output:
+Summary:
+"the dogs are drawn in a simple, cartoon style, with a few lines to indicate their features . the dogs lie down, and they are."
+
+**Keywords for Atmosphere:**
+clear, light
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, detailed description, dog, dogs, few lines, image, left, left side, light color, pencil drawing, right, their features, two dogs
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, left, simple, small
+
+----------------------------------------

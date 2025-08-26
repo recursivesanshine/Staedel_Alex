@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a sepia-toned drawing of a battle scene. The drawing depicts a chaotic and dynamic scene, with multiple figures engaged in combat. The central figure appears to be a warrior or soldier, dressed in a tunic and wielding a sword. He is surrounded by several other figures, some of whom are engaged in combat, while others appear to be fleeing or taking cover. The background of the drawing is filled with a variety of structures, including buildings and trees, suggesting an urban or rural setting. The drawing is done in a realistic style, with fine detail and shading, capturing the intensity and chaos of the battle.
+
+Output:
+Summary:
+"drawing depicts a chaotic and dynamic scene, with multiple figures engaged in combat . the central figure appears to be a war."
+
+**Keywords for Atmosphere:**
+urban
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, battle, battle scene, central figure, detailed description, drawing, fine detail, image, intensity, multiple figures, realistic style, sepiatoned drawing, several other figures, sword, tunic, variety, warrior
+
+**Keywords for Motive:**
+dynamic, rural
+
+**Keywords for Association:**
+None
+
+----------------------------------------

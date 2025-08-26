@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of an archway with a plaque that reads "Zur Anfang 1826.".
+
+Output:
+Summary:
+"the image is a drawing of an archway with a plaque that reads "Zur Anfang 1826" the user:imageGive a detailed description of."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+archway, detailed description, drawing, image, plaque, zur anfang
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

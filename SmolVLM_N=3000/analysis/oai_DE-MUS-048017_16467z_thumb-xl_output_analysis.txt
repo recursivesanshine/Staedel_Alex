@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a woman playing a guitar and a child sitting next to her. The woman is sitting on a rock and is wearing a long dress. She has long hair and is holding the guitar in her hands. The child is sitting next to her and is wearing a short dress. The child is holding a stick in his hands. There is a book on the rock next to the woman. There are trees in the background. The drawing is signed "31 Dec 1884" in the lower right corner.
+
+Output:
+Summary:
+"drawing of a woman playing a guitar and a child sitting next to her . woman is sitting on a rock and is wearing a long dress."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+31 dec, background, book, child, detailed description, drawing, guitar, her hands, his hands, image, long dress, long hair, rock, short dress, stick, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

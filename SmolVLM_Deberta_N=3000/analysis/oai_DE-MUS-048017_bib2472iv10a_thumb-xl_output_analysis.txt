@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a person's face. The person is depicted with a hat on, and the drawing is done in a sketchy style. The person's face is turned to the left, and the drawing captures the person's profile. The person's hair is short, and the person's face is slightly elongated. The person's nose is prominent, and the person's lips are slightly parted. The person's chin is slightly pointed, and the person's jawline is defined. The person's eyes are not visible, and the person's ears are not fully drawn. The person's hair is short and is drawn in a way that suggests it is parted in the middle. The person's hat is drawn in a way that suggests it is a traditional style, with a brim and a crown. The person's clothing is not fully drawn, but it is clear that the person is wearing a shirt or a jacket. The background of the drawing is a solid color, and the drawing is done in a way that suggests it is a sketch or a quick drawing.
+
+Output:
+Summary:
+"image is a drawing of a person's face . the person is depicted with a hat on . background is solid color, and the drawing is."
+
+**Keywords for Atmosphere:**
+clear, sketchy
+
+**Keywords for Emotion:**
+short, visible
+
+**Elements of the Picture:**
+background, brim, crown, detailed description, drawing, hat, image, jacket, left, middle, person, persons chin, persons clothing, persons ears, persons eyes, persons face, persons hair, persons hat, persons jawline, persons lips, persons nose, persons profile, quick drawing, shirt, sketch, sketchy style, solid color, traditional style, way
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, prominent, quick, solid, traditional
+
+----------------------------------------

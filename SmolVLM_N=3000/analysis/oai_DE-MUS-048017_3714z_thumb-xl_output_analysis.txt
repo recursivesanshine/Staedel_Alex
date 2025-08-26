@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a scene with horses and a man. The man is sitting on a rock in the upper right corner of the image. He is looking down at the horses. The horses are in various positions, some are standing, some are lying down, and some are running. The horses are all different sizes and shapes. The man is wearing a long robe and has a beard. The man is sitting on a large rock. The rock is in the upper right corner of the image. The man is looking down at the horses. The horses are in various positions, some are standing, some are lying down, and some are running. The horses are all different sizes and shapes. The man is wearing a long robe and has a beard. The man is sitting on a large rock. The rock is in the upper right corner of the image.
+
+Output:
+Summary:
+"the image is a pencil drawing of a scene with horses and a man . the man is sitting on a rock in the upper right corner of th."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+beard, detailed description, different sizes, horses, image, large rock, long robe, man, pencil drawing, rock, scene, various positions
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

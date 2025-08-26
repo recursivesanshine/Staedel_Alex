@@ -1,0 +1,59 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Historie,historical narration
+motiv,Motivgattung,Mythologische Darstellung,mythological representation
+motiv,Motiv,Personengruppe,group of people
+motiv,Motiv,Laokoon,Laocoon
+motiv,Motiv,Antiphas,Antiphas
+motiv,Motiv,Thymbraeus,Thymbraeus
+bildelement,Bildelement,Schlange,serpent
+bildelement,Bildelement,Mensch,human
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Jüngling,boy
+bildelement,Bildelement,Blick (Mensch),"look, gaze"
+bildelement,Bildelement,Locke,lock
+bildelement,Bildelement,Bart,beard
+bildelement,Bildelement,Vollbart,full beard
+bildelement,Bildelement,Muskel,muscle
+bildelement,Bildelement,Arm,arm
+bildelement,Bildelement,Hand,hand
+bildelement,Bildelement,Oberkörper,upper body
+bildelement,Bildelement,Brust,breast
+bildelement,Bildelement,Pose,pose
+bildelement,Bildelement,Haltung (Mensch),posture
+bildelement,Bildelement,Sockel,pedestal (sculpture)
+bildelement,Bildelement,Tuch,cloth
+bildelement,Bildelement,Falte,fold
+bildelement,Bildelement,Postament,pedestal
+bildelement,Bildelement,Zahn (Tier),tooth (animal)
+bildelement,Bildelement,Kampf,combat
+bildelement,Bildelement,Gewalt,force
+bildelement,Bildelement,Priester,priest
+bildelement,Bildelement,Körperkontakt,physical contact
+bildelement,Bildelement,Mimik,facial expression
+bildelement,Bildelement,Gestik,gesticulation
+bildelement,Bildelement,Bewegung (Körperbewegung),movement (of the body)
+assoziation,Assoziation,Strafe,punishment
+assoziation,Assoziation,Schmerz,pain
+assoziation,Assoziation,Schrei,scream
+assoziation,Assoziation,Antike,antiquity
+assoziation,Assoziation,Antikenrezeption,appreciation of antiquity
+assoziation,Assoziation,Mythologie,mythology
+assoziation,Assoziation,Trojanischer Krieg,Trojan War
+assoziation,Assoziation,Troja,Troy
+assoziation,Assoziation,Tod,death
+assoziation,Assoziation,Kraft,strength
+atmosphäre,Atmosphäre,Dramatik,drama
+atmosphäre,Atmosphäre,Spannung,tension
+atmosphäre,Atmosphäre,Schmerz,pain
+atmosphäre,Atmosphäre,Verzweiflung,despair
+atmosphäre,Atmosphäre,Aggressivität,aggressiveness
+emotion,Emotion,schockierend,shocking
+emotion,Emotion,aufwühlend,churning
+emotion,Emotion,bedrückend,depressing
+
+Kategorie,Anzahl der Ergebnisse
+motiv,6
+bildelement,27
+assoziation,10
+atmosphäre,5
+emotion,3

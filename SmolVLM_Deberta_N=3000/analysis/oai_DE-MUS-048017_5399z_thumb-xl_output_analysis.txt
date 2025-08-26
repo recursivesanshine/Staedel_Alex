@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a mountain landscape. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The main focus of the drawing is a large, rocky mountain in the background, which is partially obscured by a few trees and shrubs. The mountain is depicted in a light gray color, with some darker shading to indicate shadows and depth. The mountain is surrounded by a few smaller mountains, which are also depicted in a light gray color. The foreground of the drawing features a large, flat plain with a few rocks and shrubs. There is a small body of water in the foreground, which is depicted in a light blue color. The water is surrounded by a few rocks and shrubs, and there is a small bridge in the middle of the drawing. The bridge is depicted in a light gray color, and it is supported by a few wooden beams. There is a small house on the left side of the drawing, which is depicted in a light gray color. The house is surrounded by a few trees and shrubs, and there is a small fence around the house. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The overall composition of the drawing is simple and effective, with the use of light and shadow to create a sense of depth and atmosphere.
+
+Output:
+Summary:
+"the main focus of the drawing is a large, rocky mountain in the background . the mountain is depicted in a light gray color,."
+
+**Keywords for Atmosphere:**
+blue, flat, gray, light, rocky, wooden
+
+**Keywords for Emotion:**
+fine, large, main, overall
+
+**Elements of the Picture:**
+background, bridge, detailed description, drawing, few rocks, few trees, fine lines, foreground, house, image, left side, main focus, middle, mountain, mountain landscape, overall composition, pencil drawing, realistic style, sense, small body, small bridge, small fence, small house, some darker, use, water
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, effective, left, realistic, simple, small, wooden
+
+----------------------------------------

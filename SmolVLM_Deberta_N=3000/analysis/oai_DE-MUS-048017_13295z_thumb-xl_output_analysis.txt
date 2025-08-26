@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a scene with two men and a dead body. The man on the left is wearing a hat and is holding the dead body. The man on the right is wearing a hat and is holding the dead body. The dead body is lying on the ground. There is a dog near the dead body. There is a tree in the background.
+
+Output:
+Summary:
+"the image is a black and white drawing of a scene with two men and a dead body . the man on the left is wearing a hat and is."
+
+**Keywords for Atmosphere:**
+white
+
+**Keywords for Emotion:**
+dead
+
+**Elements of the Picture:**
+background, dead body, detailed description, dog, ground, hat, image, left, man, right, scene, tree, two men
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, white
+
+----------------------------------------

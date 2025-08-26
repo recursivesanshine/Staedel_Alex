@@ -1,0 +1,76 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Personendarstellung,personal depiction
+motiv,Motivgattung,Studie,study
+motiv,Motivgattung,Skizze,sketch
+motiv,Motiv,Kopf,head
+motiv,Motiv,Figur,figure
+motiv,Motiv,Frau,woman
+motiv,Motiv,Mann,man
+motiv,Motiv,Personengruppe,group of people
+bildelement,Bildelement,Figur,figure
+bildelement,Bildelement,Kopf,head
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Profil,profile
+bildelement,Bildelement,Halbfigur,half-figure
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Gewand,garment
+bildelement,Bildelement,Kontur,contour
+bildelement,Bildelement,Kopfbild,head portrait
+bildelement,Bildelement,Buchstabe,letter (typography)
+bildelement,Bildelement,Rückenfigur,figure seen from the back
+bildelement,Bildelement,Kopfbedeckung,head covering
+bildelement,Bildelement,Stehende,standing woman (standing people)
+bildelement,Bildelement,Licht,light
+bildelement,Bildelement,Faltenwurf,drape
+bildelement,Bildelement,Mantel,"coat, cloak"
+bildelement,Bildelement,Brosche,brooch
+bildelement,Bildelement,Greisin,old woman
+bildelement,Bildelement,Blume,flower
+bildelement,Bildelement,Frau,woman
+bildelement,Bildelement,Körperteil (Mensch),body part (human)
+bildelement,Bildelement,Personengruppe,group of people
+bildelement,Bildelement,Ganzfigur,full figure
+bildelement,Bildelement,Linie,line
+bildelement,Bildelement,Schattierung,shading
+bildelement,Bildelement,Mimik,facial expression
+bildelement,Bildelement,Faust,fist
+bildelement,Bildelement,Kalligrafie,calligraphy
+bildelement,Bildelement,Greis,old man
+bildelement,Bildelement,Bart,beard
+bildelement,Bildelement,Stehender,standing man
+bildelement,Bildelement,Kappe,cap
+bildelement,Bildelement,Schriftzeichen,"letter, character"
+bildelement,Bildelement,Modellierung,modelling
+bildelement,Bildelement,Sitzender,seated man
+bildelement,Bildelement,Blatt,leaf
+assoziation,Assoziation,Karikatur,caricature
+assoziation,Assoziation,Übung,exercise
+assoziation,Assoziation,Studium,studies
+assoziation,Assoziation,Bildausschnitt,image detail
+assoziation,Assoziation,Spontanität,spontaneity
+assoziation,Assoziation,Wiederholung,repetition
+assoziation,Assoziation,Lanze,lance
+assoziation,Assoziation,Stab,staff
+assoziation,Assoziation,Flussgott,river god
+assoziation,Assoziation,Modell,model (art)
+assoziation,Assoziation,Anonymität,anonymity
+assoziation,Assoziation,Ästhetik,aesthetics
+assoziation,Assoziation,Schnelligkeit,rapidity
+assoziation,Assoziation,Lebensalter,age
+assoziation,Assoziation,Soldat,soldier
+atmosphäre,Atmosphäre,Geheimnis,secret
+atmosphäre,Atmosphäre,Irritation,irritation
+atmosphäre,Atmosphäre,Melancholie,melancholy
+atmosphäre,Atmosphäre,Nachdenklichkeit,thoughtfulness
+emotion,Emotion,ernsthaft,earnestly
+emotion,Emotion,melancholisch,melancholic 
+emotion,Emotion,befremdend,disconcerting
+emotion,Emotion,irritierend,annoying
+emotion,Emotion,nachdenklich,thoughtful
+
+Kategorie,Anzahl der Ergebnisse
+motiv,8
+bildelement,36
+assoziation,15
+atmosphäre,4
+emotion,5

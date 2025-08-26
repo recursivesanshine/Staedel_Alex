@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a rock formation. The rock formation is located in the center of the image and is surrounded by trees. The drawing is done in a realistic style and the artist has used shading to create depth and texture. The rock formation is depicted as a large, irregularly shaped rock with a flat top. The trees are depicted as small, simple shapes and are located around the rock formation. The drawing is signed by Berthier and dated 1801.
+
+Output:
+Summary:
+"the rock formation is located in the center of the image and is surrounded by trees . the drawing is signed by Berthier and d."
+
+**Keywords for Atmosphere:**
+flat
+
+**Keywords for Emotion:**
+large
+
+**Elements of the Picture:**
+artist, center, detailed description, drawing, flat top, image, pencil drawing, realistic style, rock formation, small simple shapes, trees
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic, simple, small
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a cityscape. The drawing is done in a simple, sketchy style, with a few details and shading. The city is depicted as a series of buildings and towers, with a few trees scattered around. The drawing is oriented from a high angle, looking down on the city. The buildings are tall and narrow, with a few of them being taller than the rest. The trees are scattered around the city, with some of them being taller than the buildings. The drawing is done in a light, sketchy style, with a few details and shading. The city is depicted as a series of buildings and towers, with a few trees scattered around. The drawing is oriented from a high angle, looking down on the city.
+
+Output:
+Summary:
+"the drawing is done in a simple, sketchy style, with a few details and shading . the city is depicted as a series of building."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+buildings, city, cityscape, detailed description, drawing, few details, few trees, high angle, image, pencil drawing, rest, series, trees
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

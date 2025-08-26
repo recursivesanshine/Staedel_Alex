@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a boat on a paper. The boat is drawn in a simple, sketchy style, with a few lines indicating its shape and form. The boat is positioned in the center of the paper, and it appears to be floating on water. The water is depicted with a few simple lines, suggesting its surface. The boat is depicted as a simple, rectangular structure with a single mast and a few lines indicating its sails. The boat is positioned at a slight angle, suggesting that it is either moving or about to move. The background of the image is a light color, which contrasts with the darker lines of the boat and water. The paper is textured, with a few visible creases and marks, indicating that it is not a smooth surface. The overall composition of the image is simple and uncluttered, with the focus on the boat and its surroundings.
+
+Output:
+Summary:
+"the image is a drawing of a boat on a paper . the boat is depicted as a simple, rectangular structure with a single mast and."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, boat, center, darker lines, detailed description, drawing, few lines, focus, image, its sails, its shape, its surface, its surroundings, light color, overall composition, paper, single mast, slight angle, smooth surface, water
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

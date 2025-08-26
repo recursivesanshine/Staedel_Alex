@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of four different faces. The faces are all drawn in a realistic style, with shading to indicate the contours of the faces and the hair. The faces are all looking in different directions, and they are all wearing turbans. The turbans are all different shapes and sizes, and they are all drawn in a realistic style. The background of the image is a light brown color, and it is not clear what the background is.
+
+Output:
+Summary:
+"the image is a drawing of four different faces . the faces are all drawn in a realistic style, with shading to indicate the c."
+
+**Keywords for Atmosphere:**
+brown, clear, light
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+background, contours, detailed description, different directions, different shapes, drawing, faces, four different faces, hair, image, realistic style, turbans
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+brown, detailed, different, realistic
+
+----------------------------------------

@@ -1,0 +1,23 @@
+Input:
+The image is a pencil sketch depicting a man seated at a table, deeply engrossed in a game of chess. The man is dressed in a long coat with a high collar, suggesting a formal or historical setting. His posture is slightly hunched, and his head is tilted downward, focusing intently on the chessboard. The chessboard is positioned on the right side of the image, with the pieces arranged in a mid-game scenario. The drawing is monochromatic, with varying shades of gray to create depth and texture. The background is minimalistic, with a plain, lightly textured surface that does not distract from the main subject. The artist's signature "M. 1897" is visible in the bottom right corner, indicating the year of creation. The overall style of the sketch is realistic, with attention to detail in the man's facial features and the folds of his clothing.
+
+Output:
+Summary:
+"the sketch depicts a man seated at a table, deeply engrossed in a game of chess . his posture is slightly hunched, and his he."
+
+**Keywords for Atmosphere:**
+high, plain
+
+**Keywords for Emotion:**
+facial, game, historical, main, mid, overall, right, visible
+
+**Elements of the Picture:**
+artists signature, background, chessboard, drawing, folds, game, high collar, his clothing, his head, his posture, image, long coat, main subject, man, midgame scenario, overall style, pencil sketch, pieces, right side, sketch, table, varying shades, year
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+formal, minimalistic, monochromatic, realistic, textured
+
+----------------------------------------

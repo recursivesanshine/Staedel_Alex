@@ -1,0 +1,148 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Architektur,architecture
+motiv,Motiv,Italien,Italy
+motiv,Motiv,Venedig,Venice
+motiv,Motiv,Canal Grande (Venedig),Grand Canal (Venice)
+motiv,Motiv,Ca' d'Oro (Venedig),Ca' d'Oro (Venice)
+motiv,Motiv,Palazzo Miani Coletti Giusti (Venedig),Palazzo Miani Coletti Giusti (Venice)
+motiv,Motiv,Gebäude,building
+motiv,Motiv,Fenster,window
+motiv,Motiv,Säule,column
+motiv,Motiv,Boot,boat
+motiv,Motiv,Mann,man
+bildelement,Bildelement,Venedig,Venice
+bildelement,Bildelement,Italien,Italy
+bildelement,Bildelement,Ca' d'Oro (Venedig),Ca' d'Oro (Venice)
+bildelement,Bildelement,Palazzo Miani Coletti Giusti (Venedig),Palazzo Miani Coletti Giusti (Venice)
+bildelement,Bildelement,Gebäude,building
+bildelement,Bildelement,Fenster,window
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Boot,boat
+bildelement,Bildelement,Canal Grande (Venedig),Grand Canal (Venice)
+bildelement,Bildelement,Außenraum,exterior space
+bildelement,Bildelement,Himmel,sky
+bildelement,Bildelement,Kanal,canal
+bildelement,Bildelement,Wasser,water
+bildelement,Bildelement,Dach,roof
+bildelement,Bildelement,Dachziegel,roof tile
+bildelement,Bildelement,Schornstein,chimney
+bildelement,Bildelement,Fensterladen,shutter
+bildelement,Bildelement,Balkon,balcony
+bildelement,Bildelement,Mauer,mural
+bildelement,Bildelement,Gesims,cornice
+bildelement,Bildelement,Konsole (Architektur),console (architecture)
+bildelement,Bildelement,Baluster (Architektur),baluster (architecture)
+bildelement,Bildelement,Balustrade,balustrade
+bildelement,Bildelement,Giebel,gable
+bildelement,Bildelement,Büste,bust (sculpture)
+bildelement,Bildelement,Bart,beard
+bildelement,Bildelement,Vollbart,full beard
+bildelement,Bildelement,Schatten,shadow
+bildelement,Bildelement,Nische,niche
+bildelement,Bildelement,Bogen (Architektur),arch
+bildelement,Bildelement,Rundbogen,round arch
+bildelement,Bildelement,Rundbogenfenster,round-arched window
+bildelement,Bildelement,Ornament,ornament
+bildelement,Bildelement,Dekoration,decoration
+bildelement,Bildelement,Tür,door
+bildelement,Bildelement,Verfall,dilapidation
+bildelement,Bildelement,Holztür,wooden door
+bildelement,Bildelement,Buchstabe,letter (typography)
+bildelement,Bildelement,Inschrift,inscription
+bildelement,Bildelement,Scharnier,hinge
+bildelement,Bildelement,Säule,column
+bildelement,Bildelement,Halbsäule,half-column
+bildelement,Bildelement,Kapitell,capital (architecture)
+bildelement,Bildelement,Basis,base
+bildelement,Bildelement,Gitter,grille
+bildelement,Bildelement,Metall,metal
+bildelement,Bildelement,Treppe,stair
+bildelement,Bildelement,Stufe,stair
+bildelement,Bildelement,Riss,crack
+bildelement,Bildelement,Stein,stone
+bildelement,Bildelement,Steinquader,ashlar
+bildelement,Bildelement,Gondel,gondola
+bildelement,Bildelement,Paddel,paddle
+bildelement,Bildelement,Unschärfe,blurring
+bildelement,Bildelement,Arkade,arcade
+bildelement,Bildelement,Spitzbogen,pointed arch
+bildelement,Bildelement,Medaillon (Architektur),Medaillon (architecture)
+bildelement,Bildelement,Vierpass,quatrefoil
+bildelement,Bildelement,Maßwerk,tracery
+bildelement,Bildelement,Blattkapitell,foliate capital
+bildelement,Bildelement,Stange,pole
+bildelement,Bildelement,Pflanzenornament,floral ornament
+bildelement,Bildelement,Blattwerk,foliage
+bildelement,Bildelement,Portikus,portico
+bildelement,Bildelement,Dreipass,trefoil
+bildelement,Bildelement,Gang (Architektur),corridor (architecture)
+bildelement,Bildelement,Ornamentband,ornamental band
+bildelement,Bildelement,Relief,relief
+bildelement,Bildelement,Fries,frieze
+bildelement,Bildelement,Kopf,head
+bildelement,Bildelement,Pilaster,pilaster
+bildelement,Bildelement,Vorhang,drapery
+bildelement,Bildelement,Kielbogen,ogee arch
+bildelement,Bildelement,Zinne,merlon
+bildelement,Bildelement,Architrav,architrave
+bildelement,Bildelement,Blüte,blossom
+bildelement,Bildelement,Vogel,bird
+bildelement,Bildelement,Rahmen,frame
+bildelement,Bildelement,Bauschaden,structural damage
+bildelement,Bildelement,Putz,render
+bildelement,Bildelement,Fassade,facade
+bildelement,Bildelement,Knospe,bud
+bildelement,Bildelement,Pfahl,post
+bildelement,Bildelement,Anlegeplatz,wharf
+bildelement,Bildelement,Bug,prow
+bildelement,Bildelement,Marmor,marble
+bildelement,Bildelement,Gedrehte Säule,Twisted column
+bildelement,Bildelement,Tor,gate
+bildelement,Bildelement,Pflanze,plant
+bildelement,Bildelement,Gebüsch,shrubs
+bildelement,Bildelement,Blatt,leaf
+bildelement,Bildelement,Etage,level
+bildelement,Bildelement,Dorische Ordnung,Doric order
+bildelement,Bildelement,Terrasse,terrace
+bildelement,Bildelement,Bogenzwickel,spandrel
+bildelement,Bildelement,Loggia,loggia
+bildelement,Bildelement,Zwillingsfenster,gemel window
+bildelement,Bildelement,Freitreppe,open stairway
+bildelement,Bildelement,Mauerwerk,masonry
+bildelement,Bildelement,Pfeiler,pillar
+bildelement,Bildelement,Wappen,coat of arms
+bildelement,Bildelement,Strömung,flow
+bildelement,Bildelement,Plinthe,plinth
+bildelement,Bildelement,Skulptur,sculpture
+bildelement,Bildelement,Plastik,plastic art
+bildelement,Bildelement,Volute,volute
+bildelement,Bildelement,Blendbogen,blind arch
+bildelement,Bildelement,Segmentbogen,segmented arch
+bildelement,Bildelement,Sockel,base
+bildelement,Bildelement,Eingang (Architektur),entrance
+bildelement,Bildelement,Portal,portal
+assoziation,Assoziation,Vogeltränke,birdbath
+assoziation,Assoziation,Markise,awning
+assoziation,Assoziation,Tympanon,tympanum
+assoziation,Assoziation,Wappen,coat of arms
+assoziation,Assoziation,Gotik,Gothic style
+assoziation,Assoziation,Doge,doge
+assoziation,Assoziation,Lagune,lagoon
+assoziation,Assoziation,Tourismus,tourism
+assoziation,Assoziation,Sehenswürdigkeit,place of interest
+assoziation,Assoziation,Patrizier,patrician (male)
+assoziation,Assoziation,Reichtum,wealth
+assoziation,Assoziation,Repräsentation,social image
+assoziation,Assoziation,Macht,power
+atmosphäre,Atmosphäre,Pracht,magnificence
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Fülle,abundance
+emotion,Emotion,unbeschwert,carefree
+emotion,Emotion,ausgeglichen,even-tempered
+
+Kategorie,Anzahl der Ergebnisse
+motiv,11
+bildelement,111
+assoziation,13
+atmosphäre,3
+emotion,2

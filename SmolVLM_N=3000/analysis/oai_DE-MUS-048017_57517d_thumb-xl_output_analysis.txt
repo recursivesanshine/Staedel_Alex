@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black-and-white drawing of a medieval tapestry. The tapestry depicts a scene from the Old High German epic, "The Nibelungenlied." The central figure in the tapestry is a man standing on a boat, holding a sword and shield. He is surrounded by other figures, including a woman, a man on a horse, and several others. The figures are depicted in a stylized manner, with elongated limbs and exaggerated features. The tapestry is bordered by a series of decorative elements, including animals, birds, and mythical creatures. The text at the top of the tapestry reads "Old High German: Apprehendit: Wido-Harold: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic: Hic:
+
+Output:
+Summary:
+"the tapestry depicts a scene from the Old high german epic, "The Nibelungenlied" the central figure is a man standing on a bo."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+blackandwhite drawing, boat, central figure, decorative elements, detailed description, elongated limbs, exaggerated features, figures, hic hic, hic hic hic, horse, image, man, medieval tapestry, mythical creatures, old high german, other figures, scene, series, several others, stylized manner, sword, tapestry, text, top, woman
+
+**Keywords for Motive:**
+medieval, mythical
+
+**Keywords for Association:**
+None
+
+----------------------------------------

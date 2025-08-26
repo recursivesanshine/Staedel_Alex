@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a building, labeled as "Eliofils 4 Aug 84". The drawing is on a beige background, and the building is drawn in a simple, sketchy style. The building is a triangular structure with a small, arched window and a clock tower on top. The clock tower has a small, square clock face. The building is drawn in a simple, sketchy style, with a few lines indicating the structure and the clock tower. The drawing is labeled with the date "4 Aug 84" in the lower right corner.
+
+Output:
+Summary:
+"pencil drawing of a building, labeled as "Eliofils 4 Aug 84" the building is a triangular structure with a small, arched wind."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+small
+
+**Elements of the Picture:**
+4 aug, beige background, building, clock tower, date, detailed description, drawing, few lines, image, pencil drawing, structure, triangular structure
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

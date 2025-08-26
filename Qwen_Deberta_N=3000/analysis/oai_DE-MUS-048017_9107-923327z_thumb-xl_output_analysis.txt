@@ -1,0 +1,57 @@
+Input:
+system
+You are a helpful assistant.
+user
+Give a detailed description of the image.
+assistant
+The image shows three separate architectural sketches, each drawn on individual pieces of paper and arranged vertically against a neutral gray background. The sketches appear to depict classical or neoclassical structures, likely temples or public buildings, based on their design elements. Here is a detailed description of each sketch:
+
+### **Top Sketch (1)**
+- **Subject**: A structure resembling a classical temple or building with columns.
+- **Details**:
+  - The building has a rectangular facade with a series of vertical columns supporting a horizontal entablature.
+  - The roofline is visible, featuring a triangular pediment at the top, which is characteristic of classical architecture.
+  - There are additional architectural details such as smaller columns or pilasters flanking the main structure.
+  - The perspective suggests the viewer is looking slightly upward toward the building, emphasizing its grandeur.
+  - The drawing style is minimalistic, using light pencil strokes to outline the structure without much shading or detail.
+
+### **Middle Sketch (2)**
+- **Subject**: Another classical temple-like structure, similar in style but with more emphasis on the columns.
+- **Details**:
+  - This sketch focuses on the front elevation of the building, showcasing a row of prominent columns that form a portico.
+  - The columns are tall and slender, with capitals that suggest a classical order (possibly Doric or Ionic).
+  - Above the columns, there is an entablature and a triangular pediment, consistent with classical temple designs.
+  - The drawing is more detailed than the first sketch, showing the spacing between the columns and the overall symmetry of the structure.
+  - The perspective is frontal, providing a clear view of the facade.
+
+### **Bottom Sketch (3)**
+- **Subject**: A more complex architectural composition, possibly depicting a courtyard or a larger complex.
+- **Details**:
+  - This sketch includes multiple buildings or sections, suggesting a courtyard or plaza layout.
+  - The central focus appears to be a large structure with columns, similar to the previous two sketches, indicating it might be a temple or significant building.
+  - Surrounding this central structure are other buildings or walls, forming a rectangular or open space.
+  - The perspective is wider, showing more of the surrounding area, including what looks like a pathway or open space leading up to the central structure.
+  - The drawing is less detailed compared to the middle sketch but provides context for how the building fits into a larger architectural ensemble.
+
+### **General
+
+Output:
+Summary:
+"the image shows three separate architectural sketches, each drawn on individual pieces of paper and arranged vertically again."
+
+**Keywords for Atmosphere:**
+characteristic, clear, general, gray, light, neutral
+
+**Keywords for Emotion:**
+additional, complex, helpful, individual, large, like, likely, main, multiple, neutral, open, overall, previous, separate, visible
+
+**Elements of the Picture:**
+additional architectural details, bottom sketch, building, central focus, central structure, classical architecture, classical order, classical temple, classical temple designs, clear view, columns, courtyard, detailed description, details, drawing, drawing style, each sketch, entablature, facade, first sketch, front elevation, helpful assistant, horizontal entablature, image, individual pieces, its grandeur, large structure, larger complex, light pencil strokes, likely temples, main structure, middle sketch, more emphasis, much shading, multiple buildings, open space, other buildings, overall symmetry, pathway, perspective, plaza layout, portico, prominent columns, public buildings, rectangular facade, roofline, row, series, significant building, sketches, smaller columns, spacing, structure, surrounding area, temple, their design elements, this central structure, this sketch, top, top sketch, triangular pediment, vertical columns, viewer
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+architectural, central, characteristic, classical, consistent, detailed, doric, frontal, minimalistic, neoclassical, prominent, public, rectangular, significant, similar, slender, small, tall
+
+----------------------------------------

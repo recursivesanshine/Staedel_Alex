@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a person. The person is depicted with a beard and a mustache, and they are wearing a dark-colored shirt. The person's hair is short and combed to the side. The background of the drawing is a light color, and there are no other objects or details present in the image.
+
+Output:
+Summary:
+"the image is a pencil drawing of a person . the person is depicted with a beard and a mustache, and they are wearing a dark-c."
+
+**Keywords for Atmosphere:**
+dark, light, present
+
+**Keywords for Emotion:**
+short
+
+**Elements of the Picture:**
+background, beard, darkcolored shirt, detailed description, drawing, image, light color, mustache, no other objects, pencil drawing, person, persons hair, side
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+colored, detailed
+
+----------------------------------------

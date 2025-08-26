@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a child sitting on a chair. The child is depicted with a thoughtful expression on their face, and their body is slightly bent forward. The child is wearing a shirt and pants, and their hair is short. The chair they are sitting on is simple and unadorned. The background of the drawing is a light brown color, and there is no other information or text present in the image.
+
+Output:
+Summary:
+"the image is a pencil drawing of a child sitting on a chair . the child is depicted with a thoughtful expression on their fac."
+
+**Keywords for Atmosphere:**
+brown, light, present, unadorned
+
+**Keywords for Emotion:**
+short, thoughtful
+
+**Elements of the Picture:**
+background, chair, child, detailed description, drawing, image, no other information, pencil drawing, shirt, their body, their face, their hair, thoughtful expression
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+bent, brown, detailed, simple
+
+----------------------------------------

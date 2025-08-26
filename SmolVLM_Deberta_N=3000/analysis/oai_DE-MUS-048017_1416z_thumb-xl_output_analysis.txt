@@ -1,0 +1,34 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a portrait of a historical figure, likely a male, captured in a medium that resembles a pencil drawing or a charcoal sketch. The subject is depicted in profile, facing the right side of the image, with his head slightly tilted downwards. His facial expression appears neutral, with a hint of a slight frown or a thoughtful expression.
+
+The subject is dressed in a formal attire, with a jacket or a coat that covers his shoulders and chest. The coat has a high collar, which is partially visible in the image. The subject's hair is styled in a way that suggests it is powdered, a fashion trend prevalent during the 18th century. His hair is arranged in a way that it is pulled back from his forehead, and it is styled in a way that it appears to be parted in the middle.
+
+The background of the portrait is a neutral, light-colored surface, which might be a wall or a canvas. The edges of the portrait are framed with a thin border, which adds to the formal and structured appearance of the image.
+
+Below the portrait, there is a handwritten note or caption, written in cursive script. The text reads: "J. A. Hiller, Figer f.". This suggests that the portrait might be a piece of art or a historical document, possibly a portrait of a notable individual named J. A. Hiller.
+
+The overall style of the image is simple and elegant, with a focus on the subject's formal attire and the neutral background, which helps to highlight the subject's features. The medium used for the portrait, such as pencil or charcoal, suggests a high level of detail and craftsmanship.
+
+In summary, the image depicts a historical portrait of a male figure, likely from the 18th century, with a neutral background and a formal attire. The subject is depicted in profile, with a neutral expression, and his hair is styled in a powdered fashion. The image is framed with a thin border and has a handwritten note or caption below it.
+
+Output:
+Summary:
+"the image depicts a portrait of a historical figure, likely a male . the subject is depicted in profile, with his head slight."
+
+**Keywords for Atmosphere:**
+elegant, high, light, neutral, powdered, slight
+
+**Keywords for Emotion:**
+facial, historical, likely, neutral, overall, right, thoughtful, visible
+
+**Elements of the Picture:**
+18th century, background, canvas, charcoal, coat, cursive script, detailed description, edges, focus, formal attire, handwritten note, high collar, high level, hint, his facial expression, his forehead, his hair, his head, his shoulders, historical document, historical figure, historical portrait, image, j a hiller, jacket, likely a male, male figure, medium, middle, neutral background, neutral expression, notable individual, overall style, pencil drawing, piece, portrait, possibly a portrait, powdered fashion, right side, slight frown, subject, subjects features, subjects hair, text, thin border, thoughtful expression, wall, way
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+colored, cursive, detailed, formal, simple, structured, thin
+
+----------------------------------------

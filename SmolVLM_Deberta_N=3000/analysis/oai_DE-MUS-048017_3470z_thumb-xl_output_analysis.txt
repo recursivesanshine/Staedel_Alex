@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a stormy sea with a windmill on the shore. The drawing is done in a realistic style, with fine detail and shading. The sea is depicted as rough and choppy, with large waves crashing against the shore. The windmill is depicted as a tall, sturdy structure with a large, round base and a tall, narrow tower. The sky is depicted as cloudy and stormy, with dark clouds and a strong wind blowing. The drawing is done in a realistic style, with fine detail and shading. The sea is depicted as rough and choppy, with large waves crashing against the shore. The windmill is depicted as a tall, sturdy structure with a large, round base and a tall, narrow tower. The sky is depicted as cloudy and stormy, with dark clouds and a strong wind blowing.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine detail and shading . the sea is depicted as rough and choppy, with large."
+
+**Keywords for Atmosphere:**
+choppy, cloudy, dark, stormy, white
+
+**Keywords for Emotion:**
+fine, large, rough, strong
+
+**Elements of the Picture:**
+dark clouds, detailed description, drawing, fine detail, image, large waves, realistic style, sea, shore, sky, stormy sea, strong wind, windmill
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, narrow, realistic, round, sturdy, tall, white
+
+----------------------------------------

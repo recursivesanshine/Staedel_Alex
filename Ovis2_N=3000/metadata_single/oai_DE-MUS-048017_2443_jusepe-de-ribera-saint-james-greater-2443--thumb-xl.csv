@@ -1,0 +1,62 @@
+Keyword,Concept ID,German Term,English Term
+motiv,Motivgattung,Andachtsbild,devotional image
+motiv,Motivgattung,Heiligendarstellung,depiction of a saint
+motiv,Motiv,Jakobus der Ältere (Apostel),James the Elder (apostle)
+motiv,Motiv,Mann,man
+bildelement,Bildelement,Mann,man
+bildelement,Bildelement,Heiliger,saint
+bildelement,Bildelement,Hüftbild,half-length portrait
+bildelement,Bildelement,Stab,staff
+bildelement,Bildelement,Pilgerstab,pilgrim's staff
+bildelement,Bildelement,Heiligenschein,halo
+bildelement,Bildelement,Buch,book
+bildelement,Bildelement,Mantel,"coat, cloak"
+bildelement,Bildelement,Schmucknadel,ornamental pin
+bildelement,Bildelement,Rot,red
+bildelement,Bildelement,Schwarz,black
+bildelement,Bildelement,Beleuchtung,illumination
+bildelement,Bildelement,Lichtführung,lighting design
+bildelement,Bildelement,Stofflichkeit,consistency
+bildelement,Bildelement,Faltenwurf,drape
+assoziation,Assoziation,Apostel,apostle
+assoziation,Assoziation,Märtyrer,martyr (male)
+assoziation,Assoziation,Jünger,disciple (male)
+assoziation,Assoziation,Neues Testament,New Testament
+assoziation,Assoziation,Pilger,pilgrim (male)
+assoziation,Assoziation,Pilgerreise,pilgrimage
+assoziation,Assoziation,Jakobsweg,Pilgrim's Route to Santiago de Compostela
+assoziation,Assoziation,Muschel,shell
+assoziation,Assoziation,Israel,Israel
+assoziation,Assoziation,Jerusalem,Jerusalem
+assoziation,Assoziation,Gethsemane,Gethsemane
+assoziation,Assoziation,Spanien,Spain
+assoziation,Assoziation,Santiago de Compostela,Santiago de Compostela
+assoziation,Assoziation,Kathedrale von Santiago de Compostela,Cathedral of Santiago de Compostela
+assoziation,Assoziation,Evangelium,gospel
+assoziation,Assoziation,Enthauptung,beheading
+assoziation,Assoziation,Martyrium,martyrdom
+assoziation,Assoziation,Christenverfolgung,persecution of Christians
+assoziation,Assoziation,Barock,Baroque
+assoziation,Assoziation,Neapel,Naples
+assoziation,Assoziation,Rom,Rome
+assoziation,Assoziation,Naturalismus,naturalism
+assoziation,Assoziation,Neapolitanische Schule,Neapolitan School
+assoziation,Assoziation,Frühwerk,early work
+assoziation,Assoziation,Hell-Dunkel-Kontrast,light-dark contrast
+atmosphäre,Atmosphäre,Kontemplation,contemplation
+atmosphäre,Atmosphäre,Schwere,heaviness
+atmosphäre,Atmosphäre,Spannung,tension
+atmosphäre,Atmosphäre,Ruhe,calm
+atmosphäre,Atmosphäre,Ernsthaftigkeit,earnestness
+emotion,Emotion,andächtig,devout
+emotion,Emotion,aufwühlend,churning
+emotion,Emotion,bedrückend,depressing
+emotion,Emotion,kühl,cool
+emotion,Emotion,nachdenklich,thoughtful
+
+Kategorie,Anzahl der Ergebnisse
+motiv,4
+bildelement,15
+assoziation,25
+atmosphäre,5
+emotion,5

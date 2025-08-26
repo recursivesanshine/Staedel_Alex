@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a drawing of a dog eating from a bowl. The dog is standing on its hind legs and has its front paws on the bowl. The dog is looking down into the bowl. The bowl is round and has a small amount of food in it. The dog is standing in front of a white background. The drawing is done in a realistic style and is not overly detailed.
+
+Output:
+Summary:
+"dog is standing on its hind legs and has its front paws on the bowl . the bowl is round and has a small amount of food in it."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+bowl, detailed description, dog, drawing, image, its front paws, its hind legs, realistic style, small amount, white background
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

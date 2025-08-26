@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of two goats sitting in front of a house. The drawing is done in a realistic style, with fine lines and shading to create depth and texture. The goats are both depicted in a naturalistic way, with their fur and horns clearly visible. The house is drawn in a simple, geometric style, with a few lines to indicate the roof and walls. The background is a simple, neutral color, which helps to focus attention on the goats. The drawing is signed "J.J. Audubon" in the lower left corner.
+
+Output:
+Summary:
+"the drawing is done in a realistic style, with fine lines and shading to create depth and texture . the goats are both depict."
+
+**Keywords for Atmosphere:**
+low, naturalistic, neutral
+
+**Keywords for Emotion:**
+fine, neutral, visible
+
+**Elements of the Picture:**
+background, detailed description, drawing, few lines, fine lines, goats, house, image, jj audubon, naturalistic way, pencil drawing, realistic style, roof, their fur, two goats
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, geometric, left, realistic, simple
+
+----------------------------------------

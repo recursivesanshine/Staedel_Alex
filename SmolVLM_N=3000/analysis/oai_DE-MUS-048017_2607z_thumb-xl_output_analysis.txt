@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white sketch of a building. The building has a large archway with a decorative railing. The archway is flanked by two large columns. The building is made of stone and has a large door on the left side. The door is open and there is a light coming from the inside of the building. The building is in a courtyard with a tiled floor.
+
+Output:
+Summary:
+"sketch is of a building with a large archway and decorative railing . the building is made of stone and has a door on the lef."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+archway, building, courtyard, decorative railing, detailed description, door, image, inside, large archway, large door, left side, light, tiled floor, two large columns
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a scene with several people. The drawing is done in a sketchy style, with loose lines and shading. The people are depicted in a variety of poses, some standing, some sitting, and some lying down. The people are dressed in various types of clothing, including some that looks like it is from the 18th century. The background of the drawing is a simple, neutral color, which helps to make the figures stand out. The drawing is not very detailed, but it captures the essence of the scene.
+
+Output:
+Summary:
+"the image is a black and white drawing of a scene with several people . the drawing is done in a sketchy style, with loose li."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+18th century, background, detailed description, drawing, essence, figures, image, loose lines, people, scene, several people, sketchy style, some standing, variety, various types
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

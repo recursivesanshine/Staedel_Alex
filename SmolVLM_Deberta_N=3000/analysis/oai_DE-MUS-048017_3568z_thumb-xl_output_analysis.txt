@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white drawing of a landscape. The drawing depicts a scene of a rural area with a large house in the middle. The house is surrounded by trees and appears to be a large, two-story structure with a steeply pitched roof. The trees are depicted in great detail, with their branches and leaves clearly visible. The ground is depicted with patches of grass and dirt, and there is a small figure standing near the bottom of the drawing, possibly a person or an animal. The sky is depicted with a few clouds, and there is a hint of a river or stream in the background. The drawing is done in a realistic style, with fine detail and shading to create depth and texture. The image is signed by the artist, "G.A.M.C."
+
+Output:
+Summary:
+"the drawing depicts a rural area with a large house in the middle . the trees are depicted in great detail, with their branch."
+
+**Keywords for Atmosphere:**
+white
+
+**Keywords for Emotion:**
+fine, great, large, visible
+
+**Elements of the Picture:**
+animal, artist, background, bottom, detailed description, drawing, few clouds, fine detail, great detail, ground, hint, house, image, landscape, large house, middle, possibly a person, realistic style, river, rural area, scene, sky, small figure, their branches, trees
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, realistic, rural, small, white
+
+----------------------------------------

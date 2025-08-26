@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman sitting on a chair. The woman is depicted with a serene expression on her face, and she is wearing a dress that covers her torso. Her hair is styled in a bun, and she has a gentle, thoughtful look in her eyes. The woman is seated on a chair, with her left hand resting on a table or other surface, and her right hand is raised in the air, suggesting a moment of contemplation or reflection. The background of the drawing is plain, with no other objects or details present. The drawing is done in a realistic style, with fine, detailed lines that capture the contours of the woman's face and body. The overall composition of the drawing is simple and elegant, with the focus on the woman's serene expression and the simplicity of her surroundings.
+
+Output:
+Summary:
+"pencil drawing of a woman sitting on a chair shows a serene expression . background of the drawing is plain, with no other ob."
+
+**Keywords for Atmosphere:**
+elegant, plain, present
+
+**Keywords for Emotion:**
+fine, gentle, overall, right, serene, thoughtful
+
+**Elements of the Picture:**
+air, background, bun, chair, contours, detailed description, drawing, dress, fine detailed lines, focus, her eyes, her face, her hair, her left hand, her right hand, her surroundings, her torso, image, moment, no other objects, other surface, overall composition, pencil drawing, realistic style, serene expression, simplicity, table, woman, womans face
+
+**Keywords for Motive:**
+thoughtful
+
+**Keywords for Association:**
+detailed, left, realistic, simple
+
+----------------------------------------

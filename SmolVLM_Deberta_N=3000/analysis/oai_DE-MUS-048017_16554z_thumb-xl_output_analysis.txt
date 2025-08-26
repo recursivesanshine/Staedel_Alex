@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a boy carrying a large book. The boy is standing with his legs apart and his arms raised, holding the book in his hands. He is wearing a shirt and pants. The background is a light brown color. The drawing is done in a realistic style, with shading to show the contours of the boy's body.
+
+Output:
+Summary:
+"pencil drawing of a boy carrying a large book . drawing done in a realistic style, with shading to show the contours of the b."
+
+**Keywords for Atmosphere:**
+brown, light
+
+**Keywords for Emotion:**
+large
+
+**Elements of the Picture:**
+background, book, boy, boys body, contours, detailed description, drawing, his arms, his hands, his legs, image, large book, pencil drawing, realistic style, shirt
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+brown, detailed, realistic
+
+----------------------------------------

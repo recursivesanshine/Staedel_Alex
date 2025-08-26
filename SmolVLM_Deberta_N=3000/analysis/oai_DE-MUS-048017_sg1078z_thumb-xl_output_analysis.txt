@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a man sitting on a stool. The man is wearing a cap and has a pipe in his mouth. He is looking down at a piece of paper or canvas on a stand in front of him. The man is wearing a shirt and pants. The stool is made of wood and has four legs. The paper or canvas is on a stand that has two horizontal bars. The man is sitting in a relaxed position. The drawing is done in a realistic style.
+
+Output:
+Summary:
+"pencil drawing of a man sitting on a stool . man is wearing a cap and has a pipe in his mouth . drawing is done in a realisti."
+
+**Keywords for Atmosphere:**
+relaxed
+
+**Keywords for Emotion:**
+relaxed
+
+**Elements of the Picture:**
+cap, detailed description, drawing, four legs, his mouth, image, man, paper, pencil drawing, piece, pipe, realistic style, relaxed position, shirt, stand, stool, two horizontal bars
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed, realistic
+
+----------------------------------------

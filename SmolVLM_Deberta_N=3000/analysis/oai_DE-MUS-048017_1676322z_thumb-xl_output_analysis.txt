@@ -1,0 +1,57 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image depicts a framed black-and-white silhouette of a woman, likely a portrait, positioned in the center of the frame. The silhouette is surrounded by a decorative border that includes leaves and vines, which add a touch of nature to the composition. The frame itself is made of a light-colored material, possibly wood or paper, and is slightly worn, with some minor tears and stains visible on the edges.
+
+The text at the bottom of the frame reads "Hella" in a handwritten font, which is likely the name of the artist or the person depicted in the silhouette. Below this, there is a handwritten note in German, which reads:
+
+"Hella
+
+Sie sollte nicht mehr weiß,
+sie sollte nicht mehr blau,
+sie sollte nicht mehr blau,
+sie sollte nicht mehr blau,
+sie sollte nicht mehr blau,
+sie sollte nicht mehr blau,
+sie sollte nicht mehr blau,
+sie sollte nicht mehr blau,
+sie sollte nicht mehr blau,
+sie sollte nicht mehr blau,
+sie sollte nicht mehr blau,
+sie sollte nicht mehr blau,
+sie sollte nicht mehr blau,
+sie sollte nicht mehr blau,
+sie sollte nicht mehr blau,
+sie sollte nicht mehr blau,
+sie sollte nicht mehr blau,
+sie sollte nicht mehr blau,
+sie sollte nicht mehr blau,
+sie sollte nicht mehr blau,
+sie sollte nicht mehr blau,
+sie sollte nicht mehr blau,
+sie sollte nicht mehr blau,
+sie sollte nicht mehr blau,
+sie sollte nicht mehr blau,
+sie sollte nicht mehr blau,
+sie sollte nicht mehr blau,
+sie sollte nicht
+
+Output:
+Summary:
+"image depicts a framed black-and-white silhouette of a woman, likely a portrait . the frame itself is made of light-colored m."
+
+**Keywords for Atmosphere:**
+light, white
+
+**Keywords for Emotion:**
+likely, visible
+
+**Elements of the Picture:**
+artist, bottom, center, composition, decorative border, detailed description, edges, frame, handwritten font, handwritten note, image, lightcolored material, likely a portrait, name, person, possibly wood, silhouette, sollte nicht, some minor tears, text, touch, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, decorative, detailed, framed, white
+
+----------------------------------------

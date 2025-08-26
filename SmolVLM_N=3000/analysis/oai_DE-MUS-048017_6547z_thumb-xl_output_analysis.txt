@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a scene from the Bible. The drawing is done in a classical style, with fine lines and shading to create depth and detail. The central figures are two naked people, likely Adam and Eve, standing in front of a tree. Adam is on the left, and Eve is on the right. Adam is holding Eve's hand, and they are both looking at each other. The tree is behind them, and it has a large, leafy canopy. There is a man standing behind them, who is likely God, and he is holding a staff. The man is wearing a long robe and has a long beard. He is looking down at Adam and Eve. There are also some animals in the drawing, including rabbits and deer. The animals are drawn in a simple, cartoonish style, and they are all looking at Adam and Eve. The drawing is bordered by a thin, black line.
+
+Output:
+Summary:
+"the drawing is done in a classical style, with fine lines and shading . the central figures are likely Adam and Eve . there a."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+animals, bible, central figures, classical style, detailed description, drawing, eves hand, fine lines, image, left, likely adam, likely god, long beard, long robe, man, pencil drawing, right, scene, some animals, staff, tree, two naked people
+
+**Keywords for Motive:**
+leafy, likely
+
+**Keywords for Association:**
+None
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a man and a dog. The man is standing and holding a long stick in his left hand. He is wearing a hat and a long coat. The dog is sitting on the ground next to the man. The man is looking down at the dog. The drawing is done in a realistic style. The artist has used shading to create depth and texture. The background is plain and unadorned.
+
+Output:
+Summary:
+"the image is a pencil drawing of a man and a dog . the man is standing and holding a long stick in his left hand. the dog is."
+
+**Keywords for Atmosphere:**
+None
+
+**Keywords for Emotion:**
+None
+
+**Elements of the Picture:**
+artist, background, detailed description, dog, drawing, ground, hat, his left hand, image, long coat, long stick, man, pencil drawing, realistic style
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+None
+
+----------------------------------------

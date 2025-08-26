@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a pencil drawing of a woman and a child. The woman is sitting on a chair and the child is standing in front of her. The woman is wearing a long dress and the child is wearing a short dress. The woman has long hair and the child has short hair. The woman is looking at the child and the child is looking at the woman. The woman is smiling and the child is smiling. The background is a light color.
+
+Output:
+Summary:
+"the image is a pencil drawing of a woman and a child . the woman is sitting on a chair and the child is standing in front of."
+
+**Keywords for Atmosphere:**
+light
+
+**Keywords for Emotion:**
+short
+
+**Elements of the Picture:**
+background, chair, child, detailed description, image, light color, long dress, long hair, pencil drawing, short dress, short hair, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+detailed
+
+----------------------------------------

@@ -1,0 +1,24 @@
+Input:
+User:<image>Give a detailed description of the image.
+Assistant: The image is a black and white pencil drawing of a woman. The woman is facing the viewer and has short hair. She is wearing a dress with a high collar. The background is a light gray color.
+
+Output:
+Summary:
+"the image is a black and white pencil drawing of a woman . the woman is facing the viewer and has short hair . she is wearing."
+
+**Keywords for Atmosphere:**
+gray, high, light, white
+
+**Keywords for Emotion:**
+short
+
+**Elements of the Picture:**
+background, detailed description, dress, high collar, image, short hair, viewer, woman
+
+**Keywords for Motive:**
+None
+
+**Keywords for Association:**
+black, detailed, white
+
+----------------------------------------
